@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+export PATH="$PWD/.venv/bin:$PWD/.runtime/node-v22.23.5-darwin-arm64/bin:/opt/homebrew/bin:$PATH"
+export HF_HOME="$PWD/.runtime/huggingface"
+export npm_config_cache="$PWD/.runtime/npm-cache"
+if [ "$#" -eq 0 ]; then
+  exec "$PWD/.venv/bin/python" -m backlot open
+fi
+exec "$@"

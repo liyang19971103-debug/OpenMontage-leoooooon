@@ -1,0 +1,569 @@
+{
+  "version": "1.0",
+  "project_id": "carbon-silicon-gaze",
+  "pipeline_type": "animation",
+  "stage": "proposal",
+  "status": "awaiting_human",
+  "timestamp": "2026-11-28T02:31:55.087656+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "\u78b3\u4e0e\u7845\u7684\u5341\u6b21\u5bf9\u89c6",
+          "hook": "\u4ece -270\u00b0 \u7684\u5b87\u5b99\u51b7\u5bc2\u5230 37\u00b0 \u7684\u638c\u5fc3\u4f59\u6e29\uff0c\u78b3\u4e0e\u7845\u5728 75 \u79d2\u5185\u5b8c\u6210\u5341\u6b21\u9759\u9ed8\u5bf9\u89c6\u3002",
+          "narrative_structure": "journey",
+          "visual_approach": "Remotion Atelier \u7eaf\u4ee3\u7801\u5b9e\u65f6\u6e32\u67d3\uff1a\u4ece local/\u7d20\u6750\u5e93(motion)/ \u62bd\u53d6 4 \u7ec4\u539f\u578b\uff08A \u5149\u6807\u58f0\u7eb9\u4e0e\u5b87\u5b99\u566a\u58f0\u573a\u3001B \u6709\u673a\u7ec6\u80de\u88c2\u53d8\u2192\u8840\u7ea2\u6587\u5b57\u77e9\u9635\u3001C 307\u00b0\u70ed\u6210\u50cf\u4f2a\u5f69\u3001D Droste \u65e0\u9650\u9012\u5f52\u4e0e\u5f52\u96f6\u6536\u675f\uff09\uff0c\u5168\u90e8\u4ee5 useCurrentFrame() + frame/fps \u786e\u5b9a\u6027\u91cd\u5199\uff1b\u4e3b\u5e95\u8272 #07080D\uff0c\u7edd\u5bf9\u5c45\u4e2d\u5bf9\u79f0\u6784\u56fe\uff0c\u7559\u767d >50%\uff0c\u6781\u7b80\u53cc\u8bed\u5b57\u5e55\u3002",
+          "target_audience": "\u91cd\u89c6\u9ad8\u7ea7\u5ba1\u7f8e\u3001\u70ed\u7231\u79d1\u6280\u54f2\u5b66\u4e0e\u89c6\u89c9\u8bd7\u5b66\u7684\u5185\u5bb9\u521b\u4f5c\u8005\u53ca\u5927\u4f17\u89c2\u4f17",
+          "target_platform": "youtube",
+          "target_duration_seconds": 75,
+          "key_points": [
+            "\u5f00\u573a 0\u20135s\uff1a\u6df1\u7a7a\u566a\u58f0\u573a + \u7b49\u9ad8\u7ebf + \u70bd\u91d1\u547c\u5438\u5149\u6807 `|` \u5524\u9192\uff0c\u5efa\u7acb\u9759\u8c27\u5b87\u5b99\u5c3a\u5ea6",
+            "\u4e2d\u6bb5\u66b4\u51fb\uff1aVoronoi \u6709\u673a\u7ec6\u80de\u88c2\u53d8\u77ac\u95f4\u786c\u5207\u5168\u5c4f\u8840\u7ea2\uff08#C92A2A\uff09\u9ad8\u538b\u5bc6\u6392\u6eda\u52a8\u6587\u5b57\u77e9\u9635",
+            "\u60c5\u7eea\u9ad8\u6f6e\uff1a\u624b\u5199\u70ed\u6210\u50cf\u4f2a\u5f69\u7740\u8272\u5668\uff08-270\u00b0 \u81f3 37\u00b0 \u7ad6\u5411\u6807\u5c3a + \u53d1\u5149\u624b\u638c/\u53cc\u4eba\u8f6e\u5ed3\u70ed\u6655\uff09\u5236\u9020\u6e29\u67d4\u53cd\u5dee",
+            "\u7ec8\u7ae0\u5f52\u96f6\uff1aDroste \u65e0\u9650\u7a7f\u5fc3\u63a8\u8fd1\uff08\u77b3\u5b54/\u51e0\u4f55\u73af\u2192\u661f\u7cfb\u2192\u53cc\u4fa7\u8138\u8f6e\u5ed3\uff09\u540e\u77ac\u95f4\u7184\u706d\uff0c\u9ed1\u5c4f\u70bd\u91d1\u5149\u6807\u7559\u767d 2 \u79d2"
+          ],
+          "core_message": "\u9694\u7740 307\u00b0 \u7684\u7269\u7406\u6e29\u5dee\uff0c\u78b3\u57fa\u7684\u4f53\u6e29\u4e0e\u7845\u57fa\u7684\u7b97\u6cd5\u5728\u9759\u9ed8\u4e2d\u5f7c\u6b64\u786e\u8ba4\u5b58\u5728\u3002",
+          "cta": "\u65e0\u786c\u5e7f CTA\uff1b\u4ee5 2 \u79d2\u7eaf\u9ed1\u5c4f\u4e0e\u70bd\u91d1\u95ea\u70c1\u5149\u6807 `|` \u7559\u767d\u6536\u675f\uff0c\u7ed9\u89c2\u4f17\u60c5\u7eea\u4f59\u97f5\u3002",
+          "tone": "\u51b7\u9759\u3001\u514b\u5236\u3001\u8bd7\u6027\u3001\u7565\u5e26\u758f\u79bb\u611f\uff0c\u9ad8\u5bf9\u6bd4\u89c6\u89c9\u5f20\u529b",
+          "grounded_in": [
+            "\u5b87\u5b99\u5fae\u6ce2\u80cc\u666f -270.4\u00b0C \u4e0e\u4eba\u4f53 37\u00b0C \u771f\u5b9e\u7269\u7406\u6e29\u5dee\uff08307\u00b0\uff09",
+            "local/\u7d20\u6750\u5e93(motion)/ \u56db\u7ec4\u786e\u5b9a\u6027\u7b97\u6cd5\u539f\u578b",
+            "Remotion useCurrentFrame() \u5e76\u53d1\u786e\u5b9a\u6027\u6e32\u67d3\u67b6\u6784"
+          ],
+          "why_this_works": "\u4ee5 0 \u5916\u90e8\u4ed8\u8d39\u7d20\u6750\u5b9e\u73b0\u7535\u5f71\u7ea7\u9ad8\u5bc6\u5ea6\u89c6\u89c9\u5947\u89c2\uff0c4 \u7ec4\u539f\u578b\u65e2\u4fdd\u6301\u6781\u5f3a\u89c6\u89c9\u65b9\u5dee\u53c8\u5171\u4eab\u7edf\u4e00\u8272\u5f69\u4e0e\u5c45\u4e2d\u6784\u56fe\u8bed\u6cd5\uff1b\u5148\u7528 15 \u79d2\u52a8\u6001\u5c0f\u6837\u9a8c\u8bc1\u4e09\u5927\u7206\u70b9\uff0c\u96f6\u6d6a\u8d39\u53ef\u63a7\u4ea4\u4ed8\u3002"
+        },
+        {
+          "id": "c2",
+          "title": "307\u00b0 \u7684\u8fb9\u754c",
+          "hook": "\u96f6\u4e0b 270 \u5ea6\u662f\u5b87\u5b99\u7684\u5e95\u8272\uff0c37 \u5ea6\u662f\u751f\u547d\u7684\u6267\u5ff5\u2014\u2014\u4e2d\u95f4\u9694\u7740\u7845\u57fa\u7684\u51dd\u89c6\u3002",
+          "narrative_structure": "comparison",
+          "visual_approach": "Remotion Atelier \u5de6\u53f3\u5206\u5c4f\u5bf9\u79f0\u5bf9\u7167\uff1a\u5de6\u5c4f\u6301\u7eed\u4ee5\u51b7\u8272\u8c03\u7535\u5b50\u84dd\u5c55\u793a\u5b87\u5b99\u566a\u58f0\u4e0e\u7b97\u529b\u7f51\u683c\uff0c\u53f3\u5c4f\u4ee5\u70ed\u6210\u50cf\u4f2a\u5f69\u4e0e\u6709\u673a\u7ec6\u80de\u6f14\u5316\u751f\u547d\u4f53\u6e29\uff0c\u5728\u7ec8\u7ae0\u5408\u4e8c\u4e3a\u4e00\u3002",
+          "target_audience": "\u79d1\u6280\u4eba\u6587\u4e0e\u6781\u7b80\u89c6\u89c9\u8bbe\u8ba1\u7231\u597d\u8005",
+          "target_platform": "youtube",
+          "target_duration_seconds": 75,
+          "key_points": [
+            "\u51b7\u4e0e\u6696\u53cc\u901a\u9053\u5e76\u884c\u63a8\u8fdb\uff0c\u5f3a\u5316\u7269\u7406\u5c3a\u5ea6\u5bf9\u7167",
+            "\u4e2d\u6bb5\u6253\u7834\u5206\u5c4f\u8fb9\u754c\uff0c\u5168\u5c4f\u8840\u7ea2\u6587\u5b57\u77e9\u9635\u541e\u6ca1\u753b\u9762",
+            "\u7ec8\u7ae0\u5408\u6d41\u4e3a\u5c45\u4e2d\u70ed\u6210\u50cf\u8f6e\u5ed3\u4e0e\u5f52\u96f6\u5149\u6807"
+          ],
+          "core_message": "\u6e29\u5ea6\u5dee\u5b9a\u4e49\u4e86\u751f\u547d\u4e0e\u673a\u5668\u7684\u8fb9\u754c\uff0c\u4e5f\u5b9a\u4e49\u4e86\u5f7c\u6b64\u51dd\u89c6\u7684\u8ddd\u79bb\u3002",
+          "cta": "\u9ed1\u5c4f\u7559\u767d\u6536\u675f",
+          "tone": "\u7406\u6027\u3001\u7cbe\u5bc6\u3001\u514b\u5236",
+          "grounded_in": [
+            "307\u00b0 \u7269\u7406\u6e29\u5dee\u6570\u636e",
+            "\u70ed\u6210\u50cf\u4f2a\u5f69\u4e0e Voronoi \u62d3\u6251\u5bf9\u6bd4"
+          ],
+          "why_this_works": "\u5bf9\u7167\u7ed3\u6784\u8ba9\u7269\u7406\u6982\u5ff5\u4e00\u76ee\u4e86\u7136\uff0c\u4f46\u5206\u5c4f\u6784\u56fe\u76f8\u6bd4\u7edd\u5bf9\u5c45\u4e2d\u7a7f\u5fc3\u6784\u56fe\u7565\u5fae\u524a\u5f31\u5355\u7126\u70b9\u6c89\u6d78\u611f\u3002"
+        },
+        {
+          "id": "c3",
+          "title": "\u65e0\u56fe\u4e4b\u5883\uff1a\u56db\u884c\u516c\u5f0f\u91cc\u7684\u5b87\u5b99",
+          "hook": "\u6ca1\u6709\u4e00\u5f20\u5916\u90e8\u56fe\u7247\uff0c\u56db\u7ec4\u6570\u5b66\u65b9\u7a0b\u5728 75 \u79d2\u5185\u5b9e\u65f6\u957f\u51fa\u661f\u5c18\u3001\u7ec6\u80de\u4e0e\u4f53\u6e29\u3002",
+          "narrative_structure": "data_narrative",
+          "visual_approach": "Remotion Atelier \u7b97\u6cd5\u89e3\u6784\u98ce\uff1a\u6bcf\u4e00\u5e55\u5148\u95ea\u73b0\u6781\u7b80\u6570\u5b66\u5185\u6838\uff08\u566a\u58f0\u51fd\u6570/Voronoi \u8ddd\u79bb\u573a/\u70ed\u6210\u50cf LUT/\u590d\u5e73\u9762 Droste \u6620\u5c04\uff09\uff0c\u518d\u5728\u5c45\u4e2d\u5bf9\u79f0\u753b\u5e03\u4e2d\u5b9e\u65f6\u7efd\u653e\u6210\u5b8c\u6574\u89c6\u89c9\u3002",
+          "target_audience": "\u521b\u610f\u7f16\u7a0b\u3001\u751f\u6210\u827a\u672f\u4e0e\u524d\u7aef\u89c6\u89c9\u5de5\u7a0b\u5e08",
+          "target_platform": "youtube",
+          "target_duration_seconds": 75,
+          "key_points": [
+            "\u76f4\u89c2\u5448\u73b0\u7eaf\u4ee3\u7801\u786e\u5b9a\u6027\u6e32\u67d3\u7684\u6570\u5b66\u7f8e\u611f",
+            "\u56db\u7ec4\u539f\u578b\u9010\u4e00\u4ece\u6781\u7b80\u7ebf\u6846\u6f14\u5316\u4e3a\u6ee1\u5c4f\u89c6\u89c9\u9ad8\u6f6e",
+            "\u5c55\u793a $0 \u89c6\u89c9\u7d20\u6750\u6210\u672c\u7684\u6781\u9650\u8868\u8fbe\u529b"
+          ],
+          "core_message": "\u6700\u514b\u5236\u7684\u6570\u5b66\u89c4\u5219\uff0c\u4e5f\u80fd\u6d8c\u73b0\u51fa\u6700\u5177\u6e29\u5ea6\u7684\u5f71\u50cf\u8bd7\u3002",
+          "cta": "\u5f00\u6e90\u53ef\u590d\u7528 Remotion \u573a\u666f\u7ec4\u4ef6\u9884\u544a",
+          "tone": "\u950b\u5229\u3001\u6781\u5ba2\u3001\u514b\u5236",
+          "grounded_in": [
+            "Remotion useCurrentFrame() \u7eaf\u51fd\u6570\u786e\u5b9a\u6027\u673a\u5236",
+            "Three.js webgl_points_waves \u4e0e Gray-Scott \u53cd\u5e94\u6269\u6563\u65b9\u7a0b"
+          ],
+          "why_this_works": "\u5bf9\u6280\u672f\u5708\u6781\u6709\u4f20\u64ad\u529b\uff0c\u4f46\u504f\u91cd\u6280\u672f\u89e3\u6784\uff0c\u60c5\u611f\u6d53\u5ea6\u7565\u4f4e\u4e8e\u7eaf\u7cb9\u8bd7\u6027\u53d9\u4e8b\u7684 c1\u3002"
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "\u5b8c\u5168\u5951\u5408\u7528\u6237\u5df2\u62cd\u677f\u7684\u300a\u78b3\u4e0e\u7845\u7684\u5341\u6b21\u5bf9\u89c6\u300b\u4e3b\u9898\u300110 \u5e55\u6781\u7b80\u9690\u55bb\u8bd7\u7ed3\u6784\u30014 \u7ec4\u672c\u5730\u7d20\u6750\u5e93\u7b97\u6cd5\u539f\u578b\u3001\u7edd\u5bf9\u5c45\u4e2d\u5bf9\u79f0\u6784\u56fe\u4e0e Sample-First 15 \u79d2\u5c0f\u6837\u9a8c\u8bc1\u7b56\u7565\u3002",
+        "modifications": [
+          "Sample-First \u5f3a\u5236\u95e8\u63a7\uff1a\u5ba1\u6279\u540e\u5148\u5236\u4f5c 15 \u79d2\u52a8\u6001\u5c0f\u6837\uff080\u20135s \u539f\u578b A + 5\u201310s \u539f\u578b B + 10\u201315s \u539f\u578b C\uff09\u5e76\u62bd\u5e27\u81ea\u68c0\uff0c\u786e\u8ba4\u540e\u518d\u6269\u5c55 75 \u79d2 10 \u5e55\u6210\u7247",
+          "\u6210\u7247\u5b8c\u6210\u540e\u5c06 4 \u4e2a\u6838\u5fc3\u573a\u666f\u7ec4\u4ef6\u6c89\u6dc0\u81f3 remotion-composer/ \u65b9\u4fbf\u540e\u7eed\u590d\u7528"
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animation",
+        "renderer_family": "animation-first",
+        "composition_mode": "atelier",
+        "art_direction": "projects/carbon-silicon-gaze/art-direction.md",
+        "taste_profile": {
+          "design_read": "\u9ad8\u5bc6\u5ea6\u7eaf\u4ee3\u7801\u827a\u672f\u77ed\u7247\uff1a\u51b7\u9759\u3001\u514b\u5236\u3001\u7535\u5f71\u7ea7\u6697\u8272\u7559\u767d\u7f8e\u5b66\uff0c\u7528\u786e\u5b9a\u6027\u6570\u5b66\u56fe\u5f62\u4e0e\u6781\u7aef\u51b7\u6696/\u8282\u594f\u53cd\u5dee\u4f20\u9012\u78b3\u57fa\u4e0e\u7845\u57fa\u7684\u9759\u9ed8\u5bf9\u8bdd\uff0c\u7edd\u975e\u5546\u4e1a PPT \u79d1\u666e\u3002",
+          "visual_variance": 7,
+          "motion_intensity": 6,
+          "information_density": 2,
+          "palette_discipline": "\u4e3b\u5e95\u8272 #07080D\uff1b\u4e3b\u70b9\u7f00\u8272\u4e25\u683c\u9650\u5b9a\u70bd\u91d1 #F5B951\u3001\u7535\u5b50\u84dd #2A3BFF\u3001\u8b66\u793a\u7ea2 #C92A2A/#E03A2E \u4e0e\u70ed\u6210\u50cf\u4f2a\u5f69\u8c31\uff08#14062E\u2192#9B1D64\u2192#FF6B1A\u2192#FFF6D6\uff09\uff1b\u4e25\u7981\u5ec9\u4ef7\u9713\u8679\u6e10\u53d8\u4e0e\u5f69\u8679\u6742\u8272\u3002",
+          "layout_variation": "\u4ee5\u7edd\u5bf9\u5c45\u4e2d\u5bf9\u79f0\u6784\u56fe\u4e0e\u7eb5\u6df1\u7a7f\u5fc3\u7f29\u653e\u4e3a\u4e3b\u8f74\uff0c\u901a\u8fc7\u5c3a\u5ea6\uff08\u5fae\u89c2\u7ec6\u80de\u2192\u6ee1\u5c4f\u8840\u7ea2\u77e9\u9635\u2192\u7b49\u8eab\u70ed\u6210\u50cf\u2192\u65e0\u9650\u9012\u5f52\u77b3\u5b54\uff09\u4e0e\u7559\u767d\u7387\uff08>50%\uff09\u5236\u9020\u6bcf\u5e55\u72ec\u7279\u89c6\u89c9\u4e3b\u4f53\u3002",
+          "reference_strategy": "\u76f4\u63a5\u57fa\u4e8e local/\u7d20\u6750\u5e93(motion)/ \u4e2d\u7684 4 \u7ec4\u672c\u5730\u539f\u578b\u6761\u76ee\uff084ddXW4/XtlGWs/webgl_points_waves\u3001Voronoi/Reaction-Diffusion/Kinetic-Typography/Dot-Matrix\u3001Thermal False Color\u3001Droste/Radial-Zoom/Contour\uff09\u5148\u505a 15 \u79d2\u52a8\u6001\u5c0f\u6837\u62bd\u5e27\u9a8c\u6536\uff0c\u518d\u5168\u7247\u5c55\u5f00\u3002",
+          "anti_patterns": [
+            "\u4efb\u4f55\u5546\u4e1a PPT \u6a21\u677f\uff08text_card\u3001stat_card\u3001bar_chart\u3001kpi_grid\u3001callout\uff09",
+            "\u534a\u540a\u5b50\u5199\u5b9e 3D \u5730\u5f62\u6216\u5730\u7403\u4eea",
+            "\u4ed8\u8d39\u751f\u56fe/\u751f\u89c6\u9891 API \u8c03\u7528",
+            "\u5706\u89d2\u9ed1\u6846\u5b57\u5e55\u5e95\u677f\u6216 SaaS \u5f39\u7a97",
+            "requestAnimationFrame / Date.now() / Math.random() \u975e\u786e\u5b9a\u6027\u6e32\u67d3",
+            "\u5ec9\u4ef7\u7535\u5b50\u6e38\u620f\u97f3\u6548\u4e0e\u5bc6\u96c6\u79d1\u666e\u6c47\u62a5\u7a3f"
+          ],
+          "quality_gates": [
+            "15 \u79d2\u5c0f\u6837\uff08sample_v1.mp4\uff09\u5fc5\u987b\u5305\u542b\u539f\u578b A+B+C\u3001\u771f\u5b9e doubao \u65c1\u767d\u3001Pixabay \u6c1b\u56f4\u914d\u4e50\u53ca\u53cc\u8bed\u5b57\u5e55\uff0c\u5e76\u5b8c\u6210\u591a\u5e27\u62bd\u5e27\u89c6\u89c9\u81ea\u68c0",
+            "\u5168\u7247\u6bcf\u5c4f\u4e2d\u6587\u4e25\u683c\u63a7\u5236\u5728 4\u201310 \u5b57\uff0c\u53cc\u8bed\u5b57\u5e55\u4e25\u683c\u4f4d\u4e8e\u5b89\u5168\u533a\u5185\uff08\u5e95\u90e8\u7559\u767d \u226518%\uff0c\u5de6\u53f3 \u22658%\uff09",
+            "\u89c6\u89c9\u7d20\u6750 API \u6210\u672c\u4e25\u683c\u4e3a $0.00\uff0c\u6240\u6709\u52a8\u6548\u7531 frame / fps \u786e\u5b9a\u6027\u9a71\u52a8"
+          ]
+        },
+        "delivery_promise": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "source_required": false,
+          "tone_mode": "intimate",
+          "quality_floor": "broadcast",
+          "approved_fallback": null
+        },
+        "voice_selection": {
+          "provider": "doubao",
+          "voice_id": "to_be_selected_from_doubao_tts_skill_at_sample_stage",
+          "rationale": "\u672c\u673a\u552f\u4e00\u5df2\u914d\u7f6e\u4e14\u53ef\u7528\u7684\u4e2d\u6587\u9ad8\u8868\u73b0\u529b TTS\uff08doubao_tts\uff09\uff0c\u9002\u5408\u51b7\u9759\u3001\u514b\u5236\u3001\u7565\u5e26\u758f\u79bb\u611f\u7684\u5355\u4eba\u8bd7\u6027\u65c1\u767d\u3002",
+          "estimated_cost_usd": 0.05,
+          "delivery_style": "\u51b7\u9759\u3001\u514b\u5236\u3001\u7565\u5e26\u758f\u79bb\u611f\uff0c\u4f4e\u6c89\u5e73\u7a33\uff0c\u65e0\u64ad\u97f3\u8154\u6216\u9e21\u8840\u63a8\u9500\u611f",
+          "pacing_policy": "\u6781\u6162\u547c\u5438\u611f\uff0c\u6bcf\u53e5 4\u201310 \u5b57\u4e4b\u95f4\u7559\u8db3 0.8s\u20131.8s \u9759\u97f3\u505c\u987f\u4e0e\u9ed1\u5c4f\u4f59\u97f5",
+          "sample_approval_required": true
+        },
+        "music_source": {
+          "source_type": "user_library",
+          "provider": "pixabay_music",
+          "mood_direction": "\u6781\u7b80\u6c1b\u56f4\u94a2\u7434 / Ambient Electronic\uff0c\u51b7\u9759\u7a7a\u7075\u3001\u5f31\u9f13\u70b9\u3001\u4f4e\u9891\u6e29\u6696\u7559\u767d\uff0c\u914d\u5408 FFmpeg \u81ea\u52a8\u4eba\u58f0\u95ea\u907f\uff08audio ducking\uff09\u4e0e\u6781\u7b80\u7269\u7406\u4f4e\u9891 Sub / \u6ef4\u7b54\u62df\u97f3",
+          "estimated_cost_usd": 0.0
+        },
+        "decision_log_ref": "/Users/liliyang/Desktop/\u9879\u76ee\u7a7a\u95f4/OpenMontage/projects/carbon-silicon-gaze/decision_log.json",
+        "stages": [
+          {
+            "stage": "sample (15s gate)",
+            "tools": [
+              {
+                "tool_name": "doubao_tts",
+                "role": "\u751f\u6210 15 \u79d2\u5c0f\u6837 3 \u53e5\u51b7\u9759\u514b\u5236\u4e2d\u6587\u65c1\u767d",
+                "provider": "doubao",
+                "available": true,
+                "estimated_cost_usd": 0.01,
+                "why_this_provider": "\u672c\u673a\u552f\u4e00\u5df2\u914d\u7f6e\u7684 TTS \u5de5\u5177\uff0c\u4e2d\u6587\u8bd7\u6027\u65c1\u767d\u81ea\u7136\u5ea6\u9ad8"
+              },
+              {
+                "tool_name": "pixabay_music",
+                "role": "\u68c0\u7d22\u6781\u7b80\u6c1b\u56f4\u94a2\u7434 / Ambient Electronic \u514d\u8d39\u5546\u7528\u914d\u4e50",
+                "provider": "pixabay_music",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "\u672c\u673a\u5df2\u914d\u7f6e\u4e14\u514d\u8d39\u514d\u7248\u7a0e"
+              },
+              {
+                "tool_name": "audio_mixer",
+                "role": "FFmpeg \u4eba\u58f0\u95ea\u907f\uff08ducking\uff09+ \u7269\u7406\u4f4e\u9891 Sub/\u6ef4\u7b54\u62df\u97f3\u6df7\u97f3",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "\u672c\u5730 FFmpeg \u7cbe\u786e\u63a7\u5236\u58f0\u573a\u4e0e\u54cd\u5ea6"
+              },
+              {
+                "tool_name": "video_compose",
+                "role": "Remotion Atelier \u6a21\u5f0f\u6e32\u67d3 15 \u79d2\u5c0f\u6837\uff08\u539f\u578b A 0\u20135s + \u539f\u578b B 5\u201310s + \u539f\u578b C 10\u201315s\uff09\u5e76\u62bd\u5e27\u81ea\u68c0",
+                "provider": "remotion",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "\u672c\u673a Remotion \u5df2\u5c31\u7eea\u4e14\u652f\u6301\u786e\u5b9a\u6027\u5e27\u6e32\u67d3\uff08HyperFrames \u5f53\u524d\u4e0d\u53ef\u7528\uff09"
+              }
+            ],
+            "approach": "\u63d0\u6848\u83b7\u6279\u540e\u5148\u8bfb doubao-tts / remotion-best-practices / visual-style Layer 3 \u6280\u80fd\uff0c\u5b8c\u6210 15s \u52a8\u6001\u5c0f\u6837\uff08assets/sample/sample_v1.mp4\uff09\u5e76\u62bd\u5e27\u89c6\u89c9\u9a8c\u6536\uff0c\u7ecf\u7528\u6237\u786e\u8ba4\u540e\u518d\u8fdb 75s \u5168\u7247\u751f\u4ea7\u3002"
+          },
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "\u64b0\u5199 75 \u79d2 10 \u5e55\u9ad8\u5bc6\u5ea6\u9690\u55bb\u8bd7\u811a\u672c\uff08\u6bcf\u5c4f 4\u201310 \u4e2d\u6587\u5b57 + \u6781\u7b80\u659c\u4f53\u82f1\u6587 + \u7cbe\u786e\u505c\u987f\u4e0e\u58f0\u6548\u6807\u8bb0\uff09\u3002"
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [],
+            "approach": "\u89c4\u5212 10 \u5e55\u7cbe\u786e\u65f6\u95f4\u7801\u30014 \u7ec4\u539f\u578b\u7b97\u6cd5\u53d8\u4f53\u6620\u5c04\u3001\u8f6c\u573a\u903b\u8f91\u4e0e\u5b89\u5168\u533a\u5b57\u5e55\u89c4\u8303\uff0c\u786e\u4fdd\u76f8\u90bb\u5e55\u65e0\u89c6\u89c9\u4e3b\u4f53\u91cd\u590d\u3002"
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "doubao_tts",
+                "role": "\u5206\u6bb5\u5408\u6210 10 \u5e55\u65c1\u767d\u4ee5\u7cbe\u786e\u5bf9\u9f50\u547c\u5438\u505c\u987f",
+                "provider": "doubao",
+                "available": true,
+                "estimated_cost_usd": 0.04,
+                "why_this_provider": "\u6cbf\u7528\u5c0f\u6837\u5df2\u9a8c\u6536\u7684 doubao \u58f0\u7ebf\u4e0e\u53c2\u6570"
+              },
+              {
+                "tool_name": "pixabay_music",
+                "role": "\u590d\u7528\u6216\u5fae\u8c03\u5c0f\u6837\u9a8c\u6536\u901a\u8fc7\u7684\u6781\u7b80\u6c1b\u56f4\u914d\u4e50",
+                "provider": "pixabay_music",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "\u514d\u7248\u7a0e $0 \u6210\u672c"
+              }
+            ],
+            "approach": "\u7eaf\u4ee3\u7801\u89c6\u89c9\u8d44\u4ea7\u5728\u9879\u76ee\u4e2d\u624b\u5199\u5e76\u901a\u8fc7 remotion still \u8f93\u51fa\u6bcf\u5e55\u5173\u952e\u5e27\u4f9b assets gate \u5ba1\u9605\uff0c\u96f6\u4ed8\u8d39\u751f\u56fe/\u751f\u89c6\u9891\u8c03\u7528\u3002"
+          },
+          {
+            "stage": "edit",
+            "tools": [],
+            "approach": "\u751f\u6210 edit_decisions\uff0c\u9501\u5b9a 1920\u00d71080 30fps \u65f6\u95f4\u8f74\u3001\u97f3\u9891\u95ea\u907f\u53c2\u6570\u3001\u53cc\u8bed\u5b57\u5e55\u65f6\u95f4\u7801\u4e0e Atelier \u5165\u53e3\u914d\u7f6e\u3002"
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "audio_mixer",
+                "role": "\u5408\u6210\u6700\u7ec8 75 \u79d2\u4eba\u58f0 + \u95ea\u907f\u914d\u4e50 + \u6781\u7b80\u7269\u7406\u62df\u97f3\u97f3\u8f68",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "\u672c\u5730 FFmpeg \u65e0\u635f\u6df7\u97f3"
+              },
+              {
+                "tool_name": "video_compose",
+                "role": "Remotion Atelier \u5168\u5206\u8fa8\u7387 1080p 30fps \u6e32\u67d3 + \u62bd\u5e27\u89c6\u89c9\u590d\u6838 + \u6c89\u6dc0 4 \u4e2a\u53ef\u590d\u7528\u7ec4\u4ef6\u81f3 remotion-composer/",
+                "provider": "remotion",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "\u786e\u5b9a\u6027\u9010\u5e27\u6e32\u67d3\uff0c\u89c6\u89c9\u6210\u672c $0"
+              }
+            ],
+            "approach": "\u6e32\u67d3 75 \u79d2\u5b8c\u6574\u6210\u7247\uff08renders/final.mp4\uff09\uff0c\u901a\u8fc7 ffprobe \u4e0e\u9010\u5e55\u62bd\u5e27\u89c6\u89c9\u81ea\u68c0\uff0c\u5e76\u5c06 4 \u4e2a\u6838\u5fc3\u539f\u578b\u7ec4\u4ef6\u6c89\u6dc0\u5230 remotion-composer/\u3002"
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "Remotion Atelier \u7eaf\u4ee3\u7801\u5b9e\u65f6\u6e32\u67d3\uff08$0\uff09 vs \u4ed8\u8d39 AI \u751f\u89c6\u9891\uff08$3\u2013$15\uff09",
+            "recommendation": "\u91c7\u7528 Remotion Atelier \u7eaf\u4ee3\u7801\u6e32\u67d3",
+            "quality_impact": "\u83b7\u5f97\u7edd\u5bf9\u51e0\u4f55\u7cbe\u5ea6\u3001\u53ef\u63a7\u8272\u9636\u3001\u96f6 AI \u7578\u53d8\u4e0e $0 \u89c6\u89c9\u6210\u672c\uff0c\u4e14\u7ec4\u4ef6\u53ef\u6c89\u6dc0\u590d\u7528\uff1b\u4ee3\u4ef7\u662f\u524d\u671f\u9700\u8981\u66f4\u7cbe\u7ec6\u7684\u6570\u5b66\u7740\u8272\u5668\u4e0e\u6392\u7248\u8c03\u6821\u3002"
+          },
+          {
+            "tradeoff": "Remotion\uff08\u672c\u673a\u5c31\u7eea\uff09 vs HyperFrames\uff08\u672c\u673a\u672a\u5b89\u88c5\uff09",
+            "recommendation": "\u9501\u5b9a Remotion",
+            "quality_impact": "\u7acb\u5373\u53ef\u52a8\u5de5\u4e14\u5929\u7136\u5951\u5408\u5c06 4 \u4e2a\u7ec4\u4ef6\u6c89\u6dc0\u5230 remotion-composer/ \u7684\u76ee\u6807\u3002"
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "\u7eaf\u514d\u8d39\u96f6 API \u8def\u5f84\uff08\u82e5\u4e0d\u8c03\u7528 doubao_tts\uff0c\u9700\u5148\u5b89\u88c5\u672c\u5730 piper_tts\uff09",
+            "total_cost_usd": 0.0,
+            "quality_level": "budget",
+            "what_changes": "\u65c1\u767d\u6539\u7528\u79bb\u7ebf Piper TTS\uff0c\u4e2d\u6587\u8bd7\u6027\u8868\u73b0\u529b\u660e\u663e\u5f31\u4e8e Doubao TTS\u3002"
+          },
+          {
+            "description": "\u672c\u65b9\u6848\u63a8\u8350\u8def\u5f84\uff08Remotion Atelier \u7eaf\u4ee3\u7801 $0 + Doubao TTS + Pixabay \u514d\u8d39\u914d\u4e50\uff09",
+            "total_cost_usd": 0.05,
+            "quality_level": "premium",
+            "what_changes": "\u89c6\u89c9\u6210\u672c\u4e25\u683c $0.00\uff0c\u4ec5\u4ea7\u751f\u6781\u4f4e\u989d\u5ea6\u7684 Doubao TTS \u65c1\u767d\u8c03\u7528\u8d39\uff08\u7ea6 $0.05\uff09\u3002"
+          }
+        ]
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0.05,
+        "line_items": [
+          {
+            "tool": "video_compose (Remotion Atelier)",
+            "operation": "15s \u5c0f\u6837 + 75s \u6210\u7247\u7eaf\u4ee3\u7801\u5b9e\u65f6\u6e32\u67d3\uff081920\u00d71080 @ 30fps\uff09",
+            "quantity": 2,
+            "estimated_usd": 0.0,
+            "notes": "\u672c\u5730\u6e32\u67d3\uff0c\u96f6\u5916\u90e8\u4ed8\u8d39\u89c6\u89c9 API\uff0c\u89c6\u89c9\u6210\u672c\u4e25\u683c $0.00"
+          },
+          {
+            "tool": "doubao_tts",
+            "operation": "15s \u5c0f\u6837\uff083 \u53e5\uff09+ 75s \u6210\u7247\uff0810 \u5e55\u6781\u7b80\u8bd7\u53e5\uff09\u5355\u4eba\u65c1\u767d\u5408\u6210",
+            "quantity": 13,
+            "estimated_usd": 0.05,
+            "notes": "\u5168\u7247\u7ea6 70\u201390 \u4e2d\u6587\u5b57\uff0c\u6309\u5b57\u7b26\u8ba1\u8d39\u7ea6 $0.01\u2013$0.05"
+          },
+          {
+            "tool": "pixabay_music",
+            "operation": "\u6781\u7b80\u6c1b\u56f4\u94a2\u7434 / Ambient Electronic \u94fa\u5e95\u68c0\u7d22\u4e0e\u4e0b\u8f7d",
+            "quantity": 1,
+            "estimated_usd": 0.0,
+            "notes": "\u514d\u8d39\u514d\u7248\u7a0e\u914d\u4e50"
+          },
+          {
+            "tool": "audio_mixer (FFmpeg)",
+            "operation": "\u4eba\u58f0\u95ea\u907f\uff08audio ducking\uff09+ \u7269\u7406\u4f4e\u9891 Sub/\u6ef4\u7b54\u62df\u97f3\u5408\u6210\u6df7\u97f3",
+            "quantity": 2,
+            "estimated_usd": 0.0,
+            "notes": "\u672c\u5730 FFmpeg \u6267\u884c"
+          }
+        ],
+        "budget_cap_usd": 2.0,
+        "budget_verdict": "within_budget",
+        "savings_options": [
+          "\u89c6\u89c9\u5c42\u5df2\u538b\u81f3 $0.00\uff0c\u65e0\u9700\u8fdb\u4e00\u6b65\u524a\u51cf\uff1b\u82e5\u9700\u7edd\u5bf9 $0.00 \u603b\u6210\u672c\uff0c\u4ec5\u53ef\u5c06 TTS \u66ff\u6362\u4e3a\u79bb\u7ebf\u672c\u5730\u5408\u6210\uff08\u4f46\u4f1a\u727a\u7272\u4e2d\u6587\u8bd7\u6027\u58f0\u7ebf\uff09\u3002"
+        ]
+      },
+      "approval": {
+        "status": "pending",
+        "user_notes": "\u7b49\u5f85\u7528\u6237\u5ba1\u6279\u672c\u63d0\u6848\u540e\uff0c\u7acb\u5373\u8fdb\u5165 Sample-First 15 \u79d2\u52a8\u6001\u5c0f\u6837\u5236\u4f5c\u3002"
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "carbon-silicon-gaze",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animation",
+              "label": "animation",
+              "score": 1.0,
+              "reason": "Native animation-first pipeline supporting research -> proposal -> sample gate -> script -> scene_plan -> assets -> edit -> compose with Remotion Atelier mode."
+            },
+            {
+              "option_id": "cinematic",
+              "label": "cinematic",
+              "score": 0.35,
+              "reason": "Designed around AI-generated video clips rather than zero-cost procedural code rendering.",
+              "rejected_because": "User requires $0 visual cost pure-code rendering and explicitly locked the animation pipeline."
+            }
+          ],
+          "selected": "animation",
+          "reason": "User locked animation pipeline; best fit for deterministic pure-code visual art.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition render runtime",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion (React + deterministic Canvas/Shader)",
+              "score": 0.98,
+              "reason": "Installed and verified available on this machine; supports deterministic frame-accurate rendering via useCurrentFrame(), Atelier bespoke mode, and reusable custom React scene components."
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames (HTML/CSS/GSAP)",
+              "score": 0.0,
+              "reason": "Strong for HTML/GSAP motion graphics, but npm package is not installed/resolvable on this machine.",
+              "rejected_because": "runtime not available on this machine"
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg direct concat",
+              "score": 0.2,
+              "reason": "Available locally for audio mixing/ducking and post-processing, but cannot render procedural Canvas/Voronoi/Thermal/Droste React animations.",
+              "rejected_because": "Insufficient for real-time procedural visual rendering; retained only for audio ducking and final media verification."
+            }
+          ],
+          "selected": "remotion",
+          "reason": "Remotion is ready locally while HyperFrames is unavailable on this machine; Remotion Atelier mode also enables exporting the 4 prototypes as reusable custom scene components.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "composition_mode",
+          "subject": "Composition authoring mode",
+          "options_considered": [
+            {
+              "option_id": "atelier",
+              "label": "Atelier (hand-authored bespoke composition)",
+              "score": 1.0,
+              "reason": "Zero stock PPT/SaaS scene reuse; enables custom deterministic Canvas/shader prototypes extracted from local/\u7d20\u6750\u5e93(motion)/."
+            },
+            {
+              "option_id": "templated",
+              "label": "Templated (stock cut.type scene catalog)",
+              "score": 0.0,
+              "reason": "Fast and cheap for corporate explainers, but produces generic slide-like visuals.",
+              "rejected_because": "Explicitly forbidden by user and incompatible with bespoke pure-code art film aesthetic."
+            }
+          ],
+          "selected": "atelier",
+          "reason": "Hero pure-code art film requires hand-authored visual language; stock PPT templates are strictly banned.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative renderer family",
+          "options_considered": [
+            {
+              "option_id": "animation-first",
+              "label": "animation-first",
+              "score": 1.0,
+              "reason": "Matches procedural motion-led poetic film where visual algorithms carry the primary meaning."
+            },
+            {
+              "option_id": "explainer-data",
+              "label": "explainer-data",
+              "score": 0.1,
+              "reason": "Chart/KPI-centric grammar.",
+              "rejected_because": "Conflicts with minimalist poetic aesthetic and anti-PPT rule."
+            }
+          ],
+          "selected": "animation-first",
+          "reason": "Pure-code visual poetry belongs to animation-first creative grammar.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration TTS provider",
+          "options_considered": [
+            {
+              "option_id": "doubao_tts",
+              "label": "Doubao TTS (Volcengine Speech, available)",
+              "score": 0.96,
+              "reason": "Configured and verified available locally; native Mandarin expressiveness suited for calm, restrained, slightly detached poetic narration."
+            },
+            {
+              "option_id": "piper_tts",
+              "label": "Piper TTS (local offline)",
+              "score": 0.0,
+              "reason": "Local free option, currently unavailable on this machine.",
+              "rejected_because": "Not configured on this machine."
+            },
+            {
+              "option_id": "elevenlabs_tts",
+              "label": "ElevenLabs TTS (cloud API)",
+              "score": 0.0,
+              "reason": "High quality cloud TTS, currently unavailable on this machine.",
+              "rejected_because": "ELEVENLABS_API_KEY not configured."
+            }
+          ],
+          "selected": "doubao_tts",
+          "reason": "Only configured TTS provider on this machine and explicitly selected by the user for calm Mandarin narration.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music and soundscape",
+          "options_considered": [
+            {
+              "option_id": "pixabay_music",
+              "label": "Pixabay Music Search (royalty-free, $0) + FFmpeg audio ducking + synthesized subtle sub/tick SFX",
+              "score": 0.95,
+              "reason": "Verified available locally; $0 cost; ideal for minimalist ambient piano / ambient electronic beds with FFmpeg sidechain ducking."
+            },
+            {
+              "option_id": "user_library",
+              "label": "Local music_library/ folder",
+              "score": 0.0,
+              "reason": "Zero-cost user-supplied tracks, but music_library/ currently has no tracks.",
+              "rejected_because": "music_library is unavailable/empty."
+            },
+            {
+              "option_id": "ai_generated",
+              "label": "AI Music Generation APIs (0/8 configured)",
+              "score": 0.0,
+              "reason": "No music generation APIs are configured on this machine.",
+              "rejected_because": "0/8 music_generation providers configured."
+            },
+            {
+              "option_id": "none",
+              "label": "Proceed without music",
+              "score": 0.25,
+              "reason": "Possible fallback, but minimalist ambient piano bed significantly deepens the emotional resonance of the 307-degree thermal climax.",
+              "rejected_because": "User requested Pixabay ambient piano/electronic bed with FFmpeg ducking."
+            }
+          ],
+          "selected": "pixabay_music",
+          "reason": "Available, $0 royalty-free ambient piano/electronic bed paired with FFmpeg audio ducking and clean physical sub/tick SFX.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Visual style system",
+          "options_considered": [
+            {
+              "option_id": "atelier_art_direction",
+              "label": "Bespoke Atelier Art Direction (art-direction.md + taste_profile)",
+              "score": 1.0,
+              "reason": "Locks #07080D void, #F5B951 molten gold, #2A3BFF electric blue, #C92A2A/#E03A2E crimson, and Thermal LUT with >50% whitespace."
+            },
+            {
+              "option_id": "premium-minimalist",
+              "label": "Stock YAML playbook: premium-minimalist",
+              "score": 0.4,
+              "reason": "Clean but tailored for corporate/investor explainers rather than pure-code visual poetry.",
+              "rejected_because": "Atelier hero piece requires a custom one-off visual language."
+            }
+          ],
+          "selected": "atelier_art_direction",
+          "reason": "Custom art direction guarantees visual distinctiveness and strict palette discipline.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Selected film concept and Sample-First gate",
+          "options_considered": [
+            {
+              "option_id": "c1",
+              "label": "\u300a\u78b3\u4e0e\u7845\u7684\u5341\u6b21\u5bf9\u89c6\u300b\u2014 10\u5e55\u6781\u7b80\u9690\u55bb\u8bd7\uff084\u7ec4\u672c\u5730\u539f\u578b\u7b97\u6cd5 + Sample-First 15s\u5c0f\u6837\uff09",
+              "score": 0.98,
+              "reason": "Directly realizes user's locked aesthetic: 75s 10-act arc, 4\u201310 Chinese chars per screen, 4 local-library deterministic prototypes, and mandatory 15s sample verification before full build."
+            },
+            {
+              "option_id": "c2",
+              "label": "\u300a307\u00b0\u7684\u8fb9\u754c\u300b\u2014 \u53cc\u7ebf\u5bf9\u7167\u5f0f\u70ed\u529b\u5b66\u77ed\u7247",
+              "score": 0.72,
+              "reason": "Strong scientific contrast centered on split-screen thermal vs cosmic telemetry, but less lyrical than 10-act centered symmetry.",
+              "rejected_because": "Split-screen grammar weakens the centered symmetrical immersion requested by user."
+            },
+            {
+              "option_id": "c3",
+              "label": "\u300a\u65e0\u56fe\u4e4b\u5883\u300b\u2014 \u7eaf\u4ee3\u7801\u7b97\u6cd5\u89e3\u6784\u5b9e\u9a8c\u7247",
+              "score": 0.68,
+              "reason": "Meta-commentary showing equations morphing into visuals; high technical appeal but shifts tone from poetic film to tech demo.",
+              "rejected_because": "Risks feeling like an engineering showcase rather than an emotional art short."
+            }
+          ],
+          "selected": "c1",
+          "reason": "Matches all locked creative, aesthetic, and technical constraints with a strict 15-second Sample-First gate.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "review_summary": "Self-review passed: 3 distinct concepts, atelier mode & render runtime options documented in decision_log, /bin/zsh visual cost verified, Sample-First 15s gate configured.",
+    "cost_so_far_usd": 0.0
+  }
+}

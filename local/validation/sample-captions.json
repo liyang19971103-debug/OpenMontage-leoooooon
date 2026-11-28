@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 2.81,
+      "text": "\u51b0\u5ddd\u6539\u53d8\u7684\u4e0d\u53ea\u662f\u5c71\u5cf0\u7684\u5f62\u72b6\u3002",
+      "words": [
+        {
+          "word": "\u51b0\u5ddd\u6539\u53d8\u7684\u4e0d\u53ea\u662f\u5c71\u5cf0\u7684\u5f62\u72b6\u3002",
+          "start": 0.0,
+          "end": 2.81
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.04,
+      "end": 4.07,
+      "text": "\u770b\u8fd9\u5f20\u56fe\uff0c",
+      "words": [
+        {
+          "word": "\u770b\u8fd9\u5f20\u56fe\uff0c",
+          "start": 3.04,
+          "end": 4.07
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 4.36,
+      "end": 5.24,
+      "text": "\u6e29\u5ea6\u4e00\u964d\uff0c",
+      "words": [
+        {
+          "word": "\u6e29\u5ea6\u4e00\u964d\uff0c",
+          "start": 4.36,
+          "end": 5.24
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 5.55,
+      "end": 7.11,
+      "text": "\u79ef\u96ea\u5c31\u8d8a\u6765\u8d8a\u539a\u3002",
+      "words": [
+        {
+          "word": "\u79ef\u96ea\u5c31\u8d8a\u6765\u8d8a\u539a\u3002",
+          "start": 5.55,
+          "end": 7.11
+        }
+      ]
+    }
+  ],
+  "highlight_style": "none"
+}

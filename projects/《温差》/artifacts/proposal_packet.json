@@ -1,0 +1,305 @@
+{
+  "version": "1.0",
+  "concept_options": [
+    {
+      "id": "c1",
+      "title": "碳与硅的十次对视",
+      "hook": "从 -270° 的宇宙冷寂到 37° 的掌心余温，碳与硅在 75 秒内完成十次静默对视。",
+      "narrative_structure": "journey",
+      "visual_approach": "Remotion Atelier 纯代码实时渲染：从 local/素材库(motion)/ 抽取 4 组原型（A 光标声纹与宇宙噪声场、B 有机细胞裂变→血红文字矩阵、C 307°热成像伪彩、D Droste 无限递归与归零收束），全部以 useCurrentFrame() + frame/fps 确定性重写；主底色 #07080D，绝对居中对称构图，留白 >50%，极简双语字幕。",
+      "target_audience": "重视高级审美、热爱科技哲学与视觉诗学的内容创作者及大众观众",
+      "target_platform": "youtube",
+      "target_duration_seconds": 75,
+      "key_points": [
+        "开场 0–5s：深空噪声场 + 等高线 + 炽金呼吸光标 `|` 唤醒，建立静谧宇宙尺度",
+        "中段暴击：Voronoi 有机细胞裂变瞬间硬切全屏血红（#C92A2A）高压密排滚动文字矩阵",
+        "情绪高潮：手写热成像伪彩着色器（-270° 至 37° 竖向标尺 + 发光手掌/双人轮廓热晕）制造温柔反差",
+        "终章归零：Droste 无限穿心推近（瞳孔/几何环→星系→双侧脸轮廓）后瞬间熄灭，黑屏炽金光标留白 2 秒"
+      ],
+      "core_message": "隔着 307° 的物理温差，碳基的体温与硅基的算法在静默中彼此确认存在。",
+      "cta": "无硬广 CTA；以 2 秒纯黑屏与炽金闪烁光标 `|` 留白收束，给观众情绪余韵。",
+      "tone": "冷静、克制、诗性、略带疏离感，高对比视觉张力",
+      "grounded_in": [
+        "宇宙微波背景 -270.4°C 与人体 37°C 真实物理温差（307°）",
+        "local/素材库(motion)/ 四组确定性算法原型",
+        "Remotion useCurrentFrame() 并发确定性渲染架构"
+      ],
+      "why_this_works": "以 0 外部付费素材实现电影级高密度视觉奇观，4 组原型既保持极强视觉方差又共享统一色彩与居中构图语法；先用 15 秒动态小样验证三大爆点，零浪费可控交付。"
+    },
+    {
+      "id": "c2",
+      "title": "307° 的边界",
+      "hook": "零下 270 度是宇宙的底色，37 度是生命的执念——中间隔着硅基的凝视。",
+      "narrative_structure": "comparison",
+      "visual_approach": "Remotion Atelier 左右分屏对称对照：左屏持续以冷色调电子蓝展示宇宙噪声与算力网格，右屏以热成像伪彩与有机细胞演化生命体温，在终章合二为一。",
+      "target_audience": "科技人文与极简视觉设计爱好者",
+      "target_platform": "youtube",
+      "target_duration_seconds": 75,
+      "key_points": [
+        "冷与暖双通道并行推进，强化物理尺度对照",
+        "中段打破分屏边界，全屏血红文字矩阵吞没画面",
+        "终章合流为居中热成像轮廓与归零光标"
+      ],
+      "core_message": "温度差定义了生命与机器的边界，也定义了彼此凝视的距离。",
+      "cta": "黑屏留白收束",
+      "tone": "理性、精密、克制",
+      "grounded_in": [
+        "307° 物理温差数据",
+        "热成像伪彩与 Voronoi 拓扑对比"
+      ],
+      "why_this_works": "对照结构让物理概念一目了然，但分屏构图相比绝对居中穿心构图略微削弱单焦点沉浸感。"
+    },
+    {
+      "id": "c3",
+      "title": "无图之境：四行公式里的宇宙",
+      "hook": "没有一张外部图片，四组数学方程在 75 秒内实时长出星尘、细胞与体温。",
+      "narrative_structure": "data_narrative",
+      "visual_approach": "Remotion Atelier 算法解构风：每一幕先闪现极简数学内核（噪声函数/Voronoi 距离场/热成像 LUT/复平面 Droste 映射），再在居中对称画布中实时绽放成完整视觉。",
+      "target_audience": "创意编程、生成艺术与前端视觉工程师",
+      "target_platform": "youtube",
+      "target_duration_seconds": 75,
+      "key_points": [
+        "直观呈现纯代码确定性渲染的数学美感",
+        "四组原型逐一从极简线框演化为满屏视觉高潮",
+        "展示 $0 视觉素材成本的极限表达力"
+      ],
+      "core_message": "最克制的数学规则，也能涌现出最具温度的影像诗。",
+      "cta": "开源可复用 Remotion 场景组件预告",
+      "tone": "锋利、极客、克制",
+      "grounded_in": [
+        "Remotion useCurrentFrame() 纯函数确定性机制",
+        "Three.js webgl_points_waves 与 Gray-Scott 反应扩散方程"
+      ],
+      "why_this_works": "对技术圈极有传播力，但偏重技术解构，情感浓度略低于纯粹诗性叙事的 c1。"
+    }
+  ],
+  "selected_concept": {
+    "concept_id": "c1",
+    "rationale": "完全契合用户已拍板的《碳与硅的十次对视》主题、10 幕极简隐喻诗结构、4 组本地素材库算法原型、绝对居中对称构图与 Sample-First 15 秒小样验证策略。",
+    "modifications": [
+      "Sample-First 强制门控：审批后先制作 15 秒动态小样（0–5s 原型 A + 5–10s 原型 B + 10–15s 原型 C）并抽帧自检，确认后再扩展 75 秒 10 幕成片",
+      "成片完成后将 4 个核心场景组件沉淀至 remotion-composer/ 方便后续复用"
+    ]
+  },
+  "production_plan": {
+    "pipeline": "animation",
+    "renderer_family": "animation-first",
+    "composition_mode": "atelier",
+    "art_direction": "projects/《温差》/art-direction.md",
+    "taste_profile": {
+      "design_read": "高密度纯代码艺术短片：冷静、克制、电影级暗色留白美学，用确定性数学图形与极端冷暖/节奏反差传递碳基与硅基的静默对话，绝非商业 PPT 科普。",
+      "visual_variance": 7,
+      "motion_intensity": 6,
+      "information_density": 2,
+      "palette_discipline": "主底色 #07080D；主点缀色严格限定炽金 #F5B951、电子蓝 #2A3BFF、警示红 #C92A2A/#E03A2E 与热成像伪彩谱（#14062E→#9B1D64→#FF6B1A→#FFF6D6）；严禁廉价霓虹渐变与彩虹杂色。",
+      "layout_variation": "以绝对居中对称构图与纵深穿心缩放为主轴，通过尺度（微观细胞→满屏血红矩阵→等身热成像→无限递归瞳孔）与留白率（>50%）制造每幕独特视觉主体。",
+      "reference_strategy": "直接基于 local/素材库(motion)/ 中的 4 组本地原型条目（4ddXW4/XtlGWs/webgl_points_waves、Voronoi/Reaction-Diffusion/Kinetic-Typography/Dot-Matrix、Thermal False Color、Droste/Radial-Zoom/Contour）先做 15 秒动态小样抽帧验收，再全片展开。",
+      "anti_patterns": [
+        "任何商业 PPT 模板（text_card、stat_card、bar_chart、kpi_grid、callout）",
+        "半吊子写实 3D 地形或地球仪",
+        "付费生图/生视频 API 调用",
+        "圆角黑框字幕底板或 SaaS 弹窗",
+        "requestAnimationFrame / Date.now() / Math.random() 非确定性渲染",
+        "廉价电子游戏音效与密集科普汇报稿"
+      ],
+      "quality_gates": [
+        "15 秒小样（sample_v1.mp4）必须包含原型 A+B+C、真实 doubao 旁白、Pixabay 氛围配乐及双语字幕，并完成多帧抽帧视觉自检",
+        "全片每屏中文严格控制在 4–10 字，双语字幕严格位于安全区内（底部留白 ≥18%，左右 ≥8%）",
+        "视觉素材 API 成本严格为 $0.00，所有动效由 frame / fps 确定性驱动"
+      ]
+    },
+    "delivery_promise": {
+      "promise_type": "motion_led",
+      "motion_required": true,
+      "source_required": false,
+      "tone_mode": "intimate",
+      "quality_floor": "broadcast",
+      "approved_fallback": null
+    },
+    "voice_selection": {
+      "provider": "doubao",
+      "voice_id": "to_be_selected_from_doubao_tts_skill_at_sample_stage",
+      "rationale": "本机唯一已配置且可用的中文高表现力 TTS（doubao_tts），适合冷静、克制、略带疏离感的单人诗性旁白。",
+      "estimated_cost_usd": 0.05,
+      "delivery_style": "冷静、克制、略带疏离感，低沉平稳，无播音腔或鸡血推销感",
+      "pacing_policy": "极慢呼吸感，每句 4–10 字之间留足 0.8s–1.8s 静音停顿与黑屏余韵",
+      "sample_approval_required": true
+    },
+    "music_source": {
+      "source_type": "user_library",
+      "provider": "pixabay_music",
+      "mood_direction": "极简氛围钢琴 / Ambient Electronic，冷静空灵、弱鼓点、低频温暖留白，配合 FFmpeg 自动人声闪避（audio ducking）与极简物理低频 Sub / 滴答拟音",
+      "estimated_cost_usd": 0.0
+    },
+    "decision_log_ref": "projects/《温差》/artifacts/decision_log.json",
+    "stages": [
+      {
+        "stage": "sample (15s gate)",
+        "tools": [
+          {
+            "tool_name": "doubao_tts",
+            "role": "生成 15 秒小样 3 句冷静克制中文旁白",
+            "provider": "doubao",
+            "available": true,
+            "estimated_cost_usd": 0.01,
+            "why_this_provider": "本机唯一已配置的 TTS 工具，中文诗性旁白自然度高"
+          },
+          {
+            "tool_name": "pixabay_music",
+            "role": "检索极简氛围钢琴 / Ambient Electronic 免费商用配乐",
+            "provider": "pixabay_music",
+            "available": true,
+            "estimated_cost_usd": 0.0,
+            "why_this_provider": "本机已配置且免费免版税"
+          },
+          {
+            "tool_name": "audio_mixer",
+            "role": "FFmpeg 人声闪避（ducking）+ 物理低频 Sub/滴答拟音混音",
+            "provider": "ffmpeg",
+            "available": true,
+            "estimated_cost_usd": 0.0,
+            "why_this_provider": "本地 FFmpeg 精确控制声场与响度"
+          },
+          {
+            "tool_name": "video_compose",
+            "role": "Remotion Atelier 模式渲染 15 秒小样（原型 A 0–5s + 原型 B 5–10s + 原型 C 10–15s）并抽帧自检",
+            "provider": "remotion",
+            "available": true,
+            "estimated_cost_usd": 0.0,
+            "why_this_provider": "本机 Remotion 已就绪且支持确定性帧渲染（HyperFrames 当前不可用）"
+          }
+        ],
+        "approach": "提案获批后先读 doubao-tts / remotion-best-practices / visual-style Layer 3 技能，完成 15s 动态小样（assets/sample/sample_v1.mp4）并抽帧视觉验收，经用户确认后再进 75s 全片生产。"
+      },
+      {
+        "stage": "script",
+        "tools": [],
+        "approach": "撰写 75 秒 10 幕高密度隐喻诗脚本（每屏 4–10 中文字 + 极简斜体英文 + 精确停顿与声效标记）。"
+      },
+      {
+        "stage": "scene_plan",
+        "tools": [],
+        "approach": "规划 10 幕精确时间码、4 组原型算法变体映射、转场逻辑与安全区字幕规范，确保相邻幕无视觉主体重复。"
+      },
+      {
+        "stage": "assets",
+        "tools": [
+          {
+            "tool_name": "doubao_tts",
+            "role": "分段合成 10 幕旁白以精确对齐呼吸停顿",
+            "provider": "doubao",
+            "available": true,
+            "estimated_cost_usd": 0.04,
+            "why_this_provider": "沿用小样已验收的 doubao 声线与参数"
+          },
+          {
+            "tool_name": "pixabay_music",
+            "role": "复用或微调小样验收通过的极简氛围配乐",
+            "provider": "pixabay_music",
+            "available": true,
+            "estimated_cost_usd": 0.0,
+            "why_this_provider": "免版税 $0 成本"
+          }
+        ],
+        "approach": "纯代码视觉资产在项目中手写并通过 remotion still 输出每幕关键帧供 assets gate 审阅，零付费生图/生视频调用。"
+      },
+      {
+        "stage": "edit",
+        "tools": [],
+        "approach": "生成 edit_decisions，锁定 1920×1080 30fps 时间轴、音频闪避参数、双语字幕时间码与 Atelier 入口配置。"
+      },
+      {
+        "stage": "compose",
+        "tools": [
+          {
+            "tool_name": "audio_mixer",
+            "role": "合成最终 75 秒人声 + 闪避配乐 + 极简物理拟音音轨",
+            "provider": "ffmpeg",
+            "available": true,
+            "estimated_cost_usd": 0.0,
+            "why_this_provider": "本地 FFmpeg 无损混音"
+          },
+          {
+            "tool_name": "video_compose",
+            "role": "Remotion Atelier 全分辨率 1080p 30fps 渲染 + 抽帧视觉复核 + 沉淀 4 个可复用组件至 remotion-composer/",
+            "provider": "remotion",
+            "available": true,
+            "estimated_cost_usd": 0.0,
+            "why_this_provider": "确定性逐帧渲染，视觉成本 $0"
+          }
+        ],
+        "approach": "渲染 75 秒完整成片（renders/final.mp4），通过 ffprobe 与逐幕抽帧视觉自检，并将 4 个核心原型组件沉淀到 remotion-composer/。"
+      }
+    ],
+    "quality_tradeoffs": [
+      {
+        "tradeoff": "Remotion Atelier 纯代码实时渲染（$0） vs 付费 AI 生视频（$3–$15）",
+        "recommendation": "采用 Remotion Atelier 纯代码渲染",
+        "quality_impact": "获得绝对几何精度、可控色阶、零 AI 畸变与 $0 视觉成本，且组件可沉淀复用；代价是前期需要更精细的数学着色器与排版调校。"
+      },
+      {
+        "tradeoff": "Remotion（本机就绪） vs HyperFrames（本机未安装）",
+        "recommendation": "锁定 Remotion",
+        "quality_impact": "立即可动工且天然契合将 4 个组件沉淀到 remotion-composer/ 的目标。"
+      }
+    ],
+    "alternative_paths": [
+      {
+        "description": "纯免费零 API 路径（若不调用 doubao_tts，需先安装本地 piper_tts）",
+        "total_cost_usd": 0.0,
+        "quality_level": "budget",
+        "what_changes": "旁白改用离线 Piper TTS，中文诗性表现力明显弱于 Doubao TTS。"
+      },
+      {
+        "description": "本方案推荐路径（Remotion Atelier 纯代码 $0 + Doubao TTS + Pixabay 免费配乐）",
+        "total_cost_usd": 0.05,
+        "quality_level": "premium",
+        "what_changes": "视觉成本严格 $0.00，仅产生极低额度的 Doubao TTS 旁白调用费（约 $0.05）。"
+      }
+    ],
+    "render_runtime": "remotion"
+  },
+  "cost_estimate": {
+    "total_estimated_usd": 0.05,
+    "line_items": [
+      {
+        "tool": "video_compose (Remotion Atelier)",
+        "operation": "15s 小样 + 75s 成片纯代码实时渲染（1920×1080 @ 30fps）",
+        "quantity": 2,
+        "estimated_usd": 0.0,
+        "notes": "本地渲染，零外部付费视觉 API，视觉成本严格 $0.00"
+      },
+      {
+        "tool": "doubao_tts",
+        "operation": "15s 小样（3 句）+ 75s 成片（10 幕极简诗句）单人旁白合成",
+        "quantity": 13,
+        "estimated_usd": 0.05,
+        "notes": "全片约 70–90 中文字，按字符计费约 $0.01–$0.05"
+      },
+      {
+        "tool": "pixabay_music",
+        "operation": "极简氛围钢琴 / Ambient Electronic 铺底检索与下载",
+        "quantity": 1,
+        "estimated_usd": 0.0,
+        "notes": "免费免版税配乐"
+      },
+      {
+        "tool": "audio_mixer (FFmpeg)",
+        "operation": "人声闪避（audio ducking）+ 物理低频 Sub/滴答拟音合成混音",
+        "quantity": 2,
+        "estimated_usd": 0.0,
+        "notes": "本地 FFmpeg 执行"
+      }
+    ],
+    "budget_cap_usd": 2.0,
+    "budget_verdict": "within_budget",
+    "savings_options": [
+      "视觉层已压至 $0.00，无需进一步削减；若需绝对 $0.00 总成本，仅可将 TTS 替换为离线本地合成（但会牺牲中文诗性声线）。"
+    ]
+  },
+  "approval": {
+    "status": "approved",
+    "user_notes": "用户已批准提案并确认 1920x1080 横屏、Remotion Atelier 优先复用开源 GLSL/Three.js 源码，进入 15 秒动态小样制作。",
+    "approved_budget_usd": 2.0
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用画面找风格，用动作找技法。可离线翻看和复制中文关键词的个人视频参考库。">
+  <title>视觉图鉴</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/cards.js"></script>
+  <script defer src="animations/demos.js"></script>
+  <script defer src="animations/effects.js"></script>
+  <script defer src="animations/techniques.js"></script>
+  <script defer src="animations/reference-motions.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-line"><span>视觉参考库</span><span id="catalog-size"></span></div>
+      <h1>视觉图鉴<span aria-hidden="true">.</span></h1>
+      <p>按画面风格和动效查找参考，用中文关键词、示例名或来源搜索。</p>
+      <div class="stats" id="stats" aria-label="样卡数量"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="tabs" aria-label="按用途浏览">
+      <button id="style-tab" type="button" data-tab="style" aria-pressed="true">视频风格 <span>画面怎么长</span></button>
+      <button id="motion-tab" type="button" data-tab="motion" aria-pressed="false">动效手法 <span>画面怎么动</span></button>
+    </nav>
+    <div class="toolbar">
+      <label class="search" for="search"><span>搜索</span><input id="search" type="search" placeholder="搜名称、介绍或关键词" autocomplete="off"></label>
+      <label class="select" for="category"><span>分类</span><select id="category"></select></label>
+    </div>
+    <div class="options">
+      <div id="style-options" class="style-options">
+        <label><input id="video-only" type="checkbox"> 只看有本地视频的</label>
+        <label><input id="missing-only" type="checkbox"> 只看缺本地样品的</label>
+      </div>
+      <button id="play-all" class="action" type="button" hidden>暂停全部</button>
+      <span id="result-count" aria-live="polite"></span>
+    </div>
+    <div id="cards" aria-labelledby="style-tab"></div>
+    <nav class="pagination" id="pagination" aria-label="浏览页码" hidden>
+      <button class="action" type="button" id="prev-page">上一页</button>
+      <span id="page-label"></span>
+      <button class="action" type="button" id="next-page">下一页</button>
+    </nav>
+    <noscript>请开启浏览器的 JavaScript，以查看图鉴和复制中文关键词。</noscript>
+    <p id="notice" class="notice" role="status" hidden></p>
+  </main>
+
+  <footer class="wrap footer">
+    <p>资料来源 <a href="https://atlas.letz.ai/" target="_blank" rel="noreferrer">LetzAI Atlas</a> · <a href="https://motiontemplates.github.io/all/" target="_blank" rel="noreferrer">MotionGit</a>、Three.js、React Three Fiber、Codrops、Shadertoy。示例画面作者和许可证见各卡片的「更多」。本地小动画为技法示意。</p>
+  </footer>
+</body>
+</html>

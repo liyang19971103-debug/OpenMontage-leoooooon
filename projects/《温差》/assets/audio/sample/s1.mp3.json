@@ -1,0 +1,88 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_xiaohe_taiwan_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -10,
+    "text_length": 13,
+    "task_id": "5b15aa68-555e-4837-8812-8428e573bc00",
+    "audio_duration_seconds": 2.5,
+    "sentences": [
+      {
+        "text": "在一切开始之前，光先抵达。",
+        "startTime": 0.04,
+        "endTime": 2.12,
+        "words": [
+          {
+            "word": "在",
+            "startTime": 0.04,
+            "endTime": 0.24
+          },
+          {
+            "word": "一",
+            "startTime": 0.24,
+            "endTime": 0.4
+          },
+          {
+            "word": "切",
+            "startTime": 0.4,
+            "endTime": 0.6
+          },
+          {
+            "word": "开",
+            "startTime": 0.6,
+            "endTime": 0.76
+          },
+          {
+            "word": "始",
+            "startTime": 0.76,
+            "endTime": 0.88
+          },
+          {
+            "word": "之",
+            "startTime": 0.88,
+            "endTime": 1
+          },
+          {
+            "word": "前",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "word": "，",
+            "startTime": 1.2,
+            "endTime": 1.2
+          },
+          {
+            "word": "光",
+            "startTime": 1.36,
+            "endTime": 1.44
+          },
+          {
+            "word": "先",
+            "startTime": 1.64,
+            "endTime": 1.68
+          },
+          {
+            "word": "抵",
+            "startTime": 1.88,
+            "endTime": 2.04
+          },
+          {
+            "word": "达",
+            "startTime": 2.04,
+            "endTime": 2.12
+          },
+          {
+            "startTime": 2.12,
+            "endTime": 2.12,
+            "word": "。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "theme": "flat-motion-graphics",
+  "cuts": [
+    {
+      "id": "title",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 0,
+      "out_seconds": 3.1,
+      "text": "冰川怎么长大？",
+      "subtitle": "从一场积雪说起",
+      "backgroundColor": "#0B1020",
+      "transition_out": "fade",
+      "transition_duration": 0.2
+    },
+    {
+      "id": "chart",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 3.1,
+      "out_seconds": 7.7,
+      "title": "积雪逐年增加｜示意",
+      "chartData": [
+        {
+          "label": "第一年",
+          "value": 1
+        },
+        {
+          "label": "第二年",
+          "value": 2
+        },
+        {
+          "label": "第三年",
+          "value": 3
+        }
+      ],
+      "chartColors": [
+        "#8BCCED",
+        "#6CB5DC",
+        "#45A3DC"
+      ],
+      "showGrid": true,
+      "showValues": false,
+      "backgroundColor": "#0F172A",
+      "transition_in": "fade",
+      "transition_out": "fade",
+      "transition_duration": 0.2
+    }
+  ],
+  "captionProps": {
+    "wordSeparator": "",
+    "fontFamily": "PingFang SC, sans-serif"
+  },
+  "captionStyle": {
+    "fontSize": 44,
+    "wordsPerPage": 1,
+    "bottomOffset": 65
+  },
+  "captions": [
+    {
+      "word": "冰川改变的不只是山峰的形状。",
+      "startMs": 0,
+      "endMs": 2810,
+      "pageBreakAfter": true
+    },
+    {
+      "word": "看这张图，",
+      "startMs": 3040,
+      "endMs": 4070,
+      "pageBreakAfter": true
+    },
+    {
+      "word": "温度一降，",
+      "startMs": 4360,
+      "endMs": 5240,
+      "pageBreakAfter": true
+    },
+    {
+      "word": "积雪就越来越厚。",
+      "startMs": 5550,
+      "endMs": 7110,
+      "pageBreakAfter": true
+    }
+  ]
+}

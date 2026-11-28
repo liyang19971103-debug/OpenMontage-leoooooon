@@ -1,0 +1,249 @@
+{
+  "version": "1.0",
+  "project_id": "《温差》",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Production pipeline",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation",
+          "score": 1.0,
+          "reason": "Native animation-first pipeline supporting research -> proposal -> sample gate -> script -> scene_plan -> assets -> edit -> compose with Remotion Atelier mode."
+        },
+        {
+          "option_id": "cinematic",
+          "label": "cinematic",
+          "score": 0.35,
+          "reason": "Designed around AI-generated video clips rather than zero-cost procedural code rendering.",
+          "rejected_because": "User requires $0 visual cost pure-code rendering and explicitly locked the animation pipeline."
+        }
+      ],
+      "selected": "animation",
+      "reason": "User locked animation pipeline; best fit for deterministic pure-code visual art.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition render runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion (React + deterministic Canvas/Shader)",
+          "score": 0.98,
+          "reason": "Installed and verified available on this machine; supports deterministic frame-accurate rendering via useCurrentFrame(), Atelier bespoke mode, and reusable custom React scene components."
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames (HTML/CSS/GSAP)",
+          "score": 0.0,
+          "reason": "Strong for HTML/GSAP motion graphics, but npm package is not installed/resolvable on this machine.",
+          "rejected_because": "runtime not available on this machine"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg direct concat",
+          "score": 0.2,
+          "reason": "Available locally for audio mixing/ducking and post-processing, but cannot render procedural Canvas/Voronoi/Thermal/Droste React animations.",
+          "rejected_because": "Insufficient for real-time procedural visual rendering; retained only for audio ducking and final media verification."
+        }
+      ],
+      "selected": "remotion",
+      "reason": "Remotion is ready locally while HyperFrames is unavailable on this machine; Remotion Atelier mode also enables exporting the 4 prototypes as reusable custom scene components.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Composition authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier (hand-authored bespoke composition)",
+          "score": 1.0,
+          "reason": "Zero stock PPT/SaaS scene reuse; enables custom deterministic Canvas/shader prototypes extracted from local/\u7d20\u6750\u5e93(motion)/."
+        },
+        {
+          "option_id": "templated",
+          "label": "Templated (stock cut.type scene catalog)",
+          "score": 0.0,
+          "reason": "Fast and cheap for corporate explainers, but produces generic slide-like visuals.",
+          "rejected_because": "Explicitly forbidden by user and incompatible with bespoke pure-code art film aesthetic."
+        }
+      ],
+      "selected": "atelier",
+      "reason": "Hero pure-code art film requires hand-authored visual language; stock PPT templates are strictly banned.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "renderer_family_selection",
+      "subject": "Creative renderer family",
+      "options_considered": [
+        {
+          "option_id": "animation-first",
+          "label": "animation-first",
+          "score": 1.0,
+          "reason": "Matches procedural motion-led poetic film where visual algorithms carry the primary meaning."
+        },
+        {
+          "option_id": "explainer-data",
+          "label": "explainer-data",
+          "score": 0.1,
+          "reason": "Chart/KPI-centric grammar.",
+          "rejected_because": "Conflicts with minimalist poetic aesthetic and anti-PPT rule."
+        }
+      ],
+      "selected": "animation-first",
+      "reason": "Pure-code visual poetry belongs to animation-first creative grammar.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narration TTS provider",
+      "options_considered": [
+        {
+          "option_id": "doubao_tts",
+          "label": "Doubao TTS (Volcengine Speech, available)",
+          "score": 0.96,
+          "reason": "Configured and verified available locally; native Mandarin expressiveness suited for calm, restrained, slightly detached poetic narration."
+        },
+        {
+          "option_id": "piper_tts",
+          "label": "Piper TTS (local offline)",
+          "score": 0.0,
+          "reason": "Local free option, currently unavailable on this machine.",
+          "rejected_because": "Not configured on this machine."
+        },
+        {
+          "option_id": "elevenlabs_tts",
+          "label": "ElevenLabs TTS (cloud API)",
+          "score": 0.0,
+          "reason": "High quality cloud TTS, currently unavailable on this machine.",
+          "rejected_because": "ELEVENLABS_API_KEY not configured."
+        }
+      ],
+      "selected": "doubao_tts",
+      "reason": "Only configured TTS provider on this machine and explicitly selected by the user for calm Mandarin narration.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.98
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Background music and soundscape",
+      "options_considered": [
+        {
+          "option_id": "pixabay_music",
+          "label": "Pixabay Music Search (royalty-free, $0) + FFmpeg audio ducking + synthesized subtle sub/tick SFX",
+          "score": 0.95,
+          "reason": "Verified available locally; $0 cost; ideal for minimalist ambient piano / ambient electronic beds with FFmpeg sidechain ducking."
+        },
+        {
+          "option_id": "user_library",
+          "label": "Local music_library/ folder",
+          "score": 0.0,
+          "reason": "Zero-cost user-supplied tracks, but music_library/ currently has no tracks.",
+          "rejected_because": "music_library is unavailable/empty."
+        },
+        {
+          "option_id": "ai_generated",
+          "label": "AI Music Generation APIs (0/8 configured)",
+          "score": 0.0,
+          "reason": "No music generation APIs are configured on this machine.",
+          "rejected_because": "0/8 music_generation providers configured."
+        },
+        {
+          "option_id": "none",
+          "label": "Proceed without music",
+          "score": 0.25,
+          "reason": "Possible fallback, but minimalist ambient piano bed significantly deepens the emotional resonance of the 307-degree thermal climax.",
+          "rejected_because": "User requested Pixabay ambient piano/electronic bed with FFmpeg ducking."
+        }
+      ],
+      "selected": "pixabay_music",
+      "reason": "Available, $0 royalty-free ambient piano/electronic bed paired with FFmpeg audio ducking and clean physical sub/tick SFX.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "proposal",
+      "category": "playbook_selection",
+      "subject": "Visual style system",
+      "options_considered": [
+        {
+          "option_id": "atelier_art_direction",
+          "label": "Bespoke Atelier Art Direction (art-direction.md + taste_profile)",
+          "score": 1.0,
+          "reason": "Locks #07080D void, #F5B951 molten gold, #2A3BFF electric blue, #C92A2A/#E03A2E crimson, and Thermal LUT with >50% whitespace."
+        },
+        {
+          "option_id": "premium-minimalist",
+          "label": "Stock YAML playbook: premium-minimalist",
+          "score": 0.4,
+          "reason": "Clean but tailored for corporate/investor explainers rather than pure-code visual poetry.",
+          "rejected_because": "Atelier hero piece requires a custom one-off visual language."
+        }
+      ],
+      "selected": "atelier_art_direction",
+      "reason": "Custom art direction guarantees visual distinctiveness and strict palette discipline.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Selected film concept and Sample-First gate",
+      "options_considered": [
+        {
+          "option_id": "c1",
+          "label": "\u300a\u78b3\u4e0e\u7845\u7684\u5341\u6b21\u5bf9\u89c6\u300b\u2014 10\u5e55\u6781\u7b80\u9690\u55bb\u8bd7\uff084\u7ec4\u672c\u5730\u539f\u578b\u7b97\u6cd5 + Sample-First 15s\u5c0f\u6837\uff09",
+          "score": 0.98,
+          "reason": "Directly realizes user's locked aesthetic: 75s 10-act arc, 4\u201310 Chinese chars per screen, 4 local-library deterministic prototypes, and mandatory 15s sample verification before full build."
+        },
+        {
+          "option_id": "c2",
+          "label": "\u300a307\u00b0\u7684\u8fb9\u754c\u300b\u2014 \u53cc\u7ebf\u5bf9\u7167\u5f0f\u70ed\u529b\u5b66\u77ed\u7247",
+          "score": 0.72,
+          "reason": "Strong scientific contrast centered on split-screen thermal vs cosmic telemetry, but less lyrical than 10-act centered symmetry.",
+          "rejected_because": "Split-screen grammar weakens the centered symmetrical immersion requested by user."
+        },
+        {
+          "option_id": "c3",
+          "label": "\u300a\u65e0\u56fe\u4e4b\u5883\u300b\u2014 \u7eaf\u4ee3\u7801\u7b97\u6cd5\u89e3\u6784\u5b9e\u9a8c\u7247",
+          "score": 0.68,
+          "reason": "Meta-commentary showing equations morphing into visuals; high technical appeal but shifts tone from poetic film to tech demo.",
+          "rejected_because": "Risks feeling like an engineering showcase rather than an emotional art short."
+        }
+      ],
+      "selected": "c1",
+      "reason": "Matches all locked creative, aesthetic, and technical constraints with a strict 15-second Sample-First gate.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 1.0
+    }
+  ]
+}

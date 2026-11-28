@@ -1,0 +1,209 @@
+{
+  "version": "1.0",
+  "topic": "碳与硅的十次对视 — 75秒纯代码实时渲染艺术短片（基于本地素材库 4 组原型算法）",
+  "research_date": "2026-11-28",
+  "landscape": {
+    "existing_content": [
+      {
+        "title": "地球回音·谢谢你问我（纯代码实时渲染风格标杆）",
+        "source": "short-film-reference",
+        "angle": "极简诗性文案 + 高对比居中对称构图 + 0 外部素材纯代码实时视觉冲击",
+        "what_it_covers": "通过光标唤醒、高密度视觉节律切换、热成像与递归推近等纯算法视觉语言，以极低文字密度传递宏大而克制的情感共鸣。",
+        "what_it_misses": "未直接展开碳基生命与硅基智能之间的十重物理/尺度镜像对话，也未开源可复用的 Remotion 确定性组件体系。"
+      },
+      {
+        "title": "Three.js Official Example: webgl_points_waves",
+        "url": "https://threejs.org/examples/webgl_points_waves.html",
+        "source": "local-motion-library / threejs",
+        "angle": "基于正弦波叠加的 50×50 点阵波浪与透视粒子缩放",
+        "what_it_covers": "通过 sin((ix + count) * 0.3) + sin((iy + count) * 0.5) 实时计算粒子 Y 轴起伏与点径缩放，MIT 许可，源码位于 local/素材库(motion)/assets/threejs-source/webgl_points_waves.html.txt。",
+        "what_it_misses": "原版依赖 requestAnimationFrame 与自增 count 状态，无法在 Remotion 多进程并发渲染中保持帧确定性，必须改写为 frame / fps 纯函数驱动。"
+      },
+      {
+        "title": "LetzAI Visual Atlas: Voronoi Mosaic / Reaction-Diffusion / Thermal False Color / Droste Recursion",
+        "url": "https://atlas.letz.ai/effect/thermal-false-color-look",
+        "source": "local-motion-library / letzai-atlas",
+        "angle": "静态与微动画视觉技法图鉴（收录于 local/素材库(motion)/data/cards.js）",
+        "what_it_covers": "系统归档了沃罗诺伊马赛克、反应扩散纹样、动态字体、针式打印、热成像伪彩、德罗斯特递归、径向变焦模糊与轮廓提取的视觉构成规律。",
+        "what_it_misses": "本地素材库中多为静态 WebP 图例或轻量 Canvas 示意，缺少统一电影级暗色配色体系、声画节拍耦合以及 1920×1080 30fps 的确定性 Remotion 工程实现。"
+      },
+      {
+        "title": "Shadertoy Procedural Noise 3D (4ddXW4) & Galactic Dance (XtlGWs)",
+        "url": "https://www.shadertoy.com/view/4ddXW4",
+        "source": "local-motion-library / shadertoy",
+        "angle": "纯数学噪声场与星系流体粒子视觉原型",
+        "what_it_covers": "利用三维噪声场（fBm）和旋臂流体力学数学公式在无外部贴图的情况下生成深空星尘与流动感。",
+        "what_it_misses": "Shadertoy 原生时间依赖 iTime 实时播放，移植到 Remotion 需要封装为确定性时间函数并控制留白率与主点缀色。"
+      }
+    ],
+    "saturated_angles": [
+      "商业 SaaS / PPT 卡片式 AI 科普（text_card、stat_card、kpi_grid 堆砌）",
+      "廉价霓虹紫蓝渐变 + 泛滥 AI 生图拼贴的赛博朋克混剪",
+      "长篇大论的密集技术汇报稿配音，缺乏留白与视觉停顿",
+      "半吊子写实 3D 地球仪或低精度地形网格"
+    ],
+    "underserved_gaps": [
+      "零外部付费素材、$0 视觉成本、却具备电影级克制审美与高密度隐喻节奏的纯代码艺术短片",
+      "将本地素材库（Shadertoy / Three.js / LetzAI Atlas）算法原型确定性移植到 Remotion 并沉淀为可复用自定义场景组件的工程范式",
+      "以物理学真实尺度反差（-270.4°C 宇宙微波背景 vs 37°C 碳基体温，相差约 307°C）构建碳基与硅基情感张力的极简双语影像诗"
+    ]
+  },
+  "trending": {
+    "recent_developments": [
+      {
+        "headline": "Remotion Deterministic Canvas & Shader Rendering via useCurrentFrame()",
+        "url": "https://www.remotion.dev/docs/use-current-frame",
+        "date": "2026-11",
+        "relevance": "Remotion 多标签页并发渲染要求所有 Canvas/WebGL 着色器必须是 frame / fps 的纯函数，严禁 requestAnimationFrame、Date.now() 与 Math.random()。"
+      }
+    ],
+    "timeliness_window": "evergreen"
+  },
+  "data_points": [
+    {
+      "claim": "宇宙微波背景辐射（CMB）温度约为 2.725 K（约 -270.43°C），而人类碳基正常核心体温为 37°C（310.15 K），两者温差恰好约 307.4°C，成为全片热成像色带（-270° 至 37°）的真实物理锚点。",
+      "source_url": "https://www.britannica.com/science/cosmic-microwave-background",
+      "source_name": "Encyclopaedia Britannica — Cosmic Microwave Background",
+      "credibility": "primary_source",
+      "surprise_factor": "surprising",
+      "usable_as": "hook"
+    },
+    {
+      "claim": "Remotion 并发渲染机制将视频帧分发到多个独立无头浏览器实例中执行，任何依赖 requestAnimationFrame 或跨帧可变状态的代码都会导致帧间闪烁与失步；必须通过 frame / fps 与确定性伪随机种子驱动。",
+      "source_url": "https://www.remotion.dev/docs/use-current-frame",
+      "source_name": "Remotion Documentation — useCurrentFrame",
+      "credibility": "primary_source",
+      "surprise_factor": "notable",
+      "usable_as": "script_anchor"
+    },
+    {
+      "claim": "在 Voronoi 细胞拓扑上结合 Gray-Scott 反应扩散模型（激活剂 U 与抑制剂 V 通过共享细胞边界扩散），可自然演化出斑点、条纹与类似细胞有丝分裂的有机生物纹理，消除像素网格锯齿。",
+      "source_url": "https://biologicalmodeling.org/morphogenesis/gray-scott",
+      "source_name": "Biological Modeling — Gray-Scott Reaction-Diffusion",
+      "credibility": "primary_source",
+      "surprise_factor": "notable",
+      "usable_as": "script_anchor"
+    },
+    {
+      "claim": "Three.js 官方 webgl_points_waves 示例通过双正弦波叠加驱动 50×50（2,500 个）透视粒子阵列，将自增变量 count 替换为 (frame / fps) * speed 即可实现零闪烁的确定性声纹/星尘波场。",
+      "source_url": "https://threejs.org/examples/webgl_points_waves.html",
+      "source_name": "Three.js Official Examples — webgl_points_waves",
+      "credibility": "primary_source",
+      "surprise_factor": "expected",
+      "usable_as": "script_anchor"
+    }
+  ],
+  "audience_insights": {
+    "common_questions": [
+      "不买付费 AI 生图/生视频 API，纯代码真的能做出电影级高级审美短片吗？",
+      "如何把 Shadertoy / Three.js / Canvas 动效稳定移植到 Remotion 而不出现闪烁或卡顿？",
+      "极简诗性短片如何控制信息密度与声音留白，避免沦为廉价 PPT 模板？"
+    ],
+    "misconceptions": [
+      {
+        "myth": "纯代码动画只能做商业图表、柱状图和 PPT 卡片",
+        "reality": "借助确定性 Canvas 2D / 像素着色器 LUT / Voronoi / Droste 递归数学算法，纯代码同样可以实现强视觉冲击与极高克制感的艺术影像。",
+        "source": "local/素材库(motion)/data/cards.js"
+      },
+      {
+        "myth": "直接把 Three.js 或 Canvas 动效里的 requestAnimationFrame 放进 Remotion 就能渲染",
+        "reality": "Remotion 逐帧并发截图需要纯函数时间映射（frame / fps），使用 rAF 或 Math.random() 会导致渲染失步和闪烁。",
+        "source": "https://www.remotion.dev/docs/use-current-frame"
+      }
+    ],
+    "knowledge_level": "具备审美判断力与创意制作经验的创作者/观众，反感廉价 AI 模板与密集说教，欣赏极简克制、物理真实感与强节奏反差。"
+  },
+  "angles_discovered": [
+    {
+      "name": "碳与硅的十次对视：307°温差诗学",
+      "hook": "从 -270° 的宇宙冷寂到 37° 的掌心余温，碳与硅在 75 秒内完成十次静默对视。",
+      "type": "narrative",
+      "why_now": "以真实物理温差（307°）与纯代码实时渲染打破 AI 视频同质化审美疲劳。",
+      "grounded_in": [
+        "宇宙微波背景 -270.4°C 与人体 37°C 的 307° 温差数据",
+        "local/素材库(motion) 四组确定性视觉原型（Noise3D/Voronoi/Thermal/Droste）"
+      ]
+    },
+    {
+      "name": "从有机裂变到硅基矩阵的算法演化史",
+      "hook": "同一组反应扩散方程，既长出了细胞膜，也打印出了硅基世界的字符墙。",
+      "type": "data_driven",
+      "why_now": "通过 Voronoi 细胞裂变硬切血红针式矩阵，直击数学同构的视觉震撼。",
+      "grounded_in": [
+        "Gray-Scott 反应扩散与 Voronoi 拓扑研究",
+        "LetzAI Atlas Dot-Matrix 与 Kinetic Typography 原型"
+      ]
+    },
+    {
+      "name": "零素材电影实验室：四组数学公式如何取代百万特效",
+      "hook": "没有一张外部图片，四段确定性代码在 1920×1080 画布上实时生成全部光影。",
+      "type": "contrarian",
+      "why_now": "反叛昂贵付费生成流，证明确定性 Remotion Atelier 模式在 $0 视觉成本下的表现力。",
+      "grounded_in": [
+        "Remotion useCurrentFrame() 确定性渲染架构",
+        "Three.js webgl_points_waves 纯函数移植方案"
+      ]
+    }
+  ],
+  "visual_references": [
+    {
+      "description": "local/素材库(motion)/assets/atlas/thermal-false-color-look.webp — 深紫至品红、炽橙、白热的伪彩色阶与右侧竖向温度标尺构图",
+      "url": "https://atlas.letz.ai/effect/thermal-false-color-look",
+      "what_works": "高对比冷暖极值色带配合右侧极简竖向标尺，瞬间建立科学仪器的克制感与生命体温的情感反差。"
+    },
+    {
+      "description": "local/素材库(motion)/assets/atlas/droste-recursion.webp — 居中无限递归嵌套推近构图",
+      "url": "https://atlas.letz.ai/effect/droste-recursion",
+      "what_works": "强烈的中心锚点纵深感，适合在全片终章制造穿心收束与归零停顿。"
+    },
+    {
+      "description": "local/素材库(motion)/assets/atlas/voronoi-mosaic.webp & reaction-diffusion-patterns.webp — 有机细胞边界与图灵裂变纹理",
+      "url": "https://atlas.letz.ai/effect/voronoi-mosaic",
+      "what_works": "将柔和流动的生物细胞拓扑与随后全屏血红高压文字矩阵形成极端视觉反差。"
+    },
+    {
+      "description": "local/素材库(motion)/assets/threejs-source/webgl_points_waves.html.txt — 50×50 正弦叠加点阵波浪",
+      "url": "https://threejs.org/examples/webgl_points_waves.html",
+      "what_works": "极简点阵波浪算法轻量化、确定性强，适合与 3D 噪声场融合呈现深空声纹。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.remotion.dev/docs/use-current-frame",
+      "title": "Remotion Documentation — useCurrentFrame()",
+      "used_for": "data_points, deterministic rendering architecture",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://www.britannica.com/science/cosmic-microwave-background",
+      "title": "Encyclopaedia Britannica — Cosmic Microwave Background",
+      "used_for": "data_points, 307-degree thermal contrast anchor",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://threejs.org/examples/webgl_points_waves.html",
+      "title": "Three.js Official Example — webgl_points_waves",
+      "used_for": "landscape, Prototype A wave particle algorithm",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://biologicalmodeling.org/morphogenesis/gray-scott",
+      "title": "Biological Modeling — Gray-Scott Reaction-Diffusion Model",
+      "used_for": "data_points, Prototype B cellular mitosis algorithm",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://atlas.letz.ai/effect/thermal-false-color-look",
+      "title": "LetzAI Visual Atlas — Thermal False Color Look",
+      "used_for": "visual_references, Prototype C thermal LUT & scale",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://atlas.letz.ai/effect/droste-recursion",
+      "title": "LetzAI Visual Atlas — Droste Recursion",
+      "used_for": "visual_references, Prototype D recursive zoom",
+      "reliability": "secondary"
+    }
+  ],
+  "research_summary": "本片以宇宙微波背景（-270.4°C）与人体体温（37°C）之间约 307°C 的真实物理温差为情感锚点，完全摒弃商业 PPT 模板与付费生图 API，直接从本地素材库（local/素材库(motion)/）抽取 Noise 3D / webgl_points_waves、Voronoi+反应扩散→血红点阵文字、热成像伪彩与 Droste 无限递归四组算法原型，在 Remotion Atelier 模式下以 frame / fps 确定性纯函数重写，实现 $0 视觉成本、高留白、强节奏反差的 75 秒纯代码艺术短片。"
+}
