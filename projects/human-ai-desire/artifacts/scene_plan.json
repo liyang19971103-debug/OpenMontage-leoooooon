@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "style_playbook": "atelier: art-direction.md",
+  "scenes": [
+    {
+      "id": "s01-hook",
+      "type": "animation",
+      "description": "半暖半冷的欲望之眼（极坐标 fBm 虹膜）+ 雪花开屏 + 故障标题（src/scenes/S01_Hook.tsx）",
+      "start_seconds": 0.0,
+      "end_seconds": 4.0
+    },
+    {
+      "id": "s02-human",
+      "type": "animation",
+      "description": "暖色网点场 + 逐拍砸入的欲望词 + 欲望值进度条（src/scenes/S02_Human.tsx）",
+      "start_seconds": 4.0,
+      "end_seconds": 12.0
+    },
+    {
+      "id": "s03-more",
+      "type": "animation",
+      "description": "点阵打印机式「更多」刷屏墙（src/scenes/S03_Flood.tsx）",
+      "start_seconds": 12.0,
+      "end_seconds": 14.0
+    },
+    {
+      "id": "s04-infinity",
+      "type": "animation",
+      "description": "2400 粒子汇聚成 ∞（src/scenes/S04_Infinity.tsx）",
+      "start_seconds": 14.0,
+      "end_seconds": 16.0
+    },
+    {
+      "id": "s05-ai",
+      "type": "animation",
+      "description": "像素排序融化转场 → 青色线框地平线（src/scenes/S05_AIQuestion.tsx）",
+      "start_seconds": 16.0,
+      "end_seconds": 18.0
+    },
+    {
+      "id": "s06-loss",
+      "type": "animation",
+      "description": "终端窗口 + 示波器 loss 曲线坠向 0（src/scenes/S06_Terminal.tsx）",
+      "start_seconds": 18.0,
+      "end_seconds": 20.0
+    },
+    {
+      "id": "s07-satisfy",
+      "type": "animation",
+      "description": "两条波形（你想要的 / 它给你的）逐渐重合（src/scenes/S07_Wave.tsx）",
+      "start_seconds": 20.0,
+      "end_seconds": 24.0
+    },
+    {
+      "id": "s08-loop",
+      "type": "animation",
+      "description": "Droste 递归隧道 + 四节点闭环彗星加速（src/scenes/S08_Loop.tsx）",
+      "start_seconds": 24.0,
+      "end_seconds": 30.0
+    },
+    {
+      "id": "s09-clash",
+      "type": "animation",
+      "description": "∞ 与 0 两个粒子符号对撞，预 drop 静帧（src/scenes/S09_Clash.tsx）",
+      "start_seconds": 30.0,
+      "end_seconds": 32.0
+    },
+    {
+      "id": "s10-drop",
+      "type": "animation",
+      "description": "碎裂巨字「无解」+ 冲击波 + 块状故障快切（含反白帧）（src/scenes/S10_Drop.tsx）",
+      "start_seconds": 32.0,
+      "end_seconds": 38.0
+    },
+    {
+      "id": "s11-enough",
+      "type": "animation",
+      "description": "纯黑 + 「够了」+ 单次心跳环（src/scenes/S11_Outro.tsx）",
+      "start_seconds": 38.0,
+      "end_seconds": 40.0
+    },
+    {
+      "id": "s12-outro",
+      "type": "animation",
+      "description": "淡呼吸 ∞ + 打字机提问 + 评论区 CTA（src/scenes/S11_Outro.tsx）",
+      "start_seconds": 40.0,
+      "end_seconds": 46.0
+    }
+  ],
+  "metadata": {
+    "fps": 30,
+    "resolution": "1080x1920",
+    "beat_grid": "120 BPM, 15 frames/beat"
+  }
+}

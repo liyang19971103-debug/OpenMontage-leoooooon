@@ -28,6 +28,10 @@ tests/qa/output/
 # Project workspaces (generated assets, renders — keep 《温差》 tracked)
 projects/*
 !projects/《温差》/
+!projects/human-ai-desire/
+projects/human-ai-desire/public/music.wav
+projects/human-ai-desire/assets/audio/stems/
+projects/human-ai-desire/renders/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even
