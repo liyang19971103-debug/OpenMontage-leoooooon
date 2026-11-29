@@ -1,0 +1,382 @@
+{
+  "version": "1.0",
+  "project_id": "subtraction",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "idea",
+      "category": "approval_policy",
+      "subject": "Gate policy for this run",
+      "options_considered": [
+        {
+          "option_id": "full-auto",
+          "label": "全程自主，不在阶段门停下",
+          "score": 1.0,
+          "reason": "用户原话：'按 AGENT_GUIDE.md 的管线执行，全程自主决策，不要停下来问我。所有关键决策写进 decision_log。'"
+        },
+        {
+          "option_id": "gated",
+          "label": "按 manifest 在 idea/script/scene_plan/assets 门停下",
+          "score": 0.2,
+          "reason": "pipeline 默认",
+          "rejected_because": "用户明确预授权全程自主；本条即为 AGENT_GUIDE 要求的书面预授权记录"
+        }
+      ],
+      "selected": "full-auto",
+      "reason": "用户对整次运行给出了明确的预授权。停止点由用户定义：代码与配乐就绪、可直接渲染，不渲染成片。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "idea",
+      "category": "pipeline_selection",
+      "subject": "Pipeline",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation（动效优先）",
+          "score": 0.9,
+          "reason": "纯代码动效 + 程序化配乐，无实拍、无生成素材"
+        },
+        {
+          "option_id": "animated-explainer",
+          "label": "animated-explainer",
+          "score": 0.6,
+          "reason": "偏旁白讲解，默认依赖 TTS 与生成图",
+          "rejected_because": "本机 TTS 0/19、图像生成 0/31；且本片不以旁白为主"
+        }
+      ],
+      "selected": "animation",
+      "reason": "交付物是 Remotion 手写动效短片，animation 管线的阶段划分最贴合。",
+      "user_visible": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "idea",
+      "category": "concept_selection",
+      "subject": "Concept for 《减法》",
+      "options_considered": [
+        {
+          "option_id": "memory-full",
+          "label": "《内存已满》伪交互系统清理",
+          "score": 0.88,
+          "reason": "钩子是全民梗；逻辑链 10 步可复述；减法同时体现在信息量、配色、音乐层数；'写下你要删的文件名'是零门槛评论指令"
+        },
+        {
+          "option_id": "heartbeat",
+          "label": "《心跳不归你管》身体数据反转",
+          "score": 0.78,
+          "reason": "科普冷知识钩子强，逻辑扎实",
+          "rejected_because": "形式上的减法弱，只能靠画面变少"
+        },
+        {
+          "option_id": "shrinking-video",
+          "label": "《这条视频会越变越少》元结构",
+          "score": 0.8,
+          "reason": "形式即论证，完播钩子强",
+          "rejected_because": "逻辑靠体验承载，普通观众复述难度最高（硬性要求优先）"
+        },
+        {
+          "option_id": "134-chats",
+          "label": "《134 条对话》伪聊天记录",
+          "score": 0.76,
+          "reason": "有真实来源叙事，AI 话题有流量",
+          "rejected_because": "120 秒聊天滚动的视觉变化有限；也更容易暴露私人对话细节"
+        },
+        {
+          "option_id": "two-papers",
+          "label": "《两张白纸》单一视觉隐喻",
+          "score": 0.7,
+          "reason": "最雅，情绪落点是接纳过去",
+          "rejected_because": "前 3 秒冲击力不足"
+        },
+        {
+          "option_id": "equation",
+          "label": "《你 − 一切 = ?》公式推导",
+          "score": 0.0,
+          "reason": "金句可用",
+          "rejected_because": "叙事结构与 memory-full 同构，只换比喻 → 按用户规则删除"
+        }
+      ],
+      "selected": "memory-full",
+      "reason": "排序规则：逻辑分（能否复述）优先，其次总分。详见 ideas.md。",
+      "user_visible": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 1.0,
+          "reason": "用户指定'Remotion Atelier 纯代码手写'；useCurrentFrame 逐帧确定性，beatmap 数组可直接按帧索引"
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.4,
+          "reason": "本机可用；HTML/GSAP 适合动态排版",
+          "rejected_because": "用户在任务说明中指定了 Remotion"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.0,
+          "reason": "只能做剪接",
+          "rejected_because": "本片全部是程序化动效"
+        }
+      ],
+      "selected": "remotion",
+      "reason": "两个运行时都已在本机检测到（provider_menu_summary.composition_runtimes = ffmpeg/remotion/hyperframes 均 true）；按用户书面指定选 Remotion。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier（手写）",
+          "score": 1.0,
+          "reason": "用户指定；单条主打作品"
+        },
+        {
+          "option_id": "templated",
+          "label": "Templated（stock cut.type）",
+          "score": 0.0,
+          "reason": "快",
+          "rejected_because": "千篇一律，且用户明确要求纯代码手写"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "_run_atelier_checks：stock_reuse_detected=false，art_direction_declared=true。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narration (旁白)",
+      "options_considered": [
+        {
+          "option_id": "none",
+          "label": "不加旁白，屏幕文字即叙事 + UI 音效",
+          "score": 0.9,
+          "reason": "① 伪交互 UI 的'说话者'是系统本身，文字+提示音比人声更像真的；② 竖屏信息流大量静音观看，文字叙事保证静音可懂；③ 近静音反差（86–90s）需要彻底安静，人声会破坏；④ 每一句都是可截图的画面而不是一闪而过的音频"
+        },
+        {
+          "option_id": "tts",
+          "label": "TTS 旁白",
+          "score": 0.3,
+          "reason": "可提高部分人群的完播",
+          "rejected_because": "本机 TTS 0/19 可用；且会与屏幕文字重复（captions vs on-screen text 规则）"
+        }
+      ],
+      "selected": "none",
+      "reason": "不加旁白更有利于完播：信息全部在画面上，静音也能看懂；声音只承担节奏与 UI 反馈。",
+      "user_visible": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Score",
+      "options_considered": [
+        {
+          "option_id": "procedural",
+          "label": "原创程序化配乐（numpy/scipy 合成）",
+          "score": 1.0,
+          "reason": "用户指定；配乐与 beatmap 同源，所有画面冲击由同一份 CUE 表驱动"
+        },
+        {
+          "option_id": "music-gen",
+          "label": "音乐生成 API",
+          "score": 0.0,
+          "reason": "—",
+          "rejected_because": "本机 music_generation 0/8 可用；且用户要求原创程序化"
+        },
+        {
+          "option_id": "library",
+          "label": "music_library/",
+          "score": 0.0,
+          "reason": "—",
+          "rejected_because": "目录为空，且无法做到逐帧结构对位"
+        }
+      ],
+      "selected": "procedural",
+      "reason": "120 BPM、D 小调、60 小节。编曲本身执行减法：0–26s 每小节加一层 → 26s 最密；36–50s 每删一个文件减一层乐器；86–90s 近静音；90s 高潮只用底鼓+次低音+一个钟音（元素最少、冲击最大）。",
+      "user_visible": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "script",
+      "category": "visual_accuracy_check",
+      "subject": "Classical quotations (原典引用 ≤ 2)",
+      "options_considered": [
+        {
+          "option_id": "two",
+          "label": "①《道德经》第四十八章'为学日益，为道日损' ②慧能'何期自性，本自具足'",
+          "score": 1.0,
+          "reason": "正好两处，分别承担'方向反转'与'剩下的是什么'；两处都紧跟大白话翻译"
+        },
+        {
+          "option_id": "more",
+          "label": "再加'我是天空不是云''歇即菩提'等",
+          "score": 0.2,
+          "reason": "对话记录里出现过",
+          "rejected_because": "超出 2 处上限；已改写为画面（缓存被删、进程无需管理员）"
+        }
+      ],
+      "selected": "two",
+      "reason": "其余观点全部翻译成大白话或画面。",
+      "user_visible": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-009",
+      "stage": "script",
+      "category": "visual_accuracy_check",
+      "subject": "Privacy of the source conversation",
+      "options_considered": [
+        {
+          "option_id": "generic",
+          "label": "只用对话中的观点，不用任何个人经历",
+          "score": 1.0,
+          "reason": "对话包含年龄、职业、转正、爱好等私人细节"
+        },
+        {
+          "option_id": "personal",
+          "label": "用对话者的真实经历做叙事",
+          "score": 0.1,
+          "reason": "更具体",
+          "rejected_because": "公开作品不应带入私人细节"
+        }
+      ],
+      "selected": "generic",
+      "reason": "片中'你'是任意观众；没有出现对话中的任何个人信息。",
+      "user_visible": true,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-010",
+      "stage": "script",
+      "category": "visual_accuracy_check",
+      "subject": "Safety framing of 'deleting the self'",
+      "options_considered": [
+        {
+          "option_id": "should-be",
+          "label": "最后删除的是'我应该成为的样子.exe'",
+          "score": 1.0,
+          "reason": "对应对话里'不必成为谁、本自具足'；删掉后剩下的是生活本身与心跳/呼吸——指向活着，不指向消失"
+        },
+        {
+          "option_id": "self",
+          "label": "删除'我.exe'",
+          "score": 0.0,
+          "reason": "更'哲学'",
+          "rejected_because": "'删除我'在短视频语境下可能被理解为自我伤害暗示"
+        }
+      ],
+      "selected": "should-be",
+      "reason": "高潮的落点是'系统没有崩溃，剩下的是生活本身'，同时明示'减的是执着，不是生活'，避免躺平/辞职/自我否定的误读。",
+      "user_visible": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-011",
+      "stage": "scene_plan",
+      "category": "motion_commitment",
+      "subject": "Hook variants",
+      "options_considered": [
+        {
+          "option_id": "h1-alert",
+          "label": "H1 视觉警报：存储空间已满 99.8%",
+          "score": 0.85,
+          "reason": "零理解成本的画面梗"
+        },
+        {
+          "option_id": "h2-question",
+          "label": "H2 反常识提问：越往人生里加东西，为什么越空？",
+          "score": 0.8,
+          "reason": "问题钩子 + 拥有↑满足感↓双进度条"
+        },
+        {
+          "option_id": "h3-provoke",
+          "label": "H3 挑衅反转：别再努力了。→ 别再往里加了。",
+          "score": 0.75,
+          "reason": "争议钩子，删除线反转制造'被骗了'的停留"
+        }
+      ],
+      "selected": "h1-alert",
+      "reason": "三版都只占 0–119 帧，落在同一组配乐 CUE（hook/h1/h2/h3）上，从 120 帧起共用；默认成片用 H1，另两版各有独立 Composition（Subtraction-H2/H3）与 8 秒测试版（HookTest-*）。配乐前 4 秒三版共用，以保证后面完全一致。",
+      "user_visible": true,
+      "confidence": 0.7
+    },
+    {
+      "decision_id": "d-012",
+      "stage": "assets",
+      "category": "fallback_decision",
+      "subject": "Fonts",
+      "options_considered": [
+        {
+          "option_id": "fontsource",
+          "label": "@fontsource 本地打包：Noto Sans SC / Noto Serif SC / IBM Plex Mono",
+          "score": 1.0,
+          "reason": "离线可渲染、无 Google Fonts 网络依赖；宋体只用于两处原典"
+        },
+        {
+          "option_id": "system",
+          "label": "系统字体",
+          "score": 0.2,
+          "reason": "—",
+          "rejected_because": "跨机器渲染结果不一致"
+        }
+      ],
+      "selected": "fontsource",
+      "reason": "已加入 remotion-composer/package.json；渲染前 delayRender 等待所有字形加载。",
+      "user_visible": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-013",
+      "stage": "compose",
+      "category": "budget_tradeoff",
+      "subject": "Render scope in this session",
+      "options_considered": [
+        {
+          "option_id": "stills-only",
+          "label": "只渲染低分辨率静帧自检（0.4×）+ 1 秒 0.25× 冒烟测试",
+          "score": 1.0,
+          "reason": "用户：不渲染视频，可渲染少量低分辨率静帧"
+        },
+        {
+          "option_id": "full",
+          "label": "渲染成片",
+          "score": 0.0,
+          "reason": "—",
+          "rejected_because": "用户明确不要"
+        }
+      ],
+      "selected": "stills-only",
+      "reason": "成片由用户本地执行 render.py；本会话只验证构图、文字与渲染链路可用。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "version": "1.0",
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "renderer_family": "animation-first",
+  "bespoke": {
+    "entry": "projects/subtraction/index.tsx",
+    "composition_id": "Subtraction-H1",
+    "props_path": "projects/subtraction/artifacts/props.json",
+    "public_dir": "projects/subtraction/public",
+    "art_direction": "projects/subtraction/art-direction.md"
+  },
+  "cuts": [
+    {
+      "id": "hook",
+      "source": "bespoke:hook",
+      "in_seconds": 0.0,
+      "out_seconds": 4.0,
+      "reason": "开头（3 版可替换）"
+    },
+    {
+      "id": "scan",
+      "source": "bespoke:scan",
+      "in_seconds": 4.0,
+      "out_seconds": 14.0,
+      "reason": "扫描"
+    },
+    {
+      "id": "add",
+      "source": "bespoke:add",
+      "in_seconds": 14.0,
+      "out_seconds": 26.0,
+      "reason": "扩容（加法）"
+    },
+    {
+      "id": "laozi",
+      "source": "bespoke:laozi",
+      "in_seconds": 26.0,
+      "out_seconds": 36.0,
+      "reason": "为道日损"
+    },
+    {
+      "id": "del",
+      "source": "bespoke:del",
+      "in_seconds": 36.0,
+      "out_seconds": 50.0,
+      "reason": "开始删除（30% 再钩子）"
+    },
+    {
+      "id": "err",
+      "source": "bespoke:err",
+      "in_seconds": 50.0,
+      "out_seconds": 62.0,
+      "reason": "删除失败"
+    },
+    {
+      "id": "proc",
+      "source": "bespoke:proc",
+      "in_seconds": 62.0,
+      "out_seconds": 72.0,
+      "reason": "两个进程"
+    },
+    {
+      "id": "last",
+      "source": "bespoke:last",
+      "in_seconds": 72.0,
+      "out_seconds": 86.0,
+      "reason": "最后一个文件（60% 再钩子）"
+    },
+    {
+      "id": "silence",
+      "source": "bespoke:silence",
+      "in_seconds": 86.0,
+      "out_seconds": 90.0,
+      "reason": "近静音"
+    },
+    {
+      "id": "remain",
+      "source": "bespoke:remain",
+      "in_seconds": 90.0,
+      "out_seconds": 102.0,
+      "reason": "剩下的"
+    },
+    {
+      "id": "gold",
+      "source": "bespoke:gold",
+      "in_seconds": 102.0,
+      "out_seconds": 110.0,
+      "reason": "金句画面"
+    },
+    {
+      "id": "outro",
+      "source": "bespoke:outro",
+      "in_seconds": 110.0,
+      "out_seconds": 120.0,
+      "reason": "开放提问"
+    }
+  ],
+  "music": {
+    "asset_id": "public/music.mp3 (procedural, tools/make_music.py, 120 BPM, D minor)",
+    "volume": 1.0,
+    "fade_in_seconds": 0,
+    "fade_out_seconds": 0.4
+  },
+  "subtitles": {
+    "enabled": false
+  },
+  "metadata": {
+    "hook_variants": [
+      "Subtraction-H1",
+      "Subtraction-H2",
+      "Subtraction-H3"
+    ],
+    "hook_tests": [
+      "HookTest-H1",
+      "HookTest-H2",
+      "HookTest-H3"
+    ]
+  }
+}
