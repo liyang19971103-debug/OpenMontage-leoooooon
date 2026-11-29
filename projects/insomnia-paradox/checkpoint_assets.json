@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "assets",
   "status": "completed",
-  "timestamp": "2026-11-29T14:13:14.928148+00:00",
+  "timestamp": "2026-11-29T14:46:44.632958+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -32,6 +32,13 @@
           "path": "projects/insomnia-paradox/snapshots/s01_hook.png",
           "source_tool": "remotion-atelier",
           "scene_id": "s01_hook"
+        },
+        {
+          "id": "s01b_belike_comp",
+          "type": "animation",
+          "path": "projects/insomnia-paradox/snapshots/s01b_belike.png",
+          "source_tool": "remotion-atelier",
+          "scene_id": "s01b_belike"
         },
         {
           "id": "s02_b1_pillow_comp",
@@ -289,7 +296,7 @@
     }
   },
   "metadata": {
-    "approval_basis": "user: \u6267\u884c (revised 106 s script)",
+    "approval_basis": "user: \u4e00\u8d77\u6267\u884c (hook impact, be-like page, pillow, rumination bubbles)",
     "pending_on_user_machine": "narration: prepare_audio.py --force"
   }
 }

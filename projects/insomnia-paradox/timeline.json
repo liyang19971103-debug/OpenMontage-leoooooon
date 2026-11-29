@@ -4,102 +4,108 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration_s": 106,
+ "duration_s": 108,
  "scenes": [
   {
    "id": "s01_hook",
    "start": 0,
    "end": 6,
-   "subject": "Lock screen 00:24, 立即入睡 hammered on quarters -> shatters -> 越睡不着"
+   "subject": "Giant 越努力 slams the screen, shrinks into a lock screen; 立即入睡 pressed with zoom punches -> shatters -> 越睡不着"
+  },
+  {
+   "id": "s01b_belike",
+   "start": 6,
+   "end": 8,
+   "subject": "Meme freeze-frame of the hook + record scratch: 接下来的你 be like："
   },
   {
    "id": "s02_b1_pillow",
-   "start": 6,
-   "end": 10,
-   "subject": "Thermal top-down bed: body turns, pillow flipped from hot to cold"
+   "start": 8.0,
+   "end": 12.0,
+   "subject": "Line-art pillow flips from the hot red side (34.6°C) to the cool blue side, thermometer drops; 翻身 counter"
   },
   {
    "id": "s03_b2_replay",
-   "start": 10,
-   "end": 14,
-   "subject": "Brain replay player: the awkward sentence rewound again and again"
+   "start": 12.0,
+   "end": 16.0,
+   "subject": "Closed-eye profile; rumination thought bubbles pile up faster and faster"
   },
   {
    "id": "s04_b3_clock",
-   "start": 14,
-   "end": 18,
+   "start": 16.0,
+   "end": 20.0,
    "subject": "Equation 07:00 − 02:00 = 5小时, remaining-sleep readout starts"
   },
   {
    "id": "s05_b4_music",
-   "start": 18,
-   "end": 22,
+   "start": 20.0,
+   "end": 24.0,
    "subject": "Sleep-music spectrum getting sharper instead of softer"
   },
   {
    "id": "s06_b5_phone",
-   "start": 22,
-   "end": 26,
+   "start": 24.0,
+   "end": 28.0,
    "subject": "Phone feed scrolling, glare + 清醒度 meter maxing out"
   },
   {
    "id": "s07_reveal",
-   "start": 26,
-   "end": 32,
+   "start": 28.0,
+   "end": 34.0,
    "subject": "Five behaviour icons go dark; empty box lights up 什么都不做"
   },
   {
    "id": "s08_rx",
-   "start": 32,
-   "end": 38,
+   "start": 34.0,
+   "end": 40.0,
    "subject": "Playful prescription slip: Rx 矛盾意向法, 睡眠科 stamp"
   },
   {
    "id": "s09_paradox",
-   "start": 38,
-   "end": 44,
+   "start": 40.0,
+   "end": 46.0,
    "subject": "怪圈 ①② feedback gauges"
   },
   {
    "id": "s10_autonomic",
-   "start": 44,
-   "end": 50,
+   "start": 46.0,
+   "end": 52.0,
    "subject": "Body OS process monitor; 意识 管不了"
   },
   {
    "id": "s11_scale",
-   "start": 50,
-   "end": 58,
+   "start": 52.0,
+   "end": 60.0,
    "subject": "37万亿 particles -> heart ring 10万次 -> 全自动 stamp"
   },
   {
    "id": "s12_test",
-   "start": 58,
-   "end": 76,
+   "start": 60.0,
+   "end": 78.0,
    "subject": "Live test: watch your breath (two breaths of silence) -> reticle -> 一盯就乱 -> collapse -> blackout"
   },
   {
    "id": "s13_truth",
-   "start": 76,
-   "end": 84,
+   "start": 78.0,
+   "end": 86.0,
    "subject": "Drop: lever 自动 -> 强制, 逼自己睡着"
   },
   {
    "id": "s14_permit",
-   "start": 84,
-   "end": 92,
+   "start": 86.0,
+   "end": 94.0,
    "subject": "Breathing ring, outline 我偏不睡 + Rx stamp"
   },
   {
    "id": "s15_task",
-   "start": 92,
-   "end": 100,
+   "start": 94.0,
+   "end": 102.0,
    "subject": "Tonight's tasks deleted -> 今晚任务：无 -> 身体接管中"
   },
   {
    "id": "s16_release",
-   "start": 100,
-   "end": 106,
+   "start": 102.0,
+   "end": 108.0,
    "subject": "Red lines relax, quote, lever back to 自动"
   }
  ],
@@ -120,147 +126,147 @@
   },
   {
    "id": "B1",
-   "start": 6.1,
-   "slot_end": 9.95,
+   "start": 8.1,
+   "slot_end": 11.95,
    "text": "十二点半，翻个身，把枕头翻到凉的那一面。",
    "delivery": "像在描述观众自己，平实、略疲惫",
    "speech_rate": 15
   },
   {
    "id": "B2",
-   "start": 10.1,
-   "slot_end": 13.95,
+   "start": 12.1,
+   "slot_end": 15.95,
    "text": "一点十五，脑子开始复盘白天说错的那句话。",
    "delivery": "略带无奈",
    "speech_rate": 15
   },
   {
    "id": "B3",
-   "start": 14.1,
-   "slot_end": 17.95,
+   "start": 16.1,
+   "slot_end": 19.95,
    "text": "两点，看一眼时间，算算还能睡几个小时。",
    "delivery": "开始焦虑",
    "speech_rate": 15
   },
   {
    "id": "B4",
-   "start": 18.1,
-   "slot_end": 21.95,
+   "start": 20.1,
+   "slot_end": 23.95,
    "text": "三点，放上助眠音乐，结果反而听得更清楚。",
    "delivery": "更焦虑",
    "speech_rate": 15
   },
   {
    "id": "B5",
-   "start": 22.1,
-   "slot_end": 25.95,
+   "start": 24.1,
+   "slot_end": 27.95,
    "text": "四点，拿起手机想刷到困，结果刷得更精神了。",
    "delivery": "放弃了、自嘲",
    "speech_rate": 15
   },
   {
    "id": "R1",
-   "start": 26.1,
-   "slot_end": 29.3,
+   "start": 28.1,
+   "slot_end": 31.3,
    "text": "你做了这么多，唯独没做一件事：",
    "delivery": "放慢，像点破",
    "speech_rate": 5
   },
   {
    "id": "R2",
-   "start": 29.5,
-   "slot_end": 31.9,
+   "start": 31.5,
+   "slot_end": 33.9,
    "text": "什么都不做。",
    "delivery": "轻而肯定",
    "speech_rate": 0
   },
   {
    "id": "L02",
-   "start": 32.1,
-   "slot_end": 37.9,
+   "start": 34.1,
+   "slot_end": 39.9,
    "text": "心理学给失眠开过一张怪处方：矛盾意向法。",
    "delivery": "带点神秘和好奇，'怪处方'稍重，'矛盾意向法'一字一顿"
   },
   {
    "id": "L03",
-   "start": 38.1,
-   "slot_end": 43.95,
+   "start": 40.1,
+   "slot_end": 45.95,
    "text": "专治这种怪圈：越想睡，越清醒；越想不紧张，手越抖。",
    "delivery": "节奏感，两个分句对称"
   },
   {
    "id": "L04",
-   "start": 44.1,
-   "slot_end": 49.9,
+   "start": 46.1,
+   "slot_end": 51.9,
    "text": "因为睡眠和呼吸、心跳一样，归自动系统管，不归意识管。",
    "delivery": "像在讲一条系统规则"
   },
   {
    "id": "L05",
-   "start": 50.1,
-   "slot_end": 57.9,
+   "start": 52.1,
+   "slot_end": 59.9,
    "text": "你身体里37万亿个细胞，一天10万次心跳，全是自己在跑——没人管，反而最稳。",
    "delivery": "数字有分量，'没人管，反而最稳'放轻",
    "tts_text": "你身体里三十七万亿个细胞，一天十万次心跳，全是自己在跑——没人管，反而最稳。"
   },
   {
    "id": "T1",
-   "start": 58.3,
-   "slot_end": 60.2,
+   "start": 60.3,
+   "slot_end": 62.2,
    "text": "不信，你现在试试。",
    "delivery": "轻，像引导冥想",
    "speech_rate": 0
   },
   {
    "id": "T2",
-   "start": 60.4,
-   "slot_end": 62.0,
+   "start": 62.4,
+   "slot_end": 64.0,
    "text": "盯着你的呼吸。",
    "delivery": "轻、慢",
    "speech_rate": -5
   },
   {
    "id": "T3",
-   "start": 70.2,
-   "slot_end": 72.4,
+   "start": 72.2,
+   "slot_end": 74.4,
    "text": "是不是……有点别扭了？",
    "delivery": "轻声、带点笑意",
    "speech_rate": 0
   },
   {
    "id": "T4",
-   "start": 72.6,
-   "slot_end": 75.4,
+   "start": 74.6,
+   "slot_end": 77.4,
    "text": "睡觉也一样。一盯，就乱。",
    "delivery": "'一盯，就乱'干脆",
    "speech_rate": 0
   },
   {
    "id": "L07",
-   "start": 76.1,
-   "slot_end": 83.9,
+   "start": 78.1,
+   "slot_end": 85.9,
    "text": "所以，问题从来不是你睡不着，而是你一直在逼自己睡着。",
    "delivery": "落拍后有力，'逼自己睡着'重音"
   },
   {
    "id": "L08",
-   "start": 84.3,
-   "slot_end": 91.0,
+   "start": 86.3,
+   "slot_end": 93.0,
    "text": "今晚躺下，别催自己，默念处方上那句：我偏不睡。",
    "delivery": "轻、慢、温柔，'我偏不睡'像耳语",
    "speech_rate": 0
   },
   {
    "id": "L09",
-   "start": 92.1,
-   "slot_end": 99.9,
+   "start": 94.1,
+   "slot_end": 101.9,
    "text": "不是真熬夜，只是不再把“睡着”当成任务——没了任务，身体自己就会接管。",
    "delivery": "轻松，后半句笃定"
   },
   {
    "id": "L10",
-   "start": 100.4,
-   "slot_end": 105.0,
+   "start": 102.4,
+   "slot_end": 107.0,
    "text": "放手，才是最高级的控制。",
    "delivery": "最慢、最稳，'放手'后停半拍",
    "speech_rate": 0
@@ -274,88 +280,94 @@
    "groove": "tick"
   },
   {
-   "name": "night",
+   "name": "belike",
    "start": 6,
-   "end": 26,
+   "end": 8,
+   "groove": "freeze"
+  },
+  {
+   "name": "night",
+   "start": 8.0,
+   "end": 28.0,
    "groove": "night"
   },
   {
    "name": "reveal",
-   "start": 26,
-   "end": 32,
+   "start": 28.0,
+   "end": 34.0,
    "groove": "void"
   },
   {
    "name": "rx",
-   "start": 32,
-   "end": 38,
+   "start": 34.0,
+   "end": 40.0,
    "groove": "drive"
   },
   {
    "name": "paradox",
-   "start": 38,
-   "end": 44,
+   "start": 40.0,
+   "end": 46.0,
    "groove": "climb"
   },
   {
    "name": "autonomic",
-   "start": 44,
-   "end": 50,
+   "start": 46.0,
+   "end": 52.0,
    "groove": "heartbeat"
   },
   {
    "name": "scale",
-   "start": 50,
-   "end": 58,
+   "start": 52.0,
+   "end": 60.0,
    "groove": "build"
   },
   {
    "name": "test",
-   "start": 58,
-   "end": 70,
+   "start": 60.0,
+   "end": 72.0,
    "groove": "still"
   },
   {
    "name": "override",
-   "start": 70,
-   "end": 74,
+   "start": 72.0,
+   "end": 76.0,
    "groove": "distort"
   },
   {
    "name": "predrop",
-   "start": 74,
-   "end": 76,
+   "start": 76.0,
+   "end": 78.0,
    "groove": "riser"
   },
   {
    "name": "truth",
-   "start": 76,
-   "end": 84,
+   "start": 78.0,
+   "end": 86.0,
    "groove": "drop"
   },
   {
    "name": "permit",
-   "start": 84,
-   "end": 92,
+   "start": 86.0,
+   "end": 94.0,
    "groove": "breakdown"
   },
   {
    "name": "task",
-   "start": 92,
-   "end": 100,
+   "start": 94.0,
+   "end": 102.0,
    "groove": "light"
   },
   {
    "name": "release",
-   "start": 100,
-   "end": 106,
+   "start": 102.0,
+   "end": 108.0,
    "groove": "resolve"
   }
  ],
  "sfx": [
   {
    "t": 0.0,
-   "type": "impact_soft"
+   "type": "impact"
   },
   {
    "t": 1.0,
@@ -387,51 +399,47 @@
   },
   {
    "t": 6.0,
+   "type": "scratch"
+  },
+  {
+   "t": 8.0,
    "type": "whoosh"
   },
   {
-   "t": 10.0,
+   "t": 12.0,
    "type": "whoosh"
   },
   {
-   "t": 14.0,
+   "t": 16.0,
    "type": "whoosh"
   },
   {
-   "t": 14.5,
+   "t": 16.5,
    "type": "blip"
   },
   {
-   "t": 15.0,
+   "t": 17.0,
    "type": "blip"
   },
   {
-   "t": 18.0,
+   "t": 20.0,
    "type": "whoosh"
   },
   {
-   "t": 22.0,
+   "t": 24.0,
    "type": "whoosh"
   },
   {
-   "t": 26.0,
+   "t": 28.0,
    "type": "reverse"
   },
   {
-   "t": 29.5,
+   "t": 31.5,
    "type": "impact_soft"
   },
   {
-   "t": 32.0,
-   "type": "whoosh"
-  },
-  {
-   "t": 33.0,
-   "type": "scribble"
-  },
-  {
    "t": 34.0,
-   "type": "scribble"
+   "type": "whoosh"
   },
   {
    "t": 35.0,
@@ -443,90 +451,98 @@
   },
   {
    "t": 37.0,
-   "type": "stamp"
+   "type": "scribble"
   },
   {
    "t": 38.0,
+   "type": "scribble"
+  },
+  {
+   "t": 39.0,
+   "type": "stamp"
+  },
+  {
+   "t": 40.0,
    "type": "whoosh"
   },
   {
-   "t": 44.0,
+   "t": 46.0,
    "type": "impact_soft"
   },
   {
-   "t": 47.5,
+   "t": 49.5,
    "type": "lock"
   },
   {
-   "t": 50.0,
+   "t": 52.0,
    "type": "whoosh"
   },
   {
-   "t": 56.0,
+   "t": 58.0,
    "type": "stamp"
   },
   {
-   "t": 58.0,
+   "t": 60.0,
    "type": "reverse"
   },
   {
-   "t": 70.0,
+   "t": 72.0,
    "type": "impact"
   },
   {
-   "t": 71.0,
+   "t": 73.0,
    "type": "glitch"
   },
   {
-   "t": 74.0,
+   "t": 76.0,
    "type": "impact"
   },
   {
-   "t": 74.0,
+   "t": 76.0,
    "type": "riser"
   },
   {
-   "t": 74.5,
+   "t": 76.5,
    "type": "glitch"
   },
   {
-   "t": 75.5,
+   "t": 77.5,
    "type": "cut"
   },
   {
-   "t": 76.0,
+   "t": 78.0,
    "type": "impact"
   },
   {
-   "t": 76.0,
+   "t": 78.0,
    "type": "clunk"
   },
   {
-   "t": 77.0,
+   "t": 79.0,
    "type": "stamp"
   },
   {
-   "t": 84.0,
+   "t": 86.0,
    "type": "reverse"
   },
   {
-   "t": 92.0,
+   "t": 94.0,
    "type": "blip"
   },
   {
-   "t": 94.5,
+   "t": 96.5,
    "type": "delete"
   },
   {
-   "t": 100.0,
+   "t": 102.0,
    "type": "impact_soft"
   },
   {
-   "t": 101.0,
+   "t": 103.0,
    "type": "clunk_soft"
   },
   {
-   "t": 101.5,
+   "t": 103.5,
    "type": "shimmer"
   }
  ],

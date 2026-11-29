@@ -1,4 +1,4 @@
-# 《越努力，越睡不着》— 9:16 · 106 s · Remotion atelier
+# 《越努力，越睡不着》— 9:16 · 108 s · Remotion atelier
 
 Status: **render-ready**. Visuals, score and SFX are done and committed. Only the narration still has to be
 generated, and it must be generated on your machine because the Doubao keys live in your local `.env`.

@@ -1,7 +1,7 @@
 {
  "version": "1.0",
  "title": "越努力，越睡不着",
- "total_duration_seconds": 106,
+ "total_duration_seconds": 108,
  "sections": [
   {
    "id": "L01a",
@@ -20,134 +20,134 @@
   {
    "id": "B1",
    "text": "十二点半，翻个身，把枕头翻到凉的那一面。",
-   "start_seconds": 6.1,
-   "end_seconds": 9.95,
+   "start_seconds": 8.1,
+   "end_seconds": 11.95,
    "speaker_directions": "像在描述观众自己，平实、略疲惫"
   },
   {
    "id": "B2",
    "text": "一点十五，脑子开始复盘白天说错的那句话。",
-   "start_seconds": 10.1,
-   "end_seconds": 13.95,
+   "start_seconds": 12.1,
+   "end_seconds": 15.95,
    "speaker_directions": "略带无奈"
   },
   {
    "id": "B3",
    "text": "两点，看一眼时间，算算还能睡几个小时。",
-   "start_seconds": 14.1,
-   "end_seconds": 17.95,
+   "start_seconds": 16.1,
+   "end_seconds": 19.95,
    "speaker_directions": "开始焦虑"
   },
   {
    "id": "B4",
    "text": "三点，放上助眠音乐，结果反而听得更清楚。",
-   "start_seconds": 18.1,
-   "end_seconds": 21.95,
+   "start_seconds": 20.1,
+   "end_seconds": 23.95,
    "speaker_directions": "更焦虑"
   },
   {
    "id": "B5",
    "text": "四点，拿起手机想刷到困，结果刷得更精神了。",
-   "start_seconds": 22.1,
-   "end_seconds": 25.95,
+   "start_seconds": 24.1,
+   "end_seconds": 27.95,
    "speaker_directions": "放弃了、自嘲"
   },
   {
    "id": "R1",
    "text": "你做了这么多，唯独没做一件事：",
-   "start_seconds": 26.1,
-   "end_seconds": 29.3,
+   "start_seconds": 28.1,
+   "end_seconds": 31.3,
    "speaker_directions": "放慢，像点破"
   },
   {
    "id": "R2",
    "text": "什么都不做。",
-   "start_seconds": 29.5,
-   "end_seconds": 31.9,
+   "start_seconds": 31.5,
+   "end_seconds": 33.9,
    "speaker_directions": "轻而肯定"
   },
   {
    "id": "L02",
    "text": "心理学给失眠开过一张怪处方：矛盾意向法。",
-   "start_seconds": 32.1,
-   "end_seconds": 37.9,
+   "start_seconds": 34.1,
+   "end_seconds": 39.9,
    "speaker_directions": "带点神秘和好奇，'怪处方'稍重，'矛盾意向法'一字一顿"
   },
   {
    "id": "L03",
    "text": "专治这种怪圈：越想睡，越清醒；越想不紧张，手越抖。",
-   "start_seconds": 38.1,
-   "end_seconds": 43.95,
+   "start_seconds": 40.1,
+   "end_seconds": 45.95,
    "speaker_directions": "节奏感，两个分句对称"
   },
   {
    "id": "L04",
    "text": "因为睡眠和呼吸、心跳一样，归自动系统管，不归意识管。",
-   "start_seconds": 44.1,
-   "end_seconds": 49.9,
+   "start_seconds": 46.1,
+   "end_seconds": 51.9,
    "speaker_directions": "像在讲一条系统规则"
   },
   {
    "id": "L05",
    "text": "你身体里37万亿个细胞，一天10万次心跳，全是自己在跑——没人管，反而最稳。",
-   "start_seconds": 50.1,
-   "end_seconds": 57.9,
+   "start_seconds": 52.1,
+   "end_seconds": 59.9,
    "speaker_directions": "数字有分量，'没人管，反而最稳'放轻"
   },
   {
    "id": "T1",
    "text": "不信，你现在试试。",
-   "start_seconds": 58.3,
-   "end_seconds": 60.2,
+   "start_seconds": 60.3,
+   "end_seconds": 62.2,
    "speaker_directions": "轻，像引导冥想"
   },
   {
    "id": "T2",
    "text": "盯着你的呼吸。",
-   "start_seconds": 60.4,
-   "end_seconds": 62.0,
+   "start_seconds": 62.4,
+   "end_seconds": 64.0,
    "speaker_directions": "轻、慢"
   },
   {
    "id": "T3",
    "text": "是不是……有点别扭了？",
-   "start_seconds": 70.2,
-   "end_seconds": 72.4,
+   "start_seconds": 72.2,
+   "end_seconds": 74.4,
    "speaker_directions": "轻声、带点笑意"
   },
   {
    "id": "T4",
    "text": "睡觉也一样。一盯，就乱。",
-   "start_seconds": 72.6,
-   "end_seconds": 75.4,
+   "start_seconds": 74.6,
+   "end_seconds": 77.4,
    "speaker_directions": "'一盯，就乱'干脆"
   },
   {
    "id": "L07",
    "text": "所以，问题从来不是你睡不着，而是你一直在逼自己睡着。",
-   "start_seconds": 76.1,
-   "end_seconds": 83.9,
+   "start_seconds": 78.1,
+   "end_seconds": 85.9,
    "speaker_directions": "落拍后有力，'逼自己睡着'重音"
   },
   {
    "id": "L08",
    "text": "今晚躺下，别催自己，默念处方上那句：我偏不睡。",
-   "start_seconds": 84.3,
-   "end_seconds": 91.0,
+   "start_seconds": 86.3,
+   "end_seconds": 93.0,
    "speaker_directions": "轻、慢、温柔，'我偏不睡'像耳语"
   },
   {
    "id": "L09",
    "text": "不是真熬夜，只是不再把“睡着”当成任务——没了任务，身体自己就会接管。",
-   "start_seconds": 92.1,
-   "end_seconds": 99.9,
+   "start_seconds": 94.1,
+   "end_seconds": 101.9,
    "speaker_directions": "轻松，后半句笃定"
   },
   {
    "id": "L10",
    "text": "放手，才是最高级的控制。",
-   "start_seconds": 100.4,
-   "end_seconds": 105.0,
+   "start_seconds": 102.4,
+   "end_seconds": 107.0,
    "speaker_directions": "最慢、最稳，'放手'后停半拍"
   }
  ]

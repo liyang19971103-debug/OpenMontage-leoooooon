@@ -388,7 +388,22 @@ def sfx_clunk(t, soft=False):
     beats["accent"].append({"t": t, "type": "clunk_soft" if soft else "clunk"})
 
 
+def sfx_scratch(t, sec=0.42):
+    """Vinyl record scratch: a buzzy saw whose pitch is dragged back and forth, plus noise."""
+    n = int(sec * SR)
+    tt = np.arange(n) / SR
+    drag = np.where(tt < sec * 0.45, 1 - tt / (sec * 0.45), (tt - sec * 0.45) / (sec * 0.55))
+    f = 180 + 1400 * drag ** 1.5
+    ph = np.cumsum(f) / SR
+    saw_ = 2 * (ph % 1.0) - 1
+    noise = fft_filter(rng.standard_normal(n), 800, 6000) * 0.5
+    e = np.minimum(1, tt / 0.01) * np.exp(-tt / 0.25)
+    add(sfx, t, softclip((saw_ * 0.6 + noise) * e, 2.0), 0.5)
+    beats["accent"].append({"t": t, "type": "scratch"})
+
+
 SFX = {
+    "scratch": lambda t: sfx_scratch(t),
     "press": sfx_press,
     "scribble": lambda t: sfx_scribble(t),
     "clunk": lambda t: sfx_clunk(t),
@@ -501,6 +516,11 @@ def g_still(s, e):
         pad(b, ch, 4 * BEAT + 0.05, 0.4, cutoff=650, attack=1.0, release=1.0)
         heartbeat(b, 0.3)
     sub(s, 38, e - s, 0.18)
+
+
+def g_freeze(s, e):
+    """Meme freeze-frame: the music just stops (the scratch SFX carries the moment)."""
+    return
 
 
 def g_tense(s, e):
@@ -640,6 +660,7 @@ def g_resolve(s, e):
 
 GROOVES = {
     "tick": g_tick,
+    "freeze": g_freeze,
     "night": g_night,
     "void": g_void,
     "still": g_still,

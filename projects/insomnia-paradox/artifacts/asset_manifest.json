@@ -23,6 +23,13 @@
    "scene_id": "s01_hook"
   },
   {
+   "id": "s01b_belike_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s01b_belike.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s01b_belike"
+  },
+  {
    "id": "s02_b1_pillow_comp",
    "type": "animation",
    "path": "projects/insomnia-paradox/snapshots/s02_b1_pillow.png",

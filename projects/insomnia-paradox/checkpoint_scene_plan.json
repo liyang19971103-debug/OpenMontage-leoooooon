@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "scene_plan",
   "status": "completed",
-  "timestamp": "2026-11-29T14:13:18.721878+00:00",
+  "timestamp": "2026-11-29T14:46:44.353380+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -15,114 +15,121 @@
         {
           "id": "s01_hook",
           "type": "animation",
-          "description": "Lock screen 00:24, \u7acb\u5373\u5165\u7761 hammered on quarters -> shatters -> \u8d8a\u7761\u4e0d\u7740",
+          "description": "Giant \u8d8a\u52aa\u529b slams the screen, shrinks into a lock screen; \u7acb\u5373\u5165\u7761 pressed with zoom punches -> shatters -> \u8d8a\u7761\u4e0d\u7740",
           "start_seconds": 0,
           "end_seconds": 6
         },
         {
+          "id": "s01b_belike",
+          "type": "animation",
+          "description": "Meme freeze-frame of the hook + record scratch: \u63a5\u4e0b\u6765\u7684\u4f60 be like\uff1a",
+          "start_seconds": 6,
+          "end_seconds": 8
+        },
+        {
           "id": "s02_b1_pillow",
           "type": "animation",
-          "description": "Thermal top-down bed: body turns, pillow flipped from hot to cold",
-          "start_seconds": 6,
-          "end_seconds": 10
+          "description": "Line-art pillow flips from the hot red side (34.6\u00b0C) to the cool blue side, thermometer drops; \u7ffb\u8eab counter",
+          "start_seconds": 8.0,
+          "end_seconds": 12.0
         },
         {
           "id": "s03_b2_replay",
           "type": "animation",
-          "description": "Brain replay player: the awkward sentence rewound again and again",
-          "start_seconds": 10,
-          "end_seconds": 14
+          "description": "Closed-eye profile; rumination thought bubbles pile up faster and faster",
+          "start_seconds": 12.0,
+          "end_seconds": 16.0
         },
         {
           "id": "s04_b3_clock",
           "type": "animation",
           "description": "Equation 07:00 \u2212 02:00 = 5\u5c0f\u65f6, remaining-sleep readout starts",
-          "start_seconds": 14,
-          "end_seconds": 18
+          "start_seconds": 16.0,
+          "end_seconds": 20.0
         },
         {
           "id": "s05_b4_music",
           "type": "animation",
           "description": "Sleep-music spectrum getting sharper instead of softer",
-          "start_seconds": 18,
-          "end_seconds": 22
+          "start_seconds": 20.0,
+          "end_seconds": 24.0
         },
         {
           "id": "s06_b5_phone",
           "type": "animation",
           "description": "Phone feed scrolling, glare + \u6e05\u9192\u5ea6 meter maxing out",
-          "start_seconds": 22,
-          "end_seconds": 26
+          "start_seconds": 24.0,
+          "end_seconds": 28.0
         },
         {
           "id": "s07_reveal",
           "type": "animation",
           "description": "Five behaviour icons go dark; empty box lights up \u4ec0\u4e48\u90fd\u4e0d\u505a",
-          "start_seconds": 26,
-          "end_seconds": 32
+          "start_seconds": 28.0,
+          "end_seconds": 34.0
         },
         {
           "id": "s08_rx",
           "type": "animation",
           "description": "Playful prescription slip: Rx \u77db\u76fe\u610f\u5411\u6cd5, \u7761\u7720\u79d1 stamp",
-          "start_seconds": 32,
-          "end_seconds": 38
+          "start_seconds": 34.0,
+          "end_seconds": 40.0
         },
         {
           "id": "s09_paradox",
           "type": "animation",
           "description": "\u602a\u5708 \u2460\u2461 feedback gauges",
-          "start_seconds": 38,
-          "end_seconds": 44
+          "start_seconds": 40.0,
+          "end_seconds": 46.0
         },
         {
           "id": "s10_autonomic",
           "type": "animation",
           "description": "Body OS process monitor; \u610f\u8bc6 \u7ba1\u4e0d\u4e86",
-          "start_seconds": 44,
-          "end_seconds": 50
+          "start_seconds": 46.0,
+          "end_seconds": 52.0
         },
         {
           "id": "s11_scale",
           "type": "animation",
           "description": "37\u4e07\u4ebf particles -> heart ring 10\u4e07\u6b21 -> \u5168\u81ea\u52a8 stamp",
-          "start_seconds": 50,
-          "end_seconds": 58
+          "start_seconds": 52.0,
+          "end_seconds": 60.0
         },
         {
           "id": "s12_test",
           "type": "animation",
           "description": "Live test: watch your breath (two breaths of silence) -> reticle -> \u4e00\u76ef\u5c31\u4e71 -> collapse -> blackout",
-          "start_seconds": 58,
-          "end_seconds": 76
+          "start_seconds": 60.0,
+          "end_seconds": 78.0
         },
         {
           "id": "s13_truth",
           "type": "animation",
           "description": "Drop: lever \u81ea\u52a8 -> \u5f3a\u5236, \u903c\u81ea\u5df1\u7761\u7740",
-          "start_seconds": 76,
-          "end_seconds": 84
+          "start_seconds": 78.0,
+          "end_seconds": 86.0
         },
         {
           "id": "s14_permit",
           "type": "animation",
           "description": "Breathing ring, outline \u6211\u504f\u4e0d\u7761 + Rx stamp",
-          "start_seconds": 84,
-          "end_seconds": 92
+          "start_seconds": 86.0,
+          "end_seconds": 94.0
         },
         {
           "id": "s15_task",
           "type": "animation",
           "description": "Tonight's tasks deleted -> \u4eca\u665a\u4efb\u52a1\uff1a\u65e0 -> \u8eab\u4f53\u63a5\u7ba1\u4e2d",
-          "start_seconds": 92,
-          "end_seconds": 100
+          "start_seconds": 94.0,
+          "end_seconds": 102.0
         },
         {
           "id": "s16_release",
           "type": "animation",
           "description": "Red lines relax, quote, lever back to \u81ea\u52a8",
-          "start_seconds": 100,
-          "end_seconds": 106
+          "start_seconds": 102.0,
+          "end_seconds": 108.0
         }
       ]
     }

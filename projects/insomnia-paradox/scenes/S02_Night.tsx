@@ -1,5 +1,6 @@
 import React from "react";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Freeze, useCurrentFrame } from "remotion";
+import { S01Hook } from "./S01_Hook";
 import { C, SANS, MONO, W, CanvasLayer, Mono, prog, ease, seeded, Grid, kickPulse } from "../lib/core";
 
 // 6–26 s. Five 4-second screens, one per insomnia behaviour, in the order a
@@ -41,116 +42,168 @@ const NightFrame: React.FC<{
   );
 };
 
-// ── B1 00:30 翻身 + 枕头翻面 (thermal top-down, after Atlas thermal-false-color) ──
-const THERMAL = ["#14062E", "#9B1D64", "#FF6B1A", "#FFF6D6"];
-export const SB1Pillow: React.FC<{ at: number }> = () => {
+// ── 6–8 s. Meme freeze-frame: "接下来的你 be like：" (no voice, record scratch) ──
+export const SBelike: React.FC<{ at: number }> = () => {
   const f = useCurrentFrame();
-  const turn1 = prog(f, 22, 40, ease.inOut);
-  const turn2 = prog(f, 84, 100, ease.inOut);
-  const flip = prog(f, 54, 66, ease.inOut); // pillow flip
-  const rewarm = prog(f, 70, 120, (x) => x);
-  const turns = 21 + (f >= 30 ? 1 : 0) + (f >= 92 ? 1 : 0);
-  const pillowTemp = f < 60 ? 34.6 : 24.1 + 2.4 * rewarm;
-
-  const draw = (ctx: CanvasRenderingContext2D) => {
-    // bed
-    ctx.fillStyle = THERMAL[0];
-    ctx.fillRect(200, 560, 680, 740);
-    ctx.strokeStyle = "rgba(234,246,255,0.25)";
-    ctx.lineWidth = 2;
-    ctx.strokeRect(200, 560, 680, 740);
-    ctx.save();
-    ctx.filter = "blur(16px)";
-    // pillow: hot → flipped cold → slowly re-warming
-    const cold = f >= 60 ? 1 - rewarm * 0.6 : 0;
-    const sy = f >= 54 && f <= 66 ? Math.abs(Math.cos(flip * Math.PI)) : 1;
-    ctx.save();
-    ctx.translate(540, 630);
-    ctx.scale(1, Math.max(0.05, sy));
-    const pg = ctx.createRadialGradient(0, 0, 10, 0, 0, 200);
-    if (cold > 0) {
-      pg.addColorStop(0, `rgba(57,243,255,${0.85 * cold})`);
-      pg.addColorStop(0.6, `rgba(30,58,138,${0.9 * cold + 0.1})`);
-      pg.addColorStop(1, "rgba(20,6,46,0)");
-    } else {
-      pg.addColorStop(0, THERMAL[2]);
-      pg.addColorStop(0.6, THERMAL[1]);
-      pg.addColorStop(1, "rgba(20,6,46,0)");
-    }
-    ctx.fillStyle = pg;
-    ctx.beginPath();
-    ctx.ellipse(0, 0, 240, 70, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-    // body heat blob (head, torso, legs), rotating as the sleeper turns over
-    const ang = -0.18 + 0.36 * turn1 - 0.3 * turn2;
-    const dx = 60 * turn1 - 80 * turn2;
-    ctx.translate(540 + dx, 990);
-    ctx.rotate(ang);
-    const blob = (x: number, y: number, rx: number, ry: number, k: number) => {
-      const g = ctx.createRadialGradient(x, y, 4, x, y, Math.max(rx, ry));
-      g.addColorStop(0, THERMAL[3]);
-      g.addColorStop(0.35 * k, THERMAL[2]);
-      g.addColorStop(0.75, THERMAL[1]);
-      g.addColorStop(1, "rgba(20,6,46,0)");
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
-      ctx.fill();
-    };
-    blob(0, -220, 85, 95, 1);
-    blob(0, 0, 170, 200, 1.2);
-    blob(-55, 240, 66, 140, 0.9);
-    blob(55, 240, 66, 140, 0.9);
-    ctx.restore();
+  const jolt = Math.max(0, 1 - f / 6);
+  const t1 = prog(f, 2, 8, ease.back);
+  const t2 = prog(f, 12, 18, ease.back);
+  const meme: React.CSSProperties = {
+    position: "absolute",
+    width: W,
+    textAlign: "center",
+    fontFamily: `Impact, "Haettenschweiler", ${SANS}`,
+    fontWeight: 900,
+    color: "#fff",
+    WebkitTextStroke: "8px #000",
+    paintOrder: "stroke fill",
+    textShadow: "0 6px 0 #000",
+    letterSpacing: 4,
   };
   return (
+    <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
+      {/* the hook's last moment, frozen like a meme screenshot */}
+      <AbsoluteFill style={{ transform: `scale(${1.08 + 0.04 * jolt}) rotate(${-1.5 + 3 * jolt * (f % 2 ? 1 : -1)}deg)`, filter: "grayscale(0.9) contrast(1.2) brightness(0.4) blur(2px)" }}>
+        <Freeze frame={150}>
+          <S01Hook at={0} />
+        </Freeze>
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(0,0,0,0.75) 100%)" }} />
+      <div style={{ ...meme, top: 230, fontSize: 150, transform: `scale(${1.6 - 0.6 * t1})`, opacity: t1 }}>接下来的你</div>
+      <div style={{ ...meme, top: 1080, fontSize: 170, transform: `scale(${1.6 - 0.6 * t2})`, opacity: t2 }}>be like：</div>
+      <AbsoluteFill style={{ background: "#fff", opacity: jolt * 0.5 }} />
+    </AbsoluteFill>
+  );
+};
+
+// ── B1 00:30 翻身 + 把枕头翻到凉的那一面 ──
+export const SB1Pillow: React.FC<{ at: number }> = () => {
+  const f = useCurrentFrame();
+  const FLIP = [50, 66];
+  const flip = prog(f, FLIP[0], FLIP[1], ease.inOut);
+  const cool = f >= (FLIP[0] + FLIP[1]) / 2;
+  const after = prog(f, FLIP[1], 120, (x) => x);
+  const turns = 21 + (f >= 14 ? 1 : 0) + (f >= 34 ? 1 : 0);
+  const wiggle = (t0: number) => (f >= t0 && f < t0 + 10 ? Math.sin((f - t0) * 1.4) * 6 * (1 - (f - t0) / 10) : 0);
+  const rot = wiggle(14) + wiggle(34);
+  const temp = !cool ? 34.6 : 24.1 + 1.6 * after;
+  const tFill = (temp - 20) / 18; // thermometer 20–38 °C
+  const PW = 600, PH = 330;
+  const face = (hot: boolean): React.CSSProperties => ({
+    position: "absolute",
+    inset: 0,
+    borderRadius: 120,
+    border: `5px solid ${hot ? C.red : C.cyan}`,
+    background: hot
+      ? "radial-gradient(ellipse at 50% 45%, rgba(255,107,26,0.55), rgba(255,45,85,0.18) 60%, rgba(20,6,20,0.6))"
+      : "radial-gradient(ellipse at 50% 45%, rgba(57,243,255,0.45), rgba(42,59,255,0.18) 60%, rgba(4,10,24,0.7))",
+    boxShadow: `0 0 60px ${hot ? C.redDim : C.cyanDim}, inset 0 0 40px ${hot ? "rgba(255,45,85,0.3)" : "rgba(57,243,255,0.25)"}`,
+    backfaceVisibility: "hidden",
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    justifyContent: "center",
+  });
+  return (
     <NightFrame time="00:30" label="翻来覆去">
-      <CanvasLayer draw={draw} />
-      <Mono style={{ position: "absolute", left: 210, top: 570, fontSize: 20, color: C.grey }}>{"THERMAL · 俯视"}</Mono>
-      <div style={{ position: "absolute", left: 200, right: 200, top: 1320, display: "flex", justifyContent: "space-between", fontFamily: SANS, fontSize: 34 }}>
-        <span style={{ color: C.white }}>
-          翻身 <span style={{ fontFamily: MONO, color: C.amber }}>×{turns}</span>
-        </span>
-        <span style={{ color: f >= 60 ? C.cyan : "#FF6B1A" }}>
-          枕头 <span style={{ fontFamily: MONO }}>{pillowTemp.toFixed(1)}°C</span>
-          {f >= 60 ? (rewarm > 0.3 ? " ↑" : " ↓") : ""}
-        </span>
+      <div style={{ position: "absolute", left: (W - PW) / 2 - 60, top: 620, width: PW, height: PH, perspective: 1400 }}>
+        <div style={{ position: "absolute", inset: 0, transformStyle: "preserve-3d", transform: `rotateX(${flip * 180}deg) rotateZ(${rot}deg)` }}>
+          {/* hot side + rising heat lines */}
+          <div style={face(true)}>
+            <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 96, color: "#FFB28A" }}>34.6°C</div>
+            <div style={{ fontFamily: SANS, fontSize: 36, color: C.white, marginTop: 6 }}>被你焐热的一面</div>
+            {[0, 1, 2].map((i) => (
+              <svg key={i} width={40} height={90} style={{ position: "absolute", top: -96, left: 200 + i * 80, opacity: 0.8 }}>
+                <path d={`M 20 ${88 - ((f * 3 + i * 25) % 40)} q 12 -12 0 -24 q -12 -12 0 -24 q 12 -12 0 -24`} stroke={C.red} strokeWidth={4} fill="none" />
+              </svg>
+            ))}
+          </div>
+          {/* cool side */}
+          <div style={{ ...face(false), transform: "rotateX(180deg)" }}>
+            <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 96, color: C.cyan }}>{temp.toFixed(1)}°C</div>
+            <div style={{ fontFamily: SANS, fontSize: 40, fontWeight: 800, color: C.white, marginTop: 6 }}>凉的那一面</div>
+          </div>
+        </div>
+      </div>
+      {/* thermometer */}
+      <div style={{ position: "absolute", left: (W + PW) / 2 + 10, top: 600, width: 44, height: 380, borderRadius: 22, border: `4px solid ${C.white}` }}>
+        <div style={{ position: "absolute", left: 6, right: 6, bottom: 6, height: (380 - 20) * Math.max(0, Math.min(1, tFill)), borderRadius: 16, background: cool ? C.cyan : C.red, boxShadow: `0 0 20px ${cool ? C.cyan : C.red}` }} />
+      </div>
+      <div style={{ position: "absolute", left: (W + PW) / 2 - 20, top: 1000, width: 110, textAlign: "center", fontFamily: MONO, fontSize: 30, color: cool ? C.cyan : C.red }}>
+        {cool ? (after > 0.6 ? "↑" : "↓") : "●"}
+      </div>
+      <div style={{ position: "absolute", top: 1110, width: W, textAlign: "center", fontFamily: SANS, fontSize: 44, color: C.white }}>
+        翻身 <span style={{ fontFamily: MONO, color: C.amber, fontSize: 60 }}>×{turns}</span>
+        <span style={{ color: C.grey, fontSize: 32, marginLeft: 30, opacity: prog(f, 96, 104) }}>（又热了）</span>
       </div>
     </NightFrame>
   );
 };
 
-// ── B2 01:15 脑内回放：白天说错的那句话 ──
+// ── B2 01:15 脑子开始复盘白天说错的那句话 ──
+// A closed-eye profile; rumination bubbles pop out of the head faster and
+// faster and pile up until they crowd the screen.
+const THOUGHTS: { t: string; x: number; y: number; at: number; hot?: boolean }[] = [
+  { t: "那句话是不是说错了？", x: 260, y: 880, at: 6 },
+  { t: "他是不是不高兴了？", x: 90, y: 760, at: 34 },
+  { t: "我当时应该说……", x: 520, y: 700, at: 56 },
+  { t: "大家会怎么想我", x: 120, y: 610, at: 74 },
+  { t: "完了，明天怎么见他", x: 470, y: 560, at: 88, hot: true },
+  { t: "要不发个消息解释一下？", x: 80, y: 500, at: 100 },
+  { t: "算了，越解释越乱", x: 380, y: 820, at: 110, hot: true },
+];
 export const SB2Replay: React.FC<{ at: number }> = () => {
   const f = useCurrentFrame();
-  const CYC = 16;
-  const ph = (f % CYC) / CYC;
-  const rewinding = ph > 0.72;
-  const head = rewinding ? 0.72 * (1 - (ph - 0.72) / 0.28) : ph;
-  const plays = 9 + Math.floor(f / CYC);
-  const jitter = rewinding ? (seeded(`rw${f}`) - 0.5) * 18 : 0;
+  const shown = THOUGHTS.filter((b) => f >= b.at).length;
   return (
     <NightFrame time="01:15" label="脑内回放">
-      <div style={{ position: "absolute", left: 100, right: 100, top: 560, height: 640, border: "2px solid rgba(234,246,255,0.2)", background: "rgba(8,12,22,0.9)", overflow: "hidden" }}>
-        <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0 2px, transparent 2px 6px)" }} />
-        <Mono style={{ position: "absolute", left: 30, top: 24, fontSize: 22, color: C.grey }}>{"今天 14:32 · 会议室"}</Mono>
-        <Mono style={{ position: "absolute", right: 30, top: 24, fontSize: 24, color: rewinding ? C.red : C.grey }}>{rewinding ? "◀◀ 倒带" : "▶ 重播"}</Mono>
-        {/* the sentence, in a bubble */}
-        <div style={{ position: "absolute", left: 70, right: 70, top: 160, transform: `translateX(${jitter}px)`, filter: rewinding ? "blur(1.5px)" : "none" }}>
-          <div style={{ position: "relative", background: "rgba(234,246,255,0.1)", border: `3px solid ${C.white}`, borderRadius: 28, padding: "36px 30px", fontFamily: SANS, fontSize: 48, fontWeight: 700, color: C.white, lineHeight: 1.35, textAlign: "center" }}>
-            “那个……我不是那个意思。”
-            <div style={{ position: "absolute", left: 90, bottom: -34, width: 0, height: 0, borderLeft: "20px solid transparent", borderRight: "20px solid transparent", borderTop: `34px solid ${C.white}` }} />
+      {/* the sleeper: face on a pillow, eyes closed, blanket up to the chin */}
+      <svg width={400} height={270} style={{ position: "absolute", left: (W - 400) / 2, top: 1010 }} viewBox="0 0 400 270">
+        <rect x={20} y={60} width={360} height={170} rx={60} stroke="rgba(234,246,255,0.35)" strokeWidth={4} fill="rgba(234,246,255,0.04)" />
+        <circle cx={200} cy={135} r={82} stroke={C.white} strokeWidth={5} fill="#0A0F1A" />
+        <path d="M 120 118 Q 132 50 200 52 Q 268 50 280 118 Q 250 88 200 90 Q 150 88 120 118 Z" fill={C.white} opacity={0.85} />
+        <path d="M 160 142 Q 172 152 184 142" stroke={C.white} strokeWidth={5} fill="none" strokeLinecap="round" />
+        <path d="M 216 142 Q 228 152 240 142" stroke={C.white} strokeWidth={5} fill="none" strokeLinecap="round" />
+        <path d="M 188 180 Q 200 173 212 180" stroke={C.white} strokeWidth={4} fill="none" strokeLinecap="round" />
+        <rect x={0} y={200} width={400} height={70} rx={20} fill="#0D1424" stroke="rgba(234,246,255,0.35)" strokeWidth={4} />
+      </svg>
+      {/* small trail bubbles rising from the head */}
+      {[0, 1, 2].map((i) => (
+        <div key={i} style={{ position: "absolute", left: 560 + i * 22, top: 1000 - i * 40, width: 16 + i * 10, height: 16 + i * 10, borderRadius: "50%", border: `3px solid ${C.white}`, opacity: prog(f, 2 + i * 2, 6 + i * 2) }} />
+      ))}
+      {THOUGHTS.map((b, i) => {
+        if (f < b.at) return null;
+        const p = prog(f, b.at, b.at + 6, ease.back);
+        const age = shown - 1 - i; // newer = 0
+        const dim = Math.max(0.45, 1 - age * 0.16);
+        return (
+          <div
+            key={b.t}
+            style={{
+              position: "absolute",
+              left: b.x,
+              top: b.y,
+              padding: "20px 30px",
+              borderRadius: 40,
+              background: b.hot ? "#2A0C16" : "#111826",
+              border: `3px solid ${b.hot ? C.red : C.white}`,
+              fontFamily: SANS,
+              fontSize: 46,
+              fontWeight: 700,
+              color: b.hot ? C.red : C.white,
+              whiteSpace: "nowrap",
+              opacity: p * dim,
+              transform: `scale(${(0.4 + 0.6 * p) * (1 - age * 0.03)})`,
+              transformOrigin: "left bottom",
+              boxShadow: b.hot ? `0 0 24px ${C.redDim}` : "none",
+            }}
+          >
+            {b.t}
           </div>
-        </div>
-        {/* scrubber */}
-        <div style={{ position: "absolute", left: 50, right: 50, bottom: 70, height: 8, background: "rgba(234,246,255,0.15)" }}>
-          <div style={{ width: `${head * 100}%`, height: "100%", background: rewinding ? C.red : C.cyan }} />
-          <div style={{ position: "absolute", left: `calc(${head * 100}% - 12px)`, top: -8, width: 24, height: 24, borderRadius: 12, background: C.white }} />
-        </div>
-      </div>
-      <div style={{ position: "absolute", top: 1240, width: W, textAlign: "center", fontFamily: SANS, fontSize: 40, color: C.white }}>
-        重播 <span style={{ fontFamily: MONO, color: C.red, fontSize: 52 }}>×{plays}</span>
+        );
+      })}
+      <div style={{ position: "absolute", right: 110, top: 1180, textAlign: "right", fontFamily: SANS, fontSize: 36, color: C.white }}>
+        复盘 <span style={{ fontFamily: MONO, color: C.red, fontSize: 56 }}>×{9 + Math.floor(f / 10)}</span>
       </div>
     </NightFrame>
   );

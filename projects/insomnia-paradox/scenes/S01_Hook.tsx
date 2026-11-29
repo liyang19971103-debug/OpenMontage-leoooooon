@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SANS, MONO, W, CanvasLayer, GlitchText, KineticLine, Mono, prog, ease, seeded, Grid } from "../lib/core";
+import { C, SANS, W, CanvasLayer, GlitchText, Mono, prog, ease, seeded, Grid } from "../lib/core";
 
 // 0–6 s. Hook: "越努力，……越睡不着。"
 // A lock screen at 00:24, held still long enough to read. The viewer's own move — hammering an "立即入睡"
@@ -31,12 +31,14 @@ export const S01Hook: React.FC<{ at: number }> = () => {
   const ring = prog(f, lastPress, lastPress + 7);
 
   const shake = broken ? Math.max(0, 1 - (f - BREAK) / 16) : 0;
-  const intro = prog(f, 0, 8);
-  const sx = (seeded(`sx${f}`) - 0.5) * 44 * shake;
-  const sy = (seeded(`sy${f}`) - 0.5) * 44 * shake;
+  const intro = prog(f, 14, 24); // lock-screen chrome arrives after the slam
+  const slamShrink = prog(f, 8, 22, ease.out); // giant 越努力 → its resting size
+  const openShake = Math.max(0, 1 - f / 10);
+  const sx = (seeded(`sx${f}`) - 0.5) * 44 * Math.max(shake, openShake);
+  const sy = (seeded(`sy${f}`) - 0.5) * 44 * Math.max(shake, openShake);
   const alarm = broken && f >= 120 ? (Math.floor((f - 75) / 4) % 2 === 0 ? 1 : 0.35) : 0;
   const slam = prog(f, BREAK, BREAK + 6, ease.back);
-  const flash = Math.max(0, 1 - f / 5) * 0.6 + (broken ? Math.max(0, 1 - (f - BREAK) / 4) * 0.85 : 0);
+  const flash = Math.max(0, 1 - f / 4) * 0.9 + (broken ? Math.max(0, 1 - (f - BREAK) / 4) * 0.85 : 0);
 
   const shards = (ctx: CanvasRenderingContext2D, lf: number) => {
     if (lf < BREAK) return;
@@ -83,27 +85,40 @@ export const S01Hook: React.FC<{ at: number }> = () => {
 
   const red = broken ? 1 : 0;
   return (
-    <AbsoluteFill style={{ background: red ? "#140309" : C.void, transform: `translate(${sx}px, ${sy}px)` }}>
+    <AbsoluteFill style={{ background: red ? "#140309" : C.void, transform: `translate(${sx}px, ${sy}px) scale(${1 + 0.05 * squash})` }}>
       <Grid opacity={red ? 0 : 0.45} />
       <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 30%, rgba(57,243,255,${red ? 0 : 0.07}) 0%, transparent 60%)` }} />
 
       {/* lock screen */}
-      <div style={{ position: "absolute", top: 215, width: W, textAlign: "center", fontFamily: SANS, color: red ? C.red : C.grey, fontSize: 34, letterSpacing: 6 }}>周三 · 深夜</div>
-      <div style={{ position: "absolute", top: 262, width: W, textAlign: "center", fontFamily: SANS, fontWeight: 200, fontSize: 230, letterSpacing: 4, color: red ? C.red : C.white, lineHeight: 1, textShadow: red ? `0 0 40px ${C.redDim}` : "none" }}>
+      <div style={{ position: "absolute", top: 215, width: W, textAlign: "center", opacity: intro, fontFamily: SANS, color: red ? C.red : C.grey, fontSize: 34, letterSpacing: 6 }}>周三 · 深夜</div>
+      <div style={{ position: "absolute", top: 262, width: W, textAlign: "center", opacity: intro, fontFamily: SANS, fontWeight: 200, fontSize: 230, letterSpacing: 4, color: red ? C.red : C.white, lineHeight: 1, textShadow: red ? `0 0 40px ${C.redDim}` : "none" }}>
         {clock}
       </div>
-      <Mono style={{ position: "absolute", top: 520, width: W, textAlign: "center", fontSize: 28, color: red ? C.red : C.grey }}>
+      <Mono style={{ position: "absolute", top: 520, width: W, textAlign: "center", opacity: intro, fontSize: 28, color: red ? C.red : C.grey }}>
         {`距离起床  ${wake}`}
       </Mono>
       {/* heart rate */}
-      <Mono style={{ position: "absolute", top: 215, right: 170, fontSize: 30, color: pressed >= 2 || red ? C.red : C.white, transform: `scale(${1 + ring * 0.15 * (1 - ring)})` }}>
+      <Mono style={{ position: "absolute", top: 215, right: 170, opacity: intro, fontSize: 30, color: pressed >= 2 || red ? C.red : C.white, transform: `scale(${1 + ring * 0.15 * (1 - ring)})` }}>
         {`♥ ${hr}`}
       </Mono>
 
       {/* hero words */}
       <div style={{ position: "absolute", top: 640, width: W }}>
         {!broken && (
-          <KineticLine text="越努力" start={6} stagger={4} style={{ fontFamily: SANS, fontSize: 150, fontWeight: 900, color: C.white, letterSpacing: 16 }} />
+          <div
+            style={{
+              textAlign: "center",
+              fontFamily: SANS,
+              fontSize: 150,
+              fontWeight: 900,
+              color: C.white,
+              letterSpacing: 16,
+              transform: `translateY(${(1 - slamShrink) * 120}px) scale(${2.1 - 1.1 * slamShrink})`,
+              textShadow: `0 0 ${60 * (1 - slamShrink)}px rgba(234,246,255,0.6)`,
+            }}
+          >
+            越努力
+          </div>
         )}
         {broken && (
           <div style={{ display: "flex", justifyContent: "center", transform: `scale(${2.2 - 1.2 * slam})`, opacity: slam }}>
@@ -116,7 +131,7 @@ export const S01Hook: React.FC<{ at: number }> = () => {
 
       {/* the button */}
       {!broken && (
-        <div style={{ position: "absolute", top: 1020, left: 0, width: W, display: "flex", flexDirection: "column", alignItems: "center" }}>
+        <div style={{ position: "absolute", top: 1020, left: 0, width: W, display: "flex", flexDirection: "column", alignItems: "center", opacity: intro }}>
           <div style={{ position: "relative" }}>
             <div
               style={{

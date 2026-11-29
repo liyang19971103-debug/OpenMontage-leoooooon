@@ -5,7 +5,7 @@ import { Captions, VoClip } from "./lib/captions";
 import { TIMELINE } from "./lib/data.gen";
 import { S01Hook } from "./scenes/S01_Hook";
 import { S02Anchor } from "./scenes/S02_Anchor";
-import { SB1Pillow, SB2Replay, SB3Clock, SB4Music, SB5Phone, SReveal } from "./scenes/S02_Night";
+import { SBelike, SB1Pillow, SB2Replay, SB3Clock, SB4Music, SB5Phone, SReveal } from "./scenes/S02_Night";
 import { S03Paradox } from "./scenes/S03_Paradox";
 import { S04Autonomic } from "./scenes/S04_Autonomic";
 import { S05Scale } from "./scenes/S05_Scale";
@@ -16,7 +16,7 @@ import { S09Kpi } from "./scenes/S09_Kpi";
 import { S10Release } from "./scenes/S10_Release";
 
 // ----------------------------------------------------------------------------
-// 《越努力，越睡不着》 — atelier composition, 1080×1920 @ 30 fps, 106 s.
+// 《越努力，越睡不着》 — atelier composition, 1080×1920 @ 30 fps, 108 s.
 // Everything (scene cuts, text hits, flashes, pulses) sits on the 120 BPM grid
 // defined in timeline.json; the score in public/music.wav is synthesized from
 // the same file, so picture and music cannot drift.
@@ -42,6 +42,7 @@ export const defaultSceneProps: SceneProps = {
 
 const SCENES: Record<string, React.FC<{ at: number }>> = {
   s01_hook: S01Hook,
+  s01b_belike: SBelike,
   s02_b1_pillow: SB1Pillow,
   s03_b2_replay: SB2Replay,
   s04_b3_clock: SB3Clock,

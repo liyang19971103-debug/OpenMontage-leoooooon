@@ -492,6 +492,110 @@
       "user_visible": true,
       "user_approved": true,
       "confidence": 0.9
+    },
+    {
+      "decision_id": "d-015",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Hook first-second impact",
+      "options_considered": [
+        {
+          "option_id": "slam_press",
+          "label": "Frame-0 giant \u8d8a\u52aa\u529b slam + zoom punch on every press",
+          "score": 1.0,
+          "reason": "maximum hit in the first half second, rhythm carries to \u8d8a\u7761\u4e0d\u7740"
+        },
+        {
+          "option_id": "quiet_lockscreen",
+          "label": "Quiet lock screen with fade-in text",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: not enough impact in 0\u20132 s"
+        }
+      ],
+      "selected": "slam_press",
+      "reason": "User accepted the recommendation.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-016",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Bridge into the behaviour montage",
+      "options_considered": [
+        {
+          "option_id": "meme_freeze",
+          "label": "Meme freeze-frame + record scratch: \u63a5\u4e0b\u6765\u7684\u4f60 be like\uff1a, no voice",
+          "score": 1.0,
+          "reason": "signals 'this is you' in one second"
+        },
+        {
+          "option_id": "night_cam",
+          "label": "Night-vision CAM 01",
+          "score": 0.3,
+          "reason": "alt",
+          "rejected_because": "user chose meme freeze"
+        }
+      ],
+      "selected": "meme_freeze",
+      "reason": "User choice; +2 s, total 108 s.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-017",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Behaviour 1 visual (\u7ffb\u8eab / \u6795\u5934)",
+      "options_considered": [
+        {
+          "option_id": "pillow_flip",
+          "label": "Line-art pillow flips hot \u2192 cool, thermometer, \u7ffb\u8eab counter",
+          "score": 1.0,
+          "reason": "matches the line literally"
+        },
+        {
+          "option_id": "thermal",
+          "label": "Thermal top-down body",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: ugly, unreadable"
+        }
+      ],
+      "selected": "pillow_flip",
+      "reason": "User choice (1).",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-018",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Behaviour 2 visual (\u590d\u76d8)",
+      "options_considered": [
+        {
+          "option_id": "bubbles",
+          "label": "Closed-eye sleeper, rumination bubbles piling up",
+          "score": 1.0,
+          "reason": "reads as 'inside your head'"
+        },
+        {
+          "option_id": "player",
+          "label": "Replay player UI",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: didn't read as recalling in the head"
+        }
+      ],
+      "selected": "bubbles",
+      "reason": "User choice (B).",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
     }
   ]
 }
