@@ -1,0 +1,77 @@
+{
+ "version": "1.0",
+ "title": "失眠的人都太想睡了",
+ "total_duration_seconds": 59,
+ "sections": [
+  {
+   "id": "L01",
+   "text": "失眠的人，都犯了同一个错——太想睡了。",
+   "start_seconds": 0.15,
+   "end_seconds": 3.95,
+   "speaker_directions": "低沉、笃定、带一点揭秘感，'太想睡了'放慢加重"
+  },
+  {
+   "id": "L02",
+   "text": "心理学里有个真实在用的技术，叫“矛盾意向法”，来自失眠认知行为疗法，CBT-I。",
+   "start_seconds": 4.1,
+   "end_seconds": 11.9,
+   "speaker_directions": "可信、清晰，'矛盾意向法'一字一顿"
+  },
+  {
+   "id": "L03",
+   "text": "你越想睡，越清醒；越想不紧张，手越抖。",
+   "start_seconds": 12.1,
+   "end_seconds": 15.95,
+   "speaker_directions": "节奏感，两个分句对称，逐渐紧张"
+  },
+  {
+   "id": "L04",
+   "text": "因为睡眠和呼吸、心跳一样，归自动系统管，不归意识管。",
+   "start_seconds": 16.1,
+   "end_seconds": 21.9,
+   "speaker_directions": "放缓、像在讲一条系统规则，'不归意识管'收住"
+  },
+  {
+   "id": "L05",
+   "text": "你身体里37万亿个细胞，心脏每天跳大约10万次，从来不需要你签字。",
+   "start_seconds": 22.1,
+   "end_seconds": 29.9,
+   "speaker_directions": "数字有分量，'从来不需要你签字'带一点轻松的反差"
+  },
+  {
+   "id": "L06",
+   "text": "而你亲手插手的地方，恰恰是最失控的地方。",
+   "start_seconds": 30.1,
+   "end_seconds": 34.4,
+   "speaker_directions": "压低、加速，'最失控'重音"
+  },
+  {
+   "id": "L07",
+   "text": "所以，你不是睡不着。你是在半夜加班，硬管一件本来就不归你管的事。",
+   "start_seconds": 36.1,
+   "end_seconds": 43.9,
+   "speaker_directions": "落拍后有力，'半夜加班'是金句重音，后半句略带调侃"
+  },
+  {
+   "id": "L08",
+   "text": "今晚躺下，别再催自己。心里默念：我偏不睡。",
+   "start_seconds": 44.3,
+   "end_seconds": 49.9,
+   "speaker_directions": "轻、慢、温柔，'我偏不睡'像耳语"
+  },
+  {
+   "id": "L09",
+   "text": "不是真熬夜，只是把睡觉，从KPI里撤下来。",
+   "start_seconds": 50.1,
+   "end_seconds": 53.95,
+   "speaker_directions": "轻松、俏皮"
+  },
+  {
+   "id": "L10",
+   "text": "放手，才是最高级的控制。",
+   "start_seconds": 54.4,
+   "end_seconds": 58.6,
+   "speaker_directions": "最慢、最稳，'放手'后停半拍"
+  }
+ ]
+}

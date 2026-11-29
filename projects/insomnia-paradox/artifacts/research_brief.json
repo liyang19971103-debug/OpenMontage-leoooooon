@@ -1,0 +1,119 @@
+{
+ "version": "1.0",
+ "topic": "失眠的人都太想睡了 — 矛盾意向法",
+ "research_date": "2026-11-29",
+ "landscape": {
+  "existing_content": [
+   {
+    "title": "睡前别玩手机等睡眠卫生清单",
+    "source": "douyin",
+    "angle": "清单",
+    "what_it_covers": "睡眠卫生习惯",
+    "what_it_misses": "不解释为何越努力越睡不着"
+   },
+   {
+    "title": "助眠音乐/白噪音",
+    "source": "douyin",
+    "angle": "陪伴",
+    "what_it_covers": "放松",
+    "what_it_misses": "无认知改变"
+   },
+   {
+    "title": "CBT-I 科普长文",
+    "source": "blog",
+    "angle": "科普",
+    "what_it_covers": "疗法组成",
+    "what_it_misses": "太长，不适合短视频"
+   }
+  ],
+  "saturated_angles": [
+   "睡前别玩手机",
+   "褪黑素推荐"
+  ],
+  "underserved_gaps": [
+   "用‘意识越权管自动系统’的隐喻讲清矛盾意向法，且给出当晚可验证的动作"
+  ]
+ },
+ "data_points": [
+  {
+   "claim": "矛盾意向法（paradoxical intention）是 CBT-I 体系中用于降低入睡表现焦虑的技术，AASM 2021 行为与心理治疗指南将其列为可选单项疗法",
+   "source_url": "https://doi.org/10.5664/jcsm.8986",
+   "credibility": "primary_source"
+  },
+  {
+   "claim": "人体约有 3.72×10^13（约37万亿）个细胞",
+   "source_url": "https://doi.org/10.3109/03014460.2013.807878",
+   "credibility": "primary_source"
+  },
+  {
+   "claim": "静息心率约70次/分，一天约10万次心跳（70×1440≈100,800）",
+   "source_url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+   "credibility": "secondary_source"
+  }
+ ],
+ "audience_insights": {
+  "common_questions": [
+   "越想睡越睡不着怎么办",
+   "躺下脑子停不下来怎么办",
+   "失眠要不要吃药"
+  ],
+  "misconceptions": [
+   {
+    "myth": "睡眠可以靠意志力努力获得",
+    "reality": "入睡由自主神经与睡眠驱力调控，用力反而提高唤醒"
+   },
+   {
+    "myth": "必须睡满8小时才合格",
+    "reality": "把睡眠当考核会制造表现焦虑"
+   }
+  ],
+  "knowledge_level": "general"
+ },
+ "angles_discovered": [
+  {
+   "name": "意识越权",
+   "hook": "失眠的人都犯了同一个错：太想睡了",
+   "type": "contrarian",
+   "why_now": "用户给定脚本骨架"
+  },
+  {
+   "name": "深夜监控室",
+   "hook": "凌晨3:47，你的大脑在加班",
+   "type": "narrative",
+   "why_now": "金句‘半夜加班’可单独成片"
+  },
+  {
+   "name": "睡眠KPI",
+   "hook": "把睡觉从KPI里撤下来",
+   "type": "contrarian",
+   "why_now": "职场语言贴近目标观众"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.5664/jcsm.8986",
+   "title": "Edinger et al. 2021, Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline",
+   "used_for": "锚点可信度"
+  },
+  {
+   "url": "https://doi.org/10.3109/03014460.2013.807878",
+   "title": "Bianconi et al. 2013, An estimation of the number of cells in the human body",
+   "used_for": "37万亿"
+  },
+  {
+   "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+   "title": "AHA: Target heart rates",
+   "used_for": "10万次/天"
+  },
+  {
+   "url": "https://doi.org/10.1093/sleep/29.11.1398",
+   "title": "Morin et al. 2006, Psychological and behavioral treatment of insomnia: update of the recent evidence (1998-2004)",
+   "used_for": "CBT-I 组成部分"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Paradoxical_intention",
+   "title": "Paradoxical intention (overview)",
+   "used_for": "技术背景"
+  }
+ ]
+}

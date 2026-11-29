@@ -1,0 +1,2 @@
+{"ts": "2026-11-29T11:10:49.254710+00:00", "call_id": "b28a17be39b847a684e1af1ca21855ee", "tool": "video_compose", "event": "start", "output_path": "/home/user/OpenMontage-leoooooon/projects/insomnia-paradox/renders/draft.mp4"}
+{"ts": "2026-11-29T11:13:03.206198+00:00", "call_id": "b28a17be39b847a684e1af1ca21855ee", "tool": "video_compose", "event": "finish", "output_path": "/home/user/OpenMontage-leoooooon/projects/insomnia-paradox/renders/draft.mp4", "success": true, "cost_usd": 0.0, "duration_s": 133.95}

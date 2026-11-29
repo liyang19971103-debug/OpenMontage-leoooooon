@@ -1,0 +1,159 @@
+{
+ "version": "1.0",
+ "assets": [
+  {
+   "id": "music",
+   "type": "music",
+   "path": "projects/insomnia-paradox/public/music.wav",
+   "source_tool": "music/synth_music.py",
+   "scene_id": "all"
+  },
+  {
+   "id": "sfx",
+   "type": "sfx",
+   "path": "projects/insomnia-paradox/public/sfx.wav",
+   "source_tool": "music/synth_music.py",
+   "scene_id": "all"
+  },
+  {
+   "id": "s01_hook_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s01_hook"
+  },
+  {
+   "id": "s02_anchor_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s02_anchor"
+  },
+  {
+   "id": "s03_paradox_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s03_paradox"
+  },
+  {
+   "id": "s04_autonomic_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s04_autonomic"
+  },
+  {
+   "id": "s05_scale_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s05_scale"
+  },
+  {
+   "id": "s06_override_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s06_override"
+  },
+  {
+   "id": "s07_rename_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s07_rename"
+  },
+  {
+   "id": "s08_permit_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s08_permit"
+  },
+  {
+   "id": "s09_kpi_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s09_kpi"
+  },
+  {
+   "id": "s10_release_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/scenes/",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s10_release"
+  },
+  {
+   "id": "L01",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L01.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s01_hook"
+  },
+  {
+   "id": "L02",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L02.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s02_anchor"
+  },
+  {
+   "id": "L03",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L03.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s03_paradox"
+  },
+  {
+   "id": "L04",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L04.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s04_autonomic"
+  },
+  {
+   "id": "L05",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L05.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s05_scale"
+  },
+  {
+   "id": "L06",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L06.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s06_override"
+  },
+  {
+   "id": "L07",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L07.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s07_rename"
+  },
+  {
+   "id": "L08",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L08.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s08_permit"
+  },
+  {
+   "id": "L09",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L09.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s09_kpi"
+  },
+  {
+   "id": "L10",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L10.wav",
+   "source_tool": "doubao_tts (run audio/prepare_audio.py locally)",
+   "scene_id": "s10_release"
+  }
+ ]
+}

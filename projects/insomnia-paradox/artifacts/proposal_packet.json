@@ -1,0 +1,106 @@
+{
+ "version": "1.0",
+ "concept_options": [
+  {
+   "id": "c1",
+   "title": "Body OS · 意识越权",
+   "hook": "失眠的人，都犯了同一个错：太想睡了",
+   "narrative_structure": "myth_busting",
+   "visual_approach": "Remotion atelier: HUD/神经信号/系统权限隐喻，青=自动系统，红=意识接管，琥珀=加班",
+   "target_duration_seconds": 59,
+   "why_this_works": "每个逻辑环节都有一个独立的系统隐喻画面，金句落在音乐 drop 上"
+  },
+  {
+   "id": "c2",
+   "title": "深夜监控室",
+   "hook": "凌晨3:47，监控显示你在加班",
+   "narrative_structure": "story",
+   "visual_approach": "单一监控界面",
+   "target_duration_seconds": 45,
+   "why_this_works": "统一场景"
+  },
+  {
+   "id": "c3",
+   "title": "纯字幕动效",
+   "hook": "太想睡了",
+   "narrative_structure": "analogy",
+   "visual_approach": "kinetic typography only",
+   "target_duration_seconds": 40,
+   "why_this_works": "成本低"
+  }
+ ],
+ "selected_concept": {
+  "concept_id": "c1",
+  "rationale": "最贴合‘意识越权接管自动系统’的科技隐喻与爆款节奏要求",
+  "modifications": [
+   "animation_mode: motion_graphics (Remotion atelier)",
+   "audio_architecture: single_narrator"
+  ]
+ },
+ "production_plan": {
+  "pipeline": "animation",
+  "stages": [
+   {
+    "stage": "assets",
+    "tools": [
+     {
+      "tool_name": "doubao_tts",
+      "role": "narration",
+      "provider": "doubao",
+      "available": true
+     },
+     {
+      "tool_name": "synth_music.py",
+      "role": "beat-locked score + SFX",
+      "provider": "local",
+      "available": true
+     }
+    ],
+    "approach": "TTS on user machine, auto slot-fit"
+   },
+   {
+    "stage": "compose",
+    "tools": [
+     {
+      "tool_name": "video_compose",
+      "role": "Remotion atelier render",
+      "provider": "remotion",
+      "available": true
+     }
+    ],
+    "approach": "render_runtime=remotion, composition_mode=atelier"
+   }
+  ],
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "renderer_family": "animation-first",
+  "art_direction": "projects/insomnia-paradox/art-direction.md",
+  "decision_log_ref": "artifacts/decision_log.json"
+ },
+ "cost_estimate": {
+  "total_estimated_usd": 0.05,
+  "line_items": [
+   {
+    "tool": "doubao_tts",
+    "operation": "10 narration lines (~260 chars)",
+    "quantity": 10,
+    "estimated_usd": 0.004
+   },
+   {
+    "tool": "synth_music.py",
+    "operation": "score + SFX",
+    "estimated_usd": 0
+   },
+   {
+    "tool": "video_compose",
+    "operation": "local Remotion render",
+    "estimated_usd": 0
+   }
+  ],
+  "budget_verdict": "within_budget"
+ },
+ "approval": {
+  "status": "approved",
+  "user_notes": "Pre-authorized by user for full run (decision d-000)"
+ }
+}
