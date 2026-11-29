@@ -28,8 +28,8 @@ cd remotion-composer && npx remotion studio projects/human-ai-desire/index.tsx
 - `art-direction.md` — 视觉方向 + 素材库技法映射表。
 - `artifacts/` — script / scene_plan / decision_log / edit_decisions / props。
 
-## 横版封面（16:9，1920×1080）
-成品：`covers/cover_16x9.png`。源码 `src/Cover.tsx`（Remotion `<Still id="CoverLandscape">`），改字后重新出图：
+## 封面（16:9 · 4:3 · 3:4）
+成品：`covers/cover_16x9.png`（1920×1080）、`covers/cover_4x3.png`（1440×1080）、`covers/cover_3x4.png`（1080×1440）。源码 `src/Cover.tsx`（Still id：`CoverLandscape` / `Cover4x3` / `Cover3x4`），改字后重新出图（换 id 和文件名即可）：
 ```bash
 cd remotion-composer && npx remotion still projects/human-ai-desire/index.tsx CoverLandscape ../projects/human-ai-desire/covers/cover_16x9.png --public-dir=../projects/human-ai-desire/public
 ```
