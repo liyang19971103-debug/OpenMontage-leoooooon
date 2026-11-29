@@ -7,7 +7,7 @@ import { COLORS } from "../timeline";
 
 // "Eye of desire": polar fBm iris (shadertoy:4ddXW4 + atlas:polar-coordinates),
 // left half warm (human), right half cold (AI). Pupil contracts on every kick.
-const IRIS = `
+export const IRIS = `
 uniform float uKick; uniform float uOpen; uniform float uStatic;
 void main(){
   vec2 uv = (gl_FragCoord.xy - .5*iResolution.xy)/iResolution.x;

@@ -27,3 +27,10 @@ cd remotion-composer && npx remotion studio projects/human-ai-desire/index.tsx
 - `src/scenes/S01…S11` — 12 个手写场景；`src/lib/` — Shader 宿主、粒子场、故障字、后期层。
 - `art-direction.md` — 视觉方向 + 素材库技法映射表。
 - `artifacts/` — script / scene_plan / decision_log / edit_decisions / props。
+
+## 横版封面（16:9，1920×1080）
+成品：`covers/cover_16x9.png`。源码 `src/Cover.tsx`（Remotion `<Still id="CoverLandscape">`），改字后重新出图：
+```bash
+cd remotion-composer && npx remotion still projects/human-ai-desire/index.tsx CoverLandscape ../projects/human-ai-desire/covers/cover_16x9.png --public-dir=../projects/human-ai-desire/public
+```
+（先按上面 Studio 那段把项目同步进 composer。）
