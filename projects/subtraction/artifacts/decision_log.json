@@ -520,6 +520,32 @@
       "user_visible": true,
       "confidence": 0.8,
       "decision_id": "d-018"
+    },
+    {
+      "decision_id": "d-019",
+      "stage": "scene_plan",
+      "category": "motion_commitment",
+      "subject": "Hook variants",
+      "options_considered": [
+        {
+          "option_id": "h1-experiment-v3",
+          "label": "H1 v3（5 秒）：两个人做一模一样的事 → 加一个念头 → 对比拍 100% VS 12% → 如果，你是 A——（A 化为'存储已满'警报）",
+          "score": 0.92,
+          "reason": "用户指出 v2 的两处断裂：对比没被演出来；'把它删掉——'之后直接跳到'存储已满'接不上。v3 给对比单独一拍（与封面一致），并用'如果，你是 A'把实验接到观众自己身上"
+        },
+        {
+          "option_id": "h1-experiment-v2",
+          "label": "H1 v2（4 秒）：……然后，把它删掉——（冻结 + 硬切）",
+          "score": 0.6,
+          "reason": "悬念强",
+          "rejected_because": "缺对比拍；删除的悬念与随后的'存储已满'在逻辑上断开；每句字幕只停约 1 秒"
+        }
+      ],
+      "selected": "h1-experiment-v3",
+      "reason": "开头从 4 秒延长到 5 秒，正片整体后移 1 秒（make_music.py 的 BODY_SHIFT = 30 帧），全片 121 秒，在 ±3 秒范围内。去掉 3 秒硬切，改为对比拍重击 + '如果你是 A' 处鼓声收住、上升音效接 5 秒警报。旧 H2/H3 仍可渲染（CUE 别名 h2/h3），开头多出的一秒保持静止画面。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
     }
   ]
 }

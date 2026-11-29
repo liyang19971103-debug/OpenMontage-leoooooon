@@ -51,7 +51,6 @@ const useFonts = () => {
 
 /** Camera energy per section: amplitude (impact shake px) and kick zoom punch. Subtracts over the film. */
 const cameraFor = (f: number): [number, number] => {
-  if (f >= CUE.h3 && f < CUE.scan) return [0, 0]; // hook freeze
   if (inS(f, SCENES.hook)) return [12, 0.008];
   if (inS(f, SCENES.scan)) return [6, 0.01];
   if (inS(f, SCENES.add)) return [8, 0.016];

@@ -19,9 +19,10 @@ piano, sub bass, shaker; UI sound design (blips, clicks, delete zaps) kept.
 Reverb via a synthesized impulse response (FFT convolution).
 
 Arrangement follows the narrative AND performs the subtraction:
-  0-3s    hook: pulse + one overload braam, then a HARD CUT at 3s (cliff-hanger)
-  4s      alarm hit (你的人生，存储已满)
-  4-26s   layers ADDED bar by bar  -> densest at 26s ("加法，解决不了满")
+  0-5s    hook: pulse → overload braam (1.2s) → contrast slam (2.5s) → drums out,
+          riser under "如果，你是 A——" (3.75s) → alarm hit at 5s (你的人生，存储已满)
+  (v3: the body below is scored in v2 time and placed BODY_SHIFT = 30 frames later)
+  5-27s   layers ADDED bar by bar  -> densest at 27s ("加法，解决不了满")
   26-36s  breakdown (为道日损)
   36-50s  each deletion removes one musical layer
   86-90s  near-silence (only a faint heartbeat, one click)
@@ -43,14 +44,16 @@ BPM = 120
 FPS = 30
 BEAT_F = 15                     # frames per beat
 BAR_F = 60
-TOTAL_FRAMES = 3600             # 120 s
+TOTAL_FRAMES = 3630             # 121 s (5 s opening + body shifted by BODY_SHIFT)
 N = int(TOTAL_FRAMES / FPS * SR)
 rng = np.random.default_rng(1129)
 
 # --------------------------------------------------------------------- CUES
 CUE = {
-    # hook H1 (0-4s): 两个人做一样的事 → 加一个念头 → 然后，把它删掉—— (freeze + cut at 3s)
-    "hook": 0, "h1": 30, "h1b": 45, "h2": 75, "h3": 90,
+    # hook H1 (0-5s): 两个人做一样的事 → 加一个念头 → 对比 100% vs 12% → 如果，你是 A——
+    # (h2/h3 are aliases kept for the legacy H2/H3 openings)
+    "hook": 0, "h1": 38, "cmp": 75, "ifA": 113, "h2": 75, "h3": 113,
+    # ---- everything below is written in BODY time and exported + BODY_SHIFT frames ----
     # 4s alarm + scan (4-14s)
     "scan": 120, "scanList": 165, "row0": 165, "row1": 180, "row2": 195, "row3": 210, "row4": 225, "row5": 240,
     "tree": 270, "treeFull": 360, "treeNote": 390,
@@ -77,6 +80,9 @@ CUE = {
     # outro (110-120s)
     "outro": 3300, "outro2": 3330, "input": 3360, "cta": 3420, "mark": 3480, "end": 3570,
 }
+HOOK_KEYS = {"hook", "h1", "cmp", "ifA", "h2", "h3"}
+BODY_SHIFT = 30                 # frames: the v3 opening is 1 s longer than the v2 one
+OFF = 0                         # current placement offset in frames (0 while scoring the hook)
 
 
 def sec(frame: float) -> float:
@@ -360,7 +366,7 @@ class Track:
         self.x = np.zeros((2, N))
 
     def add(self, sig, at, gain=1.0, pan=0.0):
-        i = smp(at)
+        i = smp(at + OFF / FPS)
         if i >= N:
             return
         if sig.ndim == 1:
@@ -376,14 +382,19 @@ EV = {"kick": [], "snare": [], "hat": [], "impact": [], "hit": [], "delete": [],
 IMPACT_W: dict[int, float] = {}
 
 
+def ev(name, frame):
+    """Record an event in EXPORTED time (body offset applied)."""
+    EV[name].append(int(round(frame)) + OFF)
+
+
 def K(beat, g=1.0, pitch=1.0):
     KICK.add(taiko(1.0, pitch), bt(beat), g)
-    EV["kick"].append(fr(bt(beat)))
+    ev("kick", fr(bt(beat)))
 
 
 def CL(beat, g=0.6):
     SNARE.add(stomp_clap(), bt(beat), g, 0.05)
-    EV["snare"].append(fr(bt(beat)))
+    ev("snare", fr(bt(beat)))
 
 
 def RIM(beat, g=0.35):
@@ -392,11 +403,11 @@ def RIM(beat, g=0.35):
 
 def H(beat, g=0.25, open_=False):
     HAT.add(shaker(open_), bt(beat), g, 0.3)
-    EV["hat"].append(fr(bt(beat)))
+    ev("hat", fr(bt(beat)))
 
 
 def HIT(frame):
-    EV["hit"].append(int(frame))
+    ev("hit", int(frame))
 
 
 def IMPACT(frame, w=1.0, crash_g=0.3, root="D1"):
@@ -406,8 +417,8 @@ def IMPACT(frame, w=1.0, crash_g=0.3, root="D1"):
     FX.add(braam(root, 2.2), t, 0.55 * w)
     if crash_g:
         FX.add(cymbal_swell(1.8), t, crash_g * w)
-    EV["impact"].append(int(frame))
-    IMPACT_W[int(frame)] = round(w, 2)
+    ev("impact", int(frame))
+    IMPACT_W[int(frame) + OFF] = round(w, 2)
 
 
 def groove(bar0, bars, *, kick_g=1.0, clap_on=True, hats="8", rimshot=False):
@@ -451,24 +462,32 @@ def ostinato(bar, root, g=0.12, every=0.25, octave=1):
 
 
 # ===================================================================== ARRANGEMENT
-# ---- HOOK (0-3s), then a hard cut until 4s
-IMPACT(CUE["hook"], 0.8, 0.2)
-ostinato(0, "D2", 0.07, every=0.5)                     # low ostinato pulse under "两个人，做一样的事"
-ostinato(1, "D2", 0.1, every=0.25)                     # tightens after the overload (cut at 3s)
-for q in range(int(beat_of(CUE["h3"]))):
-    KICK.add(taiko(0.7, 1.0), bt(q), 0.55 if q % 2 == 0 else 0.35)
-    EV["kick"].append(fr(bt(q)))
-# 加一个念头: overload braam + glitch
-IMPACT(CUE["h1"], 0.7, 0.0, root="D#1")
+# ---- HOOK (0-5s, hook time): setup → overload → CONTRAST slam → "如果，你是 A——" (drums out, riser)
+IMPACT(CUE["hook"], 0.7, 0.2)
+ostinato(0, "D2", 0.07, every=0.5)                     # low pulse under "两个人，做一样的事"
+b = 4.0
+k = 0
+while b < beat_of(CUE["ifA"]):                         # tightens after the overload, stops at "如果，你是 A"
+    MUS.add(string_stac(hz(OST["D2"][k % 4])), bt(b), 0.1, pan=(-0.35 if k % 2 else 0.35))
+    b += 0.25
+    k += 1
+for q in range(int(beat_of(CUE["ifA"]))):
+    KICK.add(taiko(0.7, 1.0), bt(q), (0.5 if q % 2 == 0 else 0.32) + 0.04 * q)
+    ev("kick", fr(bt(q)))
+IMPACT(CUE["h1"], 0.65, 0.0, root="D#1")               # 加一个念头: overload
 FX.add(glitch(0.4), sec(CUE["h1"]), 0.35)
-FX.add(alarm(0.12, 1480), sec(CUE["h1b"]), 0.2)
+FX.add(alarm(0.12, 1480), sec(CUE["h1"]) + 0.27, 0.2)
 HIT(CUE["h1"])
-HIT(CUE["h1b"])
-FX.add(riser(1.0, 500, 9000), sec(CUE["h2"]) - 0.4, 0.3)
-HIT(CUE["h2"])
-FX.add(ui_click(), sec(CUE["h3"]), 0.6)               # the click — then the cut
-HIT(CUE["h3"])
-FX.add(reverse_swell(0.6), sec(CUE["scan"]) - 0.6, 0.25)
+IMPACT(CUE["cmp"], 0.9, 0.3)                           # 100% vs 12%: the contrast slam
+FX.add(piano(hz("A5"), 1.4), sec(CUE["cmp"]), 0.25)
+HIT(CUE["cmp"])
+MUS.add(drone(hz("D2"), sec(CUE["scan"] + BODY_SHIFT - CUE["ifA"]) + 0.4), sec(CUE["ifA"]), 0.7)
+FX.add(riser(sec(CUE["scan"] + BODY_SHIFT - CUE["ifA"]), 400, 11000), sec(CUE["ifA"]), 0.45)
+FX.add(sine_tone(hz("D#5"), 1.2), sec(CUE["ifA"]), 0.06)
+HIT(CUE["ifA"])
+
+# ===== from here on: BODY time (v2 cue values), placed BODY_SHIFT frames later
+OFF = BODY_SHIFT
 
 # ---- 4s ALARM + SCAN (bars 2-6)
 IMPACT(CUE["scan"], 1.0, 0.35)
@@ -484,14 +503,14 @@ for bar in range(2, 7):
         ostinato(bar, root, 0.08, every=0.5)
 for key in ("row0", "row1", "row2", "row3", "row4", "row5"):
     FX.add(blip(2200, 3400), sec(CUE[key]), 0.3)
-    EV["blip"].append(CUE[key])
+    ev("blip", CUE[key])
     HIT(CUE[key])
 FX.add(cymbal_swell(1.2), sec(CUE["tree"]), 0.25)
 HIT(CUE["tree"])
 for k in range(7):
     f = CUE["tree"] + 9 + k * 9
     FX.add(blip(1600 + 140 * k, 2000 + 160 * k, 0.05), sec(f), 0.2)
-    EV["blip"].append(f)
+    ev("blip", f)
 FX.add(piano(hz("A5"), 1.6), sec(CUE["treeFull"]), 0.3)
 HIT(CUE["treeFull"])
 HIT(CUE["treeNote"])
@@ -553,7 +572,7 @@ for bar in range(18, 25):
         MUS.add(string_pad(chord, 2.0, 1500), bt(bar * 4), 0.45)
 for d in dels:
     FX.add(delete_zap(), sec(d), 0.5)
-    EV["delete"].append(d)
+    ev("delete", d)
     HIT(d)
 for k in range(24):
     FX.add(blip(3000 - 80 * k, 1500 - 40 * k, 0.04), sec(CUE["d4"]) + 0.03 + k * 0.025, 0.12)
@@ -630,7 +649,7 @@ b = roll_start
 while b < beat_of(CUE["silence"]):                  # accelerating roll
     step = 0.5 if b < roll_start + 4 else 0.25 if b < roll_start + 8 else 0.125
     SNARE.add(frame_drum(0.15), bt(b), min(0.7, 0.2 + 0.013 * k))
-    EV["snare"].append(fr(bt(b)))
+    ev("snare", fr(bt(b)))
     b += step
     k += 1
 FX.add(riser(sec(CUE["silence"] - CUE["fear2"]), 300, 12000), sec(CUE["fear2"]), 0.5)
@@ -726,11 +745,9 @@ def silence_window(f0, f1, keep):
     mix = mix * mask + keep * (1 - mask)
 
 
-# hook cliff-hanger: hard cut on the click, only the click tail + reverse swell survive
-silence_window(CUE["h3"] + 2, CUE["scan"], stems["fx"] * 0.9)
 # near-silence before the drop (heartbeat + click only)
-silence_window(CUE["silence"], CUE["drop"], stems["fx"])
-e0 = smp(sec(CUE["end"]) - 0.4)
+silence_window(CUE["silence"] + BODY_SHIFT, CUE["drop"] + BODY_SHIFT, stems["fx"])
+e0 = smp(sec(CUE["end"] + BODY_SHIFT) - 0.4)
 mix[:, e0:] *= np.linspace(1, 0, N - e0) ** 2
 mix = np.tanh(mix * 0.95) / np.tanh(0.95)
 mix /= np.max(np.abs(mix)) + 1e-9
@@ -777,7 +794,7 @@ envs = {"KICK": env(stems["kick"]), "SNARE": env(stems["snare"]), "HAT": env(ste
 lines = ["// AUTO-GENERATED by tools/make_music.py — do not edit by hand.",
          "// The score is the clock: every cue frame below is where the music hits.",
          f"export const TOTAL_FRAMES = {TOTAL_FRAMES};",
-         "export const CUE = {" + ", ".join(f"{k}: {v}" for k, v in CUE.items()) + "} as const;",
+         "export const CUE = {" + ", ".join(f"{k}: {v if k in HOOK_KEYS else v + BODY_SHIFT}" for k, v in CUE.items()) + "} as const;",
          "export type CueName = keyof typeof CUE;"]
 for k, v in envs.items():
     lines.append(f"export const {k}: number[] = {arr(v)};")

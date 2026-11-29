@@ -5,7 +5,7 @@ import { CUE } from "./beatmap";
 export const FPS = 30;
 export const W = 1080;
 export const H = 1920;
-export const TOTAL = 3600; // 120 s
+export const TOTAL = 3630; // 121 s (v3: 5 s opening)
 export const BEAT = 15;
 
 export type HookId = "H1" | "H2" | "H3";
@@ -67,7 +67,7 @@ export const LIFE_PCT = 3; // treemap: "生活本身" block
 /** Every on-screen string, for font preloading. */
 export const TEXT = {
   hud: ["你的人生", "存储", "已满", "可用空间", "系统"],
-  h1: ["实验 · 同一个任务", "▌▌ 已暂停", "● 运行中", "做事", "+ 必须成功才配存在", "CPU", "VS"],
+  h1: ["实验 · 同一个任务", "⚠ 过载", "● 运行中", "做事", "+ 必须成功才配存在", "CPU", "VS", "进程 A · CPU", "进程 B · CPU", "你 · 人生", "100%", "12%"],
   legacy: ["越往人生里加东西，", "为什么越空？", "拥有", "满足感", "别再努力了。", "别再往里加了。", "——不对。", "你的人生 · 存储空间已满 99.8%"],
   scan: ["⚠ 你的人生", "存储已满", "扫描中 · 你的人生", "扫描完成", "我应该成为的样子.exe", "系统文件 · 无法查看", "🔒 系统文件", "↑ 生活本身 3%"],
   add: ["扩容方案 ×3", "容量", "再买一个", "再升一级", "再证明一次", "又满了", "加法，", "解决不了满。", "100% 已满", "使用率 · 每次扩容之后"],

@@ -19,10 +19,11 @@ export interface Sub {
 }
 
 export const SUBS: Sub[] = [
-  // ---- H1 opening (experiment)
+  // ---- H1 opening (experiment, v3 0–5 s)
   { hook: "H1", at: CUE.hook, text: "两个人，做一模一样的事，", key: "一模一样", tone: "plain" },
   { hook: "H1", at: CUE.h1, text: "给其中一个，加一个念头——", key: "加", tone: "add" },
-  { hook: "H1", at: CUE.h2, to: CUE.scan, text: "然后，把它删掉——", key: "删", tone: "sub" },
+  { hook: "H1", at: CUE.cmp, text: "一个快烧了，一个很轻松。", key: "轻松", tone: "sub" },
+  { hook: "H1", at: CUE.ifA, to: CUE.scan, text: "如果，你是 A——", key: "A", tone: "red" },
   // ---- scan
   { at: CUE.scanList, to: CUE.tree, text: "先看看，你都装了什么——", key: "装", tone: "add" },
   { at: CUE.treeFull, text: "真正的生活，只占 3%，", key: "3%", tone: "sub" },

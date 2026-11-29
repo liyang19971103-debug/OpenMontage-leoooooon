@@ -56,10 +56,10 @@ const Mark: React.FC<{ s: number }> = ({ s }) => (
   </div>
 );
 
-/** One VS column. */
-const Side: React.FC<{ id: string; cpu: string; hot: boolean; s: number; traceW: number }> = ({ id, cpu, hot, s, traceW }) => (
+/** One VS column (also used by the H1 opening's contrast beat). */
+export const Side: React.FC<{ id: string; cpu: string; hot: boolean; s: number; traceW: number; label?: string }> = ({ id, cpu, hot, s, traceW, label }) => (
   <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
-    <div style={{ fontFamily: F.mono, fontWeight: 500, fontSize: 30 * s, color: hot ? C.red : C.dim, letterSpacing: "0.08em" }}>进程 {id} · CPU</div>
+    <div style={{ fontFamily: F.mono, fontWeight: 500, fontSize: 30 * s, color: hot ? C.red : C.dim, letterSpacing: "0.08em" }}>{label ?? `进程 ${id} · CPU`}</div>
     <div
       style={{
         fontFamily: F.mono,

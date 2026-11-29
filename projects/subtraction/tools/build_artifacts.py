@@ -26,11 +26,11 @@ def s(name: str) -> float:
 
 # (id, label, start cue, end cue|None=120, on-screen text, scene type, role, primary visual subject, motion, library)
 SCENES = [
-    ("hook", "开头 H1（实验型）", "hook", "scan",
-     "字幕：两个人，做一模一样的事，→ 给其中一个，加一个念头——（A 被塞进'必须成功才配存在'，CPU 12%→100%）→ 然后，把它删掉——（光标点下，画面冻结，配乐断拍到 4 秒）",
-     "animation", "introduce_subject", "两张进程卡 VS", "弹簧落位 → 过载抖动 → 冻结推近", "motion:979508 仪表 HUD · reference 老鼠篇结构"),
+    ("hook", "开头 H1（实验型，5 秒）", "hook", "scan",
+     "字幕：两个人，做一模一样的事，→ 给其中一个，加一个念头——（A 被塞进'必须成功才配存在'，CPU 12%→100%）→ 一个快烧了，一个很轻松。（对比拍：100% VS 12% 大数字）→ 如果，你是 A——（B 退场，A 居中膨胀，标签变成'你 · 人生'，5 秒化为全屏警报）",
+     "animation", "introduce_subject", "两张进程卡 → 数字对决 100% vs 12% → 只剩 A", "弹簧落位 → 过载抖动 → 对比重击 → 膨胀推近", "motion:979508 仪表 HUD · 参考视频'数字 VS 数字'"),
     ("scan", "警报 + 扫描", "scan", "add",
-     "4s 警报：⚠ 你的人生 存储已满 99.8% → 字幕：先看看，你都装了什么——（文件逐拍落位）→ 树状图 → 真正的生活，只占 3%，→ 剩下的，全是附着的东西。",
+     "5s 警报：⚠ 你的人生 存储已满 99.8% → 字幕：先看看，你都装了什么——（文件逐拍落位）→ 树状图 → 真正的生活，只占 3%，→ 剩下的，全是附着的东西。",
      "screen_recording", "establish_context", "全屏警报 → 文件列表 + 观察镜 → 树状占用图", "警报收缩进 HUD；逐行落位；9 帧一块的树状图生长", "reference:firewater-lens · motion:257987"),
     ("add", "扩容（加法）", "add", "full",
      "字幕：你一直用的办法：扩容，→ 三张扩容卡 → 折线 → 可每扩一次，→ 就满得更快一次——→ 大字：加法，解决不了满。",
@@ -66,13 +66,13 @@ SCENES = [
 
 
 def end(c):
-    return 120.0 if c is None else s(c)
+    return 121.0 if c is None else s(c)
 
 
 script = {
     "version": "1.0",
     "title": "减法",
-    "total_duration_seconds": 120.0,
+    "total_duration_seconds": 121.0,
     "sections": [
         {"id": sid, "label": label, "text": text, "start_seconds": s(a), "end_seconds": end(b),
          "speaker_directions": "无旁白：讲述者字幕轨即叙事（src/subs.ts，静音可看懂）", "source_ref": "与神对话书籍讨论（134 条）"}
