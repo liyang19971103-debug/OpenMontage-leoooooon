@@ -597,7 +597,7 @@ for name, st in [("kick", kick_st), ("snare", snare_st), ("hat", hat_st), ("bass
     write_wav(stems_dir / f"{name}.wav", st / pk * 0.9)
 
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(pub / "music.wav"),
-                "-af", "loudnorm=I=-10:TP=-1.0:LRA=9", "-ar", "44100", "-b:a", "256k",
+                "-af", "loudnorm=I=-11:TP=-2.0:LRA=9,alimiter=limit=0.8:attack=1:release=50:level=false", "-ar", "44100", "-b:a", "256k",
                 str(pub / "music.mp3")], check=True)
 
 # ----------------------------------------------------------------- beat map
