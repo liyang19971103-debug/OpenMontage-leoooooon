@@ -1,99 +1,160 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SANS, MONO, W, CanvasLayer, GlitchText, KineticLine, Mono, prog, ease, kickPulse, seeded, Grid } from "../lib/core";
+import { C, SANS, MONO, W, CanvasLayer, GlitchText, KineticLine, Mono, prog, ease, seeded, Grid } from "../lib/core";
 
-// 0–4 s. Hook. A flat EEG trace (the sleeper trying to be calm) — the moment
-// "太想睡了" lands, the trace spikes into red noise and the frame alarms.
-const SLAM = 75; // beat 5 → 2.5 s (glitch cue)
+// 0–4 s. Hook: "越努力，越睡不着。"
+// A lock screen at 03:12. The viewer's own move — hammering an "立即入睡"
+// button — is shown failing: every press adds a minute, raises the heart rate
+// and adds "清醒度". On the 5th beat the button shatters and 越睡不着 slams in.
+// (First "manual operation" of the film — pays off at 手动挡 in S07.)
+const PRESSES = [7.5, 15, 22.5, 30]; // 0.25 / 0.5 / 0.75 / 1.0 s (8ths)
+const BREAK = 37.5; // 1.25 s
 
-export const S01Hook: React.FC<{ at: number }> = ({ at }) => {
+const pad2 = (n: number) => String(n).padStart(2, "0");
+
+export const S01Hook: React.FC<{ at: number }> = () => {
   const f = useCurrentFrame();
-  const F = f + at;
-  const slam = prog(f, SLAM, SLAM + 6, ease.back);
-  const after = f >= SLAM;
-  const shake = after ? Math.max(0, 1 - (f - SLAM) / 18) : 0;
-  const sx = (seeded(`sx${f}`) - 0.5) * 40 * shake;
-  const sy = (seeded(`sy${f}`) - 0.5) * 40 * shake;
-  const flash0 = Math.max(0, 1 - f / 6);
-  const alarm = f >= 90 ? (Math.floor((f - 90) / 4) % 2 === 0 ? 1 : 0.35) : 0;
-  const k = kickPulse(F);
+  const pressed = PRESSES.filter((p) => f >= p).length;
+  const broken = f >= BREAK;
+  // time: +1 min per press, then keeps slipping after the break
+  const minutes = 12 + pressed + (broken ? Math.floor((f - BREAK) / 12) : 0);
+  const clock = `03:${pad2(minutes)}`;
+  const hr = broken ? 120 + Math.round(6 * Math.sin(f * 0.9)) : 72 + pressed * 10;
+  const toWake = Math.max(0, (4 * 3600 + 48 * 60) - f * 47); // countdown races
+  const wake = `${Math.floor(toWake / 3600)}:${pad2(Math.floor((toWake % 3600) / 60))}:${pad2(toWake % 60)}`;
+
+  // button squash on each press
+  let squash = 0;
+  for (const p of PRESSES) if (f >= p && f < p + 6) squash = Math.max(squash, 1 - (f - p) / 6);
+  const lastPress = [...PRESSES].reverse().find((p) => f >= p) ?? -99;
+  const ring = prog(f, lastPress, lastPress + 7);
+
+  const shake = broken ? Math.max(0, 1 - (f - BREAK) / 16) : 0;
+  const sx = (seeded(`sx${f}`) - 0.5) * 44 * shake;
+  const sy = (seeded(`sy${f}`) - 0.5) * 44 * shake;
+  const alarm = broken && f >= 75 ? (Math.floor((f - 75) / 4) % 2 === 0 ? 1 : 0.35) : 0;
+  const slam = prog(f, BREAK, BREAK + 6, ease.back);
+  const flash = Math.max(0, 1 - f / 5) * 0.6 + (broken ? Math.max(0, 1 - (f - BREAK) / 4) * 0.85 : 0);
+
+  const shards = (ctx: CanvasRenderingContext2D, lf: number) => {
+    if (lf < BREAK) return;
+    const t = (lf - BREAK) / 30;
+    for (let i = 0; i < 26; i++) {
+      const a = seeded(`sa${i}`) * Math.PI * 2;
+      const v = 260 + seeded(`sv${i}`) * 700;
+      const x = 540 + Math.cos(a) * v * t;
+      const y = 1110 + Math.sin(a) * v * t + 500 * t * t;
+      const s = 14 + seeded(`ss${i}`) * 38;
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, 1 - t * 0.9);
+      ctx.translate(x, y);
+      ctx.rotate(t * 6 * (seeded(`sr${i}`) - 0.5));
+      ctx.fillStyle = i % 3 ? "rgba(234,246,255,0.75)" : C.red;
+      ctx.beginPath();
+      ctx.moveTo(-s, -s * 0.4);
+      ctx.lineTo(s * 0.8, -s * 0.6);
+      ctx.lineTo(s * 0.3, s * 0.7);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+  };
 
   const eeg = (ctx: CanvasRenderingContext2D, lf: number) => {
-    const y0 = 1040;
-    const chaos = after ? Math.min(1, (lf - SLAM) / 8) : 0;
-    ctx.lineWidth = after ? 5 : 3;
-    ctx.strokeStyle = after ? C.red : "rgba(234,246,255,0.85)";
-    ctx.shadowColor = after ? C.red : C.cyan;
-    ctx.shadowBlur = after ? 24 : 10;
+    const y0 = 1330;
+    const chaos = lf >= BREAK ? Math.min(1, (lf - BREAK) / 6) : pressed * 0.06;
+    ctx.lineWidth = lf >= BREAK ? 4 : 2.5;
+    ctx.strokeStyle = lf >= BREAK ? C.red : "rgba(234,246,255,0.55)";
+    ctx.shadowColor = lf >= BREAK ? C.red : C.cyan;
+    ctx.shadowBlur = 14;
     ctx.beginPath();
     for (let x = 0; x <= W; x += 4) {
       const t = x * 0.03 + lf * 0.35;
-      let y = Math.sin(t) * 6 + Math.sin(t * 2.7) * 3;
-      // a little "trying to relax" bump each kick
-      y += -k * 30 * Math.exp(-((x - 540) ** 2) / 9000);
-      if (chaos > 0) {
-        const n = seeded(`e${Math.floor(x / 12)}-${Math.floor(lf / 2)}`) - 0.5;
-        y += n * 520 * chaos * (0.4 + 0.6 * Math.exp(-((x - 540) ** 2) / 120000));
-      }
+      let y = Math.sin(t) * 5 + Math.sin(t * 2.7) * 3;
+      const n = seeded(`e${Math.floor(x / 12)}-${Math.floor(lf / 2)}`) - 0.5;
+      y += n * 230 * chaos;
       if (x === 0) ctx.moveTo(x, y0 + y);
       else ctx.lineTo(x, y0 + y);
     }
     ctx.stroke();
   };
 
+  const red = broken ? 1 : 0;
   return (
-    <AbsoluteFill style={{ background: after ? "#12030A" : C.void, transform: `translate(${sx}px, ${sy}px)` }}>
-      <Grid opacity={after ? 0 : 0.6} />
-      <CanvasLayer draw={eeg} />
+    <AbsoluteFill style={{ background: red ? "#140309" : C.void, transform: `translate(${sx}px, ${sy}px)` }}>
+      <Grid opacity={red ? 0 : 0.45} />
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 30%, rgba(57,243,255,${red ? 0 : 0.07}) 0%, transparent 60%)` }} />
 
-      <Mono style={{ position: "absolute", top: 250, left: 80, color: after ? C.red : C.grey, fontSize: 24 }}>
-        {after ? "● REC  EEG / CH-03   ERR" : "● REC  EEG / CH-03   02:58:41"}
+      {/* lock screen */}
+      <div style={{ position: "absolute", top: 215, width: W, textAlign: "center", fontFamily: SANS, color: red ? C.red : C.grey, fontSize: 34, letterSpacing: 6 }}>周三 · 凌晨</div>
+      <div style={{ position: "absolute", top: 262, width: W, textAlign: "center", fontFamily: SANS, fontWeight: 200, fontSize: 230, letterSpacing: 4, color: red ? C.red : C.white, lineHeight: 1, textShadow: red ? `0 0 40px ${C.redDim}` : "none" }}>
+        {clock}
+      </div>
+      <Mono style={{ position: "absolute", top: 520, width: W, textAlign: "center", fontSize: 28, color: red ? C.red : C.grey }}>
+        {`距离起床  ${wake}`}
+      </Mono>
+      {/* heart rate */}
+      <Mono style={{ position: "absolute", top: 215, right: 170, fontSize: 30, color: pressed >= 2 || red ? C.red : C.white, transform: `scale(${1 + ring * 0.15 * (1 - ring)})` }}>
+        {`♥ ${hr}`}
       </Mono>
 
-      {!after && (
-        <div style={{ position: "absolute", top: 470, width: W, fontFamily: SANS, color: C.white }}>
-          <KineticLine text="失眠的人" start={4} stagger={3} style={{ fontSize: 150, fontWeight: 800, letterSpacing: 12 }} />
-          <KineticLine
-            text="都犯了同一个错"
-            start={28}
-            stagger={2}
-            from="up"
-            style={{ fontSize: 76, fontWeight: 600, letterSpacing: 10, marginTop: 40, color: C.grey }}
-          />
-        </div>
-      )}
-
-      {after && (
-        <>
-          <div
-            style={{
-              position: "absolute",
-              top: 560,
-              width: W,
-              display: "flex",
-              justifyContent: "center",
-              transform: `scale(${2.2 - 1.2 * slam})`,
-              opacity: slam,
-            }}
-          >
-            <GlitchText
-              amount={Math.max(0.15, 1 - (f - SLAM) / 14)}
-              seed="slam"
-              color={C.red}
-              style={{ fontFamily: SANS, fontSize: 230, fontWeight: 900, letterSpacing: 6, textShadow: `0 0 60px ${C.redDim}` }}
-            >
-              太想睡了
+      {/* hero words */}
+      <div style={{ position: "absolute", top: 640, width: W }}>
+        {!broken && (
+          <KineticLine text="越努力" start={4} stagger={3} style={{ fontFamily: SANS, fontSize: 150, fontWeight: 900, color: C.white, letterSpacing: 16 }} />
+        )}
+        {broken && (
+          <div style={{ display: "flex", justifyContent: "center", transform: `scale(${2.2 - 1.2 * slam})`, opacity: slam }}>
+            <GlitchText amount={Math.max(0.12, 1 - (f - BREAK) / 12)} seed="sbz" color={C.red} style={{ fontFamily: SANS, fontSize: 196, fontWeight: 900, letterSpacing: 8, textShadow: `0 0 60px ${C.redDim}` }}>
+              越睡不着
             </GlitchText>
           </div>
-          <Mono style={{ position: "absolute", top: 870, width: W, textAlign: "center", color: C.red, fontSize: 30, opacity: prog(f, SLAM + 6, SLAM + 12) }}>
-            ERROR · SLEEP_REQUEST_OVERFLOW
-          </Mono>
-        </>
+        )}
+      </div>
+
+      {/* the button */}
+      {!broken && (
+        <div style={{ position: "absolute", top: 1020, left: 0, width: W, display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ position: "relative" }}>
+            <div
+              style={{
+                width: 520,
+                height: 150,
+                borderRadius: 75,
+                background: pressed ? "rgba(255,45,85,0.16)" : "rgba(57,243,255,0.12)",
+                border: `3px solid ${pressed ? C.red : C.cyan}`,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                fontFamily: SANS,
+                fontWeight: 800,
+                fontSize: 60,
+                letterSpacing: 10,
+                color: C.white,
+                transform: `scale(${1 - 0.08 * squash})`,
+                boxShadow: `0 0 ${30 + 40 * squash}px ${pressed ? C.redDim : C.cyanDim}`,
+              }}
+            >
+              立即入睡
+            </div>
+            {/* tap ring */}
+            {lastPress > 0 && (
+              <div style={{ position: "absolute", left: 260 - 50 - 60 * ring, top: 75 - 50 - 60 * ring, width: 100 + 120 * ring, height: 100 + 120 * ring, borderRadius: "50%", border: `4px solid ${C.white}`, opacity: 1 - ring }} />
+            )}
+          </div>
+          <Mono style={{ marginTop: 26, color: C.red, fontSize: 30, opacity: pressed ? 1 : 0 }}>{`清醒度 +${pressed * 12}%`}</Mono>
+        </div>
+      )}
+      <CanvasLayer draw={shards} />
+      <CanvasLayer draw={eeg} />
+      {broken && (
+        <Mono style={{ position: "absolute", top: 920, width: W, textAlign: "center", color: C.red, fontSize: 30, letterSpacing: 4, opacity: prog(f, BREAK + 8, BREAK + 14) }}>
+          {"清醒度 100% · 入睡失败"}
+        </Mono>
       )}
 
-      {/* alarm frame */}
       <AbsoluteFill style={{ boxShadow: `inset 0 0 0 ${10 * alarm}px ${C.red}, inset 0 0 160px ${alarm ? C.redDim : "transparent"}` }} />
-      <AbsoluteFill style={{ background: "#fff", opacity: flash0 + (after ? Math.max(0, 1 - (f - SLAM) / 4) * 0.8 : 0) }} />
+      <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
     </AbsoluteFill>
   );
 };

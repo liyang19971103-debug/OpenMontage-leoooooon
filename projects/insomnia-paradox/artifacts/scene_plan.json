@@ -4,72 +4,72 @@
   {
    "id": "s01_hook",
    "type": "animation",
-   "description": "Kinetic type slam + flat EEG trace that spikes into a red ERROR",
+   "description": "Lock screen 03:12, the 立即入睡 button pressed again and again -> shatters -> 越睡不着",
    "start_seconds": 0,
    "end_seconds": 4
   },
   {
    "id": "s02_anchor",
    "type": "animation",
-   "description": "Classified clinical dossier decrypting over a points-wave field",
+   "description": "Playful prescription slip: Rx 矛盾意向法, stamped 睡眠科",
    "start_seconds": 4,
-   "end_seconds": 12
+   "end_seconds": 10
   },
   {
    "id": "s03_paradox",
    "type": "animation",
-   "description": "Two feedback gauges: intent up -> arousal up; calm-intent up -> tremor up",
-   "start_seconds": 12,
+   "description": "怪圈: two feedback loops (intent->arousal, calm->tremor)",
+   "start_seconds": 10,
    "end_seconds": 16
   },
   {
    "id": "s04_autonomic",
    "type": "animation",
-   "description": "Body OS process monitor: BREATH / HEARTBEAT / SLEEP owned by AUTONOMIC, conscious = no permission",
+   "description": "Body OS process monitor; conscious user 管不了",
    "start_seconds": 16,
    "end_seconds": 22
   },
   {
    "id": "s05_scale",
    "type": "animation",
-   "description": "Particle swarm + rolling counters 37万亿 / 10万次, NO SIGNATURE REQUIRED stamp",
+   "description": "Particles 37万亿 -> pumping heart ring 10万次 -> 全自动 stamp",
    "start_seconds": 22,
    "end_seconds": 30
   },
   {
    "id": "s06_override",
    "type": "animation",
-   "description": "Red cursor drags into the calm wave -> MANUAL OVERRIDE -> signal corruption -> blackout",
+   "description": "Live test: watch your breath -> gaze reticle locks on -> 一盯就乱 -> collapse -> blackout",
    "start_seconds": 30,
-   "end_seconds": 36
+   "end_seconds": 38
   },
   {
    "id": "s07_rename",
    "type": "animation",
-   "description": "Drop: 睡不着 struck out, giant 半夜加班 over a 03:47 overtime punch clock",
-   "start_seconds": 36,
-   "end_seconds": 44
+   "description": "Drop: gear lever slammed AUTO -> MANUAL, 手动挡, engine stalls",
+   "start_seconds": 38,
+   "end_seconds": 46
   },
   {
    "id": "s08_permit",
    "type": "animation",
-   "description": "Breakdown void: one breathing ring, whispered 我偏不睡 in outline type",
-   "start_seconds": 44,
-   "end_seconds": 50
+   "description": "Breakdown: breathing ring, outline 我偏不睡 + Rx stamp",
+   "start_seconds": 46,
+   "end_seconds": 52
   },
   {
    "id": "s09_kpi",
    "type": "animation",
-   "description": "Tonight's KPI list, the 睡着 item is deleted and flies out",
-   "start_seconds": 50,
-   "end_seconds": 54
+   "description": "Tonight's KPI items deleted",
+   "start_seconds": 52,
+   "end_seconds": 56
   },
   {
    "id": "s10_release",
    "type": "animation",
-   "description": "Cursor lets go, chaotic red lines relax into one cyan wave, final quote + 权限已归还",
-   "start_seconds": 54,
-   "end_seconds": 59
+   "description": "Red lines relax into cyan wave, quote, lever back to AUTO",
+   "start_seconds": 56,
+   "end_seconds": 61
   }
  ]
 }

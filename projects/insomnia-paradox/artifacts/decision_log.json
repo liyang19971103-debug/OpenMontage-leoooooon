@@ -171,6 +171,171 @@
    "user_visible": true,
    "user_approved": true,
    "confidence": 0.9
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Hook copy (0–4 s)",
+   "options_considered": [
+    {
+     "option_id": "effort",
+     "label": "越努力，越睡不着。",
+     "score": 1.0,
+     "reason": "8 chars, counter-intuitive, fits 3.8 s without speed-up"
+    },
+    {
+     "option_id": "original",
+     "label": "失眠的人，都犯了同一个错——太想睡了。",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: not enough conflict"
+    },
+    {
+     "option_id": "3am",
+     "label": "凌晨三点还睁着眼？不是你睡不着，是你太想睡了。",
+     "score": 0.3,
+     "reason": "relatable scene",
+     "rejected_because": "too long for the 3.8 s slot; user rejected relying on speed-up"
+    },
+    {
+     "option_id": "forceful",
+     "label": "失眠的人，都在用力睡觉。",
+     "score": 0.3,
+     "reason": "oxymoron",
+     "rejected_because": "user chose another"
+    }
+   ],
+   "selected": "effort",
+   "reason": "User choice; visual = lock screen + 立即入睡 button hammered.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Source presentation (4–10 s)",
+   "options_considered": [
+    {
+     "option_id": "rx",
+     "label": "Playful prescription slip (fictional 睡眠科)",
+     "score": 1.0,
+     "reason": "fun, sets up 用法：最后揭晓 payoff"
+    },
+    {
+     "option_id": "dossier",
+     "label": "Clinical dossier + 已验证 stamp",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: source presentation felt off"
+    },
+    {
+     "option_id": "tree",
+     "label": "CBT-I family tree",
+     "score": 0.3,
+     "reason": "credible",
+     "rejected_because": "user chose prescription"
+    }
+   ],
+   "selected": "rx",
+   "reason": "User choice; VO L02 = 心理学给失眠开过一张怪处方：矛盾意向法。",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-008",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Automatic-vs-manual proof beat (22–38 s)",
+   "options_considered": [
+    {
+     "option_id": "live_test",
+     "label": "L05 没人管，反而最稳 + L06 live breath test, duration 61 s",
+     "score": 1.0,
+     "reason": "viewer verifies the paradox on the spot"
+    },
+    {
+     "option_id": "plain_guan",
+     "label": "全是自动运行，你一次都没管过 / 一管就乱",
+     "score": 0.3,
+     "reason": "plain",
+     "rejected_because": "user: lacked imagery"
+    },
+    {
+     "option_id": "signature",
+     "label": "从来不需要你签字 / 亲手插手的地方",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: wording felt convoluted"
+    }
+   ],
+   "selected": "live_test",
+   "reason": "User choice (option D), total extended to 61 s by adding one bar to scene 6.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-009",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Rename line (38–46 s)",
+   "options_considered": [
+    {
+     "option_id": "manual",
+     "label": "所以，失眠的真相是：你把睡觉，切成了手动挡。",
+     "score": 1.0,
+     "reason": "closes the automatic-system thread; lever visual"
+    },
+    {
+     "option_id": "overtime",
+     "label": "你是在半夜加班…",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: stop building on overtime"
+    },
+    {
+     "option_id": "proctor",
+     "label": "你在给睡眠监考",
+     "score": 0.3,
+     "reason": "links KPI",
+     "rejected_because": "user chose 手动挡"
+    }
+   ],
+   "selected": "manual",
+   "reason": "User choice; 'not 睡不着' phrasing dropped because it contradicted the hook.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-010",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Video title",
+   "options_considered": [
+    {
+     "option_id": "effort_title",
+     "label": "越努力，越睡不着",
+     "score": 1.0,
+     "reason": "matches the new hook"
+    },
+    {
+     "option_id": "keep",
+     "label": "失眠的人都太想睡了",
+     "score": 0.3,
+     "reason": "original",
+     "rejected_because": "phrase no longer appears in the film"
+    }
+   ],
+   "selected": "effort_title",
+   "reason": "Agent recommendation applied pending user confirmation.",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
   }
  ]
 }

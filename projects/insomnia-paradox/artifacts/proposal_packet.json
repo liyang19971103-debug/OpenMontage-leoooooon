@@ -3,11 +3,11 @@
  "concept_options": [
   {
    "id": "c1",
-   "title": "Body OS · 意识越权",
-   "hook": "失眠的人，都犯了同一个错：太想睡了",
+   "title": "Body OS · 自动挡 vs 手动挡",
+   "hook": "越努力，越睡不着。",
    "narrative_structure": "myth_busting",
    "visual_approach": "Remotion atelier: HUD/神经信号/系统权限隐喻，青=自动系统，红=意识接管，琥珀=加班",
-   "target_duration_seconds": 59,
+   "target_duration_seconds": 61,
    "why_this_works": "每个逻辑环节都有一个独立的系统隐喻画面，金句落在音乐 drop 上"
   },
   {

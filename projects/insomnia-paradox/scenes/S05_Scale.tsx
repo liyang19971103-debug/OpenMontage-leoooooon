@@ -117,7 +117,7 @@ export const S05Scale: React.FC<{ at: number }> = ({ at }) => {
             }}
           >
             <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 132, color: C.cyan, letterSpacing: 12, lineHeight: 1.05 }}>全自动</div>
-            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 52, color: C.white, letterSpacing: 8, marginTop: 6 }}>你一次都没管过</div>
+            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 52, color: C.white, letterSpacing: 8, marginTop: 6 }}>没人管，反而最稳</div>
             <div style={{ fontFamily: MONO, fontSize: 28, color: C.cyan, letterSpacing: 8, marginTop: 10 }}>AUTO-RUN · 0 MANUAL INPUT</div>
           </div>
         </div>

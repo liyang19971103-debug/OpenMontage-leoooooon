@@ -4,6 +4,7 @@ Run on the machine that has Doubao configured in the OpenMontage .env:
 
     python projects/insomnia-paradox/audio/prepare_audio.py
     python projects/insomnia-paradox/audio/prepare_audio.py --voice <SpeakerID> --speech-rate 12
+    python projects/insomnia-paradox/audio/prepare_audio.py --only L01,L05   # re-synthesize just these lines
     python projects/insomnia-paradox/audio/prepare_audio.py --no-tts      # silent-VO props (music + SFX only)
 
 What it does, per line in ../timeline.json:
@@ -48,9 +49,9 @@ def duration(path: Path) -> float:
     return float(out.strip().splitlines()[0])
 
 
-def tts(line: dict, args) -> Path:
+def tts(line: dict, args, force: bool) -> Path:
     raw = RAW_DIR / f"{line['id']}.mp3"
-    if raw.exists() and not args.force:
+    if raw.exists() and not force:
         return raw
     sys.path.insert(0, str(REPO))
     from dotenv import load_dotenv
@@ -59,7 +60,7 @@ def tts(line: dict, args) -> Path:
     load_dotenv(REPO / ".env")
     params = {
         "text": line.get("tts_text", line["text"]),
-        "speech_rate": args.speech_rate,
+        "speech_rate": int(line.get("speech_rate", args.speech_rate)),
         "enable_timestamp": False,
         "output_path": str(raw),
     }
@@ -117,6 +118,7 @@ def main():
     ap.add_argument("--speech-rate", type=int, default=12, help="-50..100; short-video pace ~ +10..+15")
     ap.add_argument("--instructions", action="store_true", help="3.0 only: send each line's delivery note")
     ap.add_argument("--force", action="store_true", help="re-synthesize even if raw clips exist")
+    ap.add_argument("--only", help="comma-separated line ids to (re)synthesize, e.g. L01,L05; other lines reuse their existing clips")
     ap.add_argument("--no-tts", action="store_true", help="write props without narration")
     args = ap.parse_args()
 
@@ -128,8 +130,19 @@ def main():
     if not args.no_tts:
         VO_DIR.mkdir(parents=True, exist_ok=True)
         print("Narration:")
+        only = {x.strip() for x in args.only.split(",")} if args.only else None
+        if only:
+            unknown = only - {l["id"] for l in TL["lines"]}
+            if unknown:
+                sys.exit(f"unknown line ids: {sorted(unknown)}")
         for line in TL["lines"]:
-            vo.append(fit(line, tts(line, args)))
+            if only is None or line["id"] in only:
+                raw = tts(line, args, force=args.force or only is not None)
+            else:
+                raw = RAW_DIR / f"{line['id']}.mp3"
+                if not raw.exists():
+                    sys.exit(f"{line['id']} has no existing clip ({raw.relative_to(REPO)}); add it to --only")
+            vo.append(fit(line, raw))
         over = [v for v in vo if v["over_by"] > 0]
         if over:
             print("\nWARNING: these lines still overrun their beat slot even at max tempo:")

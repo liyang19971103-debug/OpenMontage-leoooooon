@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, MONO, W, CanvasLayer, Mono, prog, ease, kickPulse, snarePulse, seeded } from "../lib/core";
 
-// 12–16 s. The paradox as two feedback loops, stacked like a split-screen.
+// 10–16 s (180 f). "专治这种怪圈". The paradox as two feedback loops, stacked like a split-screen.
 // Top: INTENT (想睡) pushes → AROUSAL (清醒) rises with it.
 // Bottom: CALM target pushes → hand tremor amplitude rises with it.
 const Meter: React.FC<{ label: string; sub: string; v: number; color: string; x: number; y: number; pulse: number }> = ({ label, sub, v, color, x, y, pulse }) => {
@@ -29,14 +29,14 @@ export const S03Paradox: React.FC<{ at: number }> = ({ at }) => {
   const s = snarePulse(F);
   // top loop: beats 0..3 ; bottom loop: beats 4..7
   const topIn = prog(f, 0, 8);
-  const intent = 0.2 + 0.75 * prog(f, 4, 50, ease.inOut);
-  const arousal = 0.25 + 0.72 * prog(f, 12, 56, ease.in) + 0.02 * k;
-  const botIn = prog(f, 52, 62);
-  const calm = 0.15 + 0.8 * prog(f, 60, 108, ease.inOut);
-  const tremor = prog(f, 66, 112, ease.in);
+  const intent = 0.2 + 0.75 * prog(f, 4, 70, ease.inOut);
+  const arousal = 0.25 + 0.72 * prog(f, 12, 76, ease.in) + 0.02 * k;
+  const botIn = prog(f, 85, 95);
+  const calm = 0.15 + 0.8 * prog(f, 92, 165, ease.inOut);
+  const tremor = prog(f, 98, 170, ease.in);
 
   const hand = (ctx: CanvasRenderingContext2D, lf: number) => {
-    if (lf < 52) return;
+    if (lf < 85) return;
     const x0 = 360, x1 = W - 80, y0 = 1250;
     ctx.strokeStyle = C.red;
     ctx.lineWidth = 4;
@@ -59,7 +59,7 @@ export const S03Paradox: React.FC<{ at: number }> = ({ at }) => {
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 50%, ${red(0.06 + 0.12 * arousal)} 0%, ${C.void} 70%)` }}>
       {/* ── top loop */}
       <div style={{ opacity: topIn }}>
-        <Mono style={{ position: "absolute", left: 80, top: 230, color: C.grey, fontSize: 24 }}>LOOP 01 // 越用力，越反向</Mono>
+        <div style={{ position: "absolute", left: 80, top: 205, fontFamily: SANS, fontWeight: 800, fontSize: 40, color: C.red, letterSpacing: 4 }}>⟳ 怪圈 ①<span style={{ fontFamily: MONO, fontSize: 22, color: C.grey, marginLeft: 20, letterSpacing: 2 }}>越用力，越反向</span></div>
         <div style={{ position: "absolute", left: 0, width: W, top: 290, textAlign: "center", fontFamily: SANS, fontWeight: 900, fontSize: 96, color: C.white, letterSpacing: 6 }}>
           越想睡 <span style={{ color: C.red, display: "inline-block", transform: `translateX(${k * 14}px)` }}>→</span> <span style={{ color: C.red }}>越清醒</span>
         </div>
@@ -76,7 +76,7 @@ export const S03Paradox: React.FC<{ at: number }> = ({ at }) => {
 
       {/* ── bottom loop */}
       <div style={{ opacity: botIn, transform: `translateY(${(1 - botIn) * 40}px)` }}>
-        <Mono style={{ position: "absolute", left: 80, top: 1000, color: C.grey, fontSize: 24 }}>LOOP 02 // 越压，越抖</Mono>
+        <div style={{ position: "absolute", left: 80, top: 985, fontFamily: SANS, fontWeight: 800, fontSize: 40, color: C.red, letterSpacing: 4 }}>⟳ 怪圈 ②<span style={{ fontFamily: MONO, fontSize: 22, color: C.grey, marginLeft: 20, letterSpacing: 2 }}>越压，越抖</span></div>
         <div style={{ position: "absolute", left: 0, width: W, top: 1045, textAlign: "center", fontFamily: SANS, fontWeight: 900, fontSize: 80, color: C.white, letterSpacing: 4 }}>
           越想不紧张 <span style={{ color: C.red }}>→ 手越抖</span>
         </div>

@@ -2,11 +2,11 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, W, FPS, CanvasLayer, Mono, prog, ease, heartPulse, seeded } from "../lib/core";
 
-// 44–50 s. Breakdown. Drums gone. A single ring breathes at a resting
+// 46–52 s. Breakdown. Drums gone. A single ring breathes at a resting
 // 4-second cycle (the pace the viewer should copy tonight). Soft instruction,
 // then the paradoxical line in hollow outline type: 我偏不睡.
-const L1 = 6; // 44.2
-const L2 = 96; // ~47.2 "我偏不睡"
+const L1 = 6; // 46.2
+const L2 = 112; // ~49.7 "我偏不睡" (end of L08)
 
 export const S08Permit: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame();
@@ -50,7 +50,7 @@ export const S08Permit: React.FC<{ at: number }> = ({ at }) => {
 
       <div style={{ position: "absolute", top: 300, width: W, textAlign: "center", fontFamily: SANS, color: C.white, opacity: prog(f, L1, L1 + 18) * (1 - 0.55 * l2) }}>
         <div style={{ fontSize: 70, fontWeight: 300, letterSpacing: 14 }}>今晚躺下</div>
-        <div style={{ fontSize: 70, fontWeight: 300, letterSpacing: 14, marginTop: 18, opacity: prog(f, L1 + 30, L1 + 48) }}>别再催自己</div>
+        <div style={{ fontSize: 70, fontWeight: 300, letterSpacing: 14, marginTop: 18, opacity: prog(f, L1 + 30, L1 + 48) }}>别催自己</div>
       </div>
 
       {/* hollow outline whisper */}
@@ -73,6 +73,25 @@ export const S08Permit: React.FC<{ at: number }> = ({ at }) => {
         }}
       >
         我偏不睡
+      </div>
+      {/* Rx callback: this is the line the prescription promised */}
+      <div
+        style={{
+          position: "absolute",
+          right: 120,
+          top: 960,
+          border: `4px solid ${C.cyan}`,
+          padding: "8px 18px",
+          fontFamily: SANS,
+          fontWeight: 800,
+          fontSize: 34,
+          color: C.cyan,
+          letterSpacing: 4,
+          transform: `rotate(-8deg) scale(${1.6 - 0.6 * prog(f, L2 + 14, L2 + 20, ease.back)})`,
+          opacity: prog(f, L2 + 14, L2 + 18),
+        }}
+      >
+        <span style={{ fontFamily: "Georgia, serif", fontStyle: "italic" }}>Rx</span> 用法
       </div>
       <Mono style={{ position: "absolute", top: 1240, width: W, textAlign: "center", fontSize: 24, color: C.grey, opacity: prog(f, L2 + 24, L2 + 40) }}>
         {"// SLEEP_REQUEST: 已撤回"}

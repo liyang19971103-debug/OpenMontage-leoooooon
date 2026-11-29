@@ -7,19 +7,22 @@ export type VoClip = { id: string; file: string; start: number; duration: number
 
 // Keywords get the accent colour. Red = the "conscious meddling" side, cyan = system side.
 const KEYS: [string, string][] = [
-  ["太想睡了", C.red],
+  ["越睡不着", C.red],
+  ["怪处方", C.cyan],
   ["矛盾意向法", C.cyan],
-  ["CBT-I", C.cyan],
+  ["怪圈", C.red],
   ["越清醒", C.red],
   ["手越抖", C.red],
   ["自动系统", C.cyan],
   ["不归意识管", C.red],
   ["37万亿", C.cyan],
   ["10万次", C.cyan],
-  ["自动运行", C.cyan],
-  ["一次都没管过", C.cyan],
-  ["一管就乱", C.red],
-  ["半夜加班", C.amber],
+  ["没人管", C.cyan],
+  ["反而最稳", C.cyan],
+  ["盯着呼吸", C.red],
+  ["变别扭了", C.red],
+  ["一盯就乱", C.red],
+  ["手动挡", C.red],
   ["我偏不睡", C.cyan],
   ["KPI", C.amber],
   ["放手", C.cyan],
@@ -28,7 +31,7 @@ const KEYS: [string, string][] = [
 // Lines whose full sentence is already the on-screen hero type → no caption (avoid doubling).
 const HIDE = new Set(["L01", "L08", "L10"]);
 // Phrases that the scene already shows as hero type.
-const HIDE_PHRASES = new Set(["你不是睡不着", "你是在半夜加班", "一管就乱"]);
+const HIDE_PHRASES = new Set(["一盯就乱", "切成了手动挡"]);
 
 const splitPhrases = (text: string) => {
   const out: string[] = [];
@@ -43,7 +46,13 @@ const splitPhrases = (text: string) => {
     } else cur += ch;
   }
   if (cur.trim()) out.push(cur.trim());
-  return out;
+  // fold fragments shorter than 3 chars (e.g. "所以") into the next phrase
+  const merged: string[] = [];
+  for (let i = 0; i < out.length; i++) {
+    if ([...out[i]].length < 3 && i + 1 < out.length) out[i + 1] = out[i] + "，" + out[i + 1];
+    else merged.push(out[i]);
+  }
+  return merged;
 };
 
 const estimate = (text: string) => [...text].length / 5.6;

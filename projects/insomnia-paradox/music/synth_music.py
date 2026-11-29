@@ -359,7 +359,40 @@ def sfx_shimmer(t, sec=3.5):
     add(sfx, t, reverb(acc * e / 4, 3.0, 0.5), 0.22)
 
 
+def sfx_press(t):
+    n = int(0.12 * SR)
+    tt = np.arange(n) / SR
+    click = fft_filter(rng.standard_normal(n), 2500, 9000) * np.exp(-tt / 0.004)
+    thump = np.sin(2 * np.pi * np.cumsum(90 + 140 * np.exp(-tt / 0.01)) / SR) * np.exp(-tt / 0.035)
+    add(sfx, t, click * 0.5 + thump * 0.8, 0.5, 0.15)
+    beats["accent"].append({"t": t, "type": "press"})
+
+
+def sfx_scribble(t, sec=0.45):
+    n = int(sec * SR)
+    tt = np.arange(n) / SR
+    raw = fft_filter(rng.standard_normal(n), 1800, 7000)
+    jitter = 0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 13 * tt + 3 * np.sin(2 * np.pi * 3.1 * tt)))
+    e = np.sin(np.pi * tt / sec) ** 0.6
+    add(sfx, t, raw * jitter * e, 0.16, -0.2)
+
+
+def sfx_clunk(t, soft=False):
+    n = int(1.2 * SR)
+    tt = np.arange(n) / SR
+    body = np.sin(2 * np.pi * np.cumsum(55 + 90 * np.exp(-tt / 0.02)) / SR) * np.exp(-tt / 0.18)
+    metal = (np.sin(2 * np.pi * 1850 * tt) + 0.6 * np.sin(2 * np.pi * 2730 * tt)) * np.exp(-tt / 0.05)
+    click = fft_filter(rng.standard_normal(n), 3000, 12000) * np.exp(-tt / 0.003)
+    sig = reverb(body + metal * 0.25 + click * 0.5, 0.9, 0.18)
+    add(sfx, t, softclip(sig, 1.4), 0.4 if soft else 0.85)
+    beats["accent"].append({"t": t, "type": "clunk_soft" if soft else "clunk"})
+
+
 SFX = {
+    "press": sfx_press,
+    "scribble": lambda t: sfx_scribble(t),
+    "clunk": lambda t: sfx_clunk(t),
+    "clunk_soft": lambda t: sfx_clunk(t, True),
     "impact": lambda t: sfx_impact(t),
     "impact_soft": lambda t: sfx_impact(t, True),
     "whoosh": lambda t: sfx_whoosh(t),
@@ -400,6 +433,33 @@ def bars(start, end):
 
 
 # ----------------------------------------------------------------- grooves
+def tick(t, gain=1.0):
+    n = int(0.03 * SR)
+    sig = fft_filter(rng.standard_normal(n), 3500, 14000) * np.exp(-np.arange(n) / SR / 0.004)
+    sig += sine(2600, 0.03)[:n] * np.exp(-np.arange(n) / SR / 0.006) * 0.4
+    add(music, t, sig, 0.3 * gain, 0.25)
+
+
+def g_tick(s, e):
+    """Hook: a clock that speeds up (quarters -> 8ths -> 16ths) until the first hit at 1.25 s."""
+    hit = s + 1.25
+    t = s
+    while t < hit - 1e-6:
+        step = BEAT if t < s + 0.5 else (BEAT / 2 if t < s + 1.0 else STEP)
+        tick(t, 0.6 + 0.4 * (t - s) / 1.25)
+        t += step
+    kick(hit, 1.1)
+    sub(hit, 38, e - hit - 0.02, 0.9)
+    # tense pulse after the hit
+    b = hit + BEAT
+    while b < e - 1e-6:
+        kick(b, 0.8)
+        for k in range(4):
+            hat(b + k * STEP, 0.35)
+        b += BEAT
+    tension_tone(hit, e - hit, note(81), note(85), 1.2)
+
+
 def g_tense(s, e):
     for b in bars(s, e):
         kick(b, 0.9)
@@ -474,7 +534,7 @@ def g_distort(s, e):
 
 
 def g_riser(s, e):
-    # 34–36: kicks in 8ths then 16ths, everything filtered, then a hard cut at 35.5
+    # riser bar: kicks in 8ths then 16ths + snare roll; the hard cut comes from the "cut" cue
     for k in range(4):  # 34.0–35.0: 8th kicks
         kick(s + k * 2 * STEP, 0.6 + 0.08 * k)
     for k in range(4):  # 35.0–35.5: 16th kicks
@@ -536,6 +596,7 @@ def g_resolve(s, e):
 
 
 GROOVES = {
+    "tick": g_tick,
     "tense": g_tense,
     "drive": g_drive,
     "climb": g_climb,
@@ -561,12 +622,12 @@ def main():
     global music
     music *= 0.55 + 0.45 * duck_env
 
-    # hard gate 35.5 -> 36.0 (the "cut" before the drop) with 10 ms ramps
-    a, z = int(35.5 * SR), int(36.0 * SR)
-    ramp = int(0.01 * SR)
-    music[:, a - ramp : a] *= np.linspace(1, 0, ramp)
-    music[:, a:z] = 0
-    # kick at 36 starts the drop cleanly (already in music)
+    # hard gate on every "cut" cue: [t, t+0.5) silent (10 ms ramp in) — the blackout before the drop
+    for cue in [c for c in TL["sfx"] if c["type"] == "cut"]:
+        a, z = int(cue["t"] * SR), int((cue["t"] + 0.5) * SR)
+        ramp = int(0.01 * SR)
+        music[:, a - ramp : a] *= np.linspace(1, 0, ramp)
+        music[:, a:z] = 0
 
     # master: gentle bus glue + fade
     total = int(TL["duration_s"] * SR)

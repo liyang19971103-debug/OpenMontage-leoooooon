@@ -1,70 +1,70 @@
 {
- "_doc": "Single source of truth. Read by music/synth_music.py (audio), audio/prepare_audio.py (VO) and src/*.tsx (visuals). 120 BPM, 30 fps -> 1 beat = 15 frames, 1 bar = 60 frames = 2 s. Every scene, line and cue starts on the beat grid.",
+ "_doc": "Single source of truth. Read by music/synth_music.py (audio -> public/*.wav + lib/data.gen.ts), audio/prepare_audio.py (VO) and the scenes (via lib/data.gen.ts). 120 BPM, 30 fps -> 1 beat = 15 frames, 1 bar = 60 frames = 2 s.",
  "bpm": 120,
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration_s": 59,
+ "duration_s": 61,
  "scenes": [
   {
    "id": "s01_hook",
    "start": 0,
    "end": 4,
-   "subject": "Kinetic type slam + flat EEG trace that spikes into a red ERROR"
+   "subject": "Lock screen 03:12, the 立即入睡 button pressed again and again -> shatters -> 越睡不着"
   },
   {
    "id": "s02_anchor",
    "start": 4,
-   "end": 12,
-   "subject": "Classified clinical dossier decrypting over a points-wave field"
+   "end": 10,
+   "subject": "Playful prescription slip: Rx 矛盾意向法, stamped 睡眠科"
   },
   {
    "id": "s03_paradox",
-   "start": 12,
+   "start": 10,
    "end": 16,
-   "subject": "Two feedback gauges: intent up -> arousal up; calm-intent up -> tremor up"
+   "subject": "怪圈: two feedback loops (intent->arousal, calm->tremor)"
   },
   {
    "id": "s04_autonomic",
    "start": 16,
    "end": 22,
-   "subject": "Body OS process monitor: BREATH / HEARTBEAT / SLEEP owned by AUTONOMIC, conscious = no permission"
+   "subject": "Body OS process monitor; conscious user 管不了"
   },
   {
    "id": "s05_scale",
    "start": 22,
    "end": 30,
-   "subject": "Particle swarm + rolling counters 37万亿 / 10万次, NO SIGNATURE REQUIRED stamp"
+   "subject": "Particles 37万亿 -> pumping heart ring 10万次 -> 全自动 stamp"
   },
   {
    "id": "s06_override",
    "start": 30,
-   "end": 36,
-   "subject": "Red cursor drags into the calm wave -> MANUAL OVERRIDE -> signal corruption -> blackout"
+   "end": 38,
+   "subject": "Live test: watch your breath -> gaze reticle locks on -> 一盯就乱 -> collapse -> blackout"
   },
   {
    "id": "s07_rename",
-   "start": 36,
-   "end": 44,
-   "subject": "Drop: 睡不着 struck out, giant 半夜加班 over a 03:47 overtime punch clock"
+   "start": 38,
+   "end": 46,
+   "subject": "Drop: gear lever slammed AUTO -> MANUAL, 手动挡, engine stalls"
   },
   {
    "id": "s08_permit",
-   "start": 44,
-   "end": 50,
-   "subject": "Breakdown void: one breathing ring, whispered 我偏不睡 in outline type"
+   "start": 46,
+   "end": 52,
+   "subject": "Breakdown: breathing ring, outline 我偏不睡 + Rx stamp"
   },
   {
    "id": "s09_kpi",
-   "start": 50,
-   "end": 54,
-   "subject": "Tonight's KPI list, the 睡着 item is deleted and flies out"
+   "start": 52,
+   "end": 56,
+   "subject": "Tonight's KPI items deleted"
   },
   {
    "id": "s10_release",
-   "start": 54,
-   "end": 59,
-   "subject": "Cursor lets go, chaotic red lines relax into one cyan wave, final quote + 权限已归还"
+   "start": 56,
+   "end": 61,
+   "subject": "Red lines relax into cyan wave, quote, lever back to AUTO"
   }
  ],
  "lines": [
@@ -72,23 +72,22 @@
    "id": "L01",
    "start": 0.15,
    "slot_end": 3.95,
-   "text": "失眠的人，都犯了同一个错——太想睡了。",
-   "delivery": "低沉、笃定、带一点揭秘感，'太想睡了'放慢加重"
+   "text": "越努力，越睡不着。",
+   "delivery": "有力、短促，两个分句之间停半拍"
   },
   {
    "id": "L02",
    "start": 4.1,
-   "slot_end": 11.9,
-   "text": "心理学里有个真实在用的技术，叫“矛盾意向法”，来自失眠认知行为疗法，CBT-I。",
-   "delivery": "可信、清晰，'矛盾意向法'一字一顿",
-   "tts_text": "心理学里有个真实在用的技术，叫“矛盾意向法”，来自失眠认知行为疗法，C B T I。"
+   "slot_end": 9.9,
+   "text": "心理学给失眠开过一张怪处方：矛盾意向法。",
+   "delivery": "带点神秘和好奇，'怪处方'稍重，'矛盾意向法'一字一顿"
   },
   {
    "id": "L03",
-   "start": 12.1,
+   "start": 10.1,
    "slot_end": 15.95,
-   "text": "你越想睡，越清醒；越想不紧张，手越抖。",
-   "delivery": "节奏感，两个分句对称，逐渐紧张"
+   "text": "专治这种怪圈：越想睡，越清醒；越想不紧张，手越抖。",
+   "delivery": "节奏感，两个分句对称"
   },
   {
    "id": "L04",
@@ -101,43 +100,43 @@
    "id": "L05",
    "start": 22.1,
    "slot_end": 29.9,
-   "text": "你身体里37万亿个细胞，心脏一天跳10万次，全是自动运行，你一次都没管过。",
-   "delivery": "数字有分量，'你一次都没管过'放轻，带一点反差",
-   "tts_text": "你身体里三十七万亿个细胞，心脏一天跳十万次，全是自动运行，你一次都没管过。"
+   "text": "37万亿个细胞，一天10万次心跳，全是自己在跑——没人管，反而最稳。",
+   "tts_text": "三十七万亿个细胞，一天十万次心跳，全是自己在跑——没人管，反而最稳。",
+   "delivery": "数字有分量，'没人管，反而最稳'放轻、带反差"
   },
   {
    "id": "L06",
    "start": 30.1,
-   "slot_end": 34.4,
-   "text": "偏偏你最想亲手管的睡觉，一管就乱。",
-   "delivery": "压低，'一管就乱'加重、干脆"
+   "slot_end": 36.4,
+   "text": "不信你现在盯着呼吸——是不是变别扭了？睡觉也一样，一盯就乱。",
+   "delivery": "'不信你现在盯着呼吸'后自然停顿约半秒，'一盯就乱'干脆有力"
   },
   {
    "id": "L07",
-   "start": 36.1,
-   "slot_end": 43.9,
-   "text": "所以，你不是睡不着。你是在半夜加班，硬管一件本来就不归你管的事。",
-   "delivery": "落拍后有力，'半夜加班'是金句重音，后半句略带调侃"
+   "start": 38.1,
+   "slot_end": 45.9,
+   "text": "所以，失眠的真相是：你把睡觉，切成了手动挡。",
+   "delivery": "落拍后有力，'手动挡'是金句重音"
   },
   {
    "id": "L08",
-   "start": 44.3,
-   "slot_end": 49.9,
-   "text": "今晚躺下，别再催自己。心里默念：我偏不睡。",
+   "start": 46.3,
+   "slot_end": 51.9,
+   "text": "今晚躺下，别催自己，默念处方上那句：我偏不睡。",
    "delivery": "轻、慢、温柔，'我偏不睡'像耳语"
   },
   {
    "id": "L09",
-   "start": 50.1,
-   "slot_end": 53.95,
+   "start": 52.1,
+   "slot_end": 55.95,
    "text": "不是真熬夜，只是把睡觉，从KPI里撤下来。",
-   "delivery": "轻松、俏皮",
-   "tts_text": "不是真熬夜，只是把睡觉，从K P I里撤下来。"
+   "tts_text": "不是真熬夜，只是把睡觉，从K P I里撤下来。",
+   "delivery": "轻松、俏皮"
   },
   {
    "id": "L10",
-   "start": 54.4,
-   "slot_end": 58.6,
+   "start": 56.4,
+   "slot_end": 60.6,
    "text": "放手，才是最高级的控制。",
    "delivery": "最慢、最稳，'放手'后停半拍"
   }
@@ -147,17 +146,17 @@
    "name": "hook",
    "start": 0,
    "end": 4,
-   "groove": "tense"
+   "groove": "tick"
   },
   {
    "name": "anchor",
    "start": 4,
-   "end": 12,
+   "end": 10,
    "groove": "drive"
   },
   {
    "name": "paradox",
-   "start": 12,
+   "start": 10,
    "end": 16,
    "groove": "climb"
   },
@@ -174,53 +173,79 @@
    "groove": "build"
   },
   {
-   "name": "override",
+   "name": "attend",
    "start": 30,
-   "end": 34,
+   "end": 32,
+   "groove": "heartbeat"
+  },
+  {
+   "name": "override",
+   "start": 32,
+   "end": 36,
    "groove": "distort"
   },
   {
    "name": "predrop",
-   "start": 34,
-   "end": 36,
+   "start": 36,
+   "end": 38,
    "groove": "riser"
   },
   {
    "name": "rename",
-   "start": 36,
-   "end": 44,
+   "start": 38,
+   "end": 46,
    "groove": "drop"
   },
   {
    "name": "permit",
-   "start": 44,
-   "end": 50,
+   "start": 46,
+   "end": 52,
    "groove": "breakdown"
   },
   {
    "name": "kpi",
-   "start": 50,
-   "end": 54,
+   "start": 52,
+   "end": 56,
    "groove": "light"
   },
   {
    "name": "release",
-   "start": 54,
-   "end": 59,
+   "start": 56,
+   "end": 61,
    "groove": "resolve"
   }
  ],
  "sfx": [
   {
    "t": 0.0,
+   "type": "impact_soft"
+  },
+  {
+   "t": 0.25,
+   "type": "press"
+  },
+  {
+   "t": 0.5,
+   "type": "press"
+  },
+  {
+   "t": 0.75,
+   "type": "press"
+  },
+  {
+   "t": 1.0,
+   "type": "press"
+  },
+  {
+   "t": 1.25,
+   "type": "glitch"
+  },
+  {
+   "t": 1.25,
    "type": "impact"
   },
   {
    "t": 2.5,
-   "type": "glitch"
-  },
-  {
-   "t": 3.0,
    "type": "alarm"
   },
   {
@@ -229,22 +254,26 @@
   },
   {
    "t": 5.0,
-   "type": "blip"
+   "type": "scribble"
   },
   {
-   "t": 6.5,
-   "type": "blip"
+   "t": 6.0,
+   "type": "scribble"
   },
   {
    "t": 7.0,
-   "type": "decode"
+   "type": "scribble"
   },
   {
-   "t": 10.0,
+   "t": 8.0,
+   "type": "scribble"
+  },
+  {
+   "t": 9.0,
    "type": "stamp"
   },
   {
-   "t": 12.0,
+   "t": 10.0,
    "type": "whoosh"
   },
   {
@@ -265,55 +294,68 @@
   },
   {
    "t": 30.0,
+   "type": "blip"
+  },
+  {
+   "t": 32.0,
    "type": "impact"
   },
   {
-   "t": 31.0,
-   "type": "glitch"
-  },
-  {
-   "t": 32.5,
+   "t": 33.0,
    "type": "glitch"
   },
   {
    "t": 34.0,
-   "type": "riser"
-  },
-  {
-   "t": 35.5,
-   "type": "cut"
-  },
-  {
-   "t": 36.0,
    "type": "impact"
   },
   {
+   "t": 34.5,
+   "type": "glitch"
+  },
+  {
+   "t": 36.0,
+   "type": "riser"
+  },
+  {
    "t": 37.5,
-   "type": "strike"
+   "type": "cut"
+  },
+  {
+   "t": 38.0,
+   "type": "impact"
+  },
+  {
+   "t": 38.0,
+   "type": "clunk"
   },
   {
    "t": 39.0,
    "type": "stamp"
   },
   {
-   "t": 44.0,
+   "t": 46.0,
    "type": "reverse"
   },
   {
-   "t": 50.0,
+   "t": 52.0,
    "type": "blip"
   },
   {
-   "t": 51.5,
+   "t": 53.5,
    "type": "delete"
   },
   {
-   "t": 54.0,
+   "t": 56.0,
    "type": "impact_soft"
   },
   {
-   "t": 55.5,
+   "t": 57.0,
+   "type": "clunk_soft"
+  },
+  {
+   "t": 57.5,
    "type": "shimmer"
   }
- ]
+ ],
+ "title": "越努力，越睡不着"
 }

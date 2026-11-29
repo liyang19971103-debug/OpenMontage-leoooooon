@@ -1,4 +1,4 @@
-# 《失眠的人都太想睡了》— 9:16 · 59 s · Remotion atelier
+# 《越努力，越睡不着》— 9:16 · 61 s · Remotion atelier
 
 Status: **render-ready**. Visuals, score and SFX are done and committed. Only the narration still has to be
 generated, and it must be generated on your machine because the Doubao keys live in your local `.env`.
@@ -8,10 +8,13 @@ generated, and it must be generated on your machine because the Doubao keys live
 ```bash
 local/run python projects/insomnia-paradox/audio/prepare_audio.py
 ```
-This generates 10 Doubao TTS clips, trims silence, normalizes loudness to -16 LUFS, speeds up any clip that
+If you already generated narration for an earlier cut, only re-synthesize the changed lines:
+`--only L01,L02,L03,L05,L06,L07,L08` (the others are reused and re-timed).
+
+The script generates 10 Doubao TTS clips, trims silence, normalizes loudness to -16 LUFS, speeds up any clip that
 overruns its beat slot (max 1.18×) and writes `artifacts/props.json`. Useful flags:
 `--voice <SpeakerID>`, `--speech-rate 12` (the default; raise it if a slot warning appears),
-`--model-id doubao-seed-tts-3.0 --instructions` (passes each line's delivery note to 3.0), `--force` (re-synthesize).
+`--model-id doubao-seed-tts-3.0 --instructions` (passes each line's delivery note to 3.0), `--force` (re-synthesize everything). A line in `timeline.json` may carry its own `"speech_rate"`.
 
 ```bash
 local/run python projects/insomnia-paradox/render.py --draft

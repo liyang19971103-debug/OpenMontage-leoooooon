@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "scene_plan",
   "status": "completed",
-  "timestamp": "2026-11-29T12:41:10.879467+00:00",
+  "timestamp": "2026-11-29T13:27:18.403448+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -15,72 +15,72 @@
         {
           "id": "s01_hook",
           "type": "animation",
-          "description": "Kinetic type slam + flat EEG trace that spikes into a red ERROR",
+          "description": "Lock screen 03:12, the \u7acb\u5373\u5165\u7761 button pressed again and again -> shatters -> \u8d8a\u7761\u4e0d\u7740",
           "start_seconds": 0,
           "end_seconds": 4
         },
         {
           "id": "s02_anchor",
           "type": "animation",
-          "description": "Classified clinical dossier decrypting over a points-wave field",
+          "description": "Playful prescription slip: Rx \u77db\u76fe\u610f\u5411\u6cd5, stamped \u7761\u7720\u79d1",
           "start_seconds": 4,
-          "end_seconds": 12
+          "end_seconds": 10
         },
         {
           "id": "s03_paradox",
           "type": "animation",
-          "description": "Two feedback gauges: intent up -> arousal up; calm-intent up -> tremor up",
-          "start_seconds": 12,
+          "description": "\u602a\u5708: two feedback loops (intent->arousal, calm->tremor)",
+          "start_seconds": 10,
           "end_seconds": 16
         },
         {
           "id": "s04_autonomic",
           "type": "animation",
-          "description": "Body OS process monitor: BREATH / HEARTBEAT / SLEEP owned by AUTONOMIC, conscious = no permission",
+          "description": "Body OS process monitor; conscious user \u7ba1\u4e0d\u4e86",
           "start_seconds": 16,
           "end_seconds": 22
         },
         {
           "id": "s05_scale",
           "type": "animation",
-          "description": "Particle swarm + rolling counters 37\u4e07\u4ebf / 10\u4e07\u6b21, NO SIGNATURE REQUIRED stamp",
+          "description": "Particles 37\u4e07\u4ebf -> pumping heart ring 10\u4e07\u6b21 -> \u5168\u81ea\u52a8 stamp",
           "start_seconds": 22,
           "end_seconds": 30
         },
         {
           "id": "s06_override",
           "type": "animation",
-          "description": "Red cursor drags into the calm wave -> MANUAL OVERRIDE -> signal corruption -> blackout",
+          "description": "Live test: watch your breath -> gaze reticle locks on -> \u4e00\u76ef\u5c31\u4e71 -> collapse -> blackout",
           "start_seconds": 30,
-          "end_seconds": 36
+          "end_seconds": 38
         },
         {
           "id": "s07_rename",
           "type": "animation",
-          "description": "Drop: \u7761\u4e0d\u7740 struck out, giant \u534a\u591c\u52a0\u73ed over a 03:47 overtime punch clock",
-          "start_seconds": 36,
-          "end_seconds": 44
+          "description": "Drop: gear lever slammed AUTO -> MANUAL, \u624b\u52a8\u6321, engine stalls",
+          "start_seconds": 38,
+          "end_seconds": 46
         },
         {
           "id": "s08_permit",
           "type": "animation",
-          "description": "Breakdown void: one breathing ring, whispered \u6211\u504f\u4e0d\u7761 in outline type",
-          "start_seconds": 44,
-          "end_seconds": 50
+          "description": "Breakdown: breathing ring, outline \u6211\u504f\u4e0d\u7761 + Rx stamp",
+          "start_seconds": 46,
+          "end_seconds": 52
         },
         {
           "id": "s09_kpi",
           "type": "animation",
-          "description": "Tonight's KPI list, the \u7761\u7740 item is deleted and flies out",
-          "start_seconds": 50,
-          "end_seconds": 54
+          "description": "Tonight's KPI items deleted",
+          "start_seconds": 52,
+          "end_seconds": 56
         },
         {
           "id": "s10_release",
           "type": "animation",
-          "description": "Cursor lets go, chaotic red lines relax into one cyan wave, final quote + \u6743\u9650\u5df2\u5f52\u8fd8",
-          "start_seconds": 54,
-          "end_seconds": 59
+          "description": "Red lines relax into cyan wave, quote, lever back to AUTO",
+          "start_seconds": 56,
+          "end_seconds": 61
         }
       ]
     }

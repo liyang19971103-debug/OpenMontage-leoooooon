@@ -1,77 +1,79 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SANS, MONO, W, H, CanvasLayer, GlitchText, Mono, prog, ease, kickPulse, seeded } from "../lib/core";
+import { C, SANS, W, H, FPS, CanvasLayer, GlitchText, Mono, prog, ease, kickPulse, seeded } from "../lib/core";
 
-// 30–36 s. Override. The calm cyan autonomic wave; a red cursor ("you")
-// grabs it and starts steering — the signal corrupts (scanline displacement
-// + block glitch, after Atlas scanline-displacement / three.js
-// postprocessing_glitch). 34–35.5 riser into total corruption, 35.5 blackout.
-const GRAB = 30;
-const BIG2 = 62;
-const RISER = 120;
-const BLACK = 165;
-
-const cursorPos = (lf: number): [number, number] => {
-  if (lf < GRAB) {
-    const p = ease.inOut(Math.min(1, lf / GRAB));
-    return [90 + (540 - 90) * p, 1350 + (780 - 1350) * p];
-  }
-  const t = (lf - GRAB) / 30;
-  // jerky steering: mixed sines + stepped noise
-  const n = (seeded(`cur${Math.floor(lf / 3)}`) - 0.5) * 60 * Math.min(1, t);
-  return [540 + Math.sin(t * 2.3) * 220 + n, 780 + Math.sin(t * 3.7) * 160 + n * 0.6];
-};
+// 30–38 s (240 f). Live test: "不信你现在盯着呼吸——是不是变别扭了？睡觉也一样，一盯就乱。"
+// 0–60   calm breathing wave, the viewer is invited to watch their breath
+// 60     a gaze reticle locks on → the rhythm stutters and reddens
+// 120    一盯就乱 slams; Chinese error log
+// 180    collapse (scanline displacement + block glitch, after Atlas
+//        scanline-displacement / three.js postprocessing_glitch)
+// 225    blackout (the music cut), drop lands on S07
+const LOCK = 60; // 32.0 s
+const BIG = 120; // 34.0 s
+const RISER = 180; // 36.0 s
+const BLACK = 225; // 37.5 s
+const CY = 820;
 
 const LOG = [
-  { at: 34, t: "WARN  呼吸  乱了" },
-  { at: 49, t: "ERR   心跳  +38%" },
-  { at: 64, t: "ERR   大脑  越来越清醒" },
-  { at: 79, t: "ERR   睡意  被锁死" },
-  { at: 94, t: "FATAL 手动模式 · 失控" },
+  { at: 126, t: "WARN  呼吸  节奏乱了", warn: true },
+  { at: 141, t: "ERR   呼吸  忘了怎么喘" },
+  { at: 156, t: "ERR   大脑  越来越清醒" },
+  { at: 171, t: "ERR   睡意  被锁死" },
 ];
+
+const reticlePos = (lf: number): [number, number] => {
+  const p = ease.out(Math.min(1, Math.max(0, (lf - LOCK + 14) / 14)));
+  const tx = 540 + (lf > LOCK ? Math.sin(lf * 0.31) * 8 : 0);
+  return [W + 200 + (tx - W - 200) * p, 1500 + (CY - 1500) * p];
+};
 
 export const S06Override: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame();
   const F = f + at;
   const k = kickPulse(F);
-  const corrupt = prog(f, GRAB, RISER, ease.in);
+  const watched = prog(f, LOCK, BIG, ease.in); // 0..1 how disturbed the breath is
+  const corrupt = prog(f, BIG, RISER, ease.in);
   const riser = prog(f, RISER, BLACK, ease.in);
-  const [cx, cy] = cursorPos(f);
+  const [rx, ry] = reticlePos(f);
 
   const wave = (ctx: CanvasRenderingContext2D, lf: number) => {
-    const [px, py] = cursorPos(lf);
-    const grabbed = lf >= GRAB;
-    const cor = prog(lf, GRAB, RISER, ease.in);
-    const lines = 1 + Math.floor(cor * 6 + prog(lf, RISER, BLACK) * 8);
+    const w = prog(lf, LOCK, BIG, ease.in);
+    const cor = prog(lf, BIG, RISER, ease.in);
+    const ris = prog(lf, RISER, BLACK, ease.in);
+    const lines = 1 + Math.floor(cor * 5 + ris * 9);
+    const t0 = (lf + at) / FPS;
     for (let L = 0; L < lines; L++) {
-      ctx.beginPath();
-      const col = cor > 0.15 || L > 0 ? C.red : C.cyan;
-      ctx.strokeStyle = col;
+      const mix = Math.min(1, w * 1.4);
+      const r = Math.round(57 + (255 - 57) * mix), g = Math.round(243 + (45 - 243) * mix), b = Math.round(255 + (85 - 255) * mix);
+      ctx.strokeStyle = `rgb(${r},${g},${b})`;
       ctx.globalAlpha = L === 0 ? 1 : 0.45;
-      ctx.lineWidth = L === 0 ? 5 : 2;
-      ctx.shadowColor = col;
+      ctx.lineWidth = L === 0 ? 6 : 2;
+      ctx.shadowColor = ctx.strokeStyle;
       ctx.shadowBlur = 18;
+      ctx.beginPath();
       for (let x = 0; x <= W; x += 4) {
-        const t = x * 0.012 + lf * 0.08;
-        let y = 780 + Math.sin(t) * 70 + Math.sin(t * 0.37 + 1) * 30;
-        if (grabbed) {
-          const infl = Math.exp(-((x - px) ** 2) / 50000);
-          y += (py - 780) * infl;
-          const n = seeded(`w${L}-${Math.floor(x / 10)}-${Math.floor(lf / 2)}`) - 0.5;
-          y += n * (cor * 380 + L * 40) * (0.3 + 0.7 * infl);
+        // time at this pixel (scrolls right→left), 4 s breathing cycle
+        let tt = t0 - (W - x) / W * 5;
+        // being watched: the rhythm gets quantised (stutter) and jittered
+        if (w > 0) {
+          const q = 0.05 + 0.4 * w;
+          tt = tt * (1 - w) + Math.floor(tt / q) * q * w;
         }
+        let y = CY - Math.sin((tt * Math.PI * 2) / 4) * 130 * (1 - 0.35 * w);
+        const n = seeded(`b${L}-${Math.floor(x / 10)}-${Math.floor(lf / 2)}`) - 0.5;
+        y += n * (w * 60 + cor * 380 + ris * 300 + L * 30);
         if (x === 0) ctx.moveTo(x, y);
         else ctx.lineTo(x, y);
       }
       ctx.stroke();
     }
     ctx.globalAlpha = 1;
-    // block glitch slices
-    const blocks = Math.floor(cor * 10 + prog(lf, RISER, BLACK) * 30);
-    for (let b = 0; b < blocks; b++) {
-      const r = (s: string) => seeded(`blk${b}-${s}-${Math.floor(lf / 2)}`);
-      ctx.fillStyle = r("c") > 0.5 ? "rgba(255,45,85,0.55)" : "rgba(57,243,255,0.35)";
-      ctx.fillRect(r("x") * W, r("y") * H, 80 + r("w") * 500, 6 + r("h") * 40);
+    const blocks = Math.floor(cor * 10 + ris * 30);
+    for (let bk = 0; bk < blocks; bk++) {
+      const rr = (s: string) => seeded(`blk${bk}-${s}-${Math.floor(lf / 2)}`);
+      ctx.fillStyle = rr("c") > 0.5 ? "rgba(255,45,85,0.55)" : "rgba(57,243,255,0.35)";
+      ctx.fillRect(rr("x") * W, rr("y") * H, 80 + rr("w") * 500, 6 + rr("h") * 40);
     }
   };
 
@@ -83,53 +85,74 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
     );
   }
 
-  const zoom = 1 + riser * 0.7 + k * 0.015;
-  const split = 4 + corrupt * 10 + riser * 40;
+  const inhale = Math.sin((((F / FPS) * Math.PI * 2) / 4)) > 0;
+  const zoom = 1 + riser * 0.7 + k * 0.012 * (f >= LOCK ? 1 : 0);
+  const split = (f >= LOCK ? 3 : 0) + corrupt * 10 + riser * 40;
   const strobe = riser > 0 && Math.floor(f / 2) % 2 === 0 ? 0.25 * riser : 0;
+  const lockP = prog(f, LOCK - 2, LOCK + 6, ease.back);
+
   return (
     <AbsoluteFill style={{ background: C.void, overflow: "hidden" }}>
       <AbsoluteFill style={{ transform: `scale(${zoom})` }}>
-        <CanvasLayer draw={wave} style={{ transform: `translateX(${-split}px)`, mixBlendMode: "screen", opacity: 0.6 }} />
-        <CanvasLayer draw={wave} style={{ transform: `translateX(${split}px)`, mixBlendMode: "screen", opacity: 0.6, filter: "hue-rotate(160deg)" }} />
+        <CanvasLayer draw={wave} style={{ transform: `translateX(${-split}px)`, mixBlendMode: "screen", opacity: split ? 0.55 : 0 }} />
+        <CanvasLayer draw={wave} style={{ transform: `translateX(${split}px)`, mixBlendMode: "screen", opacity: split ? 0.55 : 0, filter: "hue-rotate(160deg)" }} />
         <CanvasLayer draw={wave} />
 
-        {/* cursor */}
-        <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-          <g transform={`translate(${cx},${cy}) scale(${f >= GRAB ? 1.15 : 1})`}>
-            <path d="M0 0 L0 64 L16 49 L28 76 L40 70 L28 44 L50 44 Z" fill={C.red} stroke="#fff" strokeWidth={3} />
-          </g>
-          <text x={cx + 58} y={cy + 30} fill={C.red} fontFamily={MONO} fontSize={26}>
-            {f >= GRAB ? "你 · 手动让自己睡" : "你的意识"}
-          </text>
-        </svg>
+        {/* breath label (calm phase) */}
+        <div style={{ position: "absolute", top: CY + 190, width: W, textAlign: "center", fontFamily: SANS, fontSize: 44, letterSpacing: 20, color: C.cyan, opacity: (1 - watched) * prog(f, 10, 20) }}>
+          {inhale ? "吸 ——" : "—— 呼"}
+        </div>
 
-        <div style={{ position: "absolute", top: 230, width: W, textAlign: "center", opacity: prog(f, GRAB, GRAB + 6) }}>
-          <Mono style={{ color: C.red, fontSize: 34, letterSpacing: 8 }}>{"▲ 切换为手动模式 ▲"}</Mono>
+        {/* gaze reticle */}
+        {f >= LOCK - 14 && (
+          <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+            <g transform={`translate(${rx},${ry}) scale(${1.6 - 0.6 * lockP})`}>
+              {[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx2, sy2], i) => (
+                <path key={i} d={`M ${sx2 * 110} ${sy2 * 70} L ${sx2 * 110} ${sy2 * 110} L ${sx2 * 70} ${sy2 * 110}`} stroke={C.red} strokeWidth={6} fill="none" />
+              ))}
+              <line x1={-26} y1={0} x2={26} y2={0} stroke={C.red} strokeWidth={3} />
+              <line x1={0} y1={-26} x2={0} y2={26} stroke={C.red} strokeWidth={3} />
+              <circle r={8} fill="none" stroke={C.red} strokeWidth={3} />
+            </g>
+            <text x={rx + 128} y={ry - 92} fill={C.red} fontFamily={SANS} fontSize={30} fontWeight={700}>
+              注视中
+            </text>
+          </svg>
+        )}
+
+        <div style={{ position: "absolute", top: 220, width: W, textAlign: "center", opacity: prog(f, LOCK, LOCK + 6) }}>
+          <Mono style={{ color: C.red, fontSize: 32, letterSpacing: 8 }}>{"▲ 检测到人工干预 ▲"}</Mono>
+        </div>
+
+        {/* hero text */}
+        <div style={{ position: "absolute", top: 320, width: W, display: "flex", flexDirection: "column", alignItems: "center" }}>
+          {f < LOCK && (
+            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 96, color: C.white, letterSpacing: 6, opacity: prog(f, 4, 14), transform: `translateY(${(1 - prog(f, 4, 14)) * 30}px)` }}>
+              现在，盯着你的呼吸
+            </div>
+          )}
+          {f >= LOCK && f < BIG && (
+            <GlitchText amount={0.12 + watched * 0.3} seed="bbn" style={{ fontFamily: SANS, fontWeight: 900, fontSize: 104, letterSpacing: 6, opacity: prog(f, LOCK + 2, LOCK + 10) }}>
+              是不是变别扭了？
+            </GlitchText>
+          )}
+          {f >= BIG && (
+            <div style={{ transform: `scale(${2 - prog(f, BIG, BIG + 7, ease.back)})` }}>
+              <GlitchText amount={0.4 + riser} seed="ydjl" color={C.red} style={{ fontFamily: SANS, fontWeight: 900, fontSize: 200, letterSpacing: 10, textShadow: `0 0 50px ${C.redDim}` }}>
+                一盯就乱
+              </GlitchText>
+            </div>
+          )}
         </div>
 
         {/* error log */}
-        <div style={{ position: "absolute", left: 70, top: 1000 }}>
+        <div style={{ position: "absolute", left: 80, top: 1080 }}>
           {LOG.map((l) =>
             f >= l.at ? (
-              <Mono key={l.t} style={{ color: l.t.startsWith("WARN") ? C.amber : C.red, fontSize: 24, marginBottom: 10, opacity: prog(f, l.at, l.at + 4) }}>
+              <div key={l.t} style={{ fontFamily: SANS, fontWeight: 600, color: l.warn ? C.amber : C.red, fontSize: 32, marginBottom: 12, opacity: prog(f, l.at, l.at + 4), whiteSpace: "pre" }}>
                 {l.t}
-              </Mono>
+              </div>
             ) : null,
-          )}
-        </div>
-
-        <div style={{ position: "absolute", top: 330, width: W, display: "flex", flexDirection: "column", alignItems: "center" }}>
-          {f >= 10 && (
-            <GlitchText amount={0.1 + corrupt * 0.5} seed="qs" style={{ fontFamily: SANS, fontWeight: 900, fontSize: 110, letterSpacing: 8, opacity: prog(f, 10, 18) }}>
-              你最想管的：睡觉
-            </GlitchText>
-          )}
-          {f >= BIG2 && (
-            <div style={{ transform: `scale(${2 - prog(f, BIG2, BIG2 + 7, ease.back)})`, marginTop: 10 }}>
-              <GlitchText amount={0.4 + riser} seed="sk" color={C.red} style={{ fontFamily: SANS, fontWeight: 900, fontSize: 190, letterSpacing: 8, textShadow: `0 0 50px ${C.redDim}` }}>
-                一管就乱
-              </GlitchText>
-            </div>
           )}
         </div>
       </AbsoluteFill>

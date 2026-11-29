@@ -1,102 +1,86 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SANS, MONO, W, GlitchText, Mono, prog, ease, kickPulse, snarePulse, KineticLine } from "../lib/core";
+import { C, SANS, W, GlitchText, Mono, prog, ease, kickPulse, snarePulse, seeded } from "../lib/core";
+import { GearShift } from "../lib/gear";
 
-// 36–44 s. The drop + the rename. "睡不着" gets struck out as a mislabel;
-// the real name slams in: 半夜加班 — with a punch clock reading 03:47.
-const STRIKE = 45; // 37.5 s
-const SLAM = 90; // 39.0 s
-const TAIL = 162; // ~41.4 s
+// 38–46 s. The drop + the rename: "所以，失眠的真相是：你把睡觉，切成了手动挡。"
+// The lever is slammed AUTO → MANUAL on the drop, 手动挡 lands on the next
+// beat, the "sleep engine" redlines and stalls. Red = the conscious side.
+const SHIFT = [3, 9]; // frames
+const WORD = 30; // 39.0 s
+const HUD = [
+  { at: 90, t: "当前驾驶员：你的意识" },
+  { at: 105, t: "自动驾驶：已关闭" },
+  { at: 120, t: "入睡：反复熄火" },
+];
 
 export const S07Rename: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame();
   const F = f + at;
   const k = kickPulse(F);
   const s = snarePulse(F);
-  const strike = prog(f, STRIKE, STRIKE + 6, ease.out);
-  const slam = prog(f, SLAM, SLAM + 6, ease.back);
-  const phase2 = f >= SLAM;
-  const flash = Math.max(0, 1 - f / 5) + (phase2 ? Math.max(0, 1 - (f - SLAM) / 5) * 0.9 : 0);
-  const colon = Math.floor(F / 15) % 2 === 0;
-  const speed = (F * 38) % 160;
+  const shift = prog(f, SHIFT[0], SHIFT[1], ease.back);
+  const shake = Math.max(0, 1 - Math.abs(f - SHIFT[1]) / 10) * (f >= SHIFT[0] ? 1 : 0);
+  const sx = (seeded(`g7x${f}`) - 0.5) * 36 * shake;
+  const sy = (seeded(`g7y${f}`) - 0.5) * 36 * shake;
+  const word = prog(f, WORD, WORD + 6, ease.back);
+  const flash = Math.max(0, 1 - f / 5) + (f >= WORD ? Math.max(0, 1 - (f - WORD) / 4) * 0.7 : 0);
+  const speed = (F * 40) % 160;
+
+  // tachometer needle: thrashes in the red zone, drops to 0 on "stall" every bar
+  const barPhase = (f % 60) / 60;
+  const stalled = f > 60 && barPhase > 0.78;
+  const needle = stalled ? -100 : 55 + 30 * Math.sin(f * 0.9) + 15 * (seeded(`nd${Math.floor(f / 2)}`) - 0.5) + 20 * k;
 
   return (
-    <AbsoluteFill style={{ background: phase2 ? "#0D0702" : C.void, overflow: "hidden", transform: `scale(${1 + k * 0.018})` }}>
-      {/* speed lines grid */}
-      <AbsoluteFill
-        style={{
-          opacity: phase2 ? 0.55 : 0.25,
-          backgroundImage: `linear-gradient(${phase2 ? "rgba(255,176,32,0.14)" : "rgba(57,243,255,0.1)"} 2px, transparent 2px)`,
-          backgroundSize: `100% 160px`,
-          backgroundPosition: `0 ${speed}px`,
-        }}
-      />
-      <AbsoluteFill style={{ background: phase2 ? C.amber : C.white, opacity: s * 0.12 }} />
+    <AbsoluteFill style={{ background: "#0E0306", overflow: "hidden", transform: `translate(${sx}px, ${sy}px) scale(${1 + k * 0.018})` }}>
+      <AbsoluteFill style={{ opacity: 0.5, backgroundImage: "linear-gradient(rgba(255,45,85,0.13) 2px, transparent 2px)", backgroundSize: "100% 160px", backgroundPosition: `0 ${speed}px` }} />
+      <AbsoluteFill style={{ background: C.red, opacity: s * 0.1 }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 35%, rgba(255,45,85,0.14), transparent 60%)" }} />
 
-      {!phase2 && (
-        <div style={{ position: "absolute", top: 420, width: W, textAlign: "center" }}>
-          <KineticLine text="你不是" start={0} stagger={2} style={{ fontFamily: SANS, fontSize: 76, fontWeight: 700, color: C.grey, letterSpacing: 10 }} />
-          <div style={{ position: "relative", display: "inline-block", marginTop: 20 }}>
-            <GlitchText amount={strike * 0.6} seed="sbz" color={strike > 0.5 ? "rgba(234,246,255,0.35)" : C.white} style={{ fontFamily: SANS, fontSize: 240, fontWeight: 900, letterSpacing: 14 }}>
-              睡不着
-            </GlitchText>
-            <div
-              style={{
-                position: "absolute",
-                left: -30,
-                top: "52%",
-                height: 22,
-                width: `${strike * 112}%`,
-                background: C.red,
-                transform: "rotate(-6deg)",
-                transformOrigin: "left center",
-                boxShadow: `0 0 30px ${C.red}`,
-              }}
-            />
-          </div>
-          <Mono style={{ color: C.red, fontSize: 30, marginTop: 30, opacity: strike, letterSpacing: 6 }}>{"✕ 错误归因 / MISLABELED"}</Mono>
+      {/* the lever */}
+      <div style={{ position: "absolute", top: 250, width: W, display: "flex", justifyContent: "center" }}>
+        <GearShift p={shift} scale={1.25} />
+      </div>
+      <Mono style={{ position: "absolute", top: 640, width: W, textAlign: "center", color: C.red, fontSize: 28, letterSpacing: 6, opacity: prog(f, SHIFT[1], SHIFT[1] + 6) }}>
+        {"MODE ▸ MANUAL"}
+      </Mono>
+
+      {/* the name */}
+      {f >= WORD && (
+        <div style={{ position: "absolute", top: 690, width: W, display: "flex", justifyContent: "center", transform: `scale(${(2.3 - 1.3 * word) * (1 + k * 0.03)})`, opacity: word }}>
+          <GlitchText amount={Math.max(0.06, 1 - (f - WORD) / 10)} seed="sdd" color={C.red} style={{ fontFamily: SANS, fontSize: 250, fontWeight: 900, letterSpacing: 14, textShadow: `0 0 70px ${C.redDim}` }}>
+            手动挡
+          </GlitchText>
         </div>
       )}
 
-      {phase2 && (
-        <>
-          <div style={{ position: "absolute", top: 260, width: W, textAlign: "center", fontFamily: SANS, fontSize: 76, fontWeight: 700, color: C.white, letterSpacing: 10, opacity: prog(f, SLAM - 4, SLAM + 2) }}>
-            你是在
-          </div>
-          <div style={{ position: "absolute", top: 360, width: W, display: "flex", justifyContent: "center", transform: `scale(${(2.4 - 1.4 * slam) * (1 + k * 0.03)})` }}>
-            <GlitchText
-              amount={Math.max(0.06, 1 - (f - SLAM) / 10)}
-              seed="bylb"
-              color={C.amber}
-              style={{ fontFamily: SANS, fontSize: 230, fontWeight: 900, letterSpacing: 8, textShadow: `0 0 70px rgba(255,176,32,0.55)` }}
-            >
-              半夜加班
-            </GlitchText>
-          </div>
+      {/* tachometer */}
+      <div style={{ position: "absolute", left: 90, top: 1010, width: 380, height: 260, opacity: prog(f, WORD + 10, WORD + 20) }}>
+        <svg width={380} height={230}>
+          <path d="M 30 200 A 160 160 0 0 1 350 200" stroke="rgba(234,246,255,0.18)" strokeWidth={14} fill="none" />
+          <path d="M 296 87 A 160 160 0 0 1 350 200" stroke={C.red} strokeWidth={14} fill="none" />
+          {Array.from({ length: 9 }).map((_, i) => {
+            const a = Math.PI + (i / 8) * Math.PI;
+            return <line key={i} x1={190 + Math.cos(a) * 135} y1={200 + Math.sin(a) * 135} x2={190 + Math.cos(a) * 150} y2={200 + Math.sin(a) * 150} stroke="rgba(234,246,255,0.5)" strokeWidth={3} />;
+          })}
+          <g transform={`rotate(${needle}, 190, 200)`}>
+            <line x1={190} y1={200} x2={190} y2={62} stroke={stalled ? C.grey : C.white} strokeWidth={5} strokeLinecap="round" />
+          </g>
+          <circle cx={190} cy={200} r={12} fill={C.red} />
+        </svg>
+        <div style={{ textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 34, color: stalled ? C.white : C.red, marginTop: -8 }}>入睡引擎：{stalled ? "熄火" : "过载"}</div>
+      </div>
 
-          {/* punch clock */}
-          <div style={{ position: "absolute", left: 140, right: 140, top: 720, height: 250, border: `3px solid ${C.amber}`, background: "rgba(255,176,32,0.06)", opacity: prog(f, SLAM + 8, SLAM + 16) }}>
-            <Mono style={{ position: "absolute", left: 26, top: 18, color: C.amber, fontSize: 22 }}>{"PUNCH CLOCK // 打卡"}</Mono>
-            <Mono style={{ position: "absolute", right: 26, top: 18, color: Math.floor(F / 10) % 2 ? C.red : C.amber, fontSize: 22 }}>{"● OVERTIME"}</Mono>
-            <div style={{ position: "absolute", top: 58, width: "100%", textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 140, color: C.amber, letterSpacing: 6, textShadow: `0 0 30px rgba(255,176,32,0.6)` }}>
-              03<span style={{ opacity: colon ? 1 : 0.15 }}>:</span>47
-            </div>
+      {/* HUD */}
+      <div style={{ position: "absolute", left: 540, top: 1050 }}>
+        {HUD.map((h) => (
+          <div key={h.t} style={{ fontFamily: SANS, fontSize: 34, fontWeight: 600, color: C.white, marginBottom: 22, opacity: prog(f, h.at, h.at + 6), transform: `translateX(${(1 - prog(f, h.at, h.at + 6)) * 30}px)` }}>
+            <span style={{ color: C.red, marginRight: 12 }}>▸</span>
+            {h.t}
           </div>
-          <div style={{ position: "absolute", top: 1000, width: W, display: "flex", justifyContent: "center", gap: 18 }}>
-            {["无薪", "越权", "无效"].map((t, i) => (
-              <div key={t} style={{ fontFamily: SANS, fontSize: 40, fontWeight: 800, color: i === 1 ? C.red : C.amber, border: `3px solid ${i === 1 ? C.red : C.amber}`, padding: "6px 26px", opacity: prog(f, SLAM + 20 + i * 8, SLAM + 26 + i * 8), transform: `translateY(${(1 - prog(f, SLAM + 20 + i * 8, SLAM + 26 + i * 8)) * 30}px)` }}>
-                {t}
-              </div>
-            ))}
-          </div>
-
-          {/* the job you were never assigned */}
-          <div style={{ position: "absolute", left: 140, right: 140, top: 1120, opacity: prog(f, TAIL, TAIL + 8) }}>
-            <Mono style={{ color: C.grey, fontSize: 26 }}>{"TASK ▸ sleep.exe"}</Mono>
-            <Mono style={{ color: C.cyan, fontSize: 26, marginTop: 8 }}>{"OWNER ▸ AUTONOMIC  (不归你管)"}</Mono>
-          </div>
-        </>
-      )}
+        ))}
+      </div>
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
     </AbsoluteFill>
   );

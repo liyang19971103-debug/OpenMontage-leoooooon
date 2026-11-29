@@ -6,7 +6,7 @@ export const Root: React.FC = () => (
   <Composition
     id="InsomniaParadox"
     component={Scene}
-    durationInFrames={59 * 30}
+    durationInFrames={61 * 30}
     fps={30}
     width={1080}
     height={1920}
