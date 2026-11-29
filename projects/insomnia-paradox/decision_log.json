@@ -336,6 +336,162 @@
       "user_visible": true,
       "user_approved": false,
       "confidence": 0.9
+    },
+    {
+      "decision_id": "d-011",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Insomnia behaviour montage (6\u201326 s)",
+      "options_considered": [
+        {
+          "option_id": "night5",
+          "label": "Five behaviours, one 4 s full screen each, real-night order: \u7ffb\u8eab \u2192 \u590d\u76d8 \u2192 \u770b\u65f6\u95f4 \u2192 \u52a9\u7720\u97f3\u4e50 \u2192 \u5237\u624b\u673a (00:30 \u2192 04:00)",
+          "score": 1.0,
+          "reason": "viewers recognise their own night before the solution"
+        },
+        {
+          "option_id": "log_list",
+          "label": "Stacked behaviour log on one screen",
+          "score": 0.3,
+          "reason": "dense",
+          "rejected_because": "user: each behaviour needs its own screen"
+        },
+        {
+          "option_id": "dense_clock",
+          "label": "03:12 \u2192 03:50 ten-minute steps",
+          "score": 0.3,
+          "reason": "first draft",
+          "rejected_because": "user: the night moved too fast"
+        }
+      ],
+      "selected": "night5",
+      "reason": "User choices: time-stamped narration, items 1/2/4/5/8 reordered to the real sequence, 4 s each.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-012",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Reveal after the montage",
+      "options_considered": [
+        {
+          "option_id": "do_nothing",
+          "label": "\u4f60\u505a\u4e86\u8fd9\u4e48\u591a\uff0c\u552f\u72ec\u6ca1\u505a\u4e00\u4ef6\u4e8b\uff1a\u4ec0\u4e48\u90fd\u4e0d\u505a\u3002",
+          "score": 1.0,
+          "reason": "sets up the 'strange prescription'"
+        }
+      ],
+      "selected": "do_nothing",
+      "reason": "User choice (a).",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-009b",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Rename line (38\u201346 s)",
+      "options_considered": [
+        {
+          "option_id": "force",
+          "label": "\u6240\u4ee5\uff0c\u95ee\u9898\u4ece\u6765\u4e0d\u662f\u4f60\u7761\u4e0d\u7740\uff0c\u800c\u662f\u4f60\u4e00\u76f4\u5728\u903c\u81ea\u5df1\u7761\u7740\u3002",
+          "score": 1.0,
+          "reason": "says the truth plainly; lever kept only as a visual"
+        },
+        {
+          "option_id": "manual",
+          "label": "\u6240\u4ee5\uff0c\u5931\u7720\u7684\u771f\u76f8\u662f\uff1a\u4f60\u628a\u7761\u89c9\uff0c\u5207\u6210\u4e86\u624b\u52a8\u6321\u3002",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: still needs decoding, not direct enough"
+        }
+      ],
+      "selected": "force",
+      "reason": "User choice (b).",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-008b",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Automatic-vs-manual proof beat (22\u201338 s)",
+      "options_considered": [
+        {
+          "option_id": "live_test_slow",
+          "label": "Live breath test split into 4 lines with 8 s of silence (two breaths)",
+          "score": 1.0,
+          "reason": "viewer can actually try it"
+        },
+        {
+          "option_id": "live_test",
+          "label": "single fast line",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: switched too fast, no breathing room"
+        }
+      ],
+      "selected": "live_test_slow",
+      "reason": "User feedback.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-013",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Why-it-works line (L09)",
+      "options_considered": [
+        {
+          "option_id": "task",
+          "label": "\u4e0d\u662f\u771f\u71ac\u591c\uff0c\u53ea\u662f\u4e0d\u518d\u628a\u201c\u7761\u7740\u201d\u5f53\u6210\u4efb\u52a1\u2014\u2014\u6ca1\u4e86\u4efb\u52a1\uff0c\u8eab\u4f53\u81ea\u5df1\u5c31\u4f1a\u63a5\u7ba1\u3002",
+          "score": 1.0,
+          "reason": "fills the missing 'why it works' link, plain words"
+        },
+        {
+          "option_id": "kpi",
+          "label": "\u4e0d\u662f\u771f\u71ac\u591c\uff0c\u53ea\u662f\u628a\u7761\u89c9\uff0c\u4eceKPI\u91cc\u64a4\u4e0b\u6765\u3002",
+          "score": 0.3,
+          "reason": "original",
+          "rejected_because": "KPI was the last metaphor left after the overtime thread was dropped"
+        }
+      ],
+      "selected": "task",
+      "reason": "Agent polish pass, approved by user ('\u6267\u884c').",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-014",
+      "stage": "script",
+      "category": "budget_tradeoff",
+      "subject": "Video duration",
+      "options_considered": [
+        {
+          "option_id": "106s",
+          "label": "\u2248106 s",
+          "score": 1.0,
+          "reason": "content-led: readable holds, a real breathing pause"
+        },
+        {
+          "option_id": "60s",
+          "label": "\u226460 s",
+          "score": 0.3,
+          "reason": "brief's original range",
+          "rejected_because": "user: the 60 s cap was cutting the argument short"
+        }
+      ],
+      "selected": "106s",
+      "reason": "User asked not to be held to 60 s; behaviours fixed at 4 s each per user.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
     }
   ]
 }

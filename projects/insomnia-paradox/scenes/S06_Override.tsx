@@ -2,24 +2,27 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, W, H, FPS, CanvasLayer, GlitchText, Mono, prog, ease, kickPulse, seeded } from "../lib/core";
 
-// 30–38 s (240 f). Live test: "不信你现在盯着呼吸——是不是变别扭了？睡觉也一样，一盯就乱。"
-// 0–60   calm breathing wave, the viewer is invited to watch their breath
-// 60     a gaze reticle locks on → the rhythm stutters and reddens
-// 120    一盯就乱 slams; Chinese error log
-// 180    collapse (scanline displacement + block glitch, after Atlas
-//        scanline-displacement / three.js postprocessing_glitch)
-// 225    blackout (the music cut), drop lands on S07
-const LOCK = 60; // 32.0 s
-const BIG = 120; // 34.0 s
-const RISER = 180; // 36.0 s
-const BLACK = 225; // 37.5 s
+// 58–76 s (540 f). Live test, with real silence so the viewer can try it:
+//   T1 "不信，你现在试试。"  T2 "盯着你的呼吸。"  (8 s: two 4-second breaths, no voice)
+//   T3 "是不是……有点别扭了？"  T4 "睡觉也一样。一盯，就乱。"
+// 0–360   calm breathing wave; the first inhale starts at 62.0 s (f120)
+// 360     a gaze reticle locks on → the rhythm stutters and reddens
+// 480     一盯就乱 slams
+// 510     collapse (scanline displacement + block glitch, after Atlas
+//         scanline-displacement / three.js postprocessing_glitch)
+// 525     blackout (the music cut), the drop lands on the next scene
+const LOCK = 360; // 70.0 s
+const BIG = 480; // 74.0 s
+const RISER = 510; // 75.0 s (一盯就乱 holds a full second first)
+const BLACK = 525; // 75.5 s
+const BREATH0 = 62; // absolute seconds: first inhale
 const CY = 820;
 
 const LOG = [
-  { at: 126, t: "WARN  呼吸  节奏乱了", warn: true },
-  { at: 141, t: "ERR   呼吸  忘了怎么喘" },
-  { at: 156, t: "ERR   大脑  越来越清醒" },
-  { at: 171, t: "ERR   睡意  被锁死" },
+  { at: 400, t: "WARN  呼吸  节奏乱了", warn: true },
+  { at: 430, t: "ERR   呼吸  忘了怎么喘" },
+  { at: 460, t: "ERR   大脑  越来越清醒" },
+  { at: 486, t: "ERR   睡意  被锁死" },
 ];
 
 const reticlePos = (lf: number): [number, number] => {
@@ -60,7 +63,7 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
           const q = 0.05 + 0.4 * w;
           tt = tt * (1 - w) + Math.floor(tt / q) * q * w;
         }
-        let y = CY - Math.sin((tt * Math.PI * 2) / 4) * 130 * (1 - 0.35 * w);
+        let y = CY - Math.sin(((tt - BREATH0) * Math.PI * 2) / 4) * 130 * (1 - 0.35 * w);
         const n = seeded(`b${L}-${Math.floor(x / 10)}-${Math.floor(lf / 2)}`) - 0.5;
         y += n * (w * 60 + cor * 380 + ris * 300 + L * 30);
         if (x === 0) ctx.moveTo(x, y);
@@ -85,7 +88,7 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
     );
   }
 
-  const inhale = Math.sin((((F / FPS) * Math.PI * 2) / 4)) > 0;
+  const inhale = Math.sin(((F / FPS - BREATH0) * Math.PI * 2) / 4) > 0;
   const zoom = 1 + riser * 0.7 + k * 0.012 * (f >= LOCK ? 1 : 0);
   const split = (f >= LOCK ? 3 : 0) + corrupt * 10 + riser * 40;
   const strobe = riser > 0 && Math.floor(f / 2) % 2 === 0 ? 0.25 * riser : 0;
@@ -99,7 +102,7 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
         <CanvasLayer draw={wave} />
 
         {/* breath label (calm phase) */}
-        <div style={{ position: "absolute", top: CY + 190, width: W, textAlign: "center", fontFamily: SANS, fontSize: 44, letterSpacing: 20, color: C.cyan, opacity: (1 - watched) * prog(f, 10, 20) }}>
+        <div style={{ position: "absolute", top: CY + 190, width: W, textAlign: "center", fontFamily: SANS, fontSize: 84, fontWeight: 300, letterSpacing: 24, color: C.cyan, opacity: (1 - watched) * prog(f, 116, 126), textShadow: `0 0 30px ${C.cyanDim}` }}>
           {inhale ? "吸 ——" : "—— 呼"}
         </div>
 
@@ -126,14 +129,19 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
 
         {/* hero text */}
         <div style={{ position: "absolute", top: 320, width: W, display: "flex", flexDirection: "column", alignItems: "center" }}>
-          {f < LOCK && (
-            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 96, color: C.white, letterSpacing: 6, opacity: prog(f, 4, 14), transform: `translateY(${(1 - prog(f, 4, 14)) * 30}px)` }}>
-              现在，盯着你的呼吸
+          {f < 72 && (
+            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 96, color: C.white, letterSpacing: 6, opacity: prog(f, 6, 16), transform: `translateY(${(1 - prog(f, 6, 16)) * 30}px)` }}>
+              不信，你现在试试
+            </div>
+          )}
+          {f >= 72 && f < LOCK && (
+            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 96, color: C.white, letterSpacing: 6, opacity: prog(f, 72, 82) * (f > 120 ? 0.7 : 1) }}>
+              盯着你的呼吸
             </div>
           )}
           {f >= LOCK && f < BIG && (
-            <GlitchText amount={0.12 + watched * 0.3} seed="bbn" style={{ fontFamily: SANS, fontWeight: 900, fontSize: 104, letterSpacing: 6, opacity: prog(f, LOCK + 2, LOCK + 10) }}>
-              是不是变别扭了？
+            <GlitchText amount={0.12 + watched * 0.3} seed="bbn" style={{ fontFamily: SANS, fontWeight: 900, fontSize: 88, letterSpacing: 4, opacity: prog(f, LOCK + 6, LOCK + 14) }}>
+              是不是……有点别扭了？
             </GlitchText>
           )}
           {f >= BIG && (
@@ -146,7 +154,7 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
         </div>
 
         {/* error log */}
-        <div style={{ position: "absolute", left: 80, top: 1080 }}>
+        <div style={{ position: "absolute", left: 80, top: 1150 }}>
           {LOG.map((l) =>
             f >= l.at ? (
               <div key={l.t} style={{ fontFamily: SANS, fontWeight: 600, color: l.warn ? C.amber : C.red, fontSize: 32, marginBottom: 12, opacity: prog(f, l.at, l.at + 4), whiteSpace: "pre" }}>

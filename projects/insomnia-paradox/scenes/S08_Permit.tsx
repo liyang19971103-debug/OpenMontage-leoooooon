@@ -2,11 +2,11 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, W, FPS, CanvasLayer, Mono, prog, ease, heartPulse, seeded } from "../lib/core";
 
-// 46–52 s. Breakdown. Drums gone. A single ring breathes at a resting
+// 84–92 s. Breakdown. Drums gone. A single ring breathes at a resting
 // 4-second cycle (the pace the viewer should copy tonight). Soft instruction,
 // then the paradoxical line in hollow outline type: 我偏不睡.
-const L1 = 6; // 46.2
-const L2 = 112; // ~49.7 "我偏不睡" (end of L08)
+const L1 = 9; // 84.3
+const L2 = 165; // ~89.5 "我偏不睡" (end of L08)
 
 export const S08Permit: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame();

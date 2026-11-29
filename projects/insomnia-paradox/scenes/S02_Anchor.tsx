@@ -2,14 +2,14 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, MONO, W, CanvasLayer, Brackets, Mono, prog, ease, kickPulse, accentPulse } from "../lib/core";
 
-// 4–10 s. "心理学给失眠开过一张怪处方：矛盾意向法。"
+// 32–38 s. "心理学给失眠开过一张怪处方：矛盾意向法。"
 // A playful prescription slip (fictional clinic inside the film's Body-OS
 // world) handwrites itself line by line on the beat; Rx 矛盾意向法 is the
 // big reveal; 睡眠科 stamp lands at 9.0 s. "用法…视频最后揭晓" sets up the
 // payoff in S08. Background: points-wave field (port of three.js
 // webgl_points_waves, hand-projected on Canvas 2D).
 const ROWS: { at: number; label: string; text: string; color?: string }[] = [
-  { at: 15, label: "患者", text: "凌晨三点还醒着的你" },
+  { at: 15, label: "患者", text: "半夜还醒着的你" },
   { at: 30, label: "诊断", text: "过度努力型失眠（重度）", color: C.red },
   { at: 45, label: "用法", text: "睡前默念一句话（视频最后揭晓）" },
   { at: 60, label: "禁忌", text: "数羊 / 看时间 / 跟自己较劲" },
@@ -18,7 +18,7 @@ const ROWS: { at: number; label: string; text: string; color?: string }[] = [
 const RX = 90; // 7.0 s
 const SOURCE = 118;
 const SIGN = [124, 146];
-const STAMP = 150; // 9.0 s
+const STAMP = 150; // 37.0 s
 
 const wave = (ctx: CanvasRenderingContext2D, lf: number, F: number) => {
   const AX = 46, AY = 34, SEP = 90;

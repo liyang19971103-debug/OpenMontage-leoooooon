@@ -7,7 +7,12 @@ export type VoClip = { id: string; file: string; start: number; duration: number
 
 // Keywords get the accent colour. Red = the "conscious meddling" side, cyan = system side.
 const KEYS: [string, string][] = [
-  ["越睡不着", C.red],
+  ["凉的那一面", C.cyan],
+  ["说错的那句话", C.red],
+  ["还能睡几个小时", C.amber],
+  ["听得更清楚", C.red],
+  ["刷得更精神了", C.red],
+  ["唯独没做一件事", C.cyan],
   ["怪处方", C.cyan],
   ["矛盾意向法", C.cyan],
   ["怪圈", C.red],
@@ -19,19 +24,20 @@ const KEYS: [string, string][] = [
   ["10万次", C.cyan],
   ["没人管", C.cyan],
   ["反而最稳", C.cyan],
-  ["盯着呼吸", C.red],
-  ["变别扭了", C.red],
-  ["一盯就乱", C.red],
-  ["手动挡", C.red],
+  ["你现在试试", C.cyan],
+  ["盯着你的呼吸", C.cyan],
+  ["有点别扭了", C.red],
+  ["逼自己睡着", C.red],
   ["我偏不睡", C.cyan],
-  ["KPI", C.amber],
+  ["当成任务", C.amber],
+  ["自己就会接管", C.cyan],
   ["放手", C.cyan],
 ];
 
 // Lines whose full sentence is already the on-screen hero type → no caption (avoid doubling).
-const HIDE = new Set(["L01", "L08", "L10"]);
+const HIDE = new Set(["L01a", "L01b", "R2", "L08", "L10"]);
 // Phrases that the scene already shows as hero type.
-const HIDE_PHRASES = new Set(["一盯就乱", "切成了手动挡"]);
+const HIDE_PHRASES = new Set(["一盯，就乱"]);
 
 const splitPhrases = (text: string) => {
   const out: string[] = [];

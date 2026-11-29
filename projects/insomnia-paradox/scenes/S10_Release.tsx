@@ -3,7 +3,7 @@ import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, W, H, CanvasLayer, Mono, prog, ease, seeded } from "../lib/core";
 import { GearShift } from "../lib/gear";
 
-// 56–61 s. Release. The red override lines from S06 return — the cursor
+// 100–106 s. Release. The red override lines from S06 return — the cursor
 // lets go and floats away, and the lines relax into one calm cyan wave.
 // Final quote + the signature device's closing beat: 权限已归还.
 const LINES = 14;
@@ -70,14 +70,14 @@ export const S10Release: React.FC<{ at: number }> = () => {
         </div>
       </div>
 
-      {/* the lever goes back to AUTO (57.0 s, clunk_soft) */}
+      {/* the lever goes back to 自动 (101.0 s, clunk_soft) */}
       <div style={{ position: "absolute", top: 1130, width: W, display: "flex", justifyContent: "center", opacity: prog(f, 18, 26) }}>
         <GearShift p={1 - prog(f, 30, 38, ease.back)} scale={0.5} />
       </div>
       {/* signature device closes */}
       <div style={{ position: "absolute", top: 1300, width: W, display: "flex", justifyContent: "center", opacity: prog(f, RET, RET + 10) }}>
         <div style={{ border: `3px solid ${C.cyan}`, padding: "12px 30px", transform: `rotate(-3deg) scale(${1.4 - 0.4 * prog(f, RET, RET + 8, ease.back)})` }}>
-          <Mono style={{ fontSize: 30, letterSpacing: 6 }}>{"已切回 AUTO · 睡觉交还给身体"}</Mono>
+          <Mono style={{ fontSize: 30, letterSpacing: 6 }}>{"睡觉 · 已交还给身体"}</Mono>
         </div>
       </div>
     </AbsoluteFill>

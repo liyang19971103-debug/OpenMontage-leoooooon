@@ -3,15 +3,15 @@ import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, W, GlitchText, Mono, prog, ease, kickPulse, snarePulse, seeded } from "../lib/core";
 import { GearShift } from "../lib/gear";
 
-// 38–46 s. The drop + the rename: "所以，失眠的真相是：你把睡觉，切成了手动挡。"
-// The lever is slammed AUTO → MANUAL on the drop, 手动挡 lands on the next
+// 76–84 s. The drop + the truth: "所以，问题从来不是你睡不着，而是你一直在逼自己睡着。"
+// The lever is slammed 自动 → 强制 on the drop, 逼自己睡着 lands on the next
 // beat, the "sleep engine" redlines and stalls. Red = the conscious side.
 const SHIFT = [3, 9]; // frames
 const WORD = 30; // 39.0 s
 const HUD = [
-  { at: 90, t: "当前驾驶员：你的意识" },
-  { at: 105, t: "自动驾驶：已关闭" },
-  { at: 120, t: "入睡：反复熄火" },
+  { at: 90, t: "睡眠：被你强行接管" },
+  { at: 110, t: "清醒度：100%" },
+  { at: 130, t: "入睡：反复熄火" },
 ];
 
 export const S07Rename: React.FC<{ at: number }> = ({ at }) => {
@@ -42,15 +42,15 @@ export const S07Rename: React.FC<{ at: number }> = ({ at }) => {
       <div style={{ position: "absolute", top: 250, width: W, display: "flex", justifyContent: "center" }}>
         <GearShift p={shift} scale={1.25} />
       </div>
-      <Mono style={{ position: "absolute", top: 640, width: W, textAlign: "center", color: C.red, fontSize: 28, letterSpacing: 6, opacity: prog(f, SHIFT[1], SHIFT[1] + 6) }}>
-        {"MODE ▸ MANUAL"}
+      <Mono style={{ position: "absolute", top: 640, width: W, textAlign: "center", color: C.red, fontSize: 30, letterSpacing: 6, fontFamily: SANS, opacity: prog(f, SHIFT[1], SHIFT[1] + 6) }}>
+        {"自动 → 强制"}
       </Mono>
 
       {/* the name */}
       {f >= WORD && (
         <div style={{ position: "absolute", top: 690, width: W, display: "flex", justifyContent: "center", transform: `scale(${(2.3 - 1.3 * word) * (1 + k * 0.03)})`, opacity: word }}>
-          <GlitchText amount={Math.max(0.06, 1 - (f - WORD) / 10)} seed="sdd" color={C.red} style={{ fontFamily: SANS, fontSize: 250, fontWeight: 900, letterSpacing: 14, textShadow: `0 0 70px ${C.redDim}` }}>
-            手动挡
+          <GlitchText amount={Math.max(0.06, 1 - (f - WORD) / 10)} seed="sdd" color={C.red} style={{ fontFamily: SANS, fontSize: 180, fontWeight: 900, letterSpacing: 10, textShadow: `0 0 70px ${C.redDim}` }}>
+            逼自己睡着
           </GlitchText>
         </div>
       )}

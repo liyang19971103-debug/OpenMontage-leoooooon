@@ -23,137 +23,256 @@
    "scene_id": "s01_hook"
   },
   {
-   "id": "s02_anchor_comp",
+   "id": "s02_b1_pillow_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s02_anchor.png",
+   "path": "projects/insomnia-paradox/snapshots/s02_b1_pillow.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s02_anchor"
+   "scene_id": "s02_b1_pillow"
   },
   {
-   "id": "s03_paradox_comp",
+   "id": "s03_b2_replay_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s03_paradox.png",
+   "path": "projects/insomnia-paradox/snapshots/s03_b2_replay.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s03_paradox"
+   "scene_id": "s03_b2_replay"
   },
   {
-   "id": "s04_autonomic_comp",
+   "id": "s04_b3_clock_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s04_autonomic.png",
+   "path": "projects/insomnia-paradox/snapshots/s04_b3_clock.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s04_autonomic"
+   "scene_id": "s04_b3_clock"
   },
   {
-   "id": "s05_scale_comp",
+   "id": "s05_b4_music_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s05_scale.png",
+   "path": "projects/insomnia-paradox/snapshots/s05_b4_music.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s05_scale"
+   "scene_id": "s05_b4_music"
   },
   {
-   "id": "s06_override_comp",
+   "id": "s06_b5_phone_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s06_override.png",
+   "path": "projects/insomnia-paradox/snapshots/s06_b5_phone.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s06_override"
+   "scene_id": "s06_b5_phone"
   },
   {
-   "id": "s07_rename_comp",
+   "id": "s07_reveal_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s07_rename.png",
+   "path": "projects/insomnia-paradox/snapshots/s07_reveal.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s07_rename"
+   "scene_id": "s07_reveal"
   },
   {
-   "id": "s08_permit_comp",
+   "id": "s08_rx_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s08_permit.png",
+   "path": "projects/insomnia-paradox/snapshots/s08_rx.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s08_permit"
+   "scene_id": "s08_rx"
   },
   {
-   "id": "s09_kpi_comp",
+   "id": "s09_paradox_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s09_kpi.png",
+   "path": "projects/insomnia-paradox/snapshots/s09_paradox.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s09_kpi"
+   "scene_id": "s09_paradox"
   },
   {
-   "id": "s10_release_comp",
+   "id": "s10_autonomic_comp",
    "type": "animation",
-   "path": "projects/insomnia-paradox/snapshots/s10_release.png",
+   "path": "projects/insomnia-paradox/snapshots/s10_autonomic.png",
    "source_tool": "remotion-atelier",
-   "scene_id": "s10_release"
+   "scene_id": "s10_autonomic"
   },
   {
-   "id": "L01",
+   "id": "s11_scale_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s11_scale.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s11_scale"
+  },
+  {
+   "id": "s12_test_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s12_test.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s12_test"
+  },
+  {
+   "id": "s13_truth_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s13_truth.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s13_truth"
+  },
+  {
+   "id": "s14_permit_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s14_permit.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s14_permit"
+  },
+  {
+   "id": "s15_task_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s15_task.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s15_task"
+  },
+  {
+   "id": "s16_release_comp",
+   "type": "animation",
+   "path": "projects/insomnia-paradox/snapshots/s16_release.png",
+   "source_tool": "remotion-atelier",
+   "scene_id": "s16_release"
+  },
+  {
+   "id": "L01a",
    "type": "narration",
-   "path": "projects/insomnia-paradox/public/vo/L01.wav",
+   "path": "projects/insomnia-paradox/public/vo/L01a.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
    "scene_id": "s01_hook"
+  },
+  {
+   "id": "L01b",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/L01b.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s01_hook"
+  },
+  {
+   "id": "B1",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/B1.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s02_b1_pillow"
+  },
+  {
+   "id": "B2",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/B2.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s03_b2_replay"
+  },
+  {
+   "id": "B3",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/B3.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s04_b3_clock"
+  },
+  {
+   "id": "B4",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/B4.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s05_b4_music"
+  },
+  {
+   "id": "B5",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/B5.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s06_b5_phone"
+  },
+  {
+   "id": "R1",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/R1.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s07_reveal"
+  },
+  {
+   "id": "R2",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/R2.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s07_reveal"
   },
   {
    "id": "L02",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L02.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s02_anchor"
+   "scene_id": "s08_rx"
   },
   {
    "id": "L03",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L03.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s03_paradox"
+   "scene_id": "s09_paradox"
   },
   {
    "id": "L04",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L04.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s04_autonomic"
+   "scene_id": "s10_autonomic"
   },
   {
    "id": "L05",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L05.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s05_scale"
+   "scene_id": "s11_scale"
   },
   {
-   "id": "L06",
+   "id": "T1",
    "type": "narration",
-   "path": "projects/insomnia-paradox/public/vo/L06.wav",
+   "path": "projects/insomnia-paradox/public/vo/T1.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s06_override"
+   "scene_id": "s12_test"
+  },
+  {
+   "id": "T2",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/T2.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s12_test"
+  },
+  {
+   "id": "T3",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/T3.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s12_test"
+  },
+  {
+   "id": "T4",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/T4.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s12_test"
   },
   {
    "id": "L07",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L07.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s07_rename"
+   "scene_id": "s13_truth"
   },
   {
    "id": "L08",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L08.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s08_permit"
+   "scene_id": "s14_permit"
   },
   {
    "id": "L09",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L09.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s09_kpi"
+   "scene_id": "s15_task"
   },
   {
    "id": "L10",
    "type": "narration",
    "path": "projects/insomnia-paradox/public/vo/L10.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
-   "scene_id": "s10_release"
+   "scene_id": "s16_release"
   }
  ]
 }

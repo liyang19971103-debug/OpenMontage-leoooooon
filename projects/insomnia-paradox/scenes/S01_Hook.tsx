@@ -2,13 +2,14 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { C, SANS, MONO, W, CanvasLayer, GlitchText, KineticLine, Mono, prog, ease, seeded, Grid } from "../lib/core";
 
-// 0–4 s. Hook: "越努力，越睡不着。"
-// A lock screen at 03:12. The viewer's own move — hammering an "立即入睡"
+// 0–6 s. Hook: "越努力，……越睡不着。"
+// A lock screen at 00:24, held still long enough to read. The viewer's own move — hammering an "立即入睡"
 // button — is shown failing: every press adds a minute, raises the heart rate
-// and adds "清醒度". On the 5th beat the button shatters and 越睡不着 slams in.
+// and adds "清醒度". At 3.0 s the button shatters and 越睡不着 slams in; the clock
+// keeps slipping toward 00:30, where the behaviour montage picks up.
 // (First "manual operation" of the film — pays off at 手动挡 in S07.)
-const PRESSES = [7.5, 15, 22.5, 30]; // 0.25 / 0.5 / 0.75 / 1.0 s (8ths)
-const BREAK = 37.5; // 1.25 s
+const PRESSES = [30, 45, 60, 75]; // 1.0 / 1.5 / 2.0 / 2.5 s (quarters)
+const BREAK = 90; // 3.0 s
 
 const pad2 = (n: number) => String(n).padStart(2, "0");
 
@@ -17,10 +18,10 @@ export const S01Hook: React.FC<{ at: number }> = () => {
   const pressed = PRESSES.filter((p) => f >= p).length;
   const broken = f >= BREAK;
   // time: +1 min per press, then keeps slipping after the break
-  const minutes = 12 + pressed + (broken ? Math.floor((f - BREAK) / 12) : 0);
-  const clock = `03:${pad2(minutes)}`;
+  const minutes = Math.min(29, 24 + pressed + (broken ? Math.floor((f - BREAK) / 30) : 0));
+  const clock = `00:${pad2(minutes)}`;
   const hr = broken ? 120 + Math.round(6 * Math.sin(f * 0.9)) : 72 + pressed * 10;
-  const toWake = Math.max(0, (4 * 3600 + 48 * 60) - f * 47); // countdown races
+  const toWake = Math.max(0, (6 * 3600 + 36 * 60) - f * 23); // countdown races
   const wake = `${Math.floor(toWake / 3600)}:${pad2(Math.floor((toWake % 3600) / 60))}:${pad2(toWake % 60)}`;
 
   // button squash on each press
@@ -30,9 +31,10 @@ export const S01Hook: React.FC<{ at: number }> = () => {
   const ring = prog(f, lastPress, lastPress + 7);
 
   const shake = broken ? Math.max(0, 1 - (f - BREAK) / 16) : 0;
+  const intro = prog(f, 0, 8);
   const sx = (seeded(`sx${f}`) - 0.5) * 44 * shake;
   const sy = (seeded(`sy${f}`) - 0.5) * 44 * shake;
-  const alarm = broken && f >= 75 ? (Math.floor((f - 75) / 4) % 2 === 0 ? 1 : 0.35) : 0;
+  const alarm = broken && f >= 120 ? (Math.floor((f - 75) / 4) % 2 === 0 ? 1 : 0.35) : 0;
   const slam = prog(f, BREAK, BREAK + 6, ease.back);
   const flash = Math.max(0, 1 - f / 5) * 0.6 + (broken ? Math.max(0, 1 - (f - BREAK) / 4) * 0.85 : 0);
 
@@ -86,7 +88,7 @@ export const S01Hook: React.FC<{ at: number }> = () => {
       <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 30%, rgba(57,243,255,${red ? 0 : 0.07}) 0%, transparent 60%)` }} />
 
       {/* lock screen */}
-      <div style={{ position: "absolute", top: 215, width: W, textAlign: "center", fontFamily: SANS, color: red ? C.red : C.grey, fontSize: 34, letterSpacing: 6 }}>周三 · 凌晨</div>
+      <div style={{ position: "absolute", top: 215, width: W, textAlign: "center", fontFamily: SANS, color: red ? C.red : C.grey, fontSize: 34, letterSpacing: 6 }}>周三 · 深夜</div>
       <div style={{ position: "absolute", top: 262, width: W, textAlign: "center", fontFamily: SANS, fontWeight: 200, fontSize: 230, letterSpacing: 4, color: red ? C.red : C.white, lineHeight: 1, textShadow: red ? `0 0 40px ${C.redDim}` : "none" }}>
         {clock}
       </div>
@@ -101,7 +103,7 @@ export const S01Hook: React.FC<{ at: number }> = () => {
       {/* hero words */}
       <div style={{ position: "absolute", top: 640, width: W }}>
         {!broken && (
-          <KineticLine text="越努力" start={4} stagger={3} style={{ fontFamily: SANS, fontSize: 150, fontWeight: 900, color: C.white, letterSpacing: 16 }} />
+          <KineticLine text="越努力" start={6} stagger={4} style={{ fontFamily: SANS, fontSize: 150, fontWeight: 900, color: C.white, letterSpacing: 16 }} />
         )}
         {broken && (
           <div style={{ display: "flex", justifyContent: "center", transform: `scale(${2.2 - 1.2 * slam})`, opacity: slam }}>

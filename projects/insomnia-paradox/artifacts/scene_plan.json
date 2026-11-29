@@ -4,72 +4,114 @@
   {
    "id": "s01_hook",
    "type": "animation",
-   "description": "Lock screen 03:12, the 立即入睡 button pressed again and again -> shatters -> 越睡不着",
+   "description": "Lock screen 00:24, 立即入睡 hammered on quarters -> shatters -> 越睡不着",
    "start_seconds": 0,
-   "end_seconds": 4
+   "end_seconds": 6
   },
   {
-   "id": "s02_anchor",
+   "id": "s02_b1_pillow",
    "type": "animation",
-   "description": "Playful prescription slip: Rx 矛盾意向法, stamped 睡眠科",
-   "start_seconds": 4,
+   "description": "Thermal top-down bed: body turns, pillow flipped from hot to cold",
+   "start_seconds": 6,
    "end_seconds": 10
   },
   {
-   "id": "s03_paradox",
+   "id": "s03_b2_replay",
    "type": "animation",
-   "description": "怪圈: two feedback loops (intent->arousal, calm->tremor)",
+   "description": "Brain replay player: the awkward sentence rewound again and again",
    "start_seconds": 10,
-   "end_seconds": 16
+   "end_seconds": 14
   },
   {
-   "id": "s04_autonomic",
+   "id": "s04_b3_clock",
    "type": "animation",
-   "description": "Body OS process monitor; conscious user 管不了",
-   "start_seconds": 16,
+   "description": "Equation 07:00 − 02:00 = 5小时, remaining-sleep readout starts",
+   "start_seconds": 14,
+   "end_seconds": 18
+  },
+  {
+   "id": "s05_b4_music",
+   "type": "animation",
+   "description": "Sleep-music spectrum getting sharper instead of softer",
+   "start_seconds": 18,
    "end_seconds": 22
   },
   {
-   "id": "s05_scale",
+   "id": "s06_b5_phone",
    "type": "animation",
-   "description": "Particles 37万亿 -> pumping heart ring 10万次 -> 全自动 stamp",
+   "description": "Phone feed scrolling, glare + 清醒度 meter maxing out",
    "start_seconds": 22,
-   "end_seconds": 30
+   "end_seconds": 26
   },
   {
-   "id": "s06_override",
+   "id": "s07_reveal",
    "type": "animation",
-   "description": "Live test: watch your breath -> gaze reticle locks on -> 一盯就乱 -> collapse -> blackout",
-   "start_seconds": 30,
+   "description": "Five behaviour icons go dark; empty box lights up 什么都不做",
+   "start_seconds": 26,
+   "end_seconds": 32
+  },
+  {
+   "id": "s08_rx",
+   "type": "animation",
+   "description": "Playful prescription slip: Rx 矛盾意向法, 睡眠科 stamp",
+   "start_seconds": 32,
    "end_seconds": 38
   },
   {
-   "id": "s07_rename",
+   "id": "s09_paradox",
    "type": "animation",
-   "description": "Drop: gear lever slammed AUTO -> MANUAL, 手动挡, engine stalls",
+   "description": "怪圈 ①② feedback gauges",
    "start_seconds": 38,
-   "end_seconds": 46
+   "end_seconds": 44
   },
   {
-   "id": "s08_permit",
+   "id": "s10_autonomic",
    "type": "animation",
-   "description": "Breakdown: breathing ring, outline 我偏不睡 + Rx stamp",
-   "start_seconds": 46,
-   "end_seconds": 52
+   "description": "Body OS process monitor; 意识 管不了",
+   "start_seconds": 44,
+   "end_seconds": 50
   },
   {
-   "id": "s09_kpi",
+   "id": "s11_scale",
    "type": "animation",
-   "description": "Tonight's KPI items deleted",
-   "start_seconds": 52,
-   "end_seconds": 56
+   "description": "37万亿 particles -> heart ring 10万次 -> 全自动 stamp",
+   "start_seconds": 50,
+   "end_seconds": 58
   },
   {
-   "id": "s10_release",
+   "id": "s12_test",
    "type": "animation",
-   "description": "Red lines relax into cyan wave, quote, lever back to AUTO",
-   "start_seconds": 56,
-   "end_seconds": 61
+   "description": "Live test: watch your breath (two breaths of silence) -> reticle -> 一盯就乱 -> collapse -> blackout",
+   "start_seconds": 58,
+   "end_seconds": 76
+  },
+  {
+   "id": "s13_truth",
+   "type": "animation",
+   "description": "Drop: lever 自动 -> 强制, 逼自己睡着",
+   "start_seconds": 76,
+   "end_seconds": 84
+  },
+  {
+   "id": "s14_permit",
+   "type": "animation",
+   "description": "Breathing ring, outline 我偏不睡 + Rx stamp",
+   "start_seconds": 84,
+   "end_seconds": 92
+  },
+  {
+   "id": "s15_task",
+   "type": "animation",
+   "description": "Tonight's tasks deleted -> 今晚任务：无 -> 身体接管中",
+   "start_seconds": 92,
+   "end_seconds": 100
+  },
+  {
+   "id": "s16_release",
+   "type": "animation",
+   "description": "Red lines relax, quote, lever back to 自动",
+   "start_seconds": 100,
+   "end_seconds": 106
   }
  ]
 }

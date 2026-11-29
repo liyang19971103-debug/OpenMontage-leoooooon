@@ -441,23 +441,66 @@ def tick(t, gain=1.0):
 
 
 def g_tick(s, e):
-    """Hook: a clock that speeds up (quarters -> 8ths -> 16ths) until the first hit at 1.25 s."""
-    hit = s + 1.25
+    """Hook: a clock that speeds up (quarters -> 8ths -> 16ths) until the first hit at +3.0 s."""
+    hit = s + 3.0
     t = s
     while t < hit - 1e-6:
-        step = BEAT if t < s + 0.5 else (BEAT / 2 if t < s + 1.0 else STEP)
-        tick(t, 0.6 + 0.4 * (t - s) / 1.25)
+        step = BEAT if t < s + 1.0 else (BEAT / 2 if t < s + 2.0 else STEP)
+        tick(t, 0.5 + 0.5 * (t - s) / 3.0)
         t += step
     kick(hit, 1.1)
     sub(hit, 38, e - hit - 0.02, 0.9)
-    # tense pulse after the hit
     b = hit + BEAT
     while b < e - 1e-6:
-        kick(b, 0.8)
+        kick(b, 0.75)
         for k in range(4):
             hat(b + k * STEP, 0.35)
         b += BEAT
     tension_tone(hit, e - hit, note(81), note(85), 1.2)
+
+
+def g_night(s, e):
+    """Behaviour montage: one 4 s segment per behaviour; each segment a little busier
+    (a night that keeps getting more restless)."""
+    seg = 4 * BEAT * 2  # 4 s
+    i = 0
+    t0 = s
+    while t0 < e - 1e-6:
+        for b in bars(t0, min(t0 + seg, e)):
+            root, ch = chord_at(b)
+            pad(b, ch, 4 * BEAT, 0.55 + 0.05 * i, cutoff=900 + 250 * i, attack=0.3, release=0.3)
+            sub(b, root - 12, 4 * BEAT - 0.02, 0.45 + 0.05 * i)
+            for q in range(4):
+                tick(b + q * BEAT, 0.35 + 0.08 * i)
+                if i >= 2:
+                    hat(b + q * BEAT + 2 * STEP, 0.4 + 0.1 * i)
+                if i >= 3:
+                    kick(b + q * BEAT, 0.5 + 0.1 * (i - 3))
+            dens = 4 if i < 2 else (8 if i < 4 else 16)
+            for k in range(dens):
+                st = k * (16 // dens)
+                pluck(b + st * STEP, ch[ARP[k % 8]] + 12, 0.35 + 0.08 * i, pan=(-0.4 if k % 2 else 0.4), bright=2000 + 700 * i)
+        t0 += seg
+        i += 1
+
+
+def g_void(s, e):
+    """Reveal: everything drops out — just a low drone, then a soft swell on the punchline."""
+    n = int((e - s) * SR)
+    k = np.arange(n) / SR
+    drone = sine(note(38), e - s) * 0.6 + sine(note(45), e - s) * 0.25
+    env = np.minimum(1, k / 0.8) * np.minimum(1, (e - s - k) / 0.6)
+    add(music, s, drone * env, 0.25)
+    pad(s + 3.4, [62, 65, 69], e - s - 3.4, 0.6, cutoff=1200, attack=0.4, release=0.8)
+
+
+def g_still(s, e):
+    """Live breath test: near silence so the viewer can actually try. Soft pad + slow heartbeat."""
+    for b in bars(s, e):
+        root, ch = chord_at(b)
+        pad(b, ch, 4 * BEAT + 0.05, 0.4, cutoff=650, attack=1.0, release=1.0)
+        heartbeat(b, 0.3)
+    sub(s, 38, e - s, 0.18)
 
 
 def g_tense(s, e):
@@ -597,6 +640,9 @@ def g_resolve(s, e):
 
 GROOVES = {
     "tick": g_tick,
+    "night": g_night,
+    "void": g_void,
+    "still": g_still,
     "tense": g_tense,
     "drive": g_drive,
     "climb": g_climb,

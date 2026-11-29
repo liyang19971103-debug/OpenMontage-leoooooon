@@ -115,7 +115,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--voice", help="Doubao Speaker ID (defaults to the one configured in .env)")
     ap.add_argument("--model-id", choices=["seed-tts-2.0", "doubao-seed-tts-3.0"])
-    ap.add_argument("--speech-rate", type=int, default=12, help="-50..100; short-video pace ~ +10..+15")
+    ap.add_argument("--speech-rate", type=int, default=8, help="-50..100 default for lines without their own speech_rate")
     ap.add_argument("--instructions", action="store_true", help="3.0 only: send each line's delivery note")
     ap.add_argument("--force", action="store_true", help="re-synthesize even if raw clips exist")
     ap.add_argument("--only", help="comma-separated line ids to (re)synthesize, e.g. L01,L05; other lines reuse their existing clips")
