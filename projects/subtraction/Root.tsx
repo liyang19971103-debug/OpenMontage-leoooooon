@@ -3,6 +3,7 @@ import { Composition, Still } from "remotion";
 import { Film, Props } from "./Composition";
 import { FPS, W, H, TOTAL, HookId } from "./src/timeline";
 import { Cover } from "./src/Cover";
+import { CoverV, CoverH, Cover34 } from "./src/Covers";
 
 const HOOKS: HookId[] = ["H1", "H2", "H3"];
 
@@ -17,5 +18,9 @@ export const Root: React.FC = () => (
       <Composition key={`t-${h}`} id={`HookTest-${h}`} component={Film} durationInFrames={240} fps={FPS} width={W} height={H} defaultProps={{ hook: h, audioFile: "music.mp3" } as Props} />
     ))}
     <Still id="Cover" component={Cover} width={W} height={H} />
+    {/* publishing covers (v2) */}
+    <Still id="CoverV" component={CoverV} width={1080} height={1920} />
+    <Still id="CoverH" component={CoverH} width={1920} height={1080} />
+    <Still id="Cover34" component={Cover34} width={1080} height={1440} />
   </>
 );

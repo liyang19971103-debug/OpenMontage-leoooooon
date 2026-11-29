@@ -100,6 +100,12 @@ cd remotion-composer && npx remotion studio projects/subtraction/index.tsx --pub
 cd remotion-composer && npx remotion still projects/subtraction/index.tsx Cover ../projects/subtraction/renders/cover.png --public-dir=../projects/subtraction/public
 ```
 
+发布封面（v2，已渲染在 `covers/`）：`CoverV`（9:16，1080×1920）、`CoverH`（16:9，1920×1080）、`Cover34`（3:4，1080×1440，小红书和抖音主页网格用）。改完重新出图：
+
+```bash
+cd remotion-composer && for c in CoverV CoverH Cover34; do npx remotion still projects/subtraction/index.tsx $c ../projects/subtraction/covers/$c.png --public-dir=../projects/subtraction/public; done
+```
+
 改配乐或改节拍：`make_music.py` 会同时重写 `public/music.mp3` 和 `src/beatmap.ts`，画面全部跟着 `CUE` 表移动。改完再跑一次 `build_artifacts.py` 刷新 `artifacts/`：
 
 ```bash
