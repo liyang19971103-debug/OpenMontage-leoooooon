@@ -31,8 +31,8 @@ sections and SFX cues. The score is synthesized from the same file, so cuts, sla
 the kick/snare (from `lib/data.gen.ts`). The drop at 36 s is the rename beat (半夜加班). The silence at 35.5 s is the blackout.
 
 ## Signature device
-The **permission stamp**. It appears only twice: `无需签字 / NO SIGNATURE REQUIRED` (28 s), and its inverse
-`ACCESS RETURNED · 权限已归还系统` (55.5 s).
+The **全自动 stamp**. It appears only twice: `全自动 · 你一次都没管过` (28 s), and its echo
+`睡觉 · 已交还给身体` (55.5 s). The whole middle section is phrased around one plain verb, **管**: the body manages itself, you never managed any of it, and sleep is the one thing you try to manage by hand, so it falls apart (一管就乱).
 
 ## Scenes (primary subject differs every beat)
 | # | time | subject | library source adapted |
@@ -41,9 +41,9 @@ The **permission stamp**. It appears only twice: `无需签字 / NO SIGNATURE RE
 | 2 | 4–12 | Clinical dossier decrypt 矛盾意向法 over a points-wave field | threejs:webgl_points_waves (ported to Canvas 2D), scramble decode |
 | 3 | 12–16 | Two feedback gauges (intent→arousal, calm→tremor) | motion:979508 HUD gauges |
 | 4 | 16–22 | Body-OS process monitor, ECG driven by the score's lub-dub | atlas:oscilloscope-art, HUD |
-| 5 | 22–30 | Particle swarm → 37万亿 → pumping heart ring 10万次 → stamp | atlas:particle-systems, motion:941301 particle typography |
-| 6 | 30–36 | Cursor grabs the calm wave → corruption → blackout | atlas:scanline-displacement, motion:638039, threejs:webgl_postprocessing_glitch |
+| 5 | 22–30 | Particle swarm → 37万亿 → pumping heart ring 10万次 → 全自动 stamp | atlas:particle-systems, motion:941301 particle typography |
+| 6 | 30–36 | 你最想管的：睡觉 — cursor grabs the wave → 一管就乱 → blackout | atlas:scanline-displacement, motion:638039, threejs:webgl_postprocessing_glitch |
 | 7 | 36–44 | Drop: 睡不着 struck out → 半夜加班 + 03:47 punch clock | atlas:kinetic-typography |
 | 8 | 44–50 | Breakdown: breathing ring (4 s cycle), outline 我偏不睡 | — (self-authored) |
 | 9 | 50–54 | KPI sheet items struck and flung out | — (self-authored) |
-| 10 | 54–59 | Red lines relax into one cyan wave, quote, permission returned | callback to scene 6 |
+| 10 | 54–59 | Red lines relax into one cyan wave, quote, 睡觉交还给身体 | callback to scene 6 |

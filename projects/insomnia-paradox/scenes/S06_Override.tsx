@@ -23,11 +23,11 @@ const cursorPos = (lf: number): [number, number] => {
 };
 
 const LOG = [
-  { at: 34, t: "WARN  breath.rhythm   desync" },
-  { at: 49, t: "ERR   heart.rate      +38%" },
-  { at: 64, t: "ERR   cortisol        ↑↑↑" },
-  { at: 79, t: "ERR   sleep.gate      LOCKED" },
-  { at: 94, t: "FATAL manual_override unstable" },
+  { at: 34, t: "WARN  呼吸  乱了" },
+  { at: 49, t: "ERR   心跳  +38%" },
+  { at: 64, t: "ERR   大脑  越来越清醒" },
+  { at: 79, t: "ERR   睡意  被锁死" },
+  { at: 94, t: "FATAL 手动模式 · 失控" },
 ];
 
 export const S06Override: React.FC<{ at: number }> = ({ at }) => {
@@ -99,12 +99,12 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
             <path d="M0 0 L0 64 L16 49 L28 76 L40 70 L28 44 L50 44 Z" fill={C.red} stroke="#fff" strokeWidth={3} />
           </g>
           <text x={cx + 58} y={cy + 30} fill={C.red} fontFamily={MONO} fontSize={26}>
-            {f >= GRAB ? "意识 · 手动接管" : "意识 / YOU"}
+            {f >= GRAB ? "你 · 手动让自己睡" : "你的意识"}
           </text>
         </svg>
 
         <div style={{ position: "absolute", top: 230, width: W, textAlign: "center", opacity: prog(f, GRAB, GRAB + 6) }}>
-          <Mono style={{ color: C.red, fontSize: 34, letterSpacing: 8 }}>{"▲ MANUAL OVERRIDE ▲"}</Mono>
+          <Mono style={{ color: C.red, fontSize: 34, letterSpacing: 8 }}>{"▲ 切换为手动模式 ▲"}</Mono>
         </div>
 
         {/* error log */}
@@ -121,13 +121,13 @@ export const S06Override: React.FC<{ at: number }> = ({ at }) => {
         <div style={{ position: "absolute", top: 330, width: W, display: "flex", flexDirection: "column", alignItems: "center" }}>
           {f >= 10 && (
             <GlitchText amount={0.1 + corrupt * 0.5} seed="qs" style={{ fontFamily: SANS, fontWeight: 900, fontSize: 110, letterSpacing: 8, opacity: prog(f, 10, 18) }}>
-              亲手插手的地方
+              你最想管的：睡觉
             </GlitchText>
           )}
           {f >= BIG2 && (
             <div style={{ transform: `scale(${2 - prog(f, BIG2, BIG2 + 7, ease.back)})`, marginTop: 10 }}>
-              <GlitchText amount={0.4 + riser} seed="sk" color={C.red} style={{ fontFamily: SANS, fontWeight: 900, fontSize: 200, letterSpacing: 10, textShadow: `0 0 50px ${C.redDim}` }}>
-                最失控
+              <GlitchText amount={0.4 + riser} seed="sk" color={C.red} style={{ fontFamily: SANS, fontWeight: 900, fontSize: 190, letterSpacing: 8, textShadow: `0 0 50px ${C.redDim}` }}>
+                一管就乱
               </GlitchText>
             </div>
           )}

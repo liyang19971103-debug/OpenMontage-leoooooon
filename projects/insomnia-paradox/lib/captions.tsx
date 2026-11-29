@@ -16,8 +16,9 @@ const KEYS: [string, string][] = [
   ["不归意识管", C.red],
   ["37万亿", C.cyan],
   ["10万次", C.cyan],
-  ["不需要你签字", C.cyan],
-  ["最失控", C.red],
+  ["自动运行", C.cyan],
+  ["一次都没管过", C.cyan],
+  ["一管就乱", C.red],
   ["半夜加班", C.amber],
   ["我偏不睡", C.cyan],
   ["KPI", C.amber],
@@ -27,7 +28,7 @@ const KEYS: [string, string][] = [
 // Lines whose full sentence is already the on-screen hero type → no caption (avoid doubling).
 const HIDE = new Set(["L01", "L08", "L10"]);
 // Phrases that the scene already shows as hero type.
-const HIDE_PHRASES = new Set(["你不是睡不着", "你是在半夜加班"]);
+const HIDE_PHRASES = new Set(["你不是睡不着", "你是在半夜加班", "一管就乱"]);
 
 const splitPhrases = (text: string) => {
   const out: string[] = [];

@@ -95,7 +95,7 @@ export const S04Autonomic: React.FC<{ at: number }> = ({ at }) => {
       <div style={{ position: "absolute", left: 70, right: 70, top: 1140, height: 170, opacity: prog(f, LOCK - 18, LOCK - 8), border: `2px solid ${lockP > 0 ? C.red : C.grey}`, background: lockP > 0 ? "rgba(255,45,85,0.08)" : "transparent", boxShadow: `0 0 ${40 * lockAcc}px ${C.red}` }}>
         <Mono style={{ position: "absolute", left: 30, top: 24, color: C.grey, fontSize: 24 }}>9999</Mono>
         <div style={{ position: "absolute", left: 150, top: 18, fontFamily: SANS, fontSize: 60, fontWeight: 800, color: C.white }}>意识 <span style={{ fontFamily: MONO, fontSize: 24, color: C.grey }}>YOU</span></div>
-        <Mono style={{ position: "absolute", left: 150, top: 110, color: C.red, fontSize: 26 }}>{"sudo sleep --now"}</Mono>
+        <Mono style={{ position: "absolute", left: 150, top: 110, color: C.red, fontSize: 26 }}>{"命令：现在立刻睡着"}</Mono>
         <div
           style={{
             position: "absolute",
@@ -114,7 +114,7 @@ export const S04Autonomic: React.FC<{ at: number }> = ({ at }) => {
             <span style={{ position: "absolute", left: 8, top: 0, width: 28, height: 30, border: `6px solid ${C.red}`, borderBottom: "none", borderRadius: "16px 16px 0 0", boxSizing: "border-box" }} />
             <span style={{ position: "absolute", left: 0, top: 22, width: 44, height: 28, background: C.red }} />
           </span>
-          无权限
+          管不了
         </div>
       </div>
       <CanvasLayer draw={traces} />

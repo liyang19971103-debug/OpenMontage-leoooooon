@@ -72,7 +72,7 @@ export const S10Release: React.FC<{ at: number }> = () => {
       {/* signature device closes: the permission returns */}
       <div style={{ position: "absolute", top: 1260, width: W, display: "flex", justifyContent: "center", opacity: prog(f, RET, RET + 10) }}>
         <div style={{ border: `3px solid ${C.cyan}`, padding: "12px 30px", transform: `rotate(-3deg) scale(${1.4 - 0.4 * prog(f, RET, RET + 8, ease.back)})` }}>
-          <Mono style={{ fontSize: 30, letterSpacing: 6 }}>{"ACCESS RETURNED · 权限已归还系统"}</Mono>
+          <Mono style={{ fontSize: 30, letterSpacing: 6 }}>{"睡觉 · 已交还给身体"}</Mono>
         </div>
       </div>
     </AbsoluteFill>

@@ -5,7 +5,7 @@ import { C, SANS, MONO, W, CanvasLayer, Mono, prog, ease, kickPulse, seeded, acc
 // 22–30 s. Scale. A swarm of "cells" assembles into 37万亿 (particle
 // typography, after MotionGit "DeepSeek 词语粒子" / Atlas particle-systems),
 // then re-forms into a heart ring that pumps on every kick for 10万次.
-// Lands on the signature device: the NO-SIGNATURE stamp.
+// Lands on the signature device: the 全自动 stamp.
 const N = 1500;
 const ASSEMBLE = [12, 44];
 const TO_RING = [84, 104]; // ~24.8 s
@@ -87,7 +87,7 @@ export const S05Scale: React.FC<{ at: number }> = ({ at }) => {
         <Mono style={{ position: "absolute", top: 940, width: W, textAlign: "center", fontSize: 60, color: C.white, letterSpacing: 2 }}>
           {roll(37_000_000_000_000, prog(f, 18, 60, ease.out))}
         </Mono>
-        <Mono style={{ position: "absolute", top: 1030, width: W, textAlign: "center", fontSize: 24, color: C.cyan }}>{"ALL RUNNING · 0 MANUAL INPUT"}</Mono>
+        <Mono style={{ position: "absolute", top: 1030, width: W, textAlign: "center", fontSize: 24, color: C.cyan }}>{"全部自动运行 · 你没动过手"}</Mono>
       </div>
 
       {/* heart counter */}
@@ -116,8 +116,9 @@ export const S05Scale: React.FC<{ at: number }> = ({ at }) => {
               boxShadow: `0 0 ${50 + 120 * stampAcc}px ${C.cyanDim}`,
             }}
           >
-            <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 132, color: C.cyan, letterSpacing: 12, lineHeight: 1.05 }}>无需签字</div>
-            <div style={{ fontFamily: MONO, fontSize: 28, color: C.cyan, letterSpacing: 8, marginTop: 10 }}>NO SIGNATURE REQUIRED</div>
+            <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 132, color: C.cyan, letterSpacing: 12, lineHeight: 1.05 }}>全自动</div>
+            <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 52, color: C.white, letterSpacing: 8, marginTop: 6 }}>你一次都没管过</div>
+            <div style={{ fontFamily: MONO, fontSize: 28, color: C.cyan, letterSpacing: 8, marginTop: 10 }}>AUTO-RUN · 0 MANUAL INPUT</div>
           </div>
         </div>
       )}

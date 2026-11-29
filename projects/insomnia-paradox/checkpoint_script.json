@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "script",
   "status": "completed",
-  "timestamp": "2026-11-29T11:15:01.903755+00:00",
+  "timestamp": "2026-11-29T12:41:10.753576+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -44,17 +44,17 @@
         },
         {
           "id": "L05",
-          "text": "\u4f60\u8eab\u4f53\u91cc37\u4e07\u4ebf\u4e2a\u7ec6\u80de\uff0c\u5fc3\u810f\u6bcf\u5929\u8df3\u5927\u7ea610\u4e07\u6b21\uff0c\u4ece\u6765\u4e0d\u9700\u8981\u4f60\u7b7e\u5b57\u3002",
+          "text": "\u4f60\u8eab\u4f53\u91cc37\u4e07\u4ebf\u4e2a\u7ec6\u80de\uff0c\u5fc3\u810f\u4e00\u5929\u8df310\u4e07\u6b21\uff0c\u5168\u662f\u81ea\u52a8\u8fd0\u884c\uff0c\u4f60\u4e00\u6b21\u90fd\u6ca1\u7ba1\u8fc7\u3002",
           "start_seconds": 22.1,
           "end_seconds": 29.9,
-          "speaker_directions": "\u6570\u5b57\u6709\u5206\u91cf\uff0c'\u4ece\u6765\u4e0d\u9700\u8981\u4f60\u7b7e\u5b57'\u5e26\u4e00\u70b9\u8f7b\u677e\u7684\u53cd\u5dee"
+          "speaker_directions": "\u6570\u5b57\u6709\u5206\u91cf\uff0c'\u4f60\u4e00\u6b21\u90fd\u6ca1\u7ba1\u8fc7'\u653e\u8f7b\uff0c\u5e26\u4e00\u70b9\u53cd\u5dee"
         },
         {
           "id": "L06",
-          "text": "\u800c\u4f60\u4eb2\u624b\u63d2\u624b\u7684\u5730\u65b9\uff0c\u6070\u6070\u662f\u6700\u5931\u63a7\u7684\u5730\u65b9\u3002",
+          "text": "\u504f\u504f\u4f60\u6700\u60f3\u4eb2\u624b\u7ba1\u7684\u7761\u89c9\uff0c\u4e00\u7ba1\u5c31\u4e71\u3002",
           "start_seconds": 30.1,
           "end_seconds": 34.4,
-          "speaker_directions": "\u538b\u4f4e\u3001\u52a0\u901f\uff0c'\u6700\u5931\u63a7'\u91cd\u97f3"
+          "speaker_directions": "\u538b\u4f4e\uff0c'\u4e00\u7ba1\u5c31\u4e71'\u52a0\u91cd\u3001\u5e72\u8106"
         },
         {
           "id": "L07",

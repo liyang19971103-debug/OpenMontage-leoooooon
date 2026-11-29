@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "scene_plan",
   "status": "completed",
-  "timestamp": "2026-11-29T11:15:02.001890+00:00",
+  "timestamp": "2026-11-29T12:41:10.879467+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
