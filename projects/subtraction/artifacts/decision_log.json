@@ -546,6 +546,39 @@
       "user_visible": true,
       "user_approved": true,
       "confidence": 0.85
+    },
+    {
+      "decision_id": "d-020",
+      "stage": "publish",
+      "category": "motion_commitment",
+      "subject": "Publishing covers",
+      "options_considered": [
+        {
+          "option_id": "poster-3-levels",
+          "label": "海报式三层：签名符号主图（竖笔已脱落、碎成像素，原位只留虚线轮廓）+ 大标题「只差一个念头」+ 一行「100% vs 12%」",
+          "score": 0.9,
+          "reason": "用户要求参考《欲望》封面的信息密度：一个发光主图 + 一个短标题 + 一行核心对比，其余留黑"
+        },
+        {
+          "option_id": "vs-ui",
+          "label": "v1 封面：标题 + 双数字 + 波形 + 念头标签 + 光标 + 删除？便签",
+          "score": 0.4,
+          "reason": "信息完整",
+          "rejected_because": "用户：内容太满、太碎"
+        },
+        {
+          "option_id": "plus-crossing",
+          "label": "＋ 竖笔仍穿过横笔、只是倾斜下坠",
+          "score": 0.2,
+          "reason": "最直观",
+          "rejected_because": "横笔偏上 + 竖笔下拖 → 读成十字架，在谈宗教/哲学的片子里会被误读"
+        }
+      ],
+      "selected": "poster-3-levels",
+      "reason": "四个尺寸（9:16 / 3:4 / 16:9 / 4:3）共用同一个主图与文字；正片开头引用的 Side 组件未改动。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
     }
   ]
 }

@@ -109,7 +109,7 @@ cd remotion-composer && npx remotion studio projects/subtraction/index.tsx --pub
 cd remotion-composer && npx remotion still projects/subtraction/index.tsx Cover ../projects/subtraction/renders/cover.png --public-dir=../projects/subtraction/public
 ```
 
-发布封面（v2，已渲染在 `covers/`）：`CoverV`（9:16，1080×1920）、`CoverH`（16:9，1920×1080）、`Cover34`（3:4，1080×1440，小红书和抖音主页网格用）、`Cover43`（4:3 横版，1440×1080）。改完重新出图：
+发布封面（海报式三层：＋→－ 主图 + 「只差一个念头」+ 「100% vs 12%」，已渲染在 `covers/`）：`CoverV`（9:16，1080×1920）、`CoverH`（16:9，1920×1080）、`Cover34`（3:4，1080×1440，小红书和抖音主页网格用）、`Cover43`（4:3 横版，1440×1080）。改完重新出图：
 
 ```bash
 cd remotion-composer && for c in CoverV CoverH Cover34 Cover43; do npx remotion still projects/subtraction/index.tsx $c ../projects/subtraction/covers/$c.png --public-dir=../projects/subtraction/public; done
