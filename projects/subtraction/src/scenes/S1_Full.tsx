@@ -4,7 +4,7 @@ import { AbsoluteFill } from "remotion";
 import { BLIP_FRAMES, CUE } from "../beatmap";
 import { BEAT, C, F, FILES, LIFE_PCT, LOCKED_PCT } from "../timeline";
 import { EXPANSIONS, storageAt } from "../story";
-import { Rise, Slam, TypeOn, hexA } from "../lib/Type";
+import { Rise, Slam, hexA } from "../lib/Type";
 import { Center, FileRow } from "../lib/UI";
 import { PlusMinus } from "../lib/Fx";
 import { backOut, clamp, easeOut, hitPulse, inv, kickAt, lerp, prog, spr } from "../lib/util";
@@ -23,7 +23,7 @@ const ROW_CUES = [CUE.row0, CUE.row1, CUE.row2, CUE.row3, CUE.row4, CUE.row5];
  */
 export const Scan: React.FC<{ f: number }> = ({ f }) => {
   const toTree = prog(f, CUE.tree, 14);
-  const listY = 520;
+  const listY = 470;
   const rowH = 124;
   // lens target = latest landed row
   let li = -1;
@@ -33,13 +33,20 @@ export const Scan: React.FC<{ f: number }> = ({ f }) => {
   const lensY = li < 0 ? listY : listY + lerp(Math.max(0, li - 1), li, prog(f, ROW_CUES[li], 8)) * rowH;
   return (
     <AbsoluteFill>
-      {/* header */}
-      <Center top={290} style={{ opacity: 1 - toTree * 0.0 }}>
-        <TypeOn f={f} at={CUE.scan} per={2} caret text={f >= CUE.tree ? "扫描完成" : "正在扫描：你的人生"} style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 76, color: C.text }} />
-        <div style={{ marginTop: 26, width: 860, height: 6, background: C.panel2 }}>
-          <div style={{ height: "100%", width: `${prog(f, CUE.scan, CUE.tree - CUE.scan, (t) => t) * 100}%`, background: C.lime }} />
+      {/* 4 s alarm: establishes 人生 = 存储 for the new opening, then collapses into the HUD */}
+      {f < CUE.scanList + 8 && <Alarm f={f} />}
+      {/* header (UI label only — the narrator line does the talking) */}
+      {f >= CUE.scanList && (
+        <div style={{ position: "absolute", left: 90, right: 90, top: 300, opacity: prog(f, CUE.scanList, 6) }}>
+          <div style={{ display: "flex", justifyContent: "space-between", fontFamily: F.mono, fontSize: 32, color: C.dim, letterSpacing: "0.06em" }}>
+            <span>{f >= CUE.tree ? "扫描完成" : "扫描中 · 你的人生"}</span>
+            <span style={{ color: C.lime }}>{Math.round(prog(f, CUE.scanList, CUE.tree - CUE.scanList, (t) => t) * 100)}%</span>
+          </div>
+          <div style={{ marginTop: 18, height: 6, background: C.panel2 }}>
+            <div style={{ height: "100%", width: `${prog(f, CUE.scanList, CUE.tree - CUE.scanList, (t) => t) * 100}%`, background: C.lime }} />
+          </div>
         </div>
-      </Center>
+      )}
 
       {/* list */}
       {toTree < 1 && (
@@ -80,12 +87,28 @@ export const Scan: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+/** 4–5.5 s: full-screen alarm (the old H1, compressed to 1.5 s). */
+const Alarm: React.FC<{ f: number }> = ({ f }) => {
+  const s = spr(f, CUE.scan, { damping: 11, stiffness: 260, mass: 0.7 });
+  const out = prog(f, CUE.scanList - 4, 12, easeOut);
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 44%, ${hexA(C.red, 0.28 * (1 - out))} 0%, transparent 62%)` }} />
+      <Center top={lerp(560, 120, out)} style={{ transform: `scale(${lerp(1.45, 1, s) * lerp(1, 0.3, out)})`, opacity: 1 - out }}>
+        <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 54, color: C.dim }}>⚠ 你的人生</div>
+        <div style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 150, color: C.text, marginTop: 10 }}>存储已满</div>
+        <div style={{ fontFamily: F.mono, fontWeight: 700, fontSize: 170, color: C.red, lineHeight: 1.05 }}>99.8%</div>
+      </Center>
+    </AbsoluteFill>
+  );
+};
+
 /** Treemap of 已用空间 — slice layout, each block lands on a blip. */
 const Treemap: React.FC<{ f: number }> = ({ f }) => {
   const x0 = 90;
-  const y0 = 470;
+  const y0 = 440;
   const w = 900;
-  const h = 860;
+  const h = 700;
   const blips = BLIP_FRAMES.filter((b) => b > CUE.tree);
   const lockH = h * (LOCKED_PCT / (LOCKED_PCT + 23 + LIFE_PCT));
   const restH = h - lockH;
@@ -145,18 +168,10 @@ const Treemap: React.FC<{ f: number }> = ({ f }) => {
       })}
       {/* life label (callout) */}
       {f >= CUE.treeFull && (
-        <div style={{ position: "absolute", right: 90, top: 470 + 860 + 24, fontFamily: F.sans, fontWeight: 500, fontSize: 36, color: C.lime, opacity: lifeFocus, textAlign: "right" }}>
+        <div style={{ position: "absolute", right: 90, top: 440 + 700 + 22, fontFamily: F.sans, fontWeight: 500, fontSize: 36, color: C.lime, opacity: lifeFocus, textAlign: "right" }}>
           ↑ 生活本身 3%
         </div>
       )}
-      <Center top={1470}>
-        <Slam f={f} at={CUE.treeFull} size={64} from={1.3}>
-          真正的生活，只占 <span style={{ color: C.lime }}>3%</span>。
-        </Slam>
-        <Rise f={f} at={CUE.treeNote} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 44, color: C.dim, marginTop: 20 }}>
-          剩下的，全是附着在生活上的东西。
-        </Rise>
-      </Center>
     </AbsoluteFill>
   );
 };
@@ -174,16 +189,11 @@ export const Add: React.FC<{ f: number }> = ({ f }) => {
   const cues = [CUE.inst1, CUE.inst2, CUE.inst3];
   return (
     <AbsoluteFill>
-      <Center top={300} style={{ opacity: 1 - toCurve, transform: `translateY(${-toCurve * 60}px)` }}>
-        <Rise f={f} at={CUE.add} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 46, color: C.dim }}>
-          你一直用的办法：
-        </Rise>
-        <Slam f={f} at={CUE.add} size={190} color={C.amber} from={1.7} style={{ marginTop: 6 }}>
-          扩容。
-        </Slam>
-      </Center>
+      <div style={{ position: "absolute", left: 90, right: 90, top: 300, fontFamily: F.mono, fontSize: 32, color: C.dim, letterSpacing: "0.06em", opacity: (1 - toCurve) * prog(f, CUE.add, 6) }}>
+        扩容方案 ×3
+      </div>
       {toCurve < 1 && (
-        <div style={{ position: "absolute", left: 90, top: 760, display: "flex", gap: 30, opacity: 1 - toCurve }}>
+        <div style={{ position: "absolute", left: 90, top: 400, display: "flex", gap: 30, opacity: 1 - toCurve }}>
           {labels.map((l, i) => {
             const at = cues[i];
             if (f < at) return <div key={l} style={{ width: 280 }} />;
@@ -195,7 +205,7 @@ export const Add: React.FC<{ f: number }> = ({ f }) => {
                 key={l}
                 style={{
                   width: 280,
-                  height: 560,
+                  height: 660,
                   background: C.panel,
                   border: `2px solid ${i === labels.length - 1 || f < (cues[i + 1] ?? 1e9) ? C.amber : C.line}`,
                   borderRadius: 18,
@@ -242,8 +252,8 @@ export const Add: React.FC<{ f: number }> = ({ f }) => {
 const Curve: React.FC<{ f: number }> = ({ f }) => {
   const x0 = 90;
   const w = 900;
-  const y0 = 760;
-  const h = 640;
+  const y0 = 470;
+  const h = 600;
   const t0 = CUE.add;
   const t1 = CUE.full;
   const p = prog(f, CUE.curve, 8);
@@ -255,7 +265,7 @@ const Curve: React.FC<{ f: number }> = ({ f }) => {
   }
   const hot = f >= CUE.refill3;
   return (
-    <AbsoluteFill style={{ opacity: p }}>
+    <AbsoluteFill style={{ opacity: p * (hot ? 1 - 0.7 * prog(f, CUE.refill3, 8) : 1) }}>
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         <line x1={x0} x2={x0 + w} y1={y0 + h - ((100 - 60) / 40) * h} y2={y0 + h - ((100 - 60) / 40) * h} stroke={C.red} strokeWidth={3} strokeDasharray="10 10" />
         <text x={x0 + w} y={y0 - 16} textAnchor="end" fill={C.red} style={{ fontFamily: F.mono, fontSize: 28 }}>
@@ -277,16 +287,6 @@ const Curve: React.FC<{ f: number }> = ({ f }) => {
         )}
         <polyline points={pts.join(" ")} fill="none" stroke={hot ? C.red : C.amber} strokeWidth={7} strokeLinejoin="round" />
       </svg>
-      {!hot && (
-        <Center top={1480}>
-          <Slam f={f} at={CUE.refill1} size={64} from={1.3}>
-            扩容一次，
-          </Slam>
-          <Slam f={f} at={CUE.refill2} size={64} color={C.amber} from={1.3} style={{ marginTop: 12 }}>
-            满得更快一次。
-          </Slam>
-        </Center>
-      )}
     </AbsoluteFill>
   );
 };
@@ -316,12 +316,7 @@ export const Laozi: React.FC<{ f: number }> = ({ f }) => {
       >
         <PlusMinus size={420} t={f - CUE.minus} color={f < CUE.minus ? C.amber : C.text} minusColor={C.lime} />
       </div>
-      <Center top={820}>
-        <Rise f={f} at={CUE.minus + 2 * BEAT} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 42, color: C.dim }} out={CUE.trans - 6}>
-          两千多年前，老子说：
-        </Rise>
-      </Center>
-      <Center top={940}>
+      <Center top={720}>
         <Slam f={f} at={CUE.quoteA} size={128} font={F.serif} weight={900} from={1.15} letterSpacing="0.06em">
           为学日益，
         </Slam>
@@ -330,14 +325,6 @@ export const Laozi: React.FC<{ f: number }> = ({ f }) => {
         </Slam>
         <Rise f={f} at={CUE.quoteB + 2 * BEAT} style={{ fontFamily: F.serif, fontSize: 32, color: C.faint, marginTop: 24 }}>
           ——《道德经》第四十八章
-        </Rise>
-      </Center>
-      <Center top={1380}>
-        <Rise f={f} at={CUE.trans} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 52, color: C.text }}>
-          学东西，是每天<span style={{ color: C.amber }}>加</span>一点；
-        </Rise>
-        <Rise f={f} at={CUE.trans2} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 52, color: C.text, marginTop: 16 }}>
-          想明白，是每天<span style={{ color: C.lime }}>减</span>一点。
         </Rise>
       </Center>
     </AbsoluteFill>

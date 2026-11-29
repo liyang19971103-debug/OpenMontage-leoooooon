@@ -377,6 +377,149 @@
       "user_visible": true,
       "user_approved": true,
       "confidence": 1.0
+    },
+    {
+      "stage": "idea",
+      "category": "approval_policy",
+      "subject": "Gate policy for revision v2",
+      "options_considered": [
+        {
+          "option_id": "plan-then-auto",
+          "label": "先汇总全部改动给用户看，确认后自主执行",
+          "score": 1.0,
+          "reason": "用户：'其他的你自行总结……只是这次你把所有的改动的点先汇总给我看'；随后回复'方案没问题，先只一个新开头吧，就是h1'"
+        }
+      ],
+      "selected": "plan-then-auto",
+      "reason": "v2 方案已获用户确认；范围限定为只做一个新开头（实验型 H1）。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0,
+      "decision_id": "d-014"
+    },
+    {
+      "stage": "proposal",
+      "category": "motion_commitment",
+      "subject": "Aspect ratio",
+      "options_considered": [
+        {
+          "option_id": "9x16",
+          "label": "竖屏 1080×1920",
+          "score": 1.0,
+          "reason": "用户拍板"
+        },
+        {
+          "option_id": "16x9",
+          "label": "横屏 1920×1080（两条参考视频的画幅）",
+          "score": 0.4,
+          "reason": "VS 左右对决更舒服、更像正片",
+          "rejected_because": "用户决定保持竖屏"
+        }
+      ],
+      "selected": "9x16",
+      "reason": "用户明确：还是竖版。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0,
+      "decision_id": "d-015"
+    },
+    {
+      "stage": "script",
+      "category": "motion_commitment",
+      "subject": "Text system (讲述者字幕轨)",
+      "options_considered": [
+        {
+          "option_id": "narrator-track",
+          "label": "一条讲述者字幕：固定位置、一次一句、≤14 字、一个关键词上色、句末断在悬念上；UI 只演不说",
+          "score": 0.95,
+          "reason": "两条参考视频都无旁白，靠'看不见的讲述者'式字幕把人留住；字幕句末用逗号/破折号让人想看下一句"
+        },
+        {
+          "option_id": "ui-text",
+          "label": "v1：文字散落在 UI 各处（砸字、HUD、按钮、提示条）",
+          "score": 0.4,
+          "reason": "科技感强",
+          "rejected_because": "同一时刻多处在说话，眼睛要找；每句都自己说完，没有续看动力"
+        }
+      ],
+      "selected": "narrator-track",
+      "reason": "大字砸入只保留给结论级的 7 处（含两处原典），其余说明全部进字幕轨（src/subs.ts，每句起点都是 CUE 或 CUE+整拍）。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85,
+      "decision_id": "d-016"
+    },
+    {
+      "stage": "scene_plan",
+      "category": "motion_commitment",
+      "subject": "Hook variants",
+      "options_considered": [
+        {
+          "option_id": "h1-experiment",
+          "label": "新 H1 实验型：两个人做一模一样的事 → 给其中一个加一个念头 → 然后，把它删掉——（冻结 + 断拍）",
+          "score": 0.9,
+          "reason": "借鉴参考视频（老鼠篇）的'设定→加条件→撤条件→？'结构；有具体主角、VS、干预和悬念标点；答案压到 62–68 秒才揭晓"
+        },
+        {
+          "option_id": "h-number",
+          "label": "数字反差：删掉 97%，什么都没少",
+          "score": 0.7,
+          "reason": "结果先行",
+          "rejected_because": "用户本轮只要一个新开头"
+        },
+        {
+          "option_id": "h-flashforward",
+          "label": "闪前：确定删除「我应该成为的样子」吗？",
+          "score": 0.72,
+          "reason": "悬念最长",
+          "rejected_because": "用户本轮只要一个新开头"
+        },
+        {
+          "option_id": "h1-alert",
+          "label": "v1 H1 视觉警报：存储空间已满 99.8%",
+          "score": 0.5,
+          "reason": "零理解成本的梗",
+          "rejected_because": "没有痛点、没有提问；观众要先解码比喻。已压缩为 4–5.5 秒的警报重拍复用"
+        },
+        {
+          "option_id": "h-woodcutter",
+          "label": "慧能'砍柴人赢了首座'",
+          "score": 0.75,
+          "reason": "以弱胜强，且本身就是加法 vs 减法",
+          "rejected_because": "需要改到 14 秒才能接上正片，违反'后面共用'；两首偈子会让原典超过 2 处 → 记入 ideas.md 作为独立新点子"
+        }
+      ],
+      "selected": "h1-experiment",
+      "reason": "新 H1 取代旧 H1，作为默认成片。旧 H2/H3 保留为对照组（Subtraction-H2/H3），未做修改，可用于新旧开头对比。",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.75,
+      "decision_id": "d-017"
+    },
+    {
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Score",
+      "options_considered": [
+        {
+          "option_id": "procedural-cinematic",
+          "label": "v2 原创程序化·电影感混合：太鼓/框鼓律动 + 弦乐断奏反复 + 弦乐铺底 + 低音铜管 braam + 钢琴 + 次低音 + 卷积混响",
+          "score": 0.9,
+          "reason": "参考视频都用自带情绪联想的音乐（史诗古典 / 歌曲）；冷 techno 情绪偏科技、冷。保留强律动与 beatmap 同源"
+        },
+        {
+          "option_id": "procedural",
+          "label": "v1 原创程序化·techno",
+          "score": 0.6,
+          "reason": "精准、强律动",
+          "rejected_because": "情绪联想太冷，与'人生'题材有距离"
+        }
+      ],
+      "selected": "procedural-cinematic",
+      "reason": "CUE 表与减法弧线不变；新增：开头 3–4 秒硬切（实测 −38 dB）制造悬念，4 秒警报重拍（−8 dB）。",
+      "user_visible": true,
+      "confidence": 0.8,
+      "decision_id": "d-018"
     }
   ]
 }

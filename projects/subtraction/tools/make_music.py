@@ -1,5 +1,5 @@
 """
-《减法》— 原创程序化配乐 + 逐帧节拍图（beatmap）生成器
+《减法》— 原创程序化配乐 + 逐帧节拍图（beatmap）生成器  ·  v2 电影感
 
     python projects/subtraction/tools/make_music.py
 
@@ -9,16 +9,23 @@ Writes
   assets/audio/stems/*.wav               stems for inspection (gitignored)
 
 Design rule: THIS FILE IS THE CLOCK. Every cue the visuals use (text slams,
-flashes, zoom punches, deletions, the silence, the drop) is defined here in
-CUE, placed on the 120-BPM grid, scored here, and exported to beatmap.ts.
-Scenes import CUE/ events from beatmap.ts — no hand-estimated frame numbers.
+narrator lines, flashes, zoom punches, deletions, the silences, the drop) is
+defined here in CUE, placed on the 120-BPM grid, scored here, and exported to
+beatmap.ts. Scenes import CUE / event lists — no hand-estimated frame numbers.
+
+v2 palette (cinematic hybrid, still strong pulse): taiko + frame drum pulse,
+staccato string ostinato, sustained string pad, low "braam" brass hits,
+piano, sub bass, shaker; UI sound design (blips, clicks, delete zaps) kept.
+Reverb via a synthesized impulse response (FFT convolution).
 
 Arrangement follows the narrative AND performs the subtraction:
-  0-26s  layers are ADDED bar by bar  -> densest at 26s ("存储已满")
-  26-36s breakdown (为道日损)
-  36-50s each deletion removes one musical layer
-  86-90s near-silence (only a faint heartbeat, one click)
-  90s    drop = fewest elements, heaviest hit (kick + sub + one bell)
+  0-3s    hook: pulse + one overload braam, then a HARD CUT at 3s (cliff-hanger)
+  4s      alarm hit (你的人生，存储已满)
+  4-26s   layers ADDED bar by bar  -> densest at 26s ("加法，解决不了满")
+  26-36s  breakdown (为道日损)
+  36-50s  each deletion removes one musical layer
+  86-90s  near-silence (only a faint heartbeat, one click)
+  90s     drop = fewest elements, heaviest hit (taiko + sub + one piano voice)
   110-120s heartbeat -> one tone -> silence
 """
 from __future__ import annotations
@@ -28,7 +35,7 @@ import wave
 from pathlib import Path
 
 import numpy as np
-from scipy.signal import butter, sosfilt
+from scipy.signal import butter, fftconvolve, sosfilt
 
 ROOT = Path(__file__).resolve().parents[1]
 SR = 44100
@@ -41,34 +48,34 @@ N = int(TOTAL_FRAMES / FPS * SR)
 rng = np.random.default_rng(1129)
 
 # --------------------------------------------------------------------- CUES
-# Named narrative cues, in frames, all on the beat grid (multiples of 15, or 7.5 rounded).
 CUE = {
-    # hook (0-4s) — shared by H1/H2/H3
-    "hook": 0, "h1": 30, "h2": 60, "h3": 90,
-    # scan (4-14s)
-    "scan": 120, "row0": 135, "row1": 165, "row2": 195, "row3": 225, "row4": 240, "row5": 255,
+    # hook H1 (0-4s): 两个人做一样的事 → 加一个念头 → 然后，把它删掉—— (freeze + cut at 3s)
+    "hook": 0, "h1": 30, "h1b": 45, "h2": 75, "h3": 90,
+    # 4s alarm + scan (4-14s)
+    "scan": 120, "scanList": 165, "row0": 165, "row1": 180, "row2": 195, "row3": 210, "row4": 225, "row5": 240,
     "tree": 270, "treeFull": 360, "treeNote": 390,
     # addition (14-26s)
     "add": 420, "inst1": 450, "inst2": 510, "inst3": 570,
     "curve": 600, "refill1": 630, "refill2": 690, "refill3": 750, "full": 780,
     # 为道日损 (26-36s)
-    "minus": 840, "quoteA": 900, "quoteB": 960, "trans": 1020, "trans2": 1050,
+    "minus": 840, "laoziSay": 870, "quoteA": 900, "quoteB": 960, "trans": 990, "trans2": 1020, "flip": 1050,
     # delete (36-50s)  — ~30% re-hook
     "del": 1080, "d1": 1140, "d2": 1200, "d3": 1260, "d4": 1320, "d5": 1380, "cache": 1440,
     # error (50-62s)
     "errSel": 1500, "err": 1560, "wrong": 1620, "bind": 1680, "cut": 1740, "line": 1770,
     # two processes (62-72s)
-    "proc": 1860, "letgo": 2040,
+    "proc": 1860, "push": 1950, "letgo": 2040,
     # last file (72-86s) — ~60% re-hook
-    "last": 2160, "reveal": 2220, "fear1": 2370, "fear2": 2430, "confirm": 2520,
+    "last": 2160, "lastBig": 2190, "reveal": 2220, "fear1": 2370, "fear2": 2430, "confirm": 2520,
     # near-silence (86-90s)
     "silence": 2580, "click": 2685,
     # drop (90-102s)
-    "drop": 2700, "p1": 2760, "p2": 2790, "p3": 2820, "admin": 2850, "quote2": 2880, "trans3": 2970,
+    "drop": 2700, "noCrash": 2715, "remains": 2745, "p1": 2760, "p2": 2790, "p3": 2820, "admin": 2850,
+    "quote2": 2880, "trans3": 2970, "noNeed": 3000,
     # golden line (102-110s)
     "gold": 3060, "gold2": 3180,
     # outro (110-120s)
-    "outro": 3300, "input": 3360, "cta": 3420, "mark": 3480, "end": 3570,
+    "outro": 3300, "outro2": 3330, "input": 3360, "cta": 3420, "mark": 3480, "end": 3570,
 }
 
 
@@ -82,6 +89,14 @@ def smp(seconds: float) -> int:
 
 def bt(beat: float) -> float:          # beat index -> seconds
     return beat * 0.5
+
+
+def fr(seconds):
+    return int(round(seconds * FPS))
+
+
+def beat_of(frame):
+    return frame / BEAT_F
 
 
 # --------------------------------------------------------------------- dsp helpers
@@ -104,6 +119,18 @@ def bp(x, lo, hi, order=2):
     return sosfilt(_sos("band", (lo, hi), order), x)
 
 
+def sweep_lp(x, fcs):
+    """Piecewise time-varying low-pass: fcs = cutoff per chunk (len k)."""
+    n = len(x)
+    out = np.zeros(n)
+    edges = np.linspace(0, n, len(fcs) + 1).astype(int)
+    for k, fc in enumerate(fcs):
+        a, b = edges[k], edges[k + 1]
+        if b > a:
+            out[a:b] = lp(x[max(0, a - 2000):b], fc)[-(b - a):]
+    return out
+
+
 def hz(name: str) -> float:
     names = {"C": 0, "C#": 1, "Db": 1, "D": 2, "D#": 3, "Eb": 3, "E": 4, "F": 5, "F#": 6,
              "G": 7, "G#": 8, "Ab": 8, "A": 9, "A#": 10, "Bb": 10, "B": 11}
@@ -115,97 +142,123 @@ def tt(n):
     return np.arange(n) / SR
 
 
-def env_ad(n, a=0.002, d=0.2, curve=1.0):
-    e = np.exp(-tt(n) / max(d, 1e-4) * curve)
-    na = max(1, smp(a))
-    e[:na] *= np.linspace(0, 1, na)
-    return e
+def saw(freq, n, phase=0.0):
+    return 2.0 * ((tt(n) * freq + phase) % 1.0) - 1.0
+
+
+def edge_env(n, a=0.005, r=0.03):
+    t = tt(n)
+    L = n / SR
+    return np.minimum(1, t / max(a, 1e-4)) * np.clip((L - t) / max(r, 1e-4), 0, 1)
 
 
 # --------------------------------------------------------------------- instruments
-def kick(punch=1.0, length=0.42, tone=48):
+def taiko(g=1.0, pitch=1.0, length=0.75):
+    """Low drum: pitched membrane sweep + skin noise + stick click."""
     n = smp(length)
     t = tt(n)
-    f = tone + 210 * punch * np.exp(-t * 45)
-    ph = 2 * np.pi * np.cumsum(f) / SR
-    body = np.sin(ph) * np.exp(-t * 8.0)
-    click = hp(rng.standard_normal(n), 3000) * np.exp(-t * 600) * 0.25
-    return np.tanh((body + click) * 2.2) * 0.95
+    f = 52 * pitch + 46 * pitch * np.exp(-t * 18)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 5.2)
+    skin = bp(rng.standard_normal(n), 90, 900) * np.exp(-t * 22) * 0.55
+    click = hp(rng.standard_normal(n), 2500) * np.exp(-t * 500) * 0.18
+    return np.tanh((body + skin + click) * 2.0) * g
 
 
-def rim(length=0.09):
+def frame_drum(length=0.35):
     n = smp(length)
     t = tt(n)
-    x = np.sin(2 * np.pi * 1730 * t) * 0.6 + np.sin(2 * np.pi * 820 * t) * 0.5
-    return (x + bp(rng.standard_normal(n), 2000, 7000) * 0.4) * np.exp(-t * 70)
+    f = 140 + 90 * np.exp(-t * 30)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 12)
+    return (body + bp(rng.standard_normal(n), 300, 2500) * np.exp(-t * 30) * 0.5) * 0.7
 
 
-def clap(length=0.3):
+def stomp_clap(length=0.4):
     n = smp(length)
     t = tt(n)
     env = np.zeros(n)
-    for off in (0.0, 0.007, 0.015, 0.024):
+    for off in (0.0, 0.008, 0.017, 0.027):
         i = smp(off)
-        env[i:] += np.exp(-t[: n - i] * 200) * 0.7
-    env += np.exp(-t * 18) * 0.45
-    return bp(rng.standard_normal(n), 1100, 7000) * env
+        env[i:] += np.exp(-t[: n - i] * 160) * 0.65
+    env += np.exp(-t * 12) * 0.4
+    clap = bp(rng.standard_normal(n), 900, 5500) * env
+    return clap + taiko(0.5, 1.6, length) * 0.45
 
 
-def hat(open_=False):
-    n = smp(0.28 if open_ else 0.045)
+def shaker(open_=False):
+    n = smp(0.12 if open_ else 0.06)
     t = tt(n)
-    sig = sum(np.sign(np.sin(2 * np.pi * f * t)) for f in (3140, 4170, 5280, 6610, 8130))
-    sig = hp(sig / 5 + 0.6 * rng.standard_normal(n), 7000, 3)
-    return sig * np.exp(-t * (11 if open_ else 95)) * 0.6
+    x = bp(rng.standard_normal(n), 4500, 12000)
+    env = np.minimum(1, t / 0.008) * np.exp(-t * (28 if open_ else 70))
+    return x * env * 0.7
+
+
+def woodblock():
+    n = smp(0.08)
+    t = tt(n)
+    return (np.sin(2 * np.pi * 1180 * t) + 0.4 * np.sin(2 * np.pi * 2760 * t)) * np.exp(-t * 60) * 0.6
 
 
 def sub(freq, length, drive=1.4):
     n = smp(length)
     t = tt(n)
-    x = np.sin(2 * np.pi * freq * t) + 0.25 * np.sin(4 * np.pi * freq * t)
-    e = np.minimum(1, t / 0.006) * np.minimum(1, (length - t) / 0.02).clip(0, 1)
-    return np.tanh(x * drive) * e
+    x = np.sin(2 * np.pi * freq * t) + 0.22 * np.sin(4 * np.pi * freq * t)
+    return np.tanh(x * drive) * edge_env(n, 0.006, 0.03)
 
 
-def fm_bell(freq, length=1.2, idx=2.6, ratio=3.5, decay=2.2):
+def string_stac(freq, length=0.16, bright=3200):
+    """One staccato string-section note (detuned saws, soft bow attack)."""
     n = smp(length)
     t = tt(n)
-    mod_env = np.exp(-t * decay * 2.2)
-    m = np.sin(2 * np.pi * freq * ratio * t) * idx * mod_env
-    car = np.sin(2 * np.pi * freq * t + m)
-    return car * env_ad(n, 0.002, 1 / decay)
+    x = (saw(freq * 2 ** (-0.07 / 12), n, 0.13) + saw(freq * 2 ** (0.07 / 12), n, 0.71) + saw(freq, n, 0.42)) / 3
+    x += 0.35 * saw(freq / 2, n, 0.29)
+    env = np.minimum(1, t / 0.012) * np.exp(-t * 7) * edge_env(n, 0.001, 0.04)
+    return lp(x, bright) * env
 
 
-def pluck(freq, length=0.22, bright=3200):
+def string_pad(notes, length, cutoff=1500, a=0.6):
     n = smp(length)
-    t = tt(n)
-    x = 2 * ((t * freq) % 1.0) - 1.0
-    x = 0.6 * x + 0.4 * np.sign(np.sin(2 * np.pi * freq * t))
-    return lp(x, bright) * np.exp(-t * 16)
-
-
-def pad(notes, length, cutoff=1400, a=0.3):
-    n = smp(length)
-    t = tt(n)
     L = np.zeros(n)
     R = np.zeros(n)
     for k, nt in enumerate(notes):
         f = hz(nt)
-        for d, side in ((-0.06, 0), (0.06, 1)):
-            ff = f * 2 ** (d / 12)
-            tri = 2 * np.abs(2 * ((t * ff + 0.17 * k) % 1.0) - 1) - 1
-            (L if side == 0 else R)[:] += tri
-    e = np.minimum(1, t / a) * np.minimum(1, (length - t) / 0.4).clip(0, 1)
-    return np.stack([lp(L, cutoff) * e, lp(R, cutoff) * e]) / (len(notes) * 2)
+        for d, side in ((-0.08, 0), (0.08, 1), (0.0, 0), (0.03, 1)):
+            (L if side == 0 else R)[:] += saw(f * 2 ** (d / 12), n, (0.17 * k + d) % 1)
+    vib = 1 + 0.002 * np.sin(2 * np.pi * 5.2 * tt(n))
+    e = edge_env(n, a, 0.6)
+    return np.stack([lp(L * vib, cutoff) * e, lp(R * vib, cutoff) * e]) / (len(notes) * 2)
+
+
+def braam(root="D1", length=2.4, peak=2400, drive=2.4):
+    """Low brass-like hit: detuned saw stack through an opening/closing low-pass."""
+    n = smp(length)
+    f = hz(root)
+    x = sum(saw(f * m * 2 ** (d / 12), n, rng.random()) for m, d in ((1, -0.1), (1, 0.1), (2, 0.05), (1.5, 0.0), (0.5, 0.0)))
+    k = 36
+    fcs = [180 + (peak - 180) * min(1, (i / k) * 5) * np.exp(-max(0, i / k - 0.2) * 2.2) for i in range(k)]
+    y = sweep_lp(x / 5, fcs)
+    return np.tanh(y * drive) * edge_env(n, 0.02, 0.5)
+
+
+def piano(freq, length=2.6, g=1.0):
+    n = smp(length)
+    t = tt(n)
+    B = 0.00035
+    x = np.zeros(n)
+    for k in range(1, 9):
+        fk = k * freq * np.sqrt(1 + B * k * k)
+        if fk > SR * 0.45:
+            break
+        x += np.sin(2 * np.pi * fk * t + k * 0.7) * (1 / k ** 1.15) * np.exp(-t * (1.1 + 0.55 * k))
+    ham = lp(rng.standard_normal(n), 2500) * np.exp(-t * 120) * 0.12
+    return (x + ham) * edge_env(n, 0.002, 0.25) * g * 0.6
 
 
 def drone(freq, length):
     n = smp(length)
     t = tt(n)
-    x = np.sin(2 * np.pi * freq * t) + 0.5 * np.sin(2 * np.pi * freq * 1.5 * t + 0.3) + 0.3 * np.sin(2 * np.pi * freq * 2.003 * t)
+    x = saw(freq, n) + saw(freq * 1.003, n, 0.5) + 0.5 * saw(freq * 1.5, n, 0.2)
     wob = 0.75 + 0.25 * np.sin(2 * np.pi * 0.25 * t)
-    e = np.minimum(1, t / 1.2) * np.minimum(1, (length - t) / 0.8).clip(0, 1)
-    return lp(x, 600) * wob * e * 0.6
+    return lp(x, 420) * wob * edge_env(n, 1.2, 0.8) * 0.35
 
 
 def boom(length=2.6, f0=70, f1=30):
@@ -215,10 +268,10 @@ def boom(length=2.6, f0=70, f1=30):
     return np.tanh(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.5) * 1.8)
 
 
-def crash(length=2.0):
+def cymbal_swell(length=2.0):
     n = smp(length)
     t = tt(n)
-    return hp(rng.standard_normal(n), 4000) * np.exp(-t * 2.0) * 0.5
+    return hp(rng.standard_normal(n), 5000) * np.exp(-t * 2.0) * 0.35
 
 
 def riser(length, lo=300, hi=9000):
@@ -233,11 +286,15 @@ def riser(length, lo=300, hi=9000):
     return out * np.linspace(0, 1, n) ** 2.4
 
 
+def reverse_swell(length=1.0):
+    return riser(length, 600, 7000) * 0.8
+
+
 def alarm(length=0.22, f=1320):
     n = smp(length)
     t = tt(n)
     x = np.sign(np.sin(2 * np.pi * f * t)) * 0.5 + np.sin(2 * np.pi * f * 2 * t) * 0.3
-    return lp(x, 5000) * np.minimum(1, (length - t) / 0.03).clip(0, 1) * np.minimum(1, t / 0.003)
+    return lp(x, 5000) * edge_env(n, 0.003, 0.03)
 
 
 def blip(f0=2400, f1=3600, length=0.07):
@@ -254,7 +311,6 @@ def ui_click():
 
 
 def delete_zap(length=0.45):
-    """descending bit-crushed zap — the 'delete' sound."""
     n = smp(length)
     t = tt(n)
     f = 1800 * (90 / 1800) ** (t / length)
@@ -284,8 +340,8 @@ def snap():
 
 def heartbeat(gain=1.0):
     out = np.zeros(smp(0.7))
-    a = lp(kick(0.35, 0.3, 42), 500)
-    b = lp(kick(0.25, 0.3, 40), 450) * 0.6
+    a = lp(taiko(1.0, 0.8, 0.3), 450)
+    b = lp(taiko(0.6, 0.75, 0.3), 400)
     out[: len(a)] += a
     i = smp(0.24)
     out[i:i + len(b)] += b[: len(out) - i]
@@ -295,7 +351,7 @@ def heartbeat(gain=1.0):
 def sine_tone(freq, length, a=0.01):
     n = smp(length)
     t = tt(n)
-    return np.sin(2 * np.pi * freq * t) * np.minimum(1, t / a) * np.minimum(1, (length - t) / 0.6).clip(0, 1)
+    return np.sin(2 * np.pi * freq * t) * np.minimum(1, t / a) * np.clip((length - t) / 0.6, 0, 1)
 
 
 # --------------------------------------------------------------------- tracks
@@ -317,29 +373,25 @@ class Track:
 
 KICK, SNARE, HAT, BASS, MUS, FX = (Track() for _ in range(6))
 EV = {"kick": [], "snare": [], "hat": [], "impact": [], "hit": [], "delete": [], "blip": []}
-IMPACT_W: dict[int, float] = {}       # impact frame -> visual weight 0..1
+IMPACT_W: dict[int, float] = {}
 
 
-def fr(seconds):
-    return int(round(seconds * FPS))
-
-
-def K(beat, g=1.0, punch=1.0, tone=48):
-    KICK.add(kick(punch, tone=tone), bt(beat), g)
+def K(beat, g=1.0, pitch=1.0):
+    KICK.add(taiko(1.0, pitch), bt(beat), g)
     EV["kick"].append(fr(bt(beat)))
 
 
-def CL(beat, g=0.7):
-    SNARE.add(clap(), bt(beat), g, 0.05)
+def CL(beat, g=0.6):
+    SNARE.add(stomp_clap(), bt(beat), g, 0.05)
     EV["snare"].append(fr(bt(beat)))
 
 
-def RIM(beat, g=0.4):
-    SNARE.add(rim(), bt(beat), g, -0.2)
+def RIM(beat, g=0.35):
+    SNARE.add(woodblock(), bt(beat), g, -0.3)
 
 
 def H(beat, g=0.25, open_=False):
-    HAT.add(hat(open_), bt(beat), g, 0.25)
+    HAT.add(shaker(open_), bt(beat), g, 0.3)
     EV["hat"].append(fr(bt(beat)))
 
 
@@ -347,135 +399,147 @@ def HIT(frame):
     EV["hit"].append(int(frame))
 
 
-def IMPACT(frame, w=1.0, crash_g=0.3):
+def IMPACT(frame, w=1.0, crash_g=0.3, root="D1"):
     t = sec(frame)
-    FX.add(boom(), t, 0.85 * w)
-    FX.add(kick(1.4, 0.6, 40), t, 0.9 * w)
+    FX.add(boom(), t, 0.7 * w)
+    FX.add(taiko(1.0, 0.85, 1.2), t, 0.95 * w)
+    FX.add(braam(root, 2.2), t, 0.55 * w)
     if crash_g:
-        FX.add(crash(1.6), t, crash_g * w)
+        FX.add(cymbal_swell(1.8), t, crash_g * w)
     EV["impact"].append(int(frame))
     IMPACT_W[int(frame)] = round(w, 2)
-
-
-def beat_of(frame):
-    return frame / BEAT_F
 
 
 def groove(bar0, bars, *, kick_g=1.0, clap_on=True, hats="8", rimshot=False):
     for b in range(bar0, bar0 + bars):
         for q in range(4):
-            K(b * 4 + q, kick_g)
+            K(b * 4 + q, kick_g * (1.0 if q % 2 == 0 else 0.8))
         if clap_on:
             CL(b * 4 + 1)
             CL(b * 4 + 3)
         if hats == "8":
             for q in range(4):
-                H(b * 4 + q + 0.5, 0.28)
+                H(b * 4 + q + 0.5, 0.3)
         elif hats == "16":
             for s16 in range(16):
-                H(b * 4 + s16 / 4, 0.3 if s16 % 2 else 0.14, open_=(s16 % 8 == 6))
+                H(b * 4 + s16 / 4, 0.32 if s16 % 2 else 0.16, open_=(s16 % 8 == 6))
         if rimshot:
             RIM(b * 4 + 2.75)
-            RIM(b * 4 + 3.5, 0.3)
+            RIM(b * 4 + 3.5, 0.28)
 
 
-PROG = [("D2", ["D3", "F3", "A3", "C4"]), ("Bb1", ["D3", "F3", "Bb3", "D4"]),
+PROG = [("D2", ["D3", "F3", "A3", "D4"]), ("Bb1", ["D3", "F3", "Bb3", "D4"]),
         ("F1", ["C3", "F3", "A3", "C4"]), ("C2", ["C3", "E3", "G3", "C4"])]
-ARP = {"D2": ["D5", "A4", "F5", "A4", "C5", "A4", "E5", "A4"],
-       "Bb1": ["D5", "Bb4", "F5", "Bb4", "D5", "Bb4", "A4", "Bb4"],
-       "F1": ["C5", "A4", "F5", "A4", "C5", "A4", "G5", "A4"],
-       "C2": ["E5", "C5", "G5", "C5", "E5", "C5", "D5", "C5"]}
+OST = {"D2": ["D4", "A3", "F4", "A3"], "Bb1": ["D4", "Bb3", "F4", "Bb3"],
+       "F1": ["C4", "A3", "F4", "A3"], "C2": ["E4", "C4", "G4", "C4"]}
 
 
-def bassline(bar, root, g=0.55, pattern=(0.5, 1.5, 2.5, 3.5), length=0.22):
+def bassline(bar, root, g=0.55, pattern=(0.5, 1.5, 2.5, 3.5), length=0.24):
     for p in pattern:
         BASS.add(sub(hz(root) * 2, length), bt(bar * 4 + p), g)
 
 
-def arp_bar(bar, root, g=0.12, every=0.5):
-    notes = ARP[root]
+def ostinato(bar, root, g=0.12, every=0.25, octave=1):
+    notes = OST[root]
     k = 0
     b = 0.0
     while b < 4:
-        MUS.add(pluck(hz(notes[k % len(notes)])), bt(bar * 4 + b), g, pan=(-0.4 if k % 2 else 0.4))
+        acc = 1.0 if k % 4 == 0 else 0.7
+        MUS.add(string_stac(hz(notes[k % 4]) * octave), bt(bar * 4 + b), g * acc, pan=(-0.35 if k % 2 else 0.35))
         k += 1
         b += every
 
 
 # ===================================================================== ARRANGEMENT
-# ---- HOOK (bars 0-1): alarm pulses on the three hook hits, riser into scan
-IMPACT(CUE["hook"], 1.0, 0.35)
-FX.add(glitch(0.3), 0.0, 0.5)
-for f in (CUE["h1"], CUE["h2"], CUE["h3"]):
-    FX.add(alarm(0.16, 1320), sec(f), 0.32)
-    FX.add(alarm(0.16, 990), sec(f) + 0.18, 0.28)
-    K(beat_of(f), 0.75, 0.8)
-    HIT(f)
-MUS.add(drone(hz("D2"), 4.2), 0.0, 0.5)
-FX.add(riser(1.0), sec(CUE["scan"]) - 1.0, 0.35)
+# ---- HOOK (0-3s), then a hard cut until 4s
+IMPACT(CUE["hook"], 0.8, 0.2)
+ostinato(0, "D2", 0.07, every=0.5)                     # low ostinato pulse under "两个人，做一样的事"
+ostinato(1, "D2", 0.1, every=0.25)                     # tightens after the overload (cut at 3s)
+for q in range(int(beat_of(CUE["h3"]))):
+    KICK.add(taiko(0.7, 1.0), bt(q), 0.55 if q % 2 == 0 else 0.35)
+    EV["kick"].append(fr(bt(q)))
+# 加一个念头: overload braam + glitch
+IMPACT(CUE["h1"], 0.7, 0.0, root="D#1")
+FX.add(glitch(0.4), sec(CUE["h1"]), 0.35)
+FX.add(alarm(0.12, 1480), sec(CUE["h1b"]), 0.2)
+HIT(CUE["h1"])
+HIT(CUE["h1b"])
+FX.add(riser(1.0, 500, 9000), sec(CUE["h2"]) - 0.4, 0.3)
+HIT(CUE["h2"])
+FX.add(ui_click(), sec(CUE["h3"]), 0.6)               # the click — then the cut
+HIT(CUE["h3"])
+FX.add(reverse_swell(0.6), sec(CUE["scan"]) - 0.6, 0.25)
 
-# ---- SCAN (bars 2-6): kick + sub + 8th hats; a blip per scanned file row
+# ---- 4s ALARM + SCAN (bars 2-6)
+IMPACT(CUE["scan"], 1.0, 0.35)
+for k in range(3):
+    FX.add(alarm(0.16, 1320), sec(CUE["scan"]) + 0.12 + k * 0.36, 0.28)
+    FX.add(alarm(0.16, 990), sec(CUE["scan"]) + 0.3 + k * 0.36, 0.24)
+HIT(CUE["scan"])
 groove(2, 5, clap_on=False, hats="8")
 for bar in range(2, 7):
     root = PROG[(bar - 2) % 4][0]
     bassline(bar, root, 0.5)
+    if bar >= 3:
+        ostinato(bar, root, 0.08, every=0.5)
 for key in ("row0", "row1", "row2", "row3", "row4", "row5"):
-    FX.add(blip(2200, 3400), sec(CUE[key]), 0.35)
+    FX.add(blip(2200, 3400), sec(CUE[key]), 0.3)
     EV["blip"].append(CUE[key])
     HIT(CUE[key])
-FX.add(crash(1.2), sec(CUE["tree"]), 0.22)
+FX.add(cymbal_swell(1.2), sec(CUE["tree"]), 0.25)
 HIT(CUE["tree"])
-for k in range(7):                                   # treemap blocks fill, one per block
+for k in range(7):
     f = CUE["tree"] + 9 + k * 9
-    FX.add(blip(1600 + 140 * k, 2000 + 160 * k, 0.05), sec(f), 0.22)
+    FX.add(blip(1600 + 140 * k, 2000 + 160 * k, 0.05), sec(f), 0.2)
     EV["blip"].append(f)
-FX.add(fm_bell(hz("A5"), 0.9, 1.4, 2.0, 3), sec(CUE["treeFull"]), 0.22)
+FX.add(piano(hz("A5"), 1.6), sec(CUE["treeFull"]), 0.3)
 HIT(CUE["treeFull"])
 HIT(CUE["treeNote"])
 
-# ---- ADD (bars 7-12): ONE NEW LAYER PER BAR (the addition, audible)
+# ---- ADD (bars 7-12): ONE NEW LAYER PER BAR
 for i, bar in enumerate(range(7, 13)):
     root, chord = PROG[(bar - 7) % 4]
     groove(bar, 1, clap_on=True, hats="16" if i >= 2 else "8", rimshot=i >= 4)
     bassline(bar, root, 0.55, pattern=(0.5, 1.0, 1.5, 2.5, 3.0, 3.5) if i >= 3 else (0.5, 1.5, 2.5, 3.5))
-    if i >= 1:
-        arp_bar(bar, root, 0.11)
+    ostinato(bar, root, 0.1, every=0.25 if i >= 1 else 0.5)
     if i >= 3:
-        MUS.add(pad(chord, 2.0, 1600), bt(bar * 4), 0.5)
+        MUS.add(string_pad(chord, 2.0, 1700, 0.3), bt(bar * 4), 0.55)
     if i >= 4:
-        arp_bar(bar, root, 0.06, every=0.25)       # second, faster arp
+        ostinato(bar, root, 0.06, every=0.25, octave=2)
 for key in ("inst1", "inst2", "inst3"):
-    FX.add(fm_bell(hz("A5"), 0.6, 1.2, 2.0, 5), sec(CUE[key]), 0.18)
-    FX.add(fm_bell(hz("D6"), 0.6, 1.2, 2.0, 5), sec(CUE[key]) + 0.12, 0.14)
+    FX.add(piano(hz("A5"), 1.0), sec(CUE[key]), 0.22)
+    FX.add(piano(hz("D6"), 1.0), sec(CUE[key]) + 0.12, 0.18)
     HIT(CUE[key])
 HIT(CUE["curve"])
 for key in ("refill1", "refill2", "refill3"):
-    FX.add(alarm(0.12, 1480), sec(CUE[key]), 0.18)
+    FX.add(alarm(0.12, 1480), sec(CUE[key]), 0.16)
     HIT(CUE[key])
-for k in range(16):                                   # snare roll into FULL
-    SNARE.add(clap(0.12), bt(48 + k / 4), 0.22 + 0.025 * k)
+for k in range(16):                                   # roll into FULL
+    SNARE.add(frame_drum(0.2), bt(48 + k / 4), 0.25 + 0.03 * k)
 FX.add(riser(2.0, 400, 11000), sec(CUE["full"]) - 2.0, 0.45)
+FX.add(braam("D1", 2.0), sec(CUE["refill3"]), 0.4)
 
-# ---- 为道日损 (bars 13-17): breakdown, everything stripped to drone + pulse
+# ---- 为道日损 (bars 13-17): breakdown
 IMPACT(CUE["full"], 1.0, 0.45)
-FX.add(glitch(0.6), sec(CUE["full"]), 0.35)
-MUS.add(drone(hz("D2"), 10.0), sec(CUE["full"]), 0.55)
-MUS.add(pad(["D3", "A3", "D4", "F4"], 10.0, 900, a=1.5), sec(CUE["full"]) + 0.5, 0.45)
+FX.add(glitch(0.6), sec(CUE["full"]), 0.3)
+MUS.add(drone(hz("D2"), 10.0), sec(CUE["full"]), 0.6)
+MUS.add(string_pad(["D3", "A3", "D4", "F4"], 10.0, 1100, a=1.8), sec(CUE["full"]) + 0.5, 0.5)
 IMPACT(CUE["minus"], 0.55, 0.0)
-FX.add(sine_tone(hz("A5"), 2.5), sec(CUE["minus"]), 0.12)
-for b in range(int(beat_of(CUE["minus"])) + 2, int(beat_of(CUE["del"])), 2):   # half-time heartbeat-like pulse
-    KICK.add(lp(kick(0.5, 0.35, 44), 700), bt(b), 0.45)
-for key, nt in (("quoteA", "D5"), ("quoteB", "A5"), ("trans", "F5"), ("trans2", "E5")):
-    MUS.add(fm_bell(hz(nt), 2.0, 1.8, 3.5, 1.6), sec(CUE[key]), 0.2)
+FX.add(sine_tone(hz("A5"), 2.5), sec(CUE["minus"]), 0.1)
+for b in range(int(beat_of(CUE["minus"])) + 2, int(beat_of(CUE["del"])), 2):
+    KICK.add(lp(taiko(0.6, 0.9), 700), bt(b), 0.45)
+for key, nt in (("laoziSay", "A4"), ("quoteA", "D5"), ("quoteB", "A5"), ("trans", "F5"), ("trans2", "E5")):
+    MUS.add(piano(hz(nt), 2.4), sec(CUE[key]), 0.3)
     HIT(CUE[key])
 FX.add(riser(1.5), sec(CUE["del"]) - 1.5, 0.35)
+HIT(CUE["flip"])
 
 # ---- DELETE (bars 18-24): groove back; each deletion REMOVES a layer
 HIT(CUE["del"])
 IMPACT(CUE["del"], 0.6, 0.25)
-layers = {"arp": True, "pad": True, "hat16": True, "rim": True}
+layers = {"ost16": True, "pad": True, "hat16": True, "rim": True}
 dels = [CUE["d1"], CUE["d2"], CUE["d3"], CUE["d4"], CUE["d5"]]
-drop_order = ["arp", "pad", "hat16", "rim", None]
+drop_order = ["ost16", "pad", "hat16", "rim", None]
 for bar in range(18, 25):
     f0 = bar * BAR_F
     for k, d in enumerate(dels):
@@ -484,28 +548,28 @@ for bar in range(18, 25):
     root, chord = PROG[(bar - 18) % 4]
     groove(bar, 1, hats="16" if layers["hat16"] else "8", rimshot=layers["rim"])
     bassline(bar, root, 0.55)
-    if layers["arp"]:
-        arp_bar(bar, root, 0.1)
+    ostinato(bar, root, 0.1, every=0.25 if layers["ost16"] else 0.5)
     if layers["pad"]:
-        MUS.add(pad(chord, 2.0, 1500), bt(bar * 4), 0.4)
+        MUS.add(string_pad(chord, 2.0, 1500), bt(bar * 4), 0.45)
 for d in dels:
     FX.add(delete_zap(), sec(d), 0.5)
     EV["delete"].append(d)
     HIT(d)
-for k in range(24):                                  # the ×999 burst at d4
+for k in range(24):
     FX.add(blip(3000 - 80 * k, 1500 - 40 * k, 0.04), sec(CUE["d4"]) + 0.03 + k * 0.025, 0.12)
 HIT(CUE["cache"])
-MUS.add(fm_bell(hz("D5"), 1.4, 1.2, 2.0, 2.5), sec(CUE["cache"]), 0.16)
+MUS.add(piano(hz("D5"), 2.0), sec(CUE["cache"]), 0.28)
 
 # ---- ERROR (bars 25-30)
 groove(25, 1, hats="8")
 bassline(25, "D2", 0.55)
+HIT(CUE["errSel"])
 FX.add(ui_click(), sec(CUE["errSel"]), 0.4)
 FX.add(ui_click(), sec(CUE["errSel"]) + 0.75, 0.4)
-IMPACT(CUE["err"], 0.85, 0.0)
-FX.add(glitch(0.9), sec(CUE["err"]), 0.6)
-for k in range(4):                                  # beat-repeat stutter
-    FX.add(alarm(0.09, 880), sec(CUE["err"]) + 0.12 * k, 0.25)
+IMPACT(CUE["err"], 0.85, 0.0, root="D#1")
+FX.add(glitch(0.9), sec(CUE["err"]), 0.55)
+for k in range(4):
+    FX.add(alarm(0.09, 880), sec(CUE["err"]) + 0.12 * k, 0.22)
 HIT(CUE["err"])
 HIT(CUE["wrong"])
 for bar in range(27, 31):                           # half-time return
@@ -516,50 +580,56 @@ for bar in range(27, 31):                           # half-time return
     for q in range(4):
         H(bar * 4 + q + 0.5, 0.22)
     bassline(bar, root, 0.5, pattern=(0.0, 0.75, 2.5))
+    ostinato(bar, root, 0.07, every=0.5)
 HIT(CUE["bind"])
 FX.add(snap(), sec(CUE["cut"]), 0.7)
 HIT(CUE["cut"])
 IMPACT(CUE["line"], 0.8, 0.3)
 HIT(CUE["line"])
 
-# ---- TWO PROCESSES (bars 31-35): harsh 16th distorted bass (A) + clean (B)
+# ---- TWO PROCESSES (bars 31-35): overdriven 16ths (A) vs a clean line (B)
 for bar in range(31, 36):
     root, chord = PROG[(bar - 31) % 4]
     groove(bar, 1, hats="8")
     if bar * BAR_F < CUE["letgo"]:
-        for s16 in range(16):                        # process A: overclocked
+        for s16 in range(16):
             x = np.tanh(sub(hz(root) * 2, 0.11, 1.0) * 6) * 0.5 + 0.2 * glitch(0.11)
-            BASS.add(lp(x, 2500), bt(bar * 4 + s16 / 4), 0.28, -0.5)
+            BASS.add(lp(x, 2500), bt(bar * 4 + s16 / 4), 0.26, -0.5)
     BASS.add(sub(hz(root) * 2, 1.6), bt(bar * 4), 0.45, 0.3)
-    MUS.add(fm_bell(hz(ARP[root][0]), 1.5, 1.0, 2.0, 2.0), bt(bar * 4), 0.12, 0.5)
+    MUS.add(piano(hz(OST[root][0]) * 2, 1.8), bt(bar * 4), 0.2, 0.4)
+HIT(CUE["proc"])
+HIT(CUE["push"])
 FX.add(glitch(0.25), sec(CUE["letgo"]) - 0.2, 0.3)
 HIT(CUE["letgo"])
-MUS.add(fm_bell(hz("A5"), 2.0, 1.2, 3.5, 1.5), sec(CUE["letgo"]), 0.18)
+MUS.add(piano(hz("A5"), 2.6), sec(CUE["letgo"]), 0.3)
+MUS.add(string_pad(["D4", "F4", "A4"], 4.0, 1400, 0.8), sec(CUE["letgo"]), 0.35)
 
 # ---- LAST FILE (bars 36-42): tension build
 IMPACT(CUE["last"], 0.9, 0.3)
 HIT(CUE["last"])
+HIT(CUE["lastBig"])
 for bar in range(36, 43):
     root = "D2" if bar % 2 == 0 else "Bb1"
     for q in range(4):
-        K(bar * 4 + q, 1.05, 1.1, 44)
+        K(bar * 4 + q, 1.05, 0.95)
     if bar >= 38:
         CL(bar * 4 + 1)
         CL(bar * 4 + 3)
     for q in range(4):
         H(bar * 4 + q + 0.5, 0.2)
     bassline(bar, root, 0.6, pattern=(0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5), length=0.18)
-MUS.add(drone(hz("D2"), 14.0), sec(CUE["last"]), 0.5)
+    ostinato(bar, root, 0.08 + 0.01 * (bar - 36), every=0.25)
+MUS.add(drone(hz("D2"), 14.0), sec(CUE["last"]), 0.55)
 HIT(CUE["reveal"])
-FX.add(alarm(0.3, 660), sec(CUE["reveal"]), 0.22)
+FX.add(braam("D1", 2.6, 1600), sec(CUE["reveal"]), 0.4)
 HIT(CUE["fear1"])
 HIT(CUE["fear2"])
 roll_start = beat_of(CUE["fear2"]) + 2
 k = 0
 b = roll_start
-while b < beat_of(CUE["silence"]):                  # accelerating snare roll
+while b < beat_of(CUE["silence"]):                  # accelerating roll
     step = 0.5 if b < roll_start + 4 else 0.25 if b < roll_start + 8 else 0.125
-    SNARE.add(clap(0.1), bt(b), min(0.65, 0.18 + 0.012 * k))
+    SNARE.add(frame_drum(0.15), bt(b), min(0.7, 0.2 + 0.013 * k))
     EV["snare"].append(fr(bt(b)))
     b += step
     k += 1
@@ -567,7 +637,7 @@ FX.add(riser(sec(CUE["silence"] - CUE["fear2"]), 300, 12000), sec(CUE["fear2"]),
 HIT(CUE["confirm"])
 FX.add(ui_click(), sec(CUE["confirm"]), 0.35)
 
-# ---- NEAR-SILENCE (bars 43-44): only a faint heartbeat and the click
+# ---- NEAR-SILENCE (bars 43-44)
 for b in range(int(beat_of(CUE["silence"])) + 1, int(beat_of(CUE["drop"])), 2):
     if bt(b) < sec(CUE["click"]) - 0.2:
         FX.add(heartbeat(0.22), bt(b), 1.0)
@@ -577,64 +647,89 @@ HIT(CUE["click"])
 # ---- DROP (bars 45-50): fewest elements, heaviest weight
 IMPACT(CUE["drop"], 1.0, 0.5)
 HIT(CUE["drop"])
-BELL = ["D5", "A4", "F5", "E5", "D5", "C5", "A4", "A4"]
+MEL = ["D5", "A4", "F5", "E5", "D5", "C5", "A4", "A4"]
 for bar in range(45, 51):
     for q in range(4):
-        K(bar * 4 + q, 1.15, 1.2, 46)
+        K(bar * 4 + q, 1.2, 0.9)
     BASS.add(sub(hz("D2") * 2 if bar % 2 == 0 else hz("Bb1") * 2, 1.9, 1.8), bt(bar * 4), 0.6)
-    MUS.add(fm_bell(hz(BELL[(bar - 45) % 8]), 1.6, 2.0, 3.5, 1.8), bt(bar * 4), 0.22)
-    MUS.add(fm_bell(hz(BELL[(bar - 44) % 8]), 1.2, 1.6, 3.5, 2.2), bt(bar * 4 + 2.5), 0.14)
-for key in ("p1", "p2", "p3", "admin"):
+    MUS.add(piano(hz(MEL[(bar - 45) % 8]), 2.4), bt(bar * 4), 0.36)
+    MUS.add(piano(hz(MEL[(bar - 44) % 8]), 1.8), bt(bar * 4 + 2.5), 0.24)
+for key in ("noCrash", "remains", "p1", "p2", "p3", "admin"):
     HIT(CUE[key])
-    FX.add(blip(1200, 1800, 0.09), sec(CUE[key]), 0.18)
+for key in ("p1", "p2", "p3"):
+    FX.add(blip(1200, 1800, 0.09), sec(CUE[key]), 0.16)
 IMPACT(CUE["quote2"], 0.5, 0.15)
 HIT(CUE["quote2"])
 HIT(CUE["trans3"])
+HIT(CUE["noNeed"])
 
-# ---- GOLDEN LINE (bars 51-54): kick leaves; bell + pad
+# ---- GOLDEN LINE (bars 51-54): drums leave; strings + piano
 IMPACT(CUE["gold"], 0.6, 0.25)
 HIT(CUE["gold"])
-MUS.add(pad(["D3", "A3", "D4", "E4", "A4"], 8.2, 1200, a=0.8), sec(CUE["gold"]), 0.5)
+MUS.add(string_pad(["D3", "A3", "D4", "E4", "A4"], 8.2, 1300, a=0.8), sec(CUE["gold"]), 0.55)
 for bar in range(51, 55):
-    MUS.add(fm_bell(hz(BELL[(bar - 51) % 4]), 2.0, 1.4, 3.5, 1.4), bt(bar * 4), 0.17)
+    MUS.add(piano(hz(MEL[(bar - 51) % 4]), 2.6), bt(bar * 4), 0.3)
     BASS.add(sub(hz("D2") * 2, 1.8, 1.2), bt(bar * 4), 0.35)
 HIT(CUE["gold2"])
 
 # ---- OUTRO (bars 55-59): heartbeat -> one tone -> silence
 for b in range(int(beat_of(CUE["outro"])), int(beat_of(CUE["mark"])), 2):
     FX.add(heartbeat(0.4), bt(b), 1.0)
-for key in ("outro", "input", "cta"):
+for key in ("outro", "outro2", "input", "cta"):
     HIT(CUE[key])
 FX.add(ui_click(), sec(CUE["input"]), 0.3)
 HIT(CUE["mark"])
 IMPACT(CUE["mark"], 0.35, 0.0)
-FX.add(sine_tone(hz("D5"), sec(CUE["end"] - CUE["mark"])), sec(CUE["mark"]), 0.16)
-FX.add(sine_tone(hz("A5"), sec(CUE["end"] - CUE["mark"])), sec(CUE["mark"]), 0.08)
+FX.add(piano(hz("D5"), 3.0), sec(CUE["mark"]), 0.3)
+FX.add(sine_tone(hz("A5"), sec(CUE["end"] - CUE["mark"])), sec(CUE["mark"]), 0.06)
 
 # ===================================================================== MIX
-def norm(tr):
-    return tr.x
+stems = {"kick": KICK.x * 0.8, "snare": SNARE.x * 0.5, "hat": HAT.x * 0.45,
+         "bass": BASS.x * 0.7, "music": MUS.x * 0.85, "fx": FX.x * 0.7}
 
 
-stems = {"kick": KICK.x * 0.85, "snare": SNARE.x * 0.55, "hat": HAT.x * 0.5,
-         "bass": BASS.x * 0.7, "music": MUS.x * 0.8, "fx": FX.x * 0.7}
+def reverb_ir(length=2.4, decay=2.6, tone=5000):
+    n = smp(length)
+    t = tt(n)
+    ir = np.stack([lp(rng.standard_normal(n), tone) * np.exp(-t * decay) for _ in range(2)])
+    ir[:, : smp(0.012)] = 0
+    return ir / np.sqrt((ir ** 2).sum(axis=1, keepdims=True))
+
+
+IR = reverb_ir()
+
+
+def wet(st, amt):
+    return np.stack([fftconvolve(st[c], IR[c])[:N] for c in range(2)]) * amt
+
+
 mix = sum(stems.values())
-# sidechain duck the music/bass under kicks (pump)
+mix = mix + wet(stems["music"] + stems["snare"] * 0.6 + stems["fx"] * 0.5, 0.9)
+# sidechain pump under the pulse
 duck = np.ones(N)
 for kf in EV["kick"]:
     i = smp(kf / FPS)
     m = min(smp(0.22), N - i)
     if m > 0:
-        duck[i:i + m] = np.minimum(duck[i:i + m], 1 - 0.45 * np.exp(-tt(m) * 14))
+        duck[i:i + m] = np.minimum(duck[i:i + m], 1 - 0.35 * np.exp(-tt(m) * 14))
 mix = mix - (stems["bass"] + stems["music"]) * (1 - duck)
-# hard silence window before the drop (keep heartbeat + click from FX only)
-s0, s1 = smp(sec(CUE["silence"])), smp(sec(CUE["drop"]))
-fade = smp(0.06)
-mask = np.ones(N)
-mask[s0:s1] = 0.0
-mask[s0:s0 + fade] = np.linspace(1, 0, fade)
-mix = mix * mask + stems["fx"] * (1 - mask)
-# last 0.9 s: fade to true silence
+
+
+def silence_window(f0, f1, keep):
+    """Mute everything except `keep` (fx bus) between two cues."""
+    global mix
+    s0, s1 = smp(sec(f0)), smp(sec(f1))
+    fade = smp(0.04)
+    mask = np.ones(N)
+    mask[s0:s1] = 0.0
+    mask[s0:s0 + fade] = np.linspace(1, 0, fade)
+    mix = mix * mask + keep * (1 - mask)
+
+
+# hook cliff-hanger: hard cut on the click, only the click tail + reverse swell survive
+silence_window(CUE["h3"] + 2, CUE["scan"], stems["fx"] * 0.9)
+# near-silence before the drop (heartbeat + click only)
+silence_window(CUE["silence"], CUE["drop"], stems["fx"])
 e0 = smp(sec(CUE["end"]) - 0.4)
 mix[:, e0:] *= np.linspace(1, 0, N - e0) ** 2
 mix = np.tanh(mix * 0.95) / np.tanh(0.95)

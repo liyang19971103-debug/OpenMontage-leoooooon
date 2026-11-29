@@ -4,66 +4,44 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { CUE } from "../beatmap";
 import { C, F, HookId } from "../timeline";
-import { Slam, Strike, hexA } from "../lib/Type";
-import { Center, StorageBar } from "../lib/UI";
-import { chroma } from "../lib/Post";
-import { clamp, hash, hitPulse, impactPulse, inv, lerp, prog, spr } from "../lib/util";
+import { Slam, Strike } from "../lib/Type";
+import { Center, Cursor, StorageBar, pathAt } from "../lib/UI";
+import { ProcCard } from "../lib/Proc";
+import { clamp, easeOut, inv, lerp, prog, spr } from "../lib/util";
 
-/** H1 — 视觉警报：the meme everyone has seen on their own phone. */
+/**
+ * H1 — 实验型（new）. Structure borrowed from the reference "mouse" video:
+ * setup → add one condition → take it away —— (cliff-hanger).
+ * 0s two identical processes · h1 a thought is ADDED to A, it overloads ·
+ * h2 the cursor selects the thought · h3 click → everything FREEZES and the
+ * score cuts to silence until 4 s. The answer is withheld until 62–68 s.
+ */
 const H1: React.FC<{ f: number }> = ({ f }) => {
-  const s = spr(f, CUE.hook, { damping: 11, stiffness: 260, mass: 0.7 });
-  const shake = impactPulse(f, 8) * 18;
-  const notices = ["无法再存入：周末", "无法再存入：睡眠", "无法再存入：发呆"];
-  const handoff = prog(f, CUE.h3 + 15, 14);
+  const fz = Math.min(f, CUE.h3 + 1); // freeze clock
+  const frozen = f > CUE.h3 + 1;
+  const pushIn = frozen ? prog(f, CUE.h3, CUE.scan - CUE.h3, (t) => t) : 0;
+  const thought = prog(fz, CUE.h1, 5, easeOut);
+  const cur = pathAt(fz, [
+    [CUE.h1b, 760, 1560],
+    [CUE.h2, 470, 500],
+    [CUE.h3, 470, 500],
+  ]);
+  const aIn = spr(fz, CUE.hook, { damping: 15, stiffness: 220 });
+  const bIn = spr(fz, CUE.hook + 4, { damping: 15, stiffness: 220 });
   return (
-    <AbsoluteFill>
-      <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 42%, ${hexA(C.red, 0.2 + 0.25 * hitPulse(f))} 0%, transparent 60%)` }} />
-      <Center top={520} style={{ transform: `translate(${(hash(f) - 0.5) * shake}px, 0) scale(${lerp(1.5, 1, s) * (1 - handoff * 0.1)})`, opacity: 1 - handoff * 0.6 }}>
-        <svg width={200} height={180} viewBox="0 0 100 90">
-          <path d="M50 4 L96 86 H4 Z" fill="none" stroke={C.red} strokeWidth={7} strokeLinejoin="round" />
-          <rect x={46} y={30} width={8} height={30} fill={C.red} />
-          <rect x={46} y={67} width={8} height={8} fill={C.red} />
-        </svg>
-        <div style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 132, color: C.text, marginTop: 34, textShadow: chroma(impactPulse(f, 6)) }}>存储空间已满</div>
-        <div style={{ fontFamily: F.mono, fontWeight: 700, fontSize: 120, color: C.red, marginTop: 6 }}>99.8%</div>
-        <div style={{ marginTop: 28 }}>
-          <StorageBar value={99.8} w={860} h={44} jitter={f * 0.9} />
-        </div>
-        <div style={{ fontFamily: F.mono, fontSize: 34, color: C.dim, marginTop: 22, letterSpacing: "0.08em" }}>设备：你的人生</div>
-      </Center>
-      {notices.map((n, i) => {
-        const at = [CUE.h1, CUE.h2, CUE.h3][i];
-        const p = spr(f, at, { damping: 15, stiffness: 240 });
-        if (f < at) return null;
-        return (
-          <div
-            key={n}
-            style={{
-              position: "absolute",
-              left: 90,
-              right: 90,
-              top: 1270 + i * 118,
-              height: 98,
-              borderRadius: 16,
-              background: C.panel2,
-              border: `2px solid ${C.line}`,
-              display: "flex",
-              alignItems: "center",
-              padding: "0 30px",
-              gap: 22,
-              transform: `translateY(${(1 - p) * 60}px)`,
-              opacity: p * (1 - handoff),
-              fontFamily: F.sans,
-              fontWeight: 500,
-              fontSize: 40,
-              color: C.text,
-            }}
-          >
-            <span style={{ width: 18, height: 18, background: C.red, borderRadius: 4 }} />
-            {n}
-          </div>
-        );
-      })}
+    <AbsoluteFill style={{ transform: `scale(${1 + 0.05 * pushIn})`, filter: frozen ? "grayscale(0.55) brightness(0.82)" : undefined }}>
+      <div style={{ position: "absolute", left: 90, right: 90, top: 300, display: "flex", justifyContent: "space-between", fontFamily: F.mono, fontSize: 30, color: C.dim, letterSpacing: "0.06em" }}>
+        <span>实验 · 同一个任务</span>
+        <span style={{ color: frozen ? C.lime : C.dim }}>{frozen ? "▌▌ 已暂停" : "● 运行中"}</span>
+      </div>
+      <div style={{ opacity: aIn, transform: `translateY(${(1 - aIn) * 60}px)` }}>
+        <ProcCard f={fz} id="A" top={380} hotFrom={CUE.h1 + 2} thought={thought} selected={prog(fz, CUE.h2, 6)} h={340} />
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 728, textAlign: "center", fontFamily: F.mono, fontWeight: 700, fontSize: 40, color: C.faint, opacity: bIn }}>VS</div>
+      <div style={{ opacity: bIn, transform: `translateY(${(1 - bIn) * 60}px)` }}>
+        <ProcCard f={fz} id="B" top={800} h={340} />
+      </div>
+      {f >= CUE.h1b && <Cursor x={cur.x} y={cur.y} f={fz} clicks={[CUE.h3]} />}
     </AbsoluteFill>
   );
 };

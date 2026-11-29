@@ -63,6 +63,6 @@ export const spr = (f: number, start: number, config: Partial<SpringConfig> = { 
 /** CJK-aware font fit: shrink so `text` fits maxW. */
 export const fit = (text: string, base: number, maxW = 900) => {
   let u = 0;
-  for (const ch of text) u += /[\u0000-ÿ]/.test(ch) ? 0.58 : 1;
+  for (const ch of text) u += /[\x00-\xff]/.test(ch) ? 0.58 : 1;
   return Math.min(base, maxW / Math.max(1, u));
 };

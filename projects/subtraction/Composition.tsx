@@ -17,6 +17,8 @@ import { Remain, Gold, Outro } from "./src/scenes/S4_Remain";
 import { Camera, Flash, GlitchBars, PixelGrid, Vignette, finish } from "./src/lib/Post";
 import { HUD } from "./src/lib/UI";
 import { prog } from "./src/lib/util";
+import { NarratorLine } from "./src/lib/Type";
+import { SUB_TEXT, subAt } from "./src/subs";
 
 export interface Props {
   hook?: HookId;
@@ -26,15 +28,16 @@ export interface Props {
 const inS = (f: number, r: readonly [number, number]) => f >= r[0] && f < r[1];
 
 /** Block rendering until every glyph on screen is loaded (no fallback-font frames). */
+const GLYPHS = ALL_TEXT + SUB_TEXT;
 const useFonts = () => {
   const [h] = useState(() => delayRender("fonts: Noto Sans SC / Noto Serif SC / IBM Plex Mono"));
   useEffect(() => {
     const t = setTimeout(() => continueRender(h), 25000);
     Promise.all([
-      document.fonts.load(`900 100px "Noto Sans SC"`, ALL_TEXT),
-      document.fonts.load(`500 100px "Noto Sans SC"`, ALL_TEXT),
-      document.fonts.load(`900 100px "Noto Serif SC"`, ALL_TEXT),
-      document.fonts.load(`400 100px "Noto Serif SC"`, ALL_TEXT),
+      document.fonts.load(`900 100px "Noto Sans SC"`, GLYPHS),
+      document.fonts.load(`500 100px "Noto Sans SC"`, GLYPHS),
+      document.fonts.load(`900 100px "Noto Serif SC"`, GLYPHS),
+      document.fonts.load(`400 100px "Noto Serif SC"`, GLYPHS),
       document.fonts.load(`500 40px "IBM Plex Mono"`, "0123456789.%+-=:/ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz×·"),
       document.fonts.load(`700 40px "IBM Plex Mono"`, "0123456789.%CPU"),
     ])
@@ -48,7 +51,8 @@ const useFonts = () => {
 
 /** Camera energy per section: amplitude (impact shake px) and kick zoom punch. Subtracts over the film. */
 const cameraFor = (f: number): [number, number] => {
-  if (inS(f, SCENES.hook)) return [16, 0.012];
+  if (f >= CUE.h3 && f < CUE.scan) return [0, 0]; // hook freeze
+  if (inS(f, SCENES.hook)) return [12, 0.008];
   if (inS(f, SCENES.scan)) return [6, 0.01];
   if (inS(f, SCENES.add)) return [8, 0.016];
   if (inS(f, SCENES.laozi)) return [10, 0];
@@ -66,8 +70,9 @@ export const Film: React.FC<Props> = ({ hook = "H1", audioFile = "music.mp3" }) 
   const f = useCurrentFrame();
   const fin = finish(f);
   const [amp, punch] = cameraFor(f);
-  const hudOn = f >= CUE.scan - 10 && f < CUE.silence;
-  const hudFade = prog(f, CUE.scan - 10, 10) * (1 - prog(f, CUE.silence - 8, 8));
+  const hudOn = f >= CUE.scanList - 10 && f < CUE.silence;
+  const hudFade = prog(f, CUE.scanList - 10, 10) * (1 - prog(f, CUE.silence - 8, 8));
+  const line = subAt(f, hook);
   return (
     <AbsoluteFill style={{ background: fin.bg, overflow: "hidden" }}>
       <Audio src={staticFile(audioFile)} />
@@ -86,9 +91,12 @@ export const Film: React.FC<Props> = ({ hook = "H1", audioFile = "music.mp3" }) 
         {inS(f, SCENES.outro) && <Outro f={f} />}
       </Camera>
       {hudOn && <HUD f={f} storage={storageAt(f)} opacity={hudFade} />}
+      {line && (
+        <NarratorLine f={f} at={line.sub.at} end={line.end} text={line.sub.text} keyword={line.sub.key} tone={line.sub.tone} paper={f >= CUE.drop} />
+      )}
       <PixelGrid opacity={fin.grid * 0.35} />
       <Vignette opacity={fin.vignette} />
-      <GlitchBars f={f} cues={[CUE.hook, CUE.full, CUE.err]} colors={[C.red, C.cyan, C.amber, C.magenta]} />
+      <GlitchBars f={f} cues={[CUE.h1, CUE.scan, CUE.full, CUE.err]} colors={[C.red, C.cyan, C.amber, C.magenta]} />
       <Flash f={f} color={fin.flash} strength={fin.flashStrength} />
     </AbsoluteFill>
   );

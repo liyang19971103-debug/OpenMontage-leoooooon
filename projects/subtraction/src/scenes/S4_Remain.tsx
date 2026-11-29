@@ -40,14 +40,9 @@ export const Remain: React.FC<{ f: number }> = ({ f }) => {
           >
             {v.toFixed(1)}%
           </div>
-          <Rise f={f} at={CUE.drop + BEAT} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 44, color: C.inkDim, marginTop: 6 }}>
-            系统没有崩溃。
-          </Rise>
-          <Rise f={f} at={CUE.drop + 3 * BEAT} style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 64, marginTop: 22 }}>
-            剩下的，是生活本身。
-          </Rise>
+          <div style={{ fontFamily: F.mono, fontSize: 32, color: C.inkDim, marginTop: 6, opacity: prog(f, CUE.noCrash, 8) }}>已用空间 · 生活本身</div>
         </Center>
-        <div style={{ position: "absolute", left: 120, right: 120, top: 900 }}>
+        <div style={{ position: "absolute", left: 120, right: 120, top: 700 }}>
           {f >= CUE.p1 && (
             <div style={{ fontFamily: F.mono, fontSize: 32, color: C.inkDim, marginBottom: 26, opacity: prog(f, CUE.p1, 8) }}>仍在运行：</div>
           )}
@@ -83,19 +78,16 @@ export const Remain: React.FC<{ f: number }> = ({ f }) => {
               </div>
             );
           })}
+          {f >= CUE.p3 && <div style={{ borderTop: `2px solid #D9D8D2` }} />}
           {f >= CUE.admin && (
-            <div style={{ borderTop: `2px solid #D9D8D2`, paddingTop: 34 }}>
-              <Slam f={f} at={CUE.admin} size={50} weight={500} color={ink} from={1.15}>
-                以上进程，从不需要你管理。
-              </Slam>
-            </div>
+            <div style={{ fontFamily: F.mono, fontSize: 30, color: C.inkDim, paddingTop: 22, opacity: prog(f, CUE.admin, 8) }}>管理员权限：不需要</div>
           )}
         </div>
       </div>
       {/* classical quote #2 */}
       {f >= CUE.quote2 - 6 && (
         <AbsoluteFill style={{ opacity: toQuote }}>
-          <Center top={560}>
+          <Center top={420}>
             <Slam f={f} at={CUE.quote2} size={112} font={F.serif} weight={900} color={ink} from={1.12} letterSpacing="0.08em">
               何期自性，
             </Slam>
@@ -106,13 +98,10 @@ export const Remain: React.FC<{ f: number }> = ({ f }) => {
               —— 慧能
             </Rise>
           </Center>
-          <Center top={1120}>
-            <Slam f={f} at={CUE.trans3} size={110} color={ink} from={1.4}>
+          <Center top={930}>
+            <Slam f={f} at={CUE.trans3} size={124} color={ink} from={1.4}>
               你本来就够。
             </Slam>
-            <Rise f={f} at={CUE.trans3 + 2 * BEAT} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 52, color: C.inkDim, marginTop: 20 }}>
-              不用成为谁。
-            </Rise>
           </Center>
         </AbsoluteFill>
       )}
@@ -156,21 +145,16 @@ export const Outro: React.FC<{ f: number }> = ({ f }) => {
   const fadeEnd = prog(f, CUE.end - 20, 20);
   return (
     <AbsoluteFill style={{ color: ink, opacity: 1 - fadeEnd * 0.0 }}>
-      <Center top={420}>
-        <Slam f={f} at={CUE.outro} size={84} color={ink} from={1.3}>
-          如果只能删一个，
-        </Slam>
-        <Slam f={f} at={CUE.outro + 2 * BEAT} size={120} color={ink} from={1.5} style={{ marginTop: 10 }}>
-          你删什么？
-        </Slam>
-      </Center>
+      <div style={{ position: "absolute", left: 120, right: 120, top: 760, fontFamily: F.mono, fontSize: 32, color: C.inkDim, letterSpacing: "0.06em", opacity: prog(f, CUE.input, 8) }}>
+        删除文件：
+      </div>
       {f >= CUE.input && (
         <div
           style={{
             position: "absolute",
             left: 120,
             right: 120,
-            top: 860,
+            top: 820,
             height: 150,
             border: `4px solid ${ink}`,
             borderRadius: 20,
@@ -189,13 +173,8 @@ export const Outro: React.FC<{ f: number }> = ({ f }) => {
           <span style={{ color: C.inkDim }}>.exe</span>
         </div>
       )}
-      <Center top={1080}>
-        <Rise f={f} at={CUE.cta} style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 56 }}>
-          评论区写下文件名 ↓
-        </Rise>
-      </Center>
-      {f >= CUE.cta && (
-        <div style={{ position: "absolute", left: 540, top: 1360, transform: `translate(-50%,-50%) scale(${clamp(spr(f, CUE.cta))})`, display: "flex", alignItems: "center", gap: 34 }}>
+      {f >= CUE.outro && (
+        <div style={{ position: "absolute", left: 540, top: 520, transform: `translate(-50%,-50%) scale(${clamp(spr(f, CUE.outro))})`, display: "flex", alignItems: "center", gap: 34 }}>
           <PlusMinus size={110} t={f - CUE.mark} color={ink} minusColor={C.lime} thick={0.2} outline={ink} />
           <span style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 72 }}>减法</span>
         </div>

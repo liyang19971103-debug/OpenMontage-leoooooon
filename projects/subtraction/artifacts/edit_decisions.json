@@ -16,14 +16,14 @@
       "source": "bespoke:hook",
       "in_seconds": 0.0,
       "out_seconds": 4.0,
-      "reason": "开头（3 版可替换）"
+      "reason": "开头 H1（实验型）"
     },
     {
       "id": "scan",
       "source": "bespoke:scan",
       "in_seconds": 4.0,
       "out_seconds": 14.0,
-      "reason": "扫描"
+      "reason": "警报 + 扫描"
     },
     {
       "id": "add",
@@ -58,7 +58,7 @@
       "source": "bespoke:proc",
       "in_seconds": 62.0,
       "out_seconds": 72.0,
-      "reason": "两个进程"
+      "reason": "两个进程（回收开头）"
     },
     {
       "id": "last",

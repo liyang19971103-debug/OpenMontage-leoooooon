@@ -32,50 +32,35 @@ export const Last: React.FC<{ f: number }> = ({ f }) => {
   const dread = clamp(inv(CUE.fear1, CUE.confirm, f));
   const e = energyAt(f);
   const shake = dread * 10 * e;
-  const zoom = lerp(1, 1.35, Math.pow(dread, 1.4));
+  const zoom = lerp(1, 1.18, Math.pow(dread, 1.4));
   const dialog = f >= CUE.confirm;
   const dimIcon = prog(f, CUE.confirm, 10);
   return (
     <AbsoluteFill>
-      <Center top={290} style={{ opacity: 1 - prog(f, CUE.reveal + 6 * BEAT, 12) }}>
-        <Slam f={f} at={CUE.last} size={92} from={1.5}>
-          还剩最后一个文件。
-        </Slam>
-        <Rise f={f} at={CUE.last + 2 * BEAT} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 52, color: C.amber, marginTop: 16 }}>
-          也是最大的那个。
-        </Rise>
-      </Center>
+      <div style={{ position: "absolute", left: 90, right: 90, top: 300, display: "flex", justifyContent: "space-between", fontFamily: F.mono, fontSize: 32, color: C.dim, letterSpacing: "0.06em", opacity: prog(f, CUE.last, 8) }}>
+        <span>剩余文件 1 / 6</span>
+        <span style={{ color: C.amber }}>最大</span>
+      </div>
       {f >= CUE.reveal && (
         <div
           style={{
             position: "absolute",
             left: 540,
-            top: 860,
+            top: 740,
             transform: `translate(-50%, -50%) translate(${(hash(f) - 0.5) * shake}px, ${(hash(f + 1) - 0.5) * shake}px) scale(${lerp(0.6, 1, reveal) * zoom})`,
             opacity: reveal * (1 - dimIcon * 0.75),
           }}
         >
-          <Dither f={f} res={150} size={620} lum={fileLum(dread, f)} on={C.text} bias={-0.05 + 0.18 * dread * (0.6 + 0.4 * Math.sin(f * 0.7))} />
+          <Dither f={f} res={150} size={560} lum={fileLum(dread, f)} on={C.text} bias={-0.05 + 0.18 * dread * (0.6 + 0.4 * Math.sin(f * 0.7))} />
         </div>
       )}
-      <Center top={1240} style={{ opacity: (1 - prog(f, CUE.fear1 - 6, 10)) }}>
+      <Center top={1030} style={{ opacity: 1 - prog(f, CUE.confirm - 6, 10) }}>
         <Slam f={f} at={CUE.reveal} size={70} from={1.3}>
           我应该成为的样子.exe
         </Slam>
         <Rise f={f} at={CUE.reveal + 2 * BEAT} style={{ fontFamily: F.mono, fontSize: 40, color: C.amber, marginTop: 16 }}>
           占用 74%　·　创建于：很小的时候
         </Rise>
-      </Center>
-      <Center top={1250} style={{ opacity: 1 - dimIcon }}>
-        <Slam f={f} at={CUE.fear1} size={84} from={1.3}>
-          删掉它，
-        </Slam>
-        <Slam f={f} at={CUE.fear1 + 2 * BEAT} size={84} from={1.3}>
-          我还剩什么？
-        </Slam>
-        <Slam f={f} at={CUE.fear2} size={60} from={1.2} color={C.dim} style={{ marginTop: 22 }}>
-          我会不会……什么都不是？
-        </Slam>
       </Center>
       {dialog && <Confirm f={f} />}
     </AbsoluteFill>

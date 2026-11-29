@@ -116,3 +116,68 @@ export const hexA = (hex: string, a: number) => {
   const b = parseInt(h.slice(4, 6), 16);
   return `rgba(${r},${g},${b},${clamp(a)})`;
 };
+
+/**
+ * 讲述者字幕轨 — fixed position, one line at a time, one coloured keyword.
+ * Enter: 6-frame rise + de-blur; exit: 4-frame fade. Paper mode switches to ink
+ * and turns the "减" keyword into a lime highlighter band (lime text has no contrast on paper).
+ */
+export const NarratorLine: React.FC<{ f: number; at: number; end: number; text: string; keyword?: string; tone?: string; paper: boolean; top?: number }> = ({
+  f,
+  at,
+  end,
+  text,
+  keyword,
+  tone = "plain",
+  paper,
+  top = 1236,
+}) => {
+  const pIn = prog(f, at, 6);
+  const pOut = end === Infinity ? 0 : clamp(inv(end - 4, end, f));
+  const op = pIn * (1 - pOut);
+  if (op <= 0) return null;
+  let units = 0;
+  for (const ch of text) units += /[\x00-\xff]/.test(ch) ? 0.58 : 1;
+  const size = Math.min(66, 940 / units);
+  const keyColor = tone === "add" ? C.amber : tone === "red" ? C.red : tone === "sub" ? (paper ? C.ink : C.lime) : paper ? C.ink : C.text;
+  const i = keyword ? text.indexOf(keyword) : -1;
+  const keyStyle: Style =
+    paper && tone === "sub"
+      ? { background: `linear-gradient(transparent 58%, ${C.lime} 58%)` }
+      : { color: keyColor };
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 0,
+        right: 0,
+        top,
+        height: 120,
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        fontFamily: F.sans,
+        fontWeight: 900,
+        fontSize: size,
+        letterSpacing: "0.01em",
+        color: paper ? C.ink : C.text,
+        textShadow: paper ? "none" : "0 4px 22px rgba(0,0,0,.85)",
+        opacity: op,
+        transform: `translateY(${(1 - easeOut(pIn)) * 18}px)`,
+        filter: `blur(${(1 - pIn) * 6}px)`,
+        whiteSpace: "pre",
+        pointerEvents: "none",
+      }}
+    >
+      {i < 0 ? (
+        text
+      ) : (
+        <>
+          {text.slice(0, i)}
+          <span style={keyStyle}>{keyword}</span>
+          {text.slice(i + keyword!.length)}
+        </>
+      )}
+    </div>
+  );
+};

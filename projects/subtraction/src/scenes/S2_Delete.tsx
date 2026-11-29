@@ -1,10 +1,11 @@
 // 36–72 s: DELETE (re-hook ~30%) → ERROR (减的是执着，不是生活) → TWO PROCESSES.
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { CUE, HAT } from "../beatmap";
+import { CUE } from "../beatmap";
 import { BEAT, C, F, FILES } from "../timeline";
 import { DELETES } from "../story";
-import { Rise, Slam, Strike, hexA } from "../lib/Type";
+import { ProcCard } from "../lib/Proc";
+import { Slam, Strike, hexA } from "../lib/Type";
 import { Center, Cursor, FileRow, FolderIcon, Win, pathAt } from "../lib/UI";
 import { Disintegrate } from "../lib/Fx";
 import { chroma } from "../lib/Post";
@@ -97,7 +98,7 @@ export const Delete: React.FC<{ f: number }> = ({ f }) => {
           style={{
             position: "absolute",
             left: 90,
-            top: 1380,
+            top: 1420,
             fontFamily: F.mono,
             fontSize: 32,
             color: C.lime,
@@ -107,14 +108,12 @@ export const Delete: React.FC<{ f: number }> = ({ f }) => {
           ✓ 已删除 {doneCount} / {FILES.length}　·　{FILES[doneCount - 1].name}
         </div>
       )}
-      <Center top={820}>
-        <Slam f={f} at={CUE.cache} size={120} from={1.5}>
-          这些不是你。
-        </Slam>
-        <Rise f={f} at={CUE.cache + 2 * BEAT} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 64, color: C.dim, marginTop: 24 }}>
-          只是缓存。
-        </Rise>
-      </Center>
+      {f >= CUE.cache && (
+        <Center top={700} style={{ opacity: prog(f, CUE.cache, 10) }}>
+          <div style={{ fontFamily: F.mono, fontSize: 40, color: C.lime }}>✓ 5 个缓存已清除</div>
+          <div style={{ fontFamily: F.mono, fontSize: 30, color: C.dim, marginTop: 16 }}>释放 23.0%</div>
+        </Center>
+      )}
       {f < CUE.cache + 2 * BEAT && <Cursor x={cur.x} y={cur.y} f={f} clicks={DELETES} />}
     </AbsoluteFill>
   );
@@ -135,14 +134,14 @@ export const ErrorScene: React.FC<{ f: number }> = ({ f }) => {
   const dragT = prog(f, CUE.errSel + 2, CUE.err - CUE.errSel - 4, easeOut);
   const bounceBack = prog(f, CUE.err, 12, easeOut);
   const workX = 140 + lerp(0, 300, dragT) * (1 - bounceBack);
-  const workY = 560 + lerp(0, 640, dragT) * (1 - bounceBack);
+  const workY = 440 + lerp(0, 600, dragT) * (1 - bounceBack);
   const errAmt = impactPulse(f, 10);
   const toBind = prog(f, CUE.bind - 6, 12);
   const cur = pathAt(f, [
-    [CUE.errSel - 10, 700, 1500],
-    [CUE.errSel, 230, 640],
-    [CUE.err, 530, 1280],
-    [CUE.err + 20, 560, 1320],
+    [CUE.errSel - 10, 700, 1450],
+    [CUE.errSel, 230, 520],
+    [CUE.err, 530, 1120],
+    [CUE.err + 20, 560, 1160],
   ]);
   return (
     <AbsoluteFill>
@@ -151,7 +150,7 @@ export const ErrorScene: React.FC<{ f: number }> = ({ f }) => {
         {folders.map((fo, i) => {
           const isWork = i === 0;
           const x = isWork ? workX : 140 + (i % 2) * 460;
-          const y = isWork ? workY : 560 + Math.floor(i / 2) * 340;
+          const y = isWork ? workY : 440 + Math.floor(i / 2) * 320;
           return (
             <div key={fo.n} style={{ position: "absolute", left: x, top: y, width: 340, textAlign: "center", opacity: spr(f, CUE.errSel - 30 + i * 4) }}>
               <FolderIcon color={fo.c} size={200} />
@@ -164,7 +163,7 @@ export const ErrorScene: React.FC<{ f: number }> = ({ f }) => {
           style={{
             position: "absolute",
             left: 340,
-            top: 1240,
+            top: 1050,
             width: 400,
             height: 150,
             borderRadius: 20,
@@ -198,16 +197,6 @@ export const ErrorScene: React.FC<{ f: number }> = ({ f }) => {
             <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 44, color: C.text, marginTop: 18 }}>对象错误：你要删的不是它。</div>
           </Win>
         </div>
-      )}
-      {f >= CUE.wrong && f < CUE.bind && (
-        <Center top={1180}>
-          <Slam f={f} at={CUE.wrong} size={76} from={1.3}>
-            要删的不是「<span style={{ color: C.amber }}>工作</span>」，
-          </Slam>
-          <Rise f={f} at={CUE.wrong + 2 * BEAT} style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 56, color: C.dim, marginTop: 18 }}>
-            是这条绑定：
-          </Rise>
-        </Center>
       )}
       {f >= CUE.bind - 6 && <Binding f={f} />}
       {f >= CUE.errSel - 10 && f < CUE.err + 24 && <Cursor x={cur.x} y={cur.y} f={f} clicks={[CUE.errSel]} />}
@@ -270,7 +259,7 @@ const Binding: React.FC<{ f: number }> = ({ f }) => {
           ✓ 已解除绑定 · 两个都还在
         </div>
       )}
-      <Center top={1080}>
+      <Center top={860}>
         <Slam f={f} at={CUE.line} size={124} from={1.7}>
           减的是<span style={{ color: C.lime }}>执着</span>，
         </Slam>
@@ -283,73 +272,24 @@ const Binding: React.FC<{ f: number }> = ({ f }) => {
 };
 
 /**
- * TWO PROCESSES. Same task, same output; one carries an extra thread.
- * CPU traces are driven by the score: A reads the HAT envelope (jittery, busy),
- * B a calm sine. On CUE.letgo the extra thread is ended and A calms.
+ * TWO PROCESSES — the payoff of the H1 opening: the same two cards, the same
+ * extra thread. This time we see what deleting it does: A calms to B's 12%,
+ * and the output was the same all along.
  */
 export const Proc: React.FC<{ f: number }> = ({ f }) => {
   const enter = spr(f, CUE.proc, { damping: 16, stiffness: 180 });
-  const let_ = prog(f, CUE.letgo, 20);
-  const trace = (busy: boolean, x0: number, y0: number, w: number, h: number) => {
-    const n = 60;
-    const pts: string[] = [];
-    for (let i = 0; i < n; i++) {
-      const fi = f - (n - i) * 2;
-      const hv = HAT[Math.max(0, Math.min(HAT.length - 1, fi))] ?? 0;
-      const calm = 0.12 + 0.03 * Math.sin(fi * 0.12);
-      const busyV = fi < CUE.letgo ? clamp(0.78 + hv * 0.35 - hash(fi) * 0.15) : calm;
-      const v = busy ? busyV : calm;
-      pts.push(`${x0 + (i / (n - 1)) * w},${y0 + h - v * h}`);
-    }
-    return pts.join(" ");
-  };
-  const cpuA = Math.round(lerp(100, 12, let_));
-  const row = (id: string, busy: boolean, top: number) => {
-    const color = busy ? (let_ < 1 ? C.red : C.lime) : C.lime;
-    return (
-      <div style={{ position: "absolute", left: 90, top, width: 900, height: 360, background: C.panel, border: `2px solid ${C.line}`, borderRadius: 18 }}>
-        <div style={{ position: "absolute", left: 30, top: 24, fontFamily: F.mono, fontSize: 30, color: C.dim }}>{id}</div>
-        <div style={{ position: "absolute", right: 30, top: 18, fontFamily: F.mono, fontWeight: 700, fontSize: 60, color }}>
-          CPU {busy ? cpuA : 12}%
-        </div>
-        <div style={{ position: "absolute", left: 30, top: 76, fontFamily: F.sans, fontWeight: 900, fontSize: 54, color: C.text }}>
-          做事
-          {busy && (
-            <span style={{ position: "relative", marginLeft: 16, color: C.red, fontSize: 40, fontWeight: 500, opacity: 1 - prog(f, CUE.letgo + 12, 10) }}>
-              + 必须成功才配存在
-              <Strike f={f} at={CUE.letgo} color={C.lime} thick={6} />
-            </span>
-          )}
-        </div>
-        <svg width={900} height={360} style={{ position: "absolute", left: 0, top: 0 }}>
-          <polyline points={trace(busy, 30, 170, 840, 150)} fill="none" stroke={color} strokeWidth={5} />
-        </svg>
-        {busy && f >= CUE.letgo + 8 && (
-          <div style={{ position: "absolute", right: 30, top: 96, fontFamily: F.mono, fontSize: 26, color: C.lime, opacity: 1 - prog(f, CUE.letgo + 60, 10) }}>✓ 已结束线程</div>
-        )}
-      </div>
-    );
-  };
   return (
     <AbsoluteFill style={{ opacity: enter }}>
-      <Center top={300}>
-        <div style={{ fontFamily: F.mono, fontSize: 32, color: C.dim, letterSpacing: "0.1em" }}>任务管理器</div>
-      </Center>
-      {row("进程 A", true, 400)}
-      {row("进程 B", false, 800)}
-      <div style={{ position: "absolute", left: 90, right: 90, top: 1190, display: "flex", justifyContent: "space-between", fontFamily: F.mono, fontSize: 32, color: C.dim }}>
+      <div style={{ position: "absolute", left: 90, right: 90, top: 300, fontFamily: F.mono, fontSize: 30, color: C.dim, letterSpacing: "0.06em" }}>
+        任务管理器 · 同一个任务
+      </div>
+      <ProcCard f={f} id="进程 A" top={380} hotFrom={CUE.proc - 30} hotTo={CUE.letgo + 10} thought={1 - prog(f, CUE.letgo + 14, 10)} strikeAt={CUE.letgo} endedAt={CUE.letgo + 10} h={340} />
+      <ProcCard f={f} id="进程 B" top={760} h={340} />
+      <div style={{ position: "absolute", left: 90, right: 90, top: 1130, display: "flex", justifyContent: "space-between", fontFamily: F.mono, fontSize: 32, color: C.dim, opacity: prog(f, CUE.push, 10) }}>
         <span>产出 A：100</span>
         <span style={{ color: C.text }}>= 一样 =</span>
         <span>产出 B：100</span>
       </div>
-      <Center top={1300}>
-        <Slam f={f} at={CUE.proc + 4 * BEAT} size={72} from={1.3}>
-          同样全力去做。
-        </Slam>
-        <Slam f={f} at={CUE.letgo} size={72} from={1.3} color={C.lime} style={{ marginTop: 14 }}>
-          区别只是：做完，松手。
-        </Slam>
-      </Center>
     </AbsoluteFill>
   );
 };

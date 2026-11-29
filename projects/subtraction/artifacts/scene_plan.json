@@ -4,17 +4,17 @@
     {
       "id": "hook",
       "type": "animation",
-      "description": "全屏系统警报 / 反向双进度条 / 删除线大字。弹簧砸入 + 三次节拍通知",
+      "description": "两张进程卡 VS。弹簧落位 → 过载抖动 → 冻结推近",
       "start_seconds": 0.0,
       "end_seconds": 4.0,
       "script_section_id": "hook",
       "narrative_role": "introduce_subject",
-      "overlay_notes": "素材库：motion:233154 锚词砸出 · atlas:linear-motion-blur"
+      "overlay_notes": "素材库：motion:979508 仪表 HUD · reference 老鼠篇结构"
     },
     {
       "id": "scan",
       "type": "screen_recording",
-      "description": "文件列表 + 观察镜 → 树状占用图。逐行落位 + 镜片下移；9 帧一块的树状图生长",
+      "description": "全屏警报 → 文件列表 + 观察镜 → 树状占用图。警报收缩进 HUD；逐行落位；9 帧一块的树状图生长",
       "start_seconds": 4.0,
       "end_seconds": 14.0,
       "script_section_id": "scan",
@@ -34,7 +34,7 @@
     {
       "id": "laozi",
       "type": "text_card",
-      "description": "签名符号 ＋→－。重力掉落 + 宋体引文缓入",
+      "description": "签名符号 ＋→－。重力掉落 + 宋体引文",
       "start_seconds": 26.0,
       "end_seconds": 36.0,
       "script_section_id": "laozi",
@@ -64,7 +64,7 @@
     {
       "id": "proc",
       "type": "diagram",
-      "description": "两条 CPU 实时曲线。A 曲线由 HAT 包络驱动；结束线程后归于平静",
+      "description": "两张进程卡（与开头相同）。A 曲线由 HAT 包络驱动；结束线程后归于平静",
       "start_seconds": 62.0,
       "end_seconds": 72.0,
       "script_section_id": "proc",
@@ -114,7 +114,7 @@
     {
       "id": "outro",
       "type": "text_card",
-      "description": "输入框 + 签名符号。光标闪烁；竖笔最后一次掉落",
+      "description": "签名符号 + 输入框。竖笔最后一次掉落；光标闪烁",
       "start_seconds": 110.0,
       "end_seconds": 120.0,
       "script_section_id": "outro",
