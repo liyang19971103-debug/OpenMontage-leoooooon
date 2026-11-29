@@ -217,3 +217,27 @@ export const CoverH: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/** 4:3 landscape — title on top, VS row, thought + mark at the bottom. */
+export const Cover43: React.FC = () => {
+  useCoverFonts();
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Bg />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 80 }}>
+        <Title s={0.9} />
+      </div>
+      <div style={{ position: "absolute", left: 140, right: 140, top: 420, display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
+        <Side id="A" cpu="100%" hot s={0.95} traceW={470} />
+        <div style={{ fontFamily: F.mono, fontWeight: 700, fontSize: 54, color: C.faint, marginTop: 105 }}>VS</div>
+        <Side id="B" cpu="12%" hot={false} s={0.95} traceW={340} />
+      </div>
+      <div style={{ position: "absolute", left: 140, top: 850 }}>
+        <Thought s={0.95} />
+      </div>
+      <div style={{ position: "absolute", right: 140, top: 885 }}>
+        <Mark s={0.95} />
+      </div>
+    </AbsoluteFill>
+  );
+};

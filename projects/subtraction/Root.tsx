@@ -3,7 +3,7 @@ import { Composition, Still } from "remotion";
 import { Film, Props } from "./Composition";
 import { FPS, W, H, TOTAL, HookId } from "./src/timeline";
 import { Cover } from "./src/Cover";
-import { CoverV, CoverH, Cover34 } from "./src/Covers";
+import { CoverV, CoverH, Cover34, Cover43 } from "./src/Covers";
 
 const HOOKS: HookId[] = ["H1", "H2", "H3"];
 
@@ -22,5 +22,6 @@ export const Root: React.FC = () => (
     <Still id="CoverV" component={CoverV} width={1080} height={1920} />
     <Still id="CoverH" component={CoverH} width={1920} height={1080} />
     <Still id="Cover34" component={Cover34} width={1080} height={1440} />
+    <Still id="Cover43" component={Cover43} width={1440} height={1080} />
   </>
 );
