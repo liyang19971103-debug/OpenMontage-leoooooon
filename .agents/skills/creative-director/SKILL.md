@@ -14,7 +14,7 @@ description: >
   library of 569 legendary campaigns (P01-P18 pattern map) to detect saturation
   and ensure originality. Do not use for media planning, production budgeting,
   brand identity/logo design, copywriting final drafts, or market research data
-  collection.
+  collection. 中文触发：创意总监、脑暴、头脑风暴、找选题、创意点子、找洞察、人性张力、打磨创意、批一下这个点子、Big Idea。
 ---
 
 # Creative Director
