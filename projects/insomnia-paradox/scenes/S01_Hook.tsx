@@ -82,6 +82,18 @@ export const S01Hook: React.FC<{ at: number }> = () => {
   const flash = snapped ? Math.max(0, 1 - (f - SNAP) / 4) * 0.85 : 0;
   const after = prog(f, SNAP + 2, SNAP + 10, ease.back);
 
+  // clock: 23:30 关灯 → 23:31 躺下 → 23:32 闭眼 → spins forward during the silence → 00:24 on the snap
+  const SPIN = [93, SNAP];
+  let mins: number; // minutes after 23:00
+  if (f < LIE[0] - 2) mins = 30;
+  else if (f < CLOSE[0]) mins = 31;
+  else if (f < SPIN[0]) mins = 32;
+  else if (f < SPIN[1]) mins = Math.round(32 + (84 - 32) * ease.in(prog(f, SPIN[0], SPIN[1], (x) => x)));
+  else mins = 84;
+  const hh = mins >= 60 ? "00" : "23";
+  const mm = String(mins % 60).padStart(2, "0");
+  const spinning = f >= SPIN[0] && f < SPIN[1];
+
   // person pivots at the hips (x 560, y 1080): upright → lying with head on the pillow (left)
   const ang = 90 * (1 - fall); // 90 = sitting up (head up), 0 = lying, head on the pillow
   return (
@@ -90,13 +102,21 @@ export const S01Hook: React.FC<{ at: number }> = () => {
       {!lit && !snapped && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 80% 10%, rgba(80,110,180,0.14), transparent 55%)" }} />}
       {snapped && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, rgba(255,45,85,0.16), transparent 60%)" }} />}
 
+      {/* night clock (same chrome as the behaviour screens) */}
+      <div style={{ position: "absolute", left: 80, top: 150 }}>
+        <div style={{ fontFamily: MONO, fontSize: 22, color: snapped ? C.red : lit ? "#C9A877" : C.grey, letterSpacing: 4 }}>{"● 夜间记录"}</div>
+        <div style={{ fontFamily: MONO, fontSize: 88, fontWeight: 700, color: snapped ? C.red : lit ? "#FFE2B8" : C.white, letterSpacing: 2, lineHeight: 1.1, filter: spinning ? "blur(2px)" : "none", textShadow: snapped ? `0 0 24px ${C.redDim}` : "none" }}>
+          {hh}:{mm}
+        </div>
+      </div>
+
       {/* beat words */}
       {!snapped &&
         WORDS.map((w) => {
           if (f < w.a || f >= w.b) return null;
           const p = prog(f, w.a, w.a + 6, ease.back);
           return (
-            <div key={w.t} style={{ position: "absolute", top: 250, width: W, textAlign: "center", fontFamily: SANS, fontWeight: 900, fontSize: 170, letterSpacing: 20, color: lit ? "#FFE2B8" : C.white, opacity: p, transform: `scale(${1.4 - 0.4 * p})` }}>
+            <div key={w.t} style={{ position: "absolute", top: 330, width: W, textAlign: "center", fontFamily: SANS, fontWeight: 900, fontSize: 170, letterSpacing: 20, color: lit ? "#FFE2B8" : C.white, opacity: p, transform: `scale(${1.4 - 0.4 * p})` }}>
               {w.t}
             </div>
           );
@@ -138,12 +158,12 @@ export const S01Hook: React.FC<{ at: number }> = () => {
       {/* the turn */}
       {snapped && (
         <>
-          <div style={{ position: "absolute", top: 240, width: W, textAlign: "center", fontFamily: SANS, fontSize: 70, fontWeight: 600, color: C.grey, letterSpacing: 10, opacity: after }}>然后，</div>
-          <div style={{ position: "absolute", top: 330, width: W, textAlign: "center", fontFamily: SANS, fontSize: 190, fontWeight: 900, color: C.white, letterSpacing: 12, opacity: after, transform: `scale(${1.5 - 0.5 * after})`, textShadow: `0 0 60px ${C.redDim}` }}>
+          <div style={{ position: "absolute", top: 320, width: W, textAlign: "center", fontFamily: SANS, fontSize: 70, fontWeight: 600, color: C.grey, letterSpacing: 10, opacity: after }}>然后，</div>
+          <div style={{ position: "absolute", top: 410, width: W, textAlign: "center", fontFamily: SANS, fontSize: 190, fontWeight: 900, color: C.white, letterSpacing: 12, opacity: after, transform: `scale(${1.5 - 0.5 * after})`, textShadow: `0 0 60px ${C.redDim}` }}>
             你醒了。
           </div>
           <div style={{ position: "absolute", top: 1120, width: W, textAlign: "center", fontFamily: MONO, fontSize: 34, color: C.red, letterSpacing: 4, opacity: prog(f, SNAP + 20, SNAP + 28) }}>
-            {"00:24  ·  睡意 0%"}
+            {"睡意 0%"}
           </div>
         </>
       )}
