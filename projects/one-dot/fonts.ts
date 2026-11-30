@@ -15,7 +15,9 @@ let started = false;
 export function ensureFonts() {
   if (started || typeof document === "undefined" || typeof FontFace === "undefined") return;
   started = true;
-  const handle = delayRender("one-dot fonts");
+  // generous timeout: on low-memory machines with several render tabs the first
+  // font fetch can exceed Remotion's 28 s default.
+  const handle = delayRender("one-dot fonts", { timeoutInMilliseconds: 120000 });
   const faces = (manifest as Face[]).map((m) => {
     const ff = new FontFace(m.family, `url(${staticFile(m.file)}) format('woff2')`, {
       weight: m.weight,

@@ -23,7 +23,13 @@ bash projects/one-dot/stage.sh
 ```
 
 ```bash
-cd remotion-composer && npx remotion render projects/one-dot/index.tsx OneDot ../projects/one-dot/renders/final.mp4 --public-dir=../projects/one-dot/public --crf=18 --concurrency=8 --gl=angle
+cd remotion-composer && npx remotion render projects/one-dot/index.tsx OneDot ../projects/one-dot/renders/final.mp4 --public-dir=../projects/one-dot/public --crf=18 --concurrency=8 --gl=angle --timeout=120000
+```
+
+On 8 GB machines use `--concurrency=4`. Release covers (3:4 and 4:3 PNG):
+
+```bash
+cd remotion-composer && npx remotion still projects/one-dot/index.tsx CoverVertical ../projects/one-dot/renders/cover_3x4.png --public-dir=../projects/one-dot/public && npx remotion still projects/one-dot/index.tsx CoverHorizontal ../projects/one-dot/renders/cover_4x3.png --public-dir=../projects/one-dot/public
 ```
 
 Draft first if you like: add `--scale=0.5` (Option B) or `'scale':0.5` (Option A).
