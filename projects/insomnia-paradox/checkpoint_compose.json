@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "project_id": "insomnia-paradox",
+  "pipeline_type": "animation",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-11-30T09:11:45.563684+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "projects/insomnia-paradox/renders/final.mp4 (rendered on the user's machine)",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30,
+          "duration_seconds": 108.05,
+          "platform_target": "douyin / xiaohongshu / bilibili / channels (9:16)"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "local_render": "user-reported: 23 Doubao 3.0 VO lines, no OVER (T3 tempo 1.001), 1080x1920 30fps 108.05 s, -16.6 LUFS, true peak -0.7 dBFS; keyframe + sync checks passed"
+  }
+}

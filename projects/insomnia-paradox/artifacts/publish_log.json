@@ -1,0 +1,45 @@
+{
+ "version": "1.0",
+ "entries": [
+  {
+   "platform": "douyin",
+   "status": "ready",
+   "export_path": "projects/insomnia-paradox/covers/",
+   "timestamp": "2026-11-30T09:10:00Z",
+   "metadata_used": {
+    "covers": "A_red_eyes (lead), B_wo_pian_bu_shui, C_0024_clock — 3:4 and 4:3",
+    "copy": "covers/README.md"
+   }
+  },
+  {
+   "platform": "xiaohongshu",
+   "status": "ready",
+   "export_path": "projects/insomnia-paradox/covers/",
+   "timestamp": "2026-11-30T09:10:00Z",
+   "metadata_used": {
+    "covers": "A_red_eyes (lead), B_wo_pian_bu_shui, C_0024_clock — 3:4 and 4:3",
+    "copy": "covers/README.md"
+   }
+  },
+  {
+   "platform": "bilibili",
+   "status": "ready",
+   "export_path": "projects/insomnia-paradox/covers/",
+   "timestamp": "2026-11-30T09:10:00Z",
+   "metadata_used": {
+    "covers": "A_red_eyes (lead), B_wo_pian_bu_shui, C_0024_clock — 3:4 and 4:3",
+    "copy": "covers/README.md"
+   }
+  },
+  {
+   "platform": "weixin_channels",
+   "status": "ready",
+   "export_path": "projects/insomnia-paradox/covers/",
+   "timestamp": "2026-11-30T09:10:00Z",
+   "metadata_used": {
+    "covers": "A_red_eyes (lead), B_wo_pian_bu_shui, C_0024_clock — 3:4 and 4:3",
+    "copy": "covers/README.md"
+   }
+  }
+ ]
+}

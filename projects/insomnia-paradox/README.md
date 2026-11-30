@@ -1,7 +1,7 @@
 # 《越努力，越睡不着》— 9:16 · 108 s · Remotion atelier
 
-Status: **render-ready**. Visuals, score and SFX are done and committed. Only the narration still has to be
-generated, and it must be generated on your machine because the Doubao keys live in your local `.env`.
+Status: **done** — final cut rendered locally (1080×1920, 30 fps, 108 s, −16.6 LUFS); narration (23 Doubao 3.0
+lines) is in `public/vo/`. Publish kit (covers + titles/captions/hashtags) is in [`covers/`](covers/README.md).
 
 ## On your machine (from the repo root)
 

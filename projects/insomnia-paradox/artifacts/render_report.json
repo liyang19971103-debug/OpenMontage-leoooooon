@@ -1,0 +1,15 @@
+{
+ "version": "1.0",
+ "outputs": [
+  {
+   "path": "projects/insomnia-paradox/renders/final.mp4 (rendered on the user's machine)",
+   "format": "mp4",
+   "codec": "h264",
+   "audio_codec": "aac",
+   "resolution": "1080x1920",
+   "fps": 30,
+   "duration_seconds": 108.05,
+   "platform_target": "douyin / xiaohongshu / bilibili / channels (9:16)"
+  }
+ ]
+}

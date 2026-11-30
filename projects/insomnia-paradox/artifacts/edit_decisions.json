@@ -1,0 +1,126 @@
+{
+ "version": "1.0",
+ "render_runtime": "remotion",
+ "composition_mode": "atelier",
+ "cuts": [
+  {
+   "id": "s01_hook",
+   "source": "scenes (atelier) · s01_hook",
+   "in_seconds": 0.0,
+   "out_seconds": 6.0,
+   "reason": "关灯(0.5) → 躺下(1.5) → 闭眼(2.5) → silence → eyes snap open (3.5): 然后，你醒了。"
+  },
+  {
+   "id": "s01b_belike",
+   "source": "scenes (atelier) · s01b_belike",
+   "in_seconds": 6.0,
+   "out_seconds": 8.0,
+   "reason": "Meme freeze-frame of the hook + record scratch: 接下来的你 be like："
+  },
+  {
+   "id": "s02_b1_pillow",
+   "source": "scenes (atelier) · s02_b1_pillow",
+   "in_seconds": 8.0,
+   "out_seconds": 12.0,
+   "reason": "Top-down bed: every turn twists the blanket tighter until it is a 麻花 rope around the sleeper"
+  },
+  {
+   "id": "s03_b2_replay",
+   "source": "scenes (atelier) · s03_b2_replay",
+   "in_seconds": 12.0,
+   "out_seconds": 16.0,
+   "reason": "Closed-eye profile; rumination thought bubbles pile up faster and faster"
+  },
+  {
+   "id": "s04_b3_clock",
+   "source": "scenes (atelier) · s04_b3_clock",
+   "in_seconds": 16.0,
+   "out_seconds": 20.0,
+   "reason": "Equation 07:00 − 02:00 = 5小时, remaining-sleep readout starts"
+  },
+  {
+   "id": "s05_b4_music",
+   "source": "scenes (atelier) · s05_b4_music",
+   "in_seconds": 20.0,
+   "out_seconds": 24.0,
+   "reason": "Sleep-music spectrum getting sharper instead of softer"
+  },
+  {
+   "id": "s06_b5_phone",
+   "source": "scenes (atelier) · s06_b5_phone",
+   "in_seconds": 24.0,
+   "out_seconds": 28.0,
+   "reason": "Phone feed scrolling, glare + 清醒度 meter maxing out"
+  },
+  {
+   "id": "s07_reveal",
+   "source": "scenes (atelier) · s07_reveal",
+   "in_seconds": 28.0,
+   "out_seconds": 34.0,
+   "reason": "Five behaviour icons go dark; empty box lights up 什么都不做"
+  },
+  {
+   "id": "s08_rx",
+   "source": "scenes (atelier) · s08_rx",
+   "in_seconds": 34.0,
+   "out_seconds": 40.0,
+   "reason": "Playful prescription slip: Rx 矛盾意向法, 睡眠科 stamp"
+  },
+  {
+   "id": "s09_paradox",
+   "source": "scenes (atelier) · s09_paradox",
+   "in_seconds": 40.0,
+   "out_seconds": 46.0,
+   "reason": "怪圈 ①② feedback gauges"
+  },
+  {
+   "id": "s10_autonomic",
+   "source": "scenes (atelier) · s10_autonomic",
+   "in_seconds": 46.0,
+   "out_seconds": 52.0,
+   "reason": "Body OS process monitor; 意识 管不了"
+  },
+  {
+   "id": "s11_scale",
+   "source": "scenes (atelier) · s11_scale",
+   "in_seconds": 52.0,
+   "out_seconds": 60.0,
+   "reason": "37万亿 particles -> heart ring 10万次 -> 全自动 stamp"
+  },
+  {
+   "id": "s12_test",
+   "source": "scenes (atelier) · s12_test",
+   "in_seconds": 60.0,
+   "out_seconds": 78.0,
+   "reason": "Live test: watch your breath (two breaths of silence) -> reticle -> 一盯就乱 -> collapse -> blackout"
+  },
+  {
+   "id": "s13_truth",
+   "source": "scenes (atelier) · s13_truth",
+   "in_seconds": 78.0,
+   "out_seconds": 86.0,
+   "reason": "Drop: lever 自动 -> 强制, 逼自己睡着"
+  },
+  {
+   "id": "s14_permit",
+   "source": "scenes (atelier) · s14_permit",
+   "in_seconds": 86.0,
+   "out_seconds": 94.0,
+   "reason": "Breathing ring, outline 我偏不睡 + Rx stamp"
+  },
+  {
+   "id": "s15_task",
+   "source": "scenes (atelier) · s15_task",
+   "in_seconds": 94.0,
+   "out_seconds": 102.0,
+   "reason": "Tonight's tasks deleted -> 今晚任务：无 -> 身体接管中"
+  },
+  {
+   "id": "s16_release",
+   "source": "scenes (atelier) · s16_release",
+   "in_seconds": 102.0,
+   "out_seconds": 108.0,
+   "reason": "Red lines relax, quote, lever back to 自动"
+  }
+ ]
+}
