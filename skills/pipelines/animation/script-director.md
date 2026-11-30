@@ -143,3 +143,8 @@ This stage gates on human approval (`human_approval_default: true`). After revie
 checkpoint with `status="awaiting_human"`, present the summary (the Backlot board renders
 the artifact), and **END YOUR TURN**. Do not start the next stage in the same response.
 Approval is per-gate — an earlier "go ahead" does not cover this gate.
+
+
+## Narrative craft (required)
+
+Before presenting a script or any revision, apply `skills/meta/narrative-craft-lessons.md`: narration in plain words (metaphors only in visuals), open on the viewer's real experience before the concept, and re-read the whole script after every change.
