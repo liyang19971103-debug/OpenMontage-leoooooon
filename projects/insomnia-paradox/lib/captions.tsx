@@ -35,7 +35,7 @@ const KEYS: [string, string][] = [
 ];
 
 // Lines whose full sentence is already the on-screen hero type → no caption (avoid doubling).
-const HIDE = new Set(["L01a", "L01b", "R2", "L08", "L10"]);
+const HIDE = new Set(["H1", "H2", "H3", "H4", "R2", "L08", "L10"]);
 // Phrases that the scene already shows as hero type.
 const HIDE_PHRASES = new Set(["一盯，就乱"]);
 

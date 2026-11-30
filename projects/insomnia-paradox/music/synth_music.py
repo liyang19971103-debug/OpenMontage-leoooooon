@@ -402,7 +402,28 @@ def sfx_scratch(t, sec=0.42):
     beats["accent"].append({"t": t, "type": "scratch"})
 
 
+def sfx_switch(t):
+    """Light switch: a crisp double click."""
+    for dt, g in ((0.0, 1.0), (0.018, 0.6)):
+        n = int(0.05 * SR)
+        sig = fft_filter(rng.standard_normal(n), 2500, 12000) * np.exp(-np.arange(n) / SR / 0.003)
+        add(sfx, t + dt, sig, 0.55 * g, 0.2)
+    beats["accent"].append({"t": t, "type": "switch"})
+
+
+def sfx_flop(t):
+    """Body dropping onto a soft bed: a padded low thud + fabric rustle."""
+    n = int(0.6 * SR)
+    tt = np.arange(n) / SR
+    thud = np.sin(2 * np.pi * np.cumsum(70 + 50 * np.exp(-tt / 0.03)) / SR) * np.exp(-tt / 0.09)
+    rustle = fft_filter(rng.standard_normal(n), 900, 5000) * np.exp(-tt / 0.18) * 0.25
+    add(sfx, t, fft_filter(thud, None, 600) + rustle, 0.7)
+    beats["accent"].append({"t": t, "type": "flop"})
+
+
 SFX = {
+    "switch": sfx_switch,
+    "flop": sfx_flop,
     "scratch": lambda t: sfx_scratch(t),
     "press": sfx_press,
     "scribble": lambda t: sfx_scribble(t),
@@ -453,6 +474,20 @@ def tick(t, gain=1.0):
     sig = fft_filter(rng.standard_normal(n), 3500, 14000) * np.exp(-np.arange(n) / SR / 0.004)
     sig += sine(2600, 0.03)[:n] * np.exp(-np.arange(n) / SR / 0.006) * 0.4
     add(music, t, sig, 0.3 * gain, 0.25)
+
+
+def g_lullaby(s, e):
+    """Hook: a soft, sinking lullaby while the sleeper lies down (0–3 s), dead silence
+    3.0–3.5, then the hit at 3.5 when the eyes snap open, and a racing heart to the end."""
+    pad(s, [62, 65, 69], 3.0, 0.75, cutoff=1100, attack=0.15, release=0.6)
+    for k, m in enumerate([81, 77, 74, 69, 65]):
+        pluck(s + 0.25 + k * 0.5, m, 0.45 - 0.05 * k, pan=(-0.3 + 0.15 * k), bright=2200)
+    hit = s + 3.5
+    kick(hit, 1.2)
+    sub(hit, 38, e - hit - 0.02, 0.9)
+    for k in range(int((e - hit - 0.4) / 0.5)):
+        heartbeat(hit + 0.4 + k * 0.5, 0.8)
+    tension_tone(hit, e - hit, note(81), note(86), 1.3)
 
 
 def g_tick(s, e):
@@ -659,6 +694,7 @@ def g_resolve(s, e):
 
 
 GROOVES = {
+    "lullaby": g_lullaby,
     "tick": g_tick,
     "freeze": g_freeze,
     "night": g_night,

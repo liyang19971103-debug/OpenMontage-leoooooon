@@ -1,176 +1,152 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SANS, W, CanvasLayer, GlitchText, Mono, prog, ease, seeded, Grid } from "../lib/core";
+import { C, SANS, MONO, W, prog, ease, seeded } from "../lib/core";
 
-// 0–6 s. Hook: "越努力，……越睡不着。"
-// A lock screen at 00:24, held still long enough to read. The viewer's own move — hammering an "立即入睡"
-// button — is shown failing: every press adds a minute, raises the heart rate
-// and adds "清醒度". At 3.0 s the button shatters and 越睡不着 slams in; the clock
-// keeps slipping toward 00:30, where the behaviour montage picks up.
-// (First "manual operation" of the film — pays off at 手动挡 in S07.)
-const PRESSES = [30, 45, 60, 75]; // 1.0 / 1.5 / 2.0 / 2.5 s (quarters)
-const BREAK = 90; // 3.0 s
+// 0–6 s. Hook, said and shown literally:
+//   "关灯，" (0.5 s click) → "躺下，" (1.5 s flop onto the pillow) → "闭眼——" (2.5 s lids close)
+//   → half a beat of silence → 3.5 s the eyes snap open: "然后，你醒了。"
+const OFF = 15; // 0.5 s light switch
+const LIE = [44, 52]; // 1.47–1.73 s fall onto the bed
+const CLOSE = [75, 92]; // 2.5–3.07 s lids close
+const SNAP = 105; // 3.5 s eyes snap open
 
-const pad2 = (n: number) => String(n).padStart(2, "0");
+const WORDS = [
+  { t: "关灯", a: 12, b: 42 },
+  { t: "躺下", a: 42, b: 72 },
+  { t: "闭眼", a: 72, b: 103 },
+];
+
+const Eye: React.FC<{ cx: number; open: number; wide: number; pupil: number; veins: number }> = ({ cx, open, wide, pupil, veins }) => {
+  const rx = 140, ry = 74 * open * wide;
+  const cy = 0;
+  return (
+    <g transform={`translate(${cx},0)`}>
+      {open > 0.04 ? (
+        <>
+          <defs>
+            <clipPath id={`eye${cx}`}>
+              <ellipse cx={0} cy={cy} rx={rx} ry={ry} />
+            </clipPath>
+          </defs>
+          <ellipse cx={0} cy={cy} rx={rx} ry={ry} fill="#E9EEF5" />
+          <g clipPath={`url(#eye${cx})`}>
+            {veins > 0 &&
+              [0, 1, 2, 3, 4, 5].map((i) => {
+                const side = i % 2 ? 1 : -1;
+                const y0 = (i - 2.5) * 18;
+                return <path key={i} d={`M ${side * 150} ${y0} q ${-side * 40} ${8 - i * 3} ${-side * 80} ${-4 + i * 2}`} stroke="#E0455A" strokeWidth={3} fill="none" opacity={veins} />;
+              })}
+            <circle cx={0} cy={cy} r={56} fill={veins > 0 ? "#4A2B33" : "#2B3A4F"} />
+            <circle cx={0} cy={cy} r={pupil} fill="#05070C" />
+            <circle cx={-18} cy={cy - 20} r={10} fill="#fff" opacity={0.9} />
+          </g>
+          <ellipse cx={0} cy={cy} rx={rx} ry={ry} fill="none" stroke={C.white} strokeWidth={6} />
+        </>
+      ) : (
+        <>
+          <path d={`M ${-rx} 0 Q 0 46 ${rx} 0`} stroke={C.white} strokeWidth={6} fill="none" strokeLinecap="round" />
+          {[-90, -45, 0, 45, 90].map((x) => (
+            <line key={x} x1={x} y1={22 + Math.abs(x) * -0.12} x2={x * 1.12} y2={46 + Math.abs(x) * -0.05} stroke={C.white} strokeWidth={4} strokeLinecap="round" />
+          ))}
+        </>
+      )}
+    </g>
+  );
+};
 
 export const S01Hook: React.FC<{ at: number }> = () => {
   const f = useCurrentFrame();
-  const pressed = PRESSES.filter((p) => f >= p).length;
-  const broken = f >= BREAK;
-  // time: +1 min per press, then keeps slipping after the break
-  const minutes = Math.min(29, 24 + pressed + (broken ? Math.floor((f - BREAK) / 30) : 0));
-  const clock = `00:${pad2(minutes)}`;
-  const hr = broken ? 120 + Math.round(6 * Math.sin(f * 0.9)) : 72 + pressed * 10;
-  const toWake = Math.max(0, (6 * 3600 + 36 * 60) - f * 23); // countdown races
-  const wake = `${Math.floor(toWake / 3600)}:${pad2(Math.floor((toWake % 3600) / 60))}:${pad2(toWake % 60)}`;
+  const lit = f < OFF;
+  const snapped = f >= SNAP;
 
-  // button squash on each press
-  let squash = 0;
-  for (const p of PRESSES) if (f >= p && f < p + 6) squash = Math.max(squash, 1 - (f - p) / 6);
-  const lastPress = [...PRESSES].reverse().find((p) => f >= p) ?? -99;
-  const ring = prog(f, lastPress, lastPress + 7);
+  // ── scene 1: the lamp
+  const lampVis = 1 - prog(f, LIE[0] - 6, LIE[0]);
+  // ── scene 2: falling onto the bed
+  const bedVis = prog(f, LIE[0] - 4, LIE[0]) * (1 - prog(f, CLOSE[0] - 4, CLOSE[0]));
+  const fall = prog(f, LIE[0], LIE[1], ease.in); // 0 upright → 1 lying
+  const landed = f >= LIE[1];
+  const squash = landed ? Math.max(0, 1 - (f - LIE[1]) / 8) : 0;
+  const blanket = prog(f, LIE[1] + 4, LIE[1] + 14, ease.out);
+  // ── scene 3: the eyes
+  const eyeVis = prog(f, CLOSE[0] - 4, CLOSE[0]);
+  const openBefore = 1 - prog(f, CLOSE[0], CLOSE[1], ease.inOut);
+  const snapP = prog(f, SNAP, SNAP + 3, ease.out);
+  const twitch = snapped && (f - SNAP) % 37 > 33 ? 0.85 : 1;
+  const open = snapped ? snapP * twitch : openBefore;
+  const wide = snapped ? 1.25 : 1;
+  const pupil = snapped ? 22 - 10 * snapP : 24;
+  const veins = snapped ? prog(f, SNAP + 6, SNAP + 30) : 0;
+  const shake = snapped ? Math.max(0, 1 - (f - SNAP) / 12) : 0;
+  const sx = (seeded(`hx${f}`) - 0.5) * 40 * shake;
+  const sy = (seeded(`hy${f}`) - 0.5) * 40 * shake;
+  const flash = snapped ? Math.max(0, 1 - (f - SNAP) / 4) * 0.85 : 0;
+  const after = prog(f, SNAP + 2, SNAP + 10, ease.back);
 
-  const shake = broken ? Math.max(0, 1 - (f - BREAK) / 16) : 0;
-  const intro = prog(f, 14, 24); // lock-screen chrome arrives after the slam
-  const slamShrink = prog(f, 8, 22, ease.out); // giant 越努力 → its resting size
-  const openShake = Math.max(0, 1 - f / 10);
-  const sx = (seeded(`sx${f}`) - 0.5) * 44 * Math.max(shake, openShake);
-  const sy = (seeded(`sy${f}`) - 0.5) * 44 * Math.max(shake, openShake);
-  const alarm = broken && f >= 120 ? (Math.floor((f - 75) / 4) % 2 === 0 ? 1 : 0.35) : 0;
-  const slam = prog(f, BREAK, BREAK + 6, ease.back);
-  const flash = Math.max(0, 1 - f / 4) * 0.9 + (broken ? Math.max(0, 1 - (f - BREAK) / 4) * 0.85 : 0);
-
-  const shards = (ctx: CanvasRenderingContext2D, lf: number) => {
-    if (lf < BREAK) return;
-    const t = (lf - BREAK) / 30;
-    for (let i = 0; i < 26; i++) {
-      const a = seeded(`sa${i}`) * Math.PI * 2;
-      const v = 260 + seeded(`sv${i}`) * 700;
-      const x = 540 + Math.cos(a) * v * t;
-      const y = 1110 + Math.sin(a) * v * t + 500 * t * t;
-      const s = 14 + seeded(`ss${i}`) * 38;
-      ctx.save();
-      ctx.globalAlpha = Math.max(0, 1 - t * 0.9);
-      ctx.translate(x, y);
-      ctx.rotate(t * 6 * (seeded(`sr${i}`) - 0.5));
-      ctx.fillStyle = i % 3 ? "rgba(234,246,255,0.75)" : C.red;
-      ctx.beginPath();
-      ctx.moveTo(-s, -s * 0.4);
-      ctx.lineTo(s * 0.8, -s * 0.6);
-      ctx.lineTo(s * 0.3, s * 0.7);
-      ctx.closePath();
-      ctx.fill();
-      ctx.restore();
-    }
-  };
-
-  const eeg = (ctx: CanvasRenderingContext2D, lf: number) => {
-    const y0 = 1330;
-    const chaos = lf >= BREAK ? Math.min(1, (lf - BREAK) / 6) : pressed * 0.06;
-    ctx.lineWidth = lf >= BREAK ? 4 : 2.5;
-    ctx.strokeStyle = lf >= BREAK ? C.red : "rgba(234,246,255,0.55)";
-    ctx.shadowColor = lf >= BREAK ? C.red : C.cyan;
-    ctx.shadowBlur = 14;
-    ctx.beginPath();
-    for (let x = 0; x <= W; x += 4) {
-      const t = x * 0.03 + lf * 0.35;
-      let y = Math.sin(t) * 5 + Math.sin(t * 2.7) * 3;
-      const n = seeded(`e${Math.floor(x / 12)}-${Math.floor(lf / 2)}`) - 0.5;
-      y += n * 230 * chaos;
-      if (x === 0) ctx.moveTo(x, y0 + y);
-      else ctx.lineTo(x, y0 + y);
-    }
-    ctx.stroke();
-  };
-
-  const red = broken ? 1 : 0;
+  // person pivots at the hips (x 560, y 1080): upright → lying with head on the pillow (left)
+  const ang = 90 * (1 - fall); // 90 = sitting up (head up), 0 = lying, head on the pillow
   return (
-    <AbsoluteFill style={{ background: red ? "#140309" : C.void, transform: `translate(${sx}px, ${sy}px) scale(${1 + 0.05 * squash})` }}>
-      <Grid opacity={red ? 0 : 0.45} />
-      <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 30%, rgba(57,243,255,${red ? 0 : 0.07}) 0%, transparent 60%)` }} />
+    <AbsoluteFill style={{ background: lit ? "#120C06" : snapped ? "#0E0306" : "#03050A", transform: `translate(${sx}px, ${sy}px)`, overflow: "hidden" }}>
+      {lit && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 38%, rgba(255,190,110,0.45) 0%, rgba(255,150,60,0.12) 35%, transparent 65%)" }} />}
+      {!lit && !snapped && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 80% 10%, rgba(80,110,180,0.14), transparent 55%)" }} />}
+      {snapped && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, rgba(255,45,85,0.16), transparent 60%)" }} />}
 
-      {/* lock screen */}
-      <div style={{ position: "absolute", top: 215, width: W, textAlign: "center", opacity: intro, fontFamily: SANS, color: red ? C.red : C.grey, fontSize: 34, letterSpacing: 6 }}>周三 · 深夜</div>
-      <div style={{ position: "absolute", top: 262, width: W, textAlign: "center", opacity: intro, fontFamily: SANS, fontWeight: 200, fontSize: 230, letterSpacing: 4, color: red ? C.red : C.white, lineHeight: 1, textShadow: red ? `0 0 40px ${C.redDim}` : "none" }}>
-        {clock}
-      </div>
-      <Mono style={{ position: "absolute", top: 520, width: W, textAlign: "center", opacity: intro, fontSize: 28, color: red ? C.red : C.grey }}>
-        {`距离起床  ${wake}`}
-      </Mono>
-      {/* heart rate */}
-      <Mono style={{ position: "absolute", top: 215, right: 170, opacity: intro, fontSize: 30, color: pressed >= 2 || red ? C.red : C.white, transform: `scale(${1 + ring * 0.15 * (1 - ring)})` }}>
-        {`♥ ${hr}`}
-      </Mono>
-
-      {/* hero words */}
-      <div style={{ position: "absolute", top: 640, width: W }}>
-        {!broken && (
-          <div
-            style={{
-              textAlign: "center",
-              fontFamily: SANS,
-              fontSize: 150,
-              fontWeight: 900,
-              color: C.white,
-              letterSpacing: 16,
-              transform: `translateY(${(1 - slamShrink) * 120}px) scale(${2.1 - 1.1 * slamShrink})`,
-              textShadow: `0 0 ${60 * (1 - slamShrink)}px rgba(234,246,255,0.6)`,
-            }}
-          >
-            越努力
-          </div>
-        )}
-        {broken && (
-          <div style={{ display: "flex", justifyContent: "center", transform: `scale(${2.2 - 1.2 * slam})`, opacity: slam }}>
-            <GlitchText amount={Math.max(0.12, 1 - (f - BREAK) / 12)} seed="sbz" color={C.red} style={{ fontFamily: SANS, fontSize: 196, fontWeight: 900, letterSpacing: 8, textShadow: `0 0 60px ${C.redDim}` }}>
-              越睡不着
-            </GlitchText>
-          </div>
-        )}
-      </div>
-
-      {/* the button */}
-      {!broken && (
-        <div style={{ position: "absolute", top: 1020, left: 0, width: W, display: "flex", flexDirection: "column", alignItems: "center", opacity: intro }}>
-          <div style={{ position: "relative" }}>
-            <div
-              style={{
-                width: 520,
-                height: 150,
-                borderRadius: 75,
-                background: pressed ? "rgba(255,45,85,0.16)" : "rgba(57,243,255,0.12)",
-                border: `3px solid ${pressed ? C.red : C.cyan}`,
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                fontFamily: SANS,
-                fontWeight: 800,
-                fontSize: 60,
-                letterSpacing: 10,
-                color: C.white,
-                transform: `scale(${1 - 0.08 * squash})`,
-                boxShadow: `0 0 ${30 + 40 * squash}px ${pressed ? C.redDim : C.cyanDim}`,
-              }}
-            >
-              立即入睡
+      {/* beat words */}
+      {!snapped &&
+        WORDS.map((w) => {
+          if (f < w.a || f >= w.b) return null;
+          const p = prog(f, w.a, w.a + 6, ease.back);
+          return (
+            <div key={w.t} style={{ position: "absolute", top: 250, width: W, textAlign: "center", fontFamily: SANS, fontWeight: 900, fontSize: 170, letterSpacing: 20, color: lit ? "#FFE2B8" : C.white, opacity: p, transform: `scale(${1.4 - 0.4 * p})` }}>
+              {w.t}
             </div>
-            {/* tap ring */}
-            {lastPress > 0 && (
-              <div style={{ position: "absolute", left: 260 - 50 - 60 * ring, top: 75 - 50 - 60 * ring, width: 100 + 120 * ring, height: 100 + 120 * ring, borderRadius: "50%", border: `4px solid ${C.white}`, opacity: 1 - ring }} />
-            )}
-          </div>
-          <Mono style={{ marginTop: 26, color: C.red, fontSize: 30, opacity: pressed ? 1 : 0 }}>{`清醒度 +${pressed * 12}%`}</Mono>
-        </div>
-      )}
-      <CanvasLayer draw={shards} />
-      <CanvasLayer draw={eeg} />
-      {broken && (
-        <Mono style={{ position: "absolute", top: 920, width: W, textAlign: "center", color: C.red, fontSize: 30, letterSpacing: 4, opacity: prog(f, BREAK + 8, BREAK + 14) }}>
-          {"清醒度 100% · 入睡失败"}
-        </Mono>
-      )}
+          );
+        })}
 
-      <AbsoluteFill style={{ boxShadow: `inset 0 0 0 ${10 * alarm}px ${C.red}, inset 0 0 160px ${alarm ? C.redDim : "transparent"}` }} />
+      <svg width={W} height={1920} style={{ position: "absolute", inset: 0 }}>
+        {/* 1. pendant lamp + wall switch */}
+        <g opacity={lampVis} transform="translate(540 820) scale(1.55) translate(-540 -820)">
+          <line x1={540} y1={480} x2={540} y2={700} stroke="rgba(234,246,255,0.5)" strokeWidth={4} />
+          <path d="M 420 820 L 470 700 L 610 700 L 660 820 Z" fill={lit ? "rgba(255,200,120,0.25)" : "#0B0F18"} stroke={lit ? "#FFD08A" : "rgba(234,246,255,0.5)"} strokeWidth={5} />
+          <circle cx={540} cy={838} r={30} fill={lit ? "#FFE9B0" : "#1A2030"} stroke={lit ? "#FFF" : "rgba(234,246,255,0.4)"} strokeWidth={3} />
+          {lit && <circle cx={540} cy={838} r={140} fill="rgba(255,220,150,0.18)" />}
+          <rect x={720} y={1000} width={110} height={170} rx={16} fill="none" stroke="rgba(234,246,255,0.6)" strokeWidth={5} />
+          <rect x={755} y={lit ? 1025 : 1085} width={40} height={60} rx={8} fill={C.white} />
+        </g>
+
+        {/* 2. bed + person flopping down */}
+        <g opacity={bedVis} transform="translate(540 1080) scale(1.12) translate(-540 -1080)">
+          <rect x={150} y={1090} width={780} height={70} rx={14} fill="#0D1424" stroke="rgba(234,246,255,0.45)" strokeWidth={4} />
+          <line x1={150} y1={1160} x2={150} y2={1230} stroke="rgba(234,246,255,0.45)" strokeWidth={6} />
+          <line x1={930} y1={1160} x2={930} y2={1230} stroke="rgba(234,246,255,0.45)" strokeWidth={6} />
+          <ellipse cx={250} cy={1080 + squash * 6} rx={100 + squash * 14} ry={26 - squash * 8} fill="#1A2336" stroke="rgba(234,246,255,0.6)" strokeWidth={4} />
+          {/* legs stay on the bed; the torso falls back from sitting up */}
+          <rect x={560} y={1038} width={260} height={44} rx={22} fill="#1B2638" stroke={C.white} strokeWidth={5} />
+          <g transform={`translate(560, 1060) rotate(${ang})`}>
+            <rect x={-250} y={-26} width={250} height={52} rx={26} fill="#1B2638" stroke={C.white} strokeWidth={5} />
+            <circle cx={-305} cy={0} r={46} fill="#0A0F1A" stroke={C.white} strokeWidth={5} />
+          </g>
+          <rect x={300} y={1010} width={620 * blanket} height={70} rx={20} fill="#22304A" stroke="rgba(234,246,255,0.5)" strokeWidth={4} />
+        </g>
+
+        {/* 3. the eyes */}
+        <g opacity={eyeVis} transform="translate(540, 860) scale(1.3)">
+          <Eye cx={-180} open={open} wide={wide} pupil={pupil} veins={veins} />
+          <Eye cx={180} open={open} wide={wide} pupil={pupil} veins={veins} />
+        </g>
+      </svg>
+
+      {/* the turn */}
+      {snapped && (
+        <>
+          <div style={{ position: "absolute", top: 240, width: W, textAlign: "center", fontFamily: SANS, fontSize: 70, fontWeight: 600, color: C.grey, letterSpacing: 10, opacity: after }}>然后，</div>
+          <div style={{ position: "absolute", top: 330, width: W, textAlign: "center", fontFamily: SANS, fontSize: 190, fontWeight: 900, color: C.white, letterSpacing: 12, opacity: after, transform: `scale(${1.5 - 0.5 * after})`, textShadow: `0 0 60px ${C.redDim}` }}>
+            你醒了。
+          </div>
+          <div style={{ position: "absolute", top: 1120, width: W, textAlign: "center", fontFamily: MONO, fontSize: 34, color: C.red, letterSpacing: 4, opacity: prog(f, SNAP + 20, SNAP + 28) }}>
+            {"00:24  ·  睡意 0%"}
+          </div>
+        </>
+      )}
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
     </AbsoluteFill>
   );
