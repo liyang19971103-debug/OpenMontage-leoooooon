@@ -4,7 +4,7 @@
   {
    "id": "s01_hook",
    "type": "animation",
-   "description": "Giant 越努力 slams the screen, shrinks into a lock screen; 立即入睡 pressed with zoom punches -> shatters -> 越睡不着",
+   "description": "关灯(0.5) → 躺下(1.5) → 闭眼(2.5) → silence → eyes snap open (3.5): 然后，你醒了。",
    "start_seconds": 0,
    "end_seconds": 6
   },
@@ -18,7 +18,7 @@
   {
    "id": "s02_b1_pillow",
    "type": "animation",
-   "description": "Line-art pillow flips from the hot red side (34.6°C) to the cool blue side, thermometer drops; 翻身 counter",
+   "description": "Top-down bed: every turn twists the blanket tighter until it is a 麻花 rope around the sleeper",
    "start_seconds": 8.0,
    "end_seconds": 12.0
   },

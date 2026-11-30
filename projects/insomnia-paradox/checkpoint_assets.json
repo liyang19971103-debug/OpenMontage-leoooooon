@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "assets",
   "status": "completed",
-  "timestamp": "2026-11-29T14:46:44.632958+00:00",
+  "timestamp": "2026-11-30T06:17:57.314517+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -146,16 +146,30 @@
           "scene_id": "s16_release"
         },
         {
-          "id": "L01a",
+          "id": "H1",
           "type": "narration",
-          "path": "projects/insomnia-paradox/public/vo/L01a.wav",
+          "path": "projects/insomnia-paradox/public/vo/H1.wav",
           "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
           "scene_id": "s01_hook"
         },
         {
-          "id": "L01b",
+          "id": "H2",
           "type": "narration",
-          "path": "projects/insomnia-paradox/public/vo/L01b.wav",
+          "path": "projects/insomnia-paradox/public/vo/H2.wav",
+          "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+          "scene_id": "s01_hook"
+        },
+        {
+          "id": "H3",
+          "type": "narration",
+          "path": "projects/insomnia-paradox/public/vo/H3.wav",
+          "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+          "scene_id": "s01_hook"
+        },
+        {
+          "id": "H4",
+          "type": "narration",
+          "path": "projects/insomnia-paradox/public/vo/H4.wav",
           "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
           "scene_id": "s01_hook"
         },
@@ -296,7 +310,7 @@
     }
   },
   "metadata": {
-    "approval_basis": "user: \u4e00\u8d77\u6267\u884c (hook impact, be-like page, pillow, rumination bubbles)",
+    "approval_basis": "user: \u53ef\u4ee5\uff0c\u4e00\u8d77\u6539 (hook B + clock, \u9ebb\u82b1 page, short behaviour lines)",
     "pending_on_user_machine": "narration: prepare_audio.py --force"
   }
 }

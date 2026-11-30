@@ -7,11 +7,11 @@ export type VoClip = { id: string; file: string; start: number; duration: number
 
 // Keywords get the accent colour. Red = the "conscious meddling" side, cyan = system side.
 const KEYS: [string, string][] = [
-  ["凉的那一面", C.cyan],
-  ["说错的那句话", C.red],
-  ["还能睡几个小时", C.amber],
-  ["听得更清楚", C.red],
-  ["刷得更精神了", C.red],
+  ["拧成了麻花", C.amber],
+  ["说错的话", C.red],
+  ["算还能睡多久", C.amber],
+  ["反而更清醒", C.red],
+  ["越刷越精神", C.red],
   ["唯独没做一件事", C.cyan],
   ["怪处方", C.cyan],
   ["矛盾意向法", C.cyan],

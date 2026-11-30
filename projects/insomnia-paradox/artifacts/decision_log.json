@@ -596,6 +596,84 @@
    "user_visible": true,
    "user_approved": true,
    "confidence": 0.9
+  },
+  {
+   "decision_id": "d-006b",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Hook copy (0–4 s)",
+   "options_considered": [
+    {
+     "option_id": "literal",
+     "label": "关灯，躺下，闭眼——然后，你醒了。",
+     "score": 1.0,
+     "reason": "resonant and literal; four VO clips land on four actions; night clock 23:30 → 00:24"
+    },
+    {
+     "option_id": "effort",
+     "label": "越努力，越睡不着。",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: not resonant/direct enough"
+    }
+   ],
+   "selected": "literal",
+   "reason": "User choice (B) after several rounds.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-017b",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Behaviour 1 visual (翻身 / 枕头)",
+   "options_considered": [
+    {
+     "option_id": "mahua",
+     "label": "Top-down bed, blanket twists into a 麻花 rope with each turn",
+     "score": 1.0,
+     "reason": "matches the new line literally and is funny"
+    },
+    {
+     "option_id": "pillow_flip",
+     "label": "Pillow flip",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: didn't show tossing and turning"
+    }
+   ],
+   "selected": "mahua",
+   "reason": "User choice (d).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-019",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Behaviour line length",
+   "options_considered": [
+    {
+     "option_id": "short",
+     "label": "Each behaviour line ≤ 15 chars at the normal speech rate (4 s screens)",
+     "score": 1.0,
+     "reason": "no rushed delivery"
+    },
+    {
+     "option_id": "long",
+     "label": "~19 chars forced in at speech_rate 15",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: narration too fast"
+    }
+   ],
+   "selected": "short",
+   "reason": "User choice (B); B4 polished to 反而更清醒 to avoid three 越…越 in a row.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
   }
  ]
 }

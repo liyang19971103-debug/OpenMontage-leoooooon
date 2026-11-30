@@ -31,7 +31,7 @@ sections and SFX cues. The score is synthesized from the same file, so cuts, sla
 the kick/snare (from `lib/data.gen.ts`). The music stops dead on the be-like freeze (6–8 s). The behaviour montage (8–28 s) gets busier every 4 s. The reveal (28–34 s) drops to a drone. 60–72 s is near-silent so the viewer can actually try the breath test. The blackout is 77.5–78 s (the "cut" cue); the drop lands at 78 s on 逼自己睡着.
 
 ## Narrative spine
-越努力，越睡不着 → five real behaviours of one sleepless night (00:30 → 04:00), in the order people actually do them
+关灯，躺下，闭眼——然后，你醒了 → 接下来的你 be like → five real behaviours of one sleepless night (00:30 → 04:00), in the order people actually do them
 → 你做了这么多，唯独没做一件事：什么都不做 → the prescription (矛盾意向法) → 怪圈 → sleep is run by the automatic
 system → proof (37万亿 / 10万次, 没人管反而最稳) → live breath test (一盯就乱) → the truth, said plainly:
 问题从来不是你睡不着，而是你一直在逼自己睡着 → tonight: 别催自己, 默念 我偏不睡 → why it works: 没了任务，身体自己就会接管 → 放手.
@@ -47,9 +47,9 @@ Every on-screen text holds at least (characters × 0.15 s + 0.6 s); the first sc
 ## Scenes (primary subject differs every beat)
 | # | time | subject | library source adapted |
 |---|---|---|---|
-| 1 | 0–6 | Frame 0: giant 越努力 slams the screen (flash, shake, hit), shrinks into a lock screen 00:24; 立即入睡 pressed with zoom punches → shatters → 越睡不着 | atlas:kinetic-typography, atlas:rgb-split, atlas:particle-systems |
+| 1 | 0–6 | Night clock 23:30. 关灯 (lamp clicks off) → 躺下 (sits up, falls back onto the pillow) → 闭眼 (lids close) → half a beat of silence while the clock spins → eyes snap open, bloodshot, 00:24: 然后，你醒了。 | self-authored |
 | 1b | 6–8 | Meme freeze-frame of the hook (grey, tilted, record scratch, music stops): 接下来的你 / be like： — no voice | self-authored |
-| 2 | 8–12 | 00:30 翻来覆去 — line-art pillow flips (3D) from the hot side 34.6°C to the cool side, thermometer drops, 翻身 ×N | self-authored |
+| 2 | 8–12 | 00:30 翻来覆去 — top-down bed; each turn twists the blanket one more round until it is a 麻花 rope | self-authored |
 | 3 | 12–16 | 01:15 脑内回放 — sleeper with closed eyes; rumination bubbles pile up faster and faster | self-authored |
 | 4 | 16–20 | 02:00 算时间 — 07:00 − 02:00 = 5小时, ticking down; 剩余睡眠 readout starts | atlas:kinetic-typography |
 | 5 | 20–24 | 03:00 助眠音乐 — spectrum sharpening instead of softening | atlas:oscilloscope-art |

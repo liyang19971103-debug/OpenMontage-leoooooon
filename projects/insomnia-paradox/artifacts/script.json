@@ -4,50 +4,64 @@
  "total_duration_seconds": 108,
  "sections": [
   {
-   "id": "L01a",
-   "text": "越努力，",
-   "start_seconds": 0.3,
-   "end_seconds": 2.8,
-   "speaker_directions": "有力，'越努力'之后留白"
+   "id": "H1",
+   "text": "关灯，",
+   "start_seconds": 0.4,
+   "end_seconds": 1.35,
+   "speaker_directions": "平静、放松，像准备睡觉"
   },
   {
-   "id": "L01b",
-   "text": "越睡不着。",
-   "start_seconds": 3.0,
+   "id": "H2",
+   "text": "躺下，",
+   "start_seconds": 1.4,
+   "end_seconds": 2.35,
+   "speaker_directions": "更轻、更放松"
+  },
+  {
+   "id": "H3",
+   "text": "闭眼——",
+   "start_seconds": 2.4,
+   "end_seconds": 3.3,
+   "speaker_directions": "最轻，像快睡着"
+  },
+  {
+   "id": "H4",
+   "text": "然后，你醒了。",
+   "start_seconds": 3.55,
    "end_seconds": 5.9,
-   "speaker_directions": "重、干脆，和画面碎裂同时"
+   "speaker_directions": "停半拍后，平淡地说出反转，带一点无奈的好笑"
   },
   {
    "id": "B1",
-   "text": "十二点半，翻个身，把枕头翻到凉的那一面。",
+   "text": "十二点半，翻到被子拧成了麻花。",
    "start_seconds": 8.1,
    "end_seconds": 11.95,
-   "speaker_directions": "像在描述观众自己，平实、略疲惫"
+   "speaker_directions": "平实、略疲惫，带点自嘲"
   },
   {
    "id": "B2",
-   "text": "一点十五，脑子开始复盘白天说错的那句话。",
+   "text": "一点十五，开始复盘白天说错的话。",
    "start_seconds": 12.1,
    "end_seconds": 15.95,
    "speaker_directions": "略带无奈"
   },
   {
    "id": "B3",
-   "text": "两点，看一眼时间，算算还能睡几个小时。",
+   "text": "两点，看眼时间，算还能睡多久。",
    "start_seconds": 16.1,
    "end_seconds": 19.95,
    "speaker_directions": "开始焦虑"
   },
   {
    "id": "B4",
-   "text": "三点，放上助眠音乐，结果反而听得更清楚。",
+   "text": "三点，放上助眠音乐，反而更清醒。",
    "start_seconds": 20.1,
    "end_seconds": 23.95,
    "speaker_directions": "更焦虑"
   },
   {
    "id": "B5",
-   "text": "四点，拿起手机想刷到困，结果刷得更精神了。",
+   "text": "四点，拿起手机，越刷越精神。",
    "start_seconds": 24.1,
    "end_seconds": 27.95,
    "speaker_directions": "放弃了、自嘲"

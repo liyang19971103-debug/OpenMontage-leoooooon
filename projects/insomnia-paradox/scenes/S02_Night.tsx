@@ -76,65 +76,69 @@ export const SBelike: React.FC<{ at: number }> = () => {
   );
 };
 
-// ── B1 00:30 翻身 + 把枕头翻到凉的那一面 ──
+// ── B1 00:30 十二点半，翻到被子拧成了麻花 ──
+// Top-down bed. Every turn on the beat twists the blanket one more round —
+// it narrows, gains twist stripes, and finally becomes a braided 麻花 rope
+// wrapped around the sleeper.
+const TURNS = [12, 36, 60, 84];
 export const SB1Pillow: React.FC<{ at: number }> = () => {
   const f = useCurrentFrame();
-  const FLIP = [50, 66];
-  const flip = prog(f, FLIP[0], FLIP[1], ease.inOut);
-  const cool = f >= (FLIP[0] + FLIP[1]) / 2;
-  const after = prog(f, FLIP[1], 120, (x) => x);
-  const turns = 21 + (f >= 14 ? 1 : 0) + (f >= 34 ? 1 : 0);
-  const wiggle = (t0: number) => (f >= t0 && f < t0 + 10 ? Math.sin((f - t0) * 1.4) * 6 * (1 - (f - t0) / 10) : 0);
-  const rot = wiggle(14) + wiggle(34);
-  const temp = !cool ? 34.6 : 24.1 + 1.6 * after;
-  const tFill = (temp - 20) / 18; // thermometer 20–38 °C
-  const PW = 600, PH = 330;
-  const face = (hot: boolean): React.CSSProperties => ({
-    position: "absolute",
-    inset: 0,
-    borderRadius: 120,
-    border: `5px solid ${hot ? C.red : C.cyan}`,
-    background: hot
-      ? "radial-gradient(ellipse at 50% 45%, rgba(255,107,26,0.55), rgba(255,45,85,0.18) 60%, rgba(20,6,20,0.6))"
-      : "radial-gradient(ellipse at 50% 45%, rgba(57,243,255,0.45), rgba(42,59,255,0.18) 60%, rgba(4,10,24,0.7))",
-    boxShadow: `0 0 60px ${hot ? C.redDim : C.cyanDim}, inset 0 0 40px ${hot ? "rgba(255,45,85,0.3)" : "rgba(57,243,255,0.25)"}`,
-    backfaceVisibility: "hidden",
-    display: "flex",
-    flexDirection: "column",
-    alignItems: "center",
-    justifyContent: "center",
-  });
+  let tw = 0; // continuous twist count 0..4
+  TURNS.forEach((t0) => (tw += prog(f, t0, t0 + 10, ease.back)));
+  const n = TURNS.filter((t0) => f >= t0 + 5).length;
+  const dir = n % 2 ? 1 : -1;
+  const lastTurn = [...TURNS].reverse().find((t0) => f >= t0) ?? -99;
+  const jolt = f >= lastTurn && f < lastTurn + 10 ? Math.sin(((f - lastTurn) / 10) * Math.PI) : 0;
+  const CX = 540, TOP = 790, BOT = 1240;
+  const bw = Math.max(170, 560 - 100 * tw); // blanket width shrinks as it twists
+  const braid = prog(f, 86, 100, ease.out); // final 麻花 look
+  const tilt = dir * 8 * jolt + dir * 2 * Math.min(1, tw);
+  const stripes = Math.round(tw * 3);
   return (
     <NightFrame time="00:30" label="翻来覆去">
-      <div style={{ position: "absolute", left: (W - PW) / 2 - 60, top: 620, width: PW, height: PH, perspective: 1400 }}>
-        <div style={{ position: "absolute", inset: 0, transformStyle: "preserve-3d", transform: `rotateX(${flip * 180}deg) rotateZ(${rot}deg)` }}>
-          {/* hot side + rising heat lines */}
-          <div style={face(true)}>
-            <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 96, color: "#FFB28A" }}>34.6°C</div>
-            <div style={{ fontFamily: SANS, fontSize: 36, color: C.white, marginTop: 6 }}>被你焐热的一面</div>
-            {[0, 1, 2].map((i) => (
-              <svg key={i} width={40} height={90} style={{ position: "absolute", top: -96, left: 200 + i * 80, opacity: 0.8 }}>
-                <path d={`M 20 ${88 - ((f * 3 + i * 25) % 40)} q 12 -12 0 -24 q -12 -12 0 -24 q 12 -12 0 -24`} stroke={C.red} strokeWidth={4} fill="none" />
-              </svg>
-            ))}
-          </div>
-          {/* cool side */}
-          <div style={{ ...face(false), transform: "rotateX(180deg)" }}>
-            <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 96, color: C.cyan }}>{temp.toFixed(1)}°C</div>
-            <div style={{ fontFamily: SANS, fontSize: 40, fontWeight: 800, color: C.white, marginTop: 6 }}>凉的那一面</div>
-          </div>
+      <svg width={W} height={1920} style={{ position: "absolute", inset: 0 }}>
+        {/* bed + pillow (top-down) */}
+        <rect x={220} y={560} width={640} height={720} rx={30} fill="#0B1220" stroke="rgba(234,246,255,0.35)" strokeWidth={4} />
+        <rect x={330} y={585} width={420} height={110} rx={50} fill="#16203A" stroke="rgba(234,246,255,0.55)" strokeWidth={4} />
+        {/* head turning on each roll */}
+        <g transform={`translate(${CX + dir * 18 * Math.min(1, tw)}, 700) rotate(${tilt * 3})`}>
+          <circle r={58} fill="#0A0F1A" stroke={C.white} strokeWidth={5} />
+          <path d="M -40 -30 Q 0 -70 40 -30" stroke={C.white} strokeWidth={10} fill="none" strokeLinecap="round" opacity={0.8} />
+        </g>
+        {/* the blanket */}
+        <g transform={`rotate(${tilt}, ${CX}, ${(TOP + BOT) / 2})`}>
+          <rect x={CX - bw / 2} y={TOP} width={bw} height={BOT - TOP} rx={Math.min(60, bw / 2)} fill="#22304A" stroke={C.white} strokeWidth={5} opacity={1 - braid * 0.9} />
+          {Array.from({ length: stripes }).map((_, i) => {
+            const y = TOP + 40 + ((BOT - TOP - 80) * (i + 0.5)) / Math.max(1, stripes);
+            return <line key={i} x1={CX - bw / 2 + 8} y1={y - 30} x2={CX + bw / 2 - 8} y2={y + 30} stroke="rgba(234,246,255,0.55)" strokeWidth={4} opacity={1 - braid} />;
+          })}
+          {/* braided rope */}
+          {braid > 0 &&
+            Array.from({ length: 9 }).map((_, i) => {
+              const y = TOP + 30 + i * 50;
+              const side = i % 2 ? 1 : -1;
+              return (
+                <ellipse key={i} cx={CX + side * 26} cy={y} rx={62} ry={34} transform={`rotate(${side * 28}, ${CX + side * 26}, ${y})`} fill="#2A3A5A" stroke={C.amber} strokeWidth={5} opacity={braid} />
+              );
+            })}
+        </g>
+        {/* feet poking out once it's a rope */}
+        {braid > 0 && (
+          <g opacity={braid}>
+            <ellipse cx={CX - 34} cy={BOT + 6} rx={22} ry={30} fill="#0A0F1A" stroke={C.white} strokeWidth={4} />
+            <ellipse cx={CX + 34} cy={BOT + 6} rx={22} ry={30} fill="#0A0F1A" stroke={C.white} strokeWidth={4} />
+          </g>
+        )}
+      </svg>
+      {/* motion marks on each turn */}
+      {jolt > 0 && (
+        <div style={{ position: "absolute", top: 940, left: dir > 0 ? 880 : 110, fontFamily: SANS, fontSize: 70, fontWeight: 900, color: C.white, opacity: jolt }}>
+          {dir > 0 ? "⟳" : "⟲"}
         </div>
-      </div>
-      {/* thermometer */}
-      <div style={{ position: "absolute", left: (W + PW) / 2 + 10, top: 600, width: 44, height: 380, borderRadius: 22, border: `4px solid ${C.white}` }}>
-        <div style={{ position: "absolute", left: 6, right: 6, bottom: 6, height: (380 - 20) * Math.max(0, Math.min(1, tFill)), borderRadius: 16, background: cool ? C.cyan : C.red, boxShadow: `0 0 20px ${cool ? C.cyan : C.red}` }} />
-      </div>
-      <div style={{ position: "absolute", left: (W + PW) / 2 - 20, top: 1000, width: 110, textAlign: "center", fontFamily: MONO, fontSize: 30, color: cool ? C.cyan : C.red }}>
-        {cool ? (after > 0.6 ? "↑" : "↓") : "●"}
-      </div>
-      <div style={{ position: "absolute", top: 1110, width: W, textAlign: "center", fontFamily: SANS, fontSize: 44, color: C.white }}>
-        翻身 <span style={{ fontFamily: MONO, color: C.amber, fontSize: 60 }}>×{turns}</span>
-        <span style={{ color: C.grey, fontSize: 32, marginLeft: 30, opacity: prog(f, 96, 104) }}>（又热了）</span>
+      )}
+      <div style={{ position: "absolute", top: 1300, width: W, textAlign: "center", fontFamily: SANS, fontSize: 40, color: C.white }}>
+        翻身 <span style={{ fontFamily: MONO, color: C.amber, fontSize: 56 }}>×{21 + n}</span>
+        <span style={{ marginLeft: 36 }}>被子拧了</span> <span style={{ fontFamily: MONO, color: C.amber, fontSize: 56 }}>{n}</span> 圈
       </div>
     </NightFrame>
   );

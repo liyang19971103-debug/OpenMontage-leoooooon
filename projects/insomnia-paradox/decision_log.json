@@ -596,6 +596,84 @@
       "user_visible": true,
       "user_approved": true,
       "confidence": 0.9
+    },
+    {
+      "decision_id": "d-006b",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Hook copy (0\u20134 s)",
+      "options_considered": [
+        {
+          "option_id": "literal",
+          "label": "\u5173\u706f\uff0c\u8eba\u4e0b\uff0c\u95ed\u773c\u2014\u2014\u7136\u540e\uff0c\u4f60\u9192\u4e86\u3002",
+          "score": 1.0,
+          "reason": "resonant and literal; four VO clips land on four actions; night clock 23:30 \u2192 00:24"
+        },
+        {
+          "option_id": "effort",
+          "label": "\u8d8a\u52aa\u529b\uff0c\u8d8a\u7761\u4e0d\u7740\u3002",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: not resonant/direct enough"
+        }
+      ],
+      "selected": "literal",
+      "reason": "User choice (B) after several rounds.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-017b",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Behaviour 1 visual (\u7ffb\u8eab / \u6795\u5934)",
+      "options_considered": [
+        {
+          "option_id": "mahua",
+          "label": "Top-down bed, blanket twists into a \u9ebb\u82b1 rope with each turn",
+          "score": 1.0,
+          "reason": "matches the new line literally and is funny"
+        },
+        {
+          "option_id": "pillow_flip",
+          "label": "Pillow flip",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: didn't show tossing and turning"
+        }
+      ],
+      "selected": "mahua",
+      "reason": "User choice (d).",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-019",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Behaviour line length",
+      "options_considered": [
+        {
+          "option_id": "short",
+          "label": "Each behaviour line \u2264 15 chars at the normal speech rate (4 s screens)",
+          "score": 1.0,
+          "reason": "no rushed delivery"
+        },
+        {
+          "option_id": "long",
+          "label": "~19 chars forced in at speech_rate 15",
+          "score": 0.3,
+          "reason": "previous",
+          "rejected_because": "user: narration too fast"
+        }
+      ],
+      "selected": "short",
+      "reason": "User choice (B); B4 polished to \u53cd\u800c\u66f4\u6e05\u9192 to avoid three \u8d8a\u2026\u8d8a in a row.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
     }
   ]
 }

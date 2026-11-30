@@ -1,0 +1,723 @@
+{
+  "version": "1.0",
+  "project_id": "insomnia-paradox",
+  "pipeline_type": "animation",
+  "stage": "proposal",
+  "status": "completed",
+  "timestamp": "2026-11-29T14:46:44.123285+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "Body OS \u00b7 \u81ea\u52a8\u6321 vs \u624b\u52a8\u6321",
+          "hook": "\u8d8a\u52aa\u529b\uff0c\u8d8a\u7761\u4e0d\u7740\u3002",
+          "narrative_structure": "myth_busting",
+          "visual_approach": "Remotion atelier: HUD/\u795e\u7ecf\u4fe1\u53f7/\u7cfb\u7edf\u6743\u9650\u9690\u55bb\uff0c\u9752=\u81ea\u52a8\u7cfb\u7edf\uff0c\u7ea2=\u610f\u8bc6\u63a5\u7ba1\uff0c\u7425\u73c0=\u52a0\u73ed",
+          "target_duration_seconds": 108,
+          "why_this_works": "\u6bcf\u4e2a\u903b\u8f91\u73af\u8282\u90fd\u6709\u4e00\u4e2a\u72ec\u7acb\u7684\u7cfb\u7edf\u9690\u55bb\u753b\u9762\uff0c\u91d1\u53e5\u843d\u5728\u97f3\u4e50 drop \u4e0a"
+        },
+        {
+          "id": "c2",
+          "title": "\u6df1\u591c\u76d1\u63a7\u5ba4",
+          "hook": "\u51cc\u66683:47\uff0c\u76d1\u63a7\u663e\u793a\u4f60\u5728\u52a0\u73ed",
+          "narrative_structure": "story",
+          "visual_approach": "\u5355\u4e00\u76d1\u63a7\u754c\u9762",
+          "target_duration_seconds": 45,
+          "why_this_works": "\u7edf\u4e00\u573a\u666f"
+        },
+        {
+          "id": "c3",
+          "title": "\u7eaf\u5b57\u5e55\u52a8\u6548",
+          "hook": "\u592a\u60f3\u7761\u4e86",
+          "narrative_structure": "analogy",
+          "visual_approach": "kinetic typography only",
+          "target_duration_seconds": 40,
+          "why_this_works": "\u6210\u672c\u4f4e"
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "\u6700\u8d34\u5408\u2018\u610f\u8bc6\u8d8a\u6743\u63a5\u7ba1\u81ea\u52a8\u7cfb\u7edf\u2019\u7684\u79d1\u6280\u9690\u55bb\u4e0e\u7206\u6b3e\u8282\u594f\u8981\u6c42",
+        "modifications": [
+          "animation_mode: motion_graphics (Remotion atelier)",
+          "audio_architecture: single_narrator"
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animation",
+        "stages": [
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "doubao_tts",
+                "role": "narration",
+                "provider": "doubao",
+                "available": true
+              },
+              {
+                "tool_name": "synth_music.py",
+                "role": "beat-locked score + SFX",
+                "provider": "local",
+                "available": true
+              }
+            ],
+            "approach": "TTS on user machine, auto slot-fit"
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "Remotion atelier render",
+                "provider": "remotion",
+                "available": true
+              }
+            ],
+            "approach": "render_runtime=remotion, composition_mode=atelier"
+          }
+        ],
+        "render_runtime": "remotion",
+        "composition_mode": "atelier",
+        "renderer_family": "animation-first",
+        "art_direction": "projects/insomnia-paradox/art-direction.md",
+        "decision_log_ref": "projects/insomnia-paradox/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0.05,
+        "line_items": [
+          {
+            "tool": "doubao_tts",
+            "operation": "10 narration lines (~260 chars)",
+            "quantity": 10,
+            "estimated_usd": 0.004
+          },
+          {
+            "tool": "synth_music.py",
+            "operation": "score + SFX",
+            "estimated_usd": 0
+          },
+          {
+            "tool": "video_compose",
+            "operation": "local Remotion render",
+            "estimated_usd": 0
+          }
+        ],
+        "budget_verdict": "within_budget"
+      },
+      "approval": {
+        "status": "approved",
+        "user_notes": "Pre-authorized by user for full run (decision d-000)"
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "insomnia-paradox",
+      "decisions": [
+        {
+          "decision_id": "d-000",
+          "stage": "proposal",
+          "category": "approval_policy",
+          "subject": "Run approval policy",
+          "options_considered": [
+            {
+              "option_id": "full_run_preauthorized",
+              "label": "User pre-authorized the full run up to render-ready",
+              "score": 1.0,
+              "reason": "User: \u4e2d\u95f4\u6211\u4e0d\u4f1a\u505a\u4efb\u4f55\u51b3\u7b56\u53c2\u4e0e\uff0c\u65b9\u6848\u3001\u9009\u578b\u3001\u8ba1\u5212\u5168\u90e8\u7531\u4f60\u81ea\u884c\u51b3\u5b9a\u5e76\u63a8\u8fdb\uff0c\u4e00\u76f4\u505a\u5230\u201c\u51c6\u5907\u6e32\u67d3\u201d\u90a3\u4e00\u6b65\u4e3a\u6b62"
+            },
+            {
+              "option_id": "gate_each_stage",
+              "label": "Stop at every gate",
+              "score": 0.0,
+              "reason": "default",
+              "rejected_because": "User explicitly waived intermediate decisions"
+            }
+          ],
+          "selected": "full_run_preauthorized",
+          "reason": "Explicit full-run pre-authorization in the brief; final render is executed by the user locally.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animation",
+              "label": "animation",
+              "score": 1.0,
+              "reason": "Motion-graphics / kinetic-type explainer with no footage"
+            },
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.4,
+              "reason": "Generated-image explainer",
+              "rejected_because": "No image/video generation providers configured; brief wants code-driven tech motion"
+            }
+          ],
+          "selected": "animation",
+          "reason": "Code-driven motion graphics is the native fit.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition render runtime",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion atelier",
+              "score": 0.95,
+              "reason": "Installed on the user's machine (used for \u300a\u6e29\u5dee\u300b); deterministic Canvas + React, frame-exact beat sync from one timeline file"
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames (HTML/GSAP)",
+              "score": 0.5,
+              "reason": "Strong for kinetic type and available in this cloud container",
+              "rejected_because": "Recorded as not installed on the user's render machine in the \u300a\u6e29\u5dee\u300b decision log; the user renders locally"
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.05,
+              "reason": "Concat only",
+              "rejected_because": "Cannot author procedural motion"
+            }
+          ],
+          "selected": "remotion",
+          "reason": "Must render on the user's machine; Remotion is proven there.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "composition_mode",
+          "subject": "Composition authoring mode",
+          "options_considered": [
+            {
+              "option_id": "atelier",
+              "label": "Atelier",
+              "score": 1.0,
+              "reason": "Hero short; bespoke Body-OS visual language"
+            },
+            {
+              "option_id": "templated",
+              "label": "Templated cut.types",
+              "score": 0.1,
+              "reason": "fast",
+              "rejected_because": "Generic slide look conflicts with the brief"
+            }
+          ],
+          "selected": "atelier",
+          "reason": "Hero piece.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "synth",
+              "label": "Code-synthesized score locked to timeline.json (120 BPM)",
+              "score": 0.9,
+              "reason": "$0, royalty-free, beat grid identical to the visual grid; arrangement follows the story (drop on rename, breakdown on \u6211\u504f\u4e0d\u7761, D-major resolve on \u653e\u624b)"
+            },
+            {
+              "option_id": "pixabay_music",
+              "label": "Pixabay music search",
+              "score": 0.5,
+              "reason": "Real produced tracks",
+              "rejected_because": "Would need beat detection and re-cutting to the story; drops would not land on narrative beats"
+            },
+            {
+              "option_id": "music_gen",
+              "label": "Music generation APIs",
+              "score": 0.0,
+              "reason": "",
+              "rejected_because": "0/8 configured"
+            }
+          ],
+          "selected": "synth",
+          "reason": "Rhythm sync is the core requirement.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.75
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration TTS provider",
+          "options_considered": [
+            {
+              "option_id": "doubao_tts",
+              "label": "Doubao TTS (user's machine)",
+              "score": 0.95,
+              "reason": "The user's configured Mandarin TTS (used for \u300a\u6e29\u5dee\u300b)"
+            },
+            {
+              "option_id": "none_here",
+              "label": "Any TTS in this cloud container",
+              "score": 0.0,
+              "reason": "",
+              "rejected_because": "0/19 TTS configured in the cloud container"
+            }
+          ],
+          "selected": "doubao_tts",
+          "reason": "Generated locally by audio/prepare_audio.py, auto-fitted to beat slots.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Hook copy (0\u20134 s)",
+          "options_considered": [
+            {
+              "option_id": "effort",
+              "label": "\u8d8a\u52aa\u529b\uff0c\u8d8a\u7761\u4e0d\u7740\u3002",
+              "score": 1.0,
+              "reason": "8 chars, counter-intuitive, fits 3.8 s without speed-up"
+            },
+            {
+              "option_id": "original",
+              "label": "\u5931\u7720\u7684\u4eba\uff0c\u90fd\u72af\u4e86\u540c\u4e00\u4e2a\u9519\u2014\u2014\u592a\u60f3\u7761\u4e86\u3002",
+              "score": 0.3,
+              "reason": "first cut",
+              "rejected_because": "user: not enough conflict"
+            },
+            {
+              "option_id": "3am",
+              "label": "\u51cc\u6668\u4e09\u70b9\u8fd8\u7741\u7740\u773c\uff1f\u4e0d\u662f\u4f60\u7761\u4e0d\u7740\uff0c\u662f\u4f60\u592a\u60f3\u7761\u4e86\u3002",
+              "score": 0.3,
+              "reason": "relatable scene",
+              "rejected_because": "too long for the 3.8 s slot; user rejected relying on speed-up"
+            },
+            {
+              "option_id": "forceful",
+              "label": "\u5931\u7720\u7684\u4eba\uff0c\u90fd\u5728\u7528\u529b\u7761\u89c9\u3002",
+              "score": 0.3,
+              "reason": "oxymoron",
+              "rejected_because": "user chose another"
+            }
+          ],
+          "selected": "effort",
+          "reason": "User choice; visual = lock screen + \u7acb\u5373\u5165\u7761 button hammered.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Source presentation (4\u201310 s)",
+          "options_considered": [
+            {
+              "option_id": "rx",
+              "label": "Playful prescription slip (fictional \u7761\u7720\u79d1)",
+              "score": 1.0,
+              "reason": "fun, sets up \u7528\u6cd5\uff1a\u6700\u540e\u63ed\u6653 payoff"
+            },
+            {
+              "option_id": "dossier",
+              "label": "Clinical dossier + \u5df2\u9a8c\u8bc1 stamp",
+              "score": 0.3,
+              "reason": "first cut",
+              "rejected_because": "user: source presentation felt off"
+            },
+            {
+              "option_id": "tree",
+              "label": "CBT-I family tree",
+              "score": 0.3,
+              "reason": "credible",
+              "rejected_because": "user chose prescription"
+            }
+          ],
+          "selected": "rx",
+          "reason": "User choice; VO L02 = \u5fc3\u7406\u5b66\u7ed9\u5931\u7720\u5f00\u8fc7\u4e00\u5f20\u602a\u5904\u65b9\uff1a\u77db\u76fe\u610f\u5411\u6cd5\u3002",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Automatic-vs-manual proof beat (22\u201338 s)",
+          "options_considered": [
+            {
+              "option_id": "live_test",
+              "label": "L05 \u6ca1\u4eba\u7ba1\uff0c\u53cd\u800c\u6700\u7a33 + L06 live breath test, duration 61 s",
+              "score": 1.0,
+              "reason": "viewer verifies the paradox on the spot"
+            },
+            {
+              "option_id": "plain_guan",
+              "label": "\u5168\u662f\u81ea\u52a8\u8fd0\u884c\uff0c\u4f60\u4e00\u6b21\u90fd\u6ca1\u7ba1\u8fc7 / \u4e00\u7ba1\u5c31\u4e71",
+              "score": 0.3,
+              "reason": "plain",
+              "rejected_because": "user: lacked imagery"
+            },
+            {
+              "option_id": "signature",
+              "label": "\u4ece\u6765\u4e0d\u9700\u8981\u4f60\u7b7e\u5b57 / \u4eb2\u624b\u63d2\u624b\u7684\u5730\u65b9",
+              "score": 0.3,
+              "reason": "first cut",
+              "rejected_because": "user: wording felt convoluted"
+            }
+          ],
+          "selected": "live_test",
+          "reason": "User choice (option D), total extended to 61 s by adding one bar to scene 6.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-009",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Rename line (38\u201346 s)",
+          "options_considered": [
+            {
+              "option_id": "manual",
+              "label": "\u6240\u4ee5\uff0c\u5931\u7720\u7684\u771f\u76f8\u662f\uff1a\u4f60\u628a\u7761\u89c9\uff0c\u5207\u6210\u4e86\u624b\u52a8\u6321\u3002",
+              "score": 1.0,
+              "reason": "closes the automatic-system thread; lever visual"
+            },
+            {
+              "option_id": "overtime",
+              "label": "\u4f60\u662f\u5728\u534a\u591c\u52a0\u73ed\u2026",
+              "score": 0.3,
+              "reason": "first cut",
+              "rejected_because": "user: stop building on overtime"
+            },
+            {
+              "option_id": "proctor",
+              "label": "\u4f60\u5728\u7ed9\u7761\u7720\u76d1\u8003",
+              "score": 0.3,
+              "reason": "links KPI",
+              "rejected_because": "user chose \u624b\u52a8\u6321"
+            }
+          ],
+          "selected": "manual",
+          "reason": "User choice; 'not \u7761\u4e0d\u7740' phrasing dropped because it contradicted the hook.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-010",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Video title",
+          "options_considered": [
+            {
+              "option_id": "effort_title",
+              "label": "\u8d8a\u52aa\u529b\uff0c\u8d8a\u7761\u4e0d\u7740",
+              "score": 1.0,
+              "reason": "matches the new hook"
+            },
+            {
+              "option_id": "keep",
+              "label": "\u5931\u7720\u7684\u4eba\u90fd\u592a\u60f3\u7761\u4e86",
+              "score": 0.3,
+              "reason": "original",
+              "rejected_because": "phrase no longer appears in the film"
+            }
+          ],
+          "selected": "effort_title",
+          "reason": "Agent recommendation applied pending user confirmation.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-011",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Insomnia behaviour montage (6\u201326 s)",
+          "options_considered": [
+            {
+              "option_id": "night5",
+              "label": "Five behaviours, one 4 s full screen each, real-night order: \u7ffb\u8eab \u2192 \u590d\u76d8 \u2192 \u770b\u65f6\u95f4 \u2192 \u52a9\u7720\u97f3\u4e50 \u2192 \u5237\u624b\u673a (00:30 \u2192 04:00)",
+              "score": 1.0,
+              "reason": "viewers recognise their own night before the solution"
+            },
+            {
+              "option_id": "log_list",
+              "label": "Stacked behaviour log on one screen",
+              "score": 0.3,
+              "reason": "dense",
+              "rejected_because": "user: each behaviour needs its own screen"
+            },
+            {
+              "option_id": "dense_clock",
+              "label": "03:12 \u2192 03:50 ten-minute steps",
+              "score": 0.3,
+              "reason": "first draft",
+              "rejected_because": "user: the night moved too fast"
+            }
+          ],
+          "selected": "night5",
+          "reason": "User choices: time-stamped narration, items 1/2/4/5/8 reordered to the real sequence, 4 s each.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-012",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Reveal after the montage",
+          "options_considered": [
+            {
+              "option_id": "do_nothing",
+              "label": "\u4f60\u505a\u4e86\u8fd9\u4e48\u591a\uff0c\u552f\u72ec\u6ca1\u505a\u4e00\u4ef6\u4e8b\uff1a\u4ec0\u4e48\u90fd\u4e0d\u505a\u3002",
+              "score": 1.0,
+              "reason": "sets up the 'strange prescription'"
+            }
+          ],
+          "selected": "do_nothing",
+          "reason": "User choice (a).",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-009b",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Rename line (38\u201346 s)",
+          "options_considered": [
+            {
+              "option_id": "force",
+              "label": "\u6240\u4ee5\uff0c\u95ee\u9898\u4ece\u6765\u4e0d\u662f\u4f60\u7761\u4e0d\u7740\uff0c\u800c\u662f\u4f60\u4e00\u76f4\u5728\u903c\u81ea\u5df1\u7761\u7740\u3002",
+              "score": 1.0,
+              "reason": "says the truth plainly; lever kept only as a visual"
+            },
+            {
+              "option_id": "manual",
+              "label": "\u6240\u4ee5\uff0c\u5931\u7720\u7684\u771f\u76f8\u662f\uff1a\u4f60\u628a\u7761\u89c9\uff0c\u5207\u6210\u4e86\u624b\u52a8\u6321\u3002",
+              "score": 0.3,
+              "reason": "previous",
+              "rejected_because": "user: still needs decoding, not direct enough"
+            }
+          ],
+          "selected": "force",
+          "reason": "User choice (b).",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008b",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Automatic-vs-manual proof beat (22\u201338 s)",
+          "options_considered": [
+            {
+              "option_id": "live_test_slow",
+              "label": "Live breath test split into 4 lines with 8 s of silence (two breaths)",
+              "score": 1.0,
+              "reason": "viewer can actually try it"
+            },
+            {
+              "option_id": "live_test",
+              "label": "single fast line",
+              "score": 0.3,
+              "reason": "previous",
+              "rejected_because": "user: switched too fast, no breathing room"
+            }
+          ],
+          "selected": "live_test_slow",
+          "reason": "User feedback.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-013",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Why-it-works line (L09)",
+          "options_considered": [
+            {
+              "option_id": "task",
+              "label": "\u4e0d\u662f\u771f\u71ac\u591c\uff0c\u53ea\u662f\u4e0d\u518d\u628a\u201c\u7761\u7740\u201d\u5f53\u6210\u4efb\u52a1\u2014\u2014\u6ca1\u4e86\u4efb\u52a1\uff0c\u8eab\u4f53\u81ea\u5df1\u5c31\u4f1a\u63a5\u7ba1\u3002",
+              "score": 1.0,
+              "reason": "fills the missing 'why it works' link, plain words"
+            },
+            {
+              "option_id": "kpi",
+              "label": "\u4e0d\u662f\u771f\u71ac\u591c\uff0c\u53ea\u662f\u628a\u7761\u89c9\uff0c\u4eceKPI\u91cc\u64a4\u4e0b\u6765\u3002",
+              "score": 0.3,
+              "reason": "original",
+              "rejected_because": "KPI was the last metaphor left after the overtime thread was dropped"
+            }
+          ],
+          "selected": "task",
+          "reason": "Agent polish pass, approved by user ('\u6267\u884c').",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-014",
+          "stage": "script",
+          "category": "budget_tradeoff",
+          "subject": "Video duration",
+          "options_considered": [
+            {
+              "option_id": "106s",
+              "label": "\u2248106 s",
+              "score": 1.0,
+              "reason": "content-led: readable holds, a real breathing pause"
+            },
+            {
+              "option_id": "60s",
+              "label": "\u226460 s",
+              "score": 0.3,
+              "reason": "brief's original range",
+              "rejected_because": "user: the 60 s cap was cutting the argument short"
+            }
+          ],
+          "selected": "106s",
+          "reason": "User asked not to be held to 60 s; behaviours fixed at 4 s each per user.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-015",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Hook first-second impact",
+          "options_considered": [
+            {
+              "option_id": "slam_press",
+              "label": "Frame-0 giant \u8d8a\u52aa\u529b slam + zoom punch on every press",
+              "score": 1.0,
+              "reason": "maximum hit in the first half second, rhythm carries to \u8d8a\u7761\u4e0d\u7740"
+            },
+            {
+              "option_id": "quiet_lockscreen",
+              "label": "Quiet lock screen with fade-in text",
+              "score": 0.3,
+              "reason": "previous",
+              "rejected_because": "user: not enough impact in 0\u20132 s"
+            }
+          ],
+          "selected": "slam_press",
+          "reason": "User accepted the recommendation.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-016",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Bridge into the behaviour montage",
+          "options_considered": [
+            {
+              "option_id": "meme_freeze",
+              "label": "Meme freeze-frame + record scratch: \u63a5\u4e0b\u6765\u7684\u4f60 be like\uff1a, no voice",
+              "score": 1.0,
+              "reason": "signals 'this is you' in one second"
+            },
+            {
+              "option_id": "night_cam",
+              "label": "Night-vision CAM 01",
+              "score": 0.3,
+              "reason": "alt",
+              "rejected_because": "user chose meme freeze"
+            }
+          ],
+          "selected": "meme_freeze",
+          "reason": "User choice; +2 s, total 108 s.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-017",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Behaviour 1 visual (\u7ffb\u8eab / \u6795\u5934)",
+          "options_considered": [
+            {
+              "option_id": "pillow_flip",
+              "label": "Line-art pillow flips hot \u2192 cool, thermometer, \u7ffb\u8eab counter",
+              "score": 1.0,
+              "reason": "matches the line literally"
+            },
+            {
+              "option_id": "thermal",
+              "label": "Thermal top-down body",
+              "score": 0.3,
+              "reason": "previous",
+              "rejected_because": "user: ugly, unreadable"
+            }
+          ],
+          "selected": "pillow_flip",
+          "reason": "User choice (1).",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-018",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Behaviour 2 visual (\u590d\u76d8)",
+          "options_considered": [
+            {
+              "option_id": "bubbles",
+              "label": "Closed-eye sleeper, rumination bubbles piling up",
+              "score": 1.0,
+              "reason": "reads as 'inside your head'"
+            },
+            {
+              "option_id": "player",
+              "label": "Replay player UI",
+              "score": 0.3,
+              "reason": "previous",
+              "rejected_because": "user: didn't read as recalling in the head"
+            }
+          ],
+          "selected": "bubbles",
+          "reason": "User choice (B).",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "decision_log d-000 (approval_policy: full run pre-authorized by user)"
+  }
+}

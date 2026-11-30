@@ -22,7 +22,7 @@
    "id": "s02_b1_pillow",
    "start": 8.0,
    "end": 12.0,
-   "subject": "Line-art pillow flips from the hot red side (34.6°C) to the cool blue side, thermometer drops; 翻身 counter"
+   "subject": "Top-down bed: every turn twists the blanket tighter until it is a 麻花 rope around the sleeper"
   },
   {
    "id": "s03_b2_replay",
@@ -142,41 +142,36 @@
    "id": "B1",
    "start": 8.1,
    "slot_end": 11.95,
-   "text": "十二点半，翻个身，把枕头翻到凉的那一面。",
-   "delivery": "像在描述观众自己，平实、略疲惫",
-   "speech_rate": 15
+   "text": "十二点半，翻到被子拧成了麻花。",
+   "delivery": "平实、略疲惫，带点自嘲"
   },
   {
    "id": "B2",
    "start": 12.1,
    "slot_end": 15.95,
-   "text": "一点十五，脑子开始复盘白天说错的那句话。",
-   "delivery": "略带无奈",
-   "speech_rate": 15
+   "text": "一点十五，开始复盘白天说错的话。",
+   "delivery": "略带无奈"
   },
   {
    "id": "B3",
    "start": 16.1,
    "slot_end": 19.95,
-   "text": "两点，看一眼时间，算算还能睡几个小时。",
-   "delivery": "开始焦虑",
-   "speech_rate": 15
+   "text": "两点，看眼时间，算还能睡多久。",
+   "delivery": "开始焦虑"
   },
   {
    "id": "B4",
    "start": 20.1,
    "slot_end": 23.95,
-   "text": "三点，放上助眠音乐，结果反而听得更清楚。",
-   "delivery": "更焦虑",
-   "speech_rate": 15
+   "text": "三点，放上助眠音乐，反而更清醒。",
+   "delivery": "更焦虑"
   },
   {
    "id": "B5",
    "start": 24.1,
    "slot_end": 27.95,
-   "text": "四点，拿起手机想刷到困，结果刷得更精神了。",
-   "delivery": "放弃了、自嘲",
-   "speech_rate": 15
+   "text": "四点，拿起手机，越刷越精神。",
+   "delivery": "放弃了、自嘲"
   },
   {
    "id": "R1",

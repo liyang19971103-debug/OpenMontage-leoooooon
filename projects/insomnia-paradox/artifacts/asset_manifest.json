@@ -135,16 +135,30 @@
    "scene_id": "s16_release"
   },
   {
-   "id": "L01a",
+   "id": "H1",
    "type": "narration",
-   "path": "projects/insomnia-paradox/public/vo/L01a.wav",
+   "path": "projects/insomnia-paradox/public/vo/H1.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
    "scene_id": "s01_hook"
   },
   {
-   "id": "L01b",
+   "id": "H2",
    "type": "narration",
-   "path": "projects/insomnia-paradox/public/vo/L01b.wav",
+   "path": "projects/insomnia-paradox/public/vo/H2.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s01_hook"
+  },
+  {
+   "id": "H3",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/H3.wav",
+   "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
+   "scene_id": "s01_hook"
+  },
+  {
+   "id": "H4",
+   "type": "narration",
+   "path": "projects/insomnia-paradox/public/vo/H4.wav",
    "source_tool": "doubao_tts (audio/prepare_audio.py, user's machine)",
    "scene_id": "s01_hook"
   },
