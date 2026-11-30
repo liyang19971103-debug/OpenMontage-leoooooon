@@ -1,0 +1,165 @@
+{
+ "version": "1.0",
+ "project_id": "one-dot",
+ "decisions": [
+  {
+   "decision_id": "d-001",
+   "stage": "proposal",
+   "category": "approval_policy",
+   "subject": "Human gates",
+   "selected": "Run all stages to render-ready without stopping",
+   "reason": "User: 'no decision participation; render is done locally by me'.",
+   "options_considered": [
+    {
+     "option_id": "Run all stages to render-ready without stopping",
+     "label": "Run all stages to render-ready without stopping",
+     "reason": "User: 'no decision participation; render is done locally by me'."
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-002",
+   "stage": "proposal",
+   "category": "pipeline_selection",
+   "subject": "Production pipeline",
+   "selected": "animation",
+   "reason": "Motion-graphics-first, pure code.",
+   "options_considered": [
+    {
+     "option_id": "animation",
+     "label": "animation",
+     "reason": "Motion-graphics-first, pure code."
+    },
+    {
+     "option_id": "cinematic",
+     "label": "cinematic",
+     "rejected_because": "needs generated footage; no video API keys"
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-003",
+   "stage": "proposal",
+   "category": "render_runtime_selection",
+   "subject": "Composition render runtime",
+   "selected": "remotion",
+   "reason": "Installed and verified here (Node 22, still renders OK); CSS-3D + Canvas + deterministic frame math.",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "remotion",
+     "reason": "Installed and verified here (Node 22, still renders OK); CSS-3D + Canvas + deterministic frame math."
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "hyperframes",
+     "rejected_because": "not installed on this machine"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "ffmpeg",
+     "rejected_because": "cannot render procedural motion graphics"
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-004",
+   "stage": "proposal",
+   "category": "composition_mode",
+   "subject": "Authoring mode",
+   "selected": "atelier",
+   "reason": "Hero piece; every scene hand-written; no stock components.",
+   "options_considered": [
+    {
+     "option_id": "atelier",
+     "label": "atelier",
+     "reason": "Hero piece; every scene hand-written; no stock components."
+    },
+    {
+     "option_id": "templated",
+     "label": "templated",
+     "rejected_because": "stock scene types look generic"
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-005",
+   "stage": "proposal",
+   "category": "music_source",
+   "subject": "Soundtrack",
+   "selected": "self-synthesized 120 BPM track (numpy)",
+   "reason": "No music library / no music API key; synthesizing gives an exact beat map for frame-accurate sync.",
+   "options_considered": [
+    {
+     "option_id": "self-synthesized 120 BPM track (numpy)",
+     "label": "self-synthesized 120 BPM track (numpy)",
+     "reason": "No music library / no music API key; synthesizing gives an exact beat map for frame-accurate sync."
+    },
+    {
+     "option_id": "music_library",
+     "label": "music_library",
+     "rejected_because": "empty"
+    },
+    {
+     "option_id": "music API",
+     "label": "music API",
+     "rejected_because": "no key configured"
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "proposal",
+   "category": "narration",
+   "subject": "Voice",
+   "selected": "none — kinetic on-screen copy only",
+   "reason": "Brief is aesthetics + motion + audio; text carries the logic.",
+   "options_considered": [
+    {
+     "option_id": "none — kinetic on-screen copy only",
+     "label": "none — kinetic on-screen copy only",
+     "reason": "Brief is aesthetics + motion + audio; text carries the logic."
+    },
+    {
+     "option_id": "TTS",
+     "label": "TTS",
+     "rejected_because": "would fight the music-led rhythm"
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "proposal",
+   "category": "concept",
+   "subject": "Creative concept",
+   "selected": "ONE DOT: point→line→plane→volume→motion→dot",
+   "reason": "Self-explaining arc, built-in hook and loopable ending.",
+   "options_considered": [
+    {
+     "option_id": "ONE DOT: point→line→plane→volume→motion→dot",
+     "label": "ONE DOT: point→line→plane→volume→motion→dot",
+     "reason": "Self-explaining arc, built-in hook and loopable ending."
+    },
+    {
+     "option_id": "abstract mood reel",
+     "label": "abstract mood reel",
+     "rejected_because": "no followable logic"
+    }
+   ],
+   "user_visible": true,
+   "user_approved": true
+  }
+ ]
+}

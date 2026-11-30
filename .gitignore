@@ -28,6 +28,9 @@ tests/qa/output/
 # Project workspaces (generated assets, renders — keep 《温差》 tracked)
 projects/*
 !projects/《温差》/
+!projects/one-dot/
+projects/one-dot/assets/
+projects/one-dot/renders/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even
