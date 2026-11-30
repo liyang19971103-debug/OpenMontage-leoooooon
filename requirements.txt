@@ -18,3 +18,5 @@ watchfiles>=0.21
 
 websockets>=14.0       # Eleven v4 Turbo and realtime audio transports
 pythainlp>=5.0         # Thai word segmentation for karaoke captions
+youtube-transcript-api>=1.2.0  # YouTube transcript/caption extraction
+yt-dlp>=2026.11.0      # Video/audio/subtitle download for reference analysis
