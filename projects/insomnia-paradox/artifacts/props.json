@@ -1,5 +1,190 @@
 {
-  "vo": [],
+  "vo": [
+    {
+      "id": "H1",
+      "file": "vo/H1.wav",
+      "start": 0.4,
+      "duration": 0.597,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "H2",
+      "file": "vo/H2.wav",
+      "start": 1.4,
+      "duration": 0.674,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "H3",
+      "file": "vo/H3.wav",
+      "start": 2.4,
+      "duration": 0.467,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "H4",
+      "file": "vo/H4.wav",
+      "start": 3.55,
+      "duration": 1.18,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "B1",
+      "file": "vo/B1.wav",
+      "start": 8.1,
+      "duration": 3.463,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "B2",
+      "file": "vo/B2.wav",
+      "start": 12.1,
+      "duration": 2.37,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "B3",
+      "file": "vo/B3.wav",
+      "start": 16.1,
+      "duration": 2.736,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "B4",
+      "file": "vo/B4.wav",
+      "start": 20.1,
+      "duration": 2.86,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "B5",
+      "file": "vo/B5.wav",
+      "start": 24.1,
+      "duration": 2.349,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "R1",
+      "file": "vo/R1.wav",
+      "start": 28.1,
+      "duration": 2.599,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "R2",
+      "file": "vo/R2.wav",
+      "start": 31.5,
+      "duration": 0.9,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L02",
+      "file": "vo/L02.wav",
+      "start": 34.1,
+      "duration": 3.605,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L03",
+      "file": "vo/L03.wav",
+      "start": 40.1,
+      "duration": 4.799,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L04",
+      "file": "vo/L04.wav",
+      "start": 46.1,
+      "duration": 3.993,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L05",
+      "file": "vo/L05.wav",
+      "start": 52.1,
+      "duration": 6.012,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "T1",
+      "file": "vo/T1.wav",
+      "start": 60.3,
+      "duration": 1.731,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "T2",
+      "file": "vo/T2.wav",
+      "start": 62.4,
+      "duration": 1.35,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "T3",
+      "file": "vo/T3.wav",
+      "start": 72.2,
+      "duration": 2.115,
+      "tempo": 1.001,
+      "over_by": 0.0
+    },
+    {
+      "id": "T4",
+      "file": "vo/T4.wav",
+      "start": 74.6,
+      "duration": 2.532,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L07",
+      "file": "vo/L07.wav",
+      "start": 78.1,
+      "duration": 3.97,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L08",
+      "file": "vo/L08.wav",
+      "start": 86.3,
+      "duration": 3.851,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L09",
+      "file": "vo/L09.wav",
+      "start": 94.1,
+      "duration": 4.986,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L10",
+      "file": "vo/L10.wav",
+      "start": 102.4,
+      "duration": 2.152,
+      "tempo": 1.0,
+      "over_by": 0.0
+    }
+  ],
   "musicVolume": 0.55,
   "duckTo": 0.2,
   "sfxVolume": 0.7,
