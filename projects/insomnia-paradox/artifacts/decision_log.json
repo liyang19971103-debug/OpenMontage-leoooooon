@@ -1,0 +1,679 @@
+{
+ "version": "1.0",
+ "project_id": "insomnia-paradox",
+ "decisions": [
+  {
+   "decision_id": "d-000",
+   "stage": "proposal",
+   "category": "approval_policy",
+   "subject": "Run approval policy",
+   "options_considered": [
+    {
+     "option_id": "full_run_preauthorized",
+     "label": "User pre-authorized the full run up to render-ready",
+     "score": 1.0,
+     "reason": "User: 中间我不会做任何决策参与，方案、选型、计划全部由你自行决定并推进，一直做到“准备渲染”那一步为止"
+    },
+    {
+     "option_id": "gate_each_stage",
+     "label": "Stop at every gate",
+     "score": 0.0,
+     "reason": "default",
+     "rejected_because": "User explicitly waived intermediate decisions"
+    }
+   ],
+   "selected": "full_run_preauthorized",
+   "reason": "Explicit full-run pre-authorization in the brief; final render is executed by the user locally.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 1.0
+  },
+  {
+   "decision_id": "d-001",
+   "stage": "proposal",
+   "category": "pipeline_selection",
+   "subject": "Production pipeline",
+   "options_considered": [
+    {
+     "option_id": "animation",
+     "label": "animation",
+     "score": 1.0,
+     "reason": "Motion-graphics / kinetic-type explainer with no footage"
+    },
+    {
+     "option_id": "animated-explainer",
+     "label": "animated-explainer",
+     "score": 0.4,
+     "reason": "Generated-image explainer",
+     "rejected_because": "No image/video generation providers configured; brief wants code-driven tech motion"
+    }
+   ],
+   "selected": "animation",
+   "reason": "Code-driven motion graphics is the native fit.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.95
+  },
+  {
+   "decision_id": "d-002",
+   "stage": "proposal",
+   "category": "render_runtime_selection",
+   "subject": "Composition render runtime",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "Remotion atelier",
+     "score": 0.95,
+     "reason": "Installed on the user's machine (used for 《温差》); deterministic Canvas + React, frame-exact beat sync from one timeline file"
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "HyperFrames (HTML/GSAP)",
+     "score": 0.5,
+     "reason": "Strong for kinetic type and available in this cloud container",
+     "rejected_because": "Recorded as not installed on the user's render machine in the 《温差》 decision log; the user renders locally"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "FFmpeg",
+     "score": 0.05,
+     "reason": "Concat only",
+     "rejected_because": "Cannot author procedural motion"
+    }
+   ],
+   "selected": "remotion",
+   "reason": "Must render on the user's machine; Remotion is proven there.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-003",
+   "stage": "proposal",
+   "category": "composition_mode",
+   "subject": "Composition authoring mode",
+   "options_considered": [
+    {
+     "option_id": "atelier",
+     "label": "Atelier",
+     "score": 1.0,
+     "reason": "Hero short; bespoke Body-OS visual language"
+    },
+    {
+     "option_id": "templated",
+     "label": "Templated cut.types",
+     "score": 0.1,
+     "reason": "fast",
+     "rejected_because": "Generic slide look conflicts with the brief"
+    }
+   ],
+   "selected": "atelier",
+   "reason": "Hero piece.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 1.0
+  },
+  {
+   "decision_id": "d-004",
+   "stage": "proposal",
+   "category": "music_source",
+   "subject": "Background music source",
+   "options_considered": [
+    {
+     "option_id": "synth",
+     "label": "Code-synthesized score locked to timeline.json (120 BPM)",
+     "score": 0.9,
+     "reason": "$0, royalty-free, beat grid identical to the visual grid; arrangement follows the story (drop on rename, breakdown on 我偏不睡, D-major resolve on 放手)"
+    },
+    {
+     "option_id": "pixabay_music",
+     "label": "Pixabay music search",
+     "score": 0.5,
+     "reason": "Real produced tracks",
+     "rejected_because": "Would need beat detection and re-cutting to the story; drops would not land on narrative beats"
+    },
+    {
+     "option_id": "music_gen",
+     "label": "Music generation APIs",
+     "score": 0.0,
+     "reason": "",
+     "rejected_because": "0/8 configured"
+    }
+   ],
+   "selected": "synth",
+   "reason": "Rhythm sync is the core requirement.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.75
+  },
+  {
+   "decision_id": "d-005",
+   "stage": "proposal",
+   "category": "voice_selection",
+   "subject": "Narration TTS provider",
+   "options_considered": [
+    {
+     "option_id": "doubao_tts",
+     "label": "Doubao TTS (user's machine)",
+     "score": 0.95,
+     "reason": "The user's configured Mandarin TTS (used for 《温差》)"
+    },
+    {
+     "option_id": "none_here",
+     "label": "Any TTS in this cloud container",
+     "score": 0.0,
+     "reason": "",
+     "rejected_because": "0/19 TTS configured in the cloud container"
+    }
+   ],
+   "selected": "doubao_tts",
+   "reason": "Generated locally by audio/prepare_audio.py, auto-fitted to beat slots.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Hook copy (0–4 s)",
+   "options_considered": [
+    {
+     "option_id": "effort",
+     "label": "越努力，越睡不着。",
+     "score": 1.0,
+     "reason": "8 chars, counter-intuitive, fits 3.8 s without speed-up"
+    },
+    {
+     "option_id": "original",
+     "label": "失眠的人，都犯了同一个错——太想睡了。",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: not enough conflict"
+    },
+    {
+     "option_id": "3am",
+     "label": "凌晨三点还睁着眼？不是你睡不着，是你太想睡了。",
+     "score": 0.3,
+     "reason": "relatable scene",
+     "rejected_because": "too long for the 3.8 s slot; user rejected relying on speed-up"
+    },
+    {
+     "option_id": "forceful",
+     "label": "失眠的人，都在用力睡觉。",
+     "score": 0.3,
+     "reason": "oxymoron",
+     "rejected_because": "user chose another"
+    }
+   ],
+   "selected": "effort",
+   "reason": "User choice; visual = lock screen + 立即入睡 button hammered.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Source presentation (4–10 s)",
+   "options_considered": [
+    {
+     "option_id": "rx",
+     "label": "Playful prescription slip (fictional 睡眠科)",
+     "score": 1.0,
+     "reason": "fun, sets up 用法：最后揭晓 payoff"
+    },
+    {
+     "option_id": "dossier",
+     "label": "Clinical dossier + 已验证 stamp",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: source presentation felt off"
+    },
+    {
+     "option_id": "tree",
+     "label": "CBT-I family tree",
+     "score": 0.3,
+     "reason": "credible",
+     "rejected_because": "user chose prescription"
+    }
+   ],
+   "selected": "rx",
+   "reason": "User choice; VO L02 = 心理学给失眠开过一张怪处方：矛盾意向法。",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-008",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Automatic-vs-manual proof beat (22–38 s)",
+   "options_considered": [
+    {
+     "option_id": "live_test",
+     "label": "L05 没人管，反而最稳 + L06 live breath test, duration 61 s",
+     "score": 1.0,
+     "reason": "viewer verifies the paradox on the spot"
+    },
+    {
+     "option_id": "plain_guan",
+     "label": "全是自动运行，你一次都没管过 / 一管就乱",
+     "score": 0.3,
+     "reason": "plain",
+     "rejected_because": "user: lacked imagery"
+    },
+    {
+     "option_id": "signature",
+     "label": "从来不需要你签字 / 亲手插手的地方",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: wording felt convoluted"
+    }
+   ],
+   "selected": "live_test",
+   "reason": "User choice (option D), total extended to 61 s by adding one bar to scene 6.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-009",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Rename line (38–46 s)",
+   "options_considered": [
+    {
+     "option_id": "manual",
+     "label": "所以，失眠的真相是：你把睡觉，切成了手动挡。",
+     "score": 1.0,
+     "reason": "closes the automatic-system thread; lever visual"
+    },
+    {
+     "option_id": "overtime",
+     "label": "你是在半夜加班…",
+     "score": 0.3,
+     "reason": "first cut",
+     "rejected_because": "user: stop building on overtime"
+    },
+    {
+     "option_id": "proctor",
+     "label": "你在给睡眠监考",
+     "score": 0.3,
+     "reason": "links KPI",
+     "rejected_because": "user chose 手动挡"
+    }
+   ],
+   "selected": "manual",
+   "reason": "User choice; 'not 睡不着' phrasing dropped because it contradicted the hook.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-010",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Video title",
+   "options_considered": [
+    {
+     "option_id": "effort_title",
+     "label": "越努力，越睡不着",
+     "score": 1.0,
+     "reason": "matches the new hook"
+    },
+    {
+     "option_id": "keep",
+     "label": "失眠的人都太想睡了",
+     "score": 0.3,
+     "reason": "original",
+     "rejected_because": "phrase no longer appears in the film"
+    }
+   ],
+   "selected": "effort_title",
+   "reason": "Agent recommendation applied pending user confirmation.",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-011",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Insomnia behaviour montage (6–26 s)",
+   "options_considered": [
+    {
+     "option_id": "night5",
+     "label": "Five behaviours, one 4 s full screen each, real-night order: 翻身 → 复盘 → 看时间 → 助眠音乐 → 刷手机 (00:30 → 04:00)",
+     "score": 1.0,
+     "reason": "viewers recognise their own night before the solution"
+    },
+    {
+     "option_id": "log_list",
+     "label": "Stacked behaviour log on one screen",
+     "score": 0.3,
+     "reason": "dense",
+     "rejected_because": "user: each behaviour needs its own screen"
+    },
+    {
+     "option_id": "dense_clock",
+     "label": "03:12 → 03:50 ten-minute steps",
+     "score": 0.3,
+     "reason": "first draft",
+     "rejected_because": "user: the night moved too fast"
+    }
+   ],
+   "selected": "night5",
+   "reason": "User choices: time-stamped narration, items 1/2/4/5/8 reordered to the real sequence, 4 s each.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-012",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Reveal after the montage",
+   "options_considered": [
+    {
+     "option_id": "do_nothing",
+     "label": "你做了这么多，唯独没做一件事：什么都不做。",
+     "score": 1.0,
+     "reason": "sets up the 'strange prescription'"
+    }
+   ],
+   "selected": "do_nothing",
+   "reason": "User choice (a).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-009b",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Rename line (38–46 s)",
+   "options_considered": [
+    {
+     "option_id": "force",
+     "label": "所以，问题从来不是你睡不着，而是你一直在逼自己睡着。",
+     "score": 1.0,
+     "reason": "says the truth plainly; lever kept only as a visual"
+    },
+    {
+     "option_id": "manual",
+     "label": "所以，失眠的真相是：你把睡觉，切成了手动挡。",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: still needs decoding, not direct enough"
+    }
+   ],
+   "selected": "force",
+   "reason": "User choice (b).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-008b",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Automatic-vs-manual proof beat (22–38 s)",
+   "options_considered": [
+    {
+     "option_id": "live_test_slow",
+     "label": "Live breath test split into 4 lines with 8 s of silence (two breaths)",
+     "score": 1.0,
+     "reason": "viewer can actually try it"
+    },
+    {
+     "option_id": "live_test",
+     "label": "single fast line",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: switched too fast, no breathing room"
+    }
+   ],
+   "selected": "live_test_slow",
+   "reason": "User feedback.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-013",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Why-it-works line (L09)",
+   "options_considered": [
+    {
+     "option_id": "task",
+     "label": "不是真熬夜，只是不再把“睡着”当成任务——没了任务，身体自己就会接管。",
+     "score": 1.0,
+     "reason": "fills the missing 'why it works' link, plain words"
+    },
+    {
+     "option_id": "kpi",
+     "label": "不是真熬夜，只是把睡觉，从KPI里撤下来。",
+     "score": 0.3,
+     "reason": "original",
+     "rejected_because": "KPI was the last metaphor left after the overtime thread was dropped"
+    }
+   ],
+   "selected": "task",
+   "reason": "Agent polish pass, approved by user ('执行').",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-014",
+   "stage": "script",
+   "category": "budget_tradeoff",
+   "subject": "Video duration",
+   "options_considered": [
+    {
+     "option_id": "106s",
+     "label": "≈106 s",
+     "score": 1.0,
+     "reason": "content-led: readable holds, a real breathing pause"
+    },
+    {
+     "option_id": "60s",
+     "label": "≤60 s",
+     "score": 0.3,
+     "reason": "brief's original range",
+     "rejected_because": "user: the 60 s cap was cutting the argument short"
+    }
+   ],
+   "selected": "106s",
+   "reason": "User asked not to be held to 60 s; behaviours fixed at 4 s each per user.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-015",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Hook first-second impact",
+   "options_considered": [
+    {
+     "option_id": "slam_press",
+     "label": "Frame-0 giant 越努力 slam + zoom punch on every press",
+     "score": 1.0,
+     "reason": "maximum hit in the first half second, rhythm carries to 越睡不着"
+    },
+    {
+     "option_id": "quiet_lockscreen",
+     "label": "Quiet lock screen with fade-in text",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: not enough impact in 0–2 s"
+    }
+   ],
+   "selected": "slam_press",
+   "reason": "User accepted the recommendation.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-016",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Bridge into the behaviour montage",
+   "options_considered": [
+    {
+     "option_id": "meme_freeze",
+     "label": "Meme freeze-frame + record scratch: 接下来的你 be like：, no voice",
+     "score": 1.0,
+     "reason": "signals 'this is you' in one second"
+    },
+    {
+     "option_id": "night_cam",
+     "label": "Night-vision CAM 01",
+     "score": 0.3,
+     "reason": "alt",
+     "rejected_because": "user chose meme freeze"
+    }
+   ],
+   "selected": "meme_freeze",
+   "reason": "User choice; +2 s, total 108 s.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-017",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Behaviour 1 visual (翻身 / 枕头)",
+   "options_considered": [
+    {
+     "option_id": "pillow_flip",
+     "label": "Line-art pillow flips hot → cool, thermometer, 翻身 counter",
+     "score": 1.0,
+     "reason": "matches the line literally"
+    },
+    {
+     "option_id": "thermal",
+     "label": "Thermal top-down body",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: ugly, unreadable"
+    }
+   ],
+   "selected": "pillow_flip",
+   "reason": "User choice (1).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-018",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Behaviour 2 visual (复盘)",
+   "options_considered": [
+    {
+     "option_id": "bubbles",
+     "label": "Closed-eye sleeper, rumination bubbles piling up",
+     "score": 1.0,
+     "reason": "reads as 'inside your head'"
+    },
+    {
+     "option_id": "player",
+     "label": "Replay player UI",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: didn't read as recalling in the head"
+    }
+   ],
+   "selected": "bubbles",
+   "reason": "User choice (B).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-006b",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Hook copy (0–4 s)",
+   "options_considered": [
+    {
+     "option_id": "literal",
+     "label": "关灯，躺下，闭眼——然后，你醒了。",
+     "score": 1.0,
+     "reason": "resonant and literal; four VO clips land on four actions; night clock 23:30 → 00:24"
+    },
+    {
+     "option_id": "effort",
+     "label": "越努力，越睡不着。",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: not resonant/direct enough"
+    }
+   ],
+   "selected": "literal",
+   "reason": "User choice (B) after several rounds.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-017b",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Behaviour 1 visual (翻身 / 枕头)",
+   "options_considered": [
+    {
+     "option_id": "mahua",
+     "label": "Top-down bed, blanket twists into a 麻花 rope with each turn",
+     "score": 1.0,
+     "reason": "matches the new line literally and is funny"
+    },
+    {
+     "option_id": "pillow_flip",
+     "label": "Pillow flip",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: didn't show tossing and turning"
+    }
+   ],
+   "selected": "mahua",
+   "reason": "User choice (d).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-019",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Behaviour line length",
+   "options_considered": [
+    {
+     "option_id": "short",
+     "label": "Each behaviour line ≤ 15 chars at the normal speech rate (4 s screens)",
+     "score": 1.0,
+     "reason": "no rushed delivery"
+    },
+    {
+     "option_id": "long",
+     "label": "~19 chars forced in at speech_rate 15",
+     "score": 0.3,
+     "reason": "previous",
+     "rejected_because": "user: narration too fast"
+    }
+   ],
+   "selected": "short",
+   "reason": "User choice (B); B4 polished to 反而更清醒 to avoid three 越…越 in a row.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  }
+ ]
+}

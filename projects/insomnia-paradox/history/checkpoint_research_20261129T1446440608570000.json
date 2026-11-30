@@ -1,0 +1,135 @@
+{
+  "version": "1.0",
+  "project_id": "insomnia-paradox",
+  "pipeline_type": "animation",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-11-29T14:46:44.060857+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "\u5931\u7720\u7684\u4eba\u90fd\u592a\u60f3\u7761\u4e86 \u2014 \u77db\u76fe\u610f\u5411\u6cd5",
+      "research_date": "2026-11-29",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "\u7761\u524d\u522b\u73a9\u624b\u673a\u7b49\u7761\u7720\u536b\u751f\u6e05\u5355",
+            "source": "douyin",
+            "angle": "\u6e05\u5355",
+            "what_it_covers": "\u7761\u7720\u536b\u751f\u4e60\u60ef",
+            "what_it_misses": "\u4e0d\u89e3\u91ca\u4e3a\u4f55\u8d8a\u52aa\u529b\u8d8a\u7761\u4e0d\u7740"
+          },
+          {
+            "title": "\u52a9\u7720\u97f3\u4e50/\u767d\u566a\u97f3",
+            "source": "douyin",
+            "angle": "\u966a\u4f34",
+            "what_it_covers": "\u653e\u677e",
+            "what_it_misses": "\u65e0\u8ba4\u77e5\u6539\u53d8"
+          },
+          {
+            "title": "CBT-I \u79d1\u666e\u957f\u6587",
+            "source": "blog",
+            "angle": "\u79d1\u666e",
+            "what_it_covers": "\u7597\u6cd5\u7ec4\u6210",
+            "what_it_misses": "\u592a\u957f\uff0c\u4e0d\u9002\u5408\u77ed\u89c6\u9891"
+          }
+        ],
+        "saturated_angles": [
+          "\u7761\u524d\u522b\u73a9\u624b\u673a",
+          "\u892a\u9ed1\u7d20\u63a8\u8350"
+        ],
+        "underserved_gaps": [
+          "\u7528\u2018\u610f\u8bc6\u8d8a\u6743\u7ba1\u81ea\u52a8\u7cfb\u7edf\u2019\u7684\u9690\u55bb\u8bb2\u6e05\u77db\u76fe\u610f\u5411\u6cd5\uff0c\u4e14\u7ed9\u51fa\u5f53\u665a\u53ef\u9a8c\u8bc1\u7684\u52a8\u4f5c"
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "\u77db\u76fe\u610f\u5411\u6cd5\uff08paradoxical intention\uff09\u662f CBT-I \u4f53\u7cfb\u4e2d\u7528\u4e8e\u964d\u4f4e\u5165\u7761\u8868\u73b0\u7126\u8651\u7684\u6280\u672f\uff0cAASM 2021 \u884c\u4e3a\u4e0e\u5fc3\u7406\u6cbb\u7597\u6307\u5357\u5c06\u5176\u5217\u4e3a\u53ef\u9009\u5355\u9879\u7597\u6cd5",
+          "source_url": "https://doi.org/10.5664/jcsm.8986",
+          "credibility": "primary_source"
+        },
+        {
+          "claim": "\u4eba\u4f53\u7ea6\u6709 3.72\u00d710^13\uff08\u7ea637\u4e07\u4ebf\uff09\u4e2a\u7ec6\u80de",
+          "source_url": "https://doi.org/10.3109/03014460.2013.807878",
+          "credibility": "primary_source"
+        },
+        {
+          "claim": "\u9759\u606f\u5fc3\u7387\u7ea670\u6b21/\u5206\uff0c\u4e00\u5929\u7ea610\u4e07\u6b21\u5fc3\u8df3\uff0870\u00d71440\u2248100,800\uff09",
+          "source_url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+          "credibility": "secondary_source"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "\u8d8a\u60f3\u7761\u8d8a\u7761\u4e0d\u7740\u600e\u4e48\u529e",
+          "\u8eba\u4e0b\u8111\u5b50\u505c\u4e0d\u4e0b\u6765\u600e\u4e48\u529e",
+          "\u5931\u7720\u8981\u4e0d\u8981\u5403\u836f"
+        ],
+        "misconceptions": [
+          {
+            "myth": "\u7761\u7720\u53ef\u4ee5\u9760\u610f\u5fd7\u529b\u52aa\u529b\u83b7\u5f97",
+            "reality": "\u5165\u7761\u7531\u81ea\u4e3b\u795e\u7ecf\u4e0e\u7761\u7720\u9a71\u529b\u8c03\u63a7\uff0c\u7528\u529b\u53cd\u800c\u63d0\u9ad8\u5524\u9192"
+          },
+          {
+            "myth": "\u5fc5\u987b\u7761\u6ee18\u5c0f\u65f6\u624d\u5408\u683c",
+            "reality": "\u628a\u7761\u7720\u5f53\u8003\u6838\u4f1a\u5236\u9020\u8868\u73b0\u7126\u8651"
+          }
+        ],
+        "knowledge_level": "general"
+      },
+      "angles_discovered": [
+        {
+          "name": "\u610f\u8bc6\u8d8a\u6743",
+          "hook": "\u5931\u7720\u7684\u4eba\u90fd\u72af\u4e86\u540c\u4e00\u4e2a\u9519\uff1a\u592a\u60f3\u7761\u4e86",
+          "type": "contrarian",
+          "why_now": "\u7528\u6237\u7ed9\u5b9a\u811a\u672c\u9aa8\u67b6"
+        },
+        {
+          "name": "\u6df1\u591c\u76d1\u63a7\u5ba4",
+          "hook": "\u51cc\u66683:47\uff0c\u4f60\u7684\u5927\u8111\u5728\u52a0\u73ed",
+          "type": "narrative",
+          "why_now": "\u91d1\u53e5\u2018\u534a\u591c\u52a0\u73ed\u2019\u53ef\u5355\u72ec\u6210\u7247"
+        },
+        {
+          "name": "\u7761\u7720KPI",
+          "hook": "\u628a\u7761\u89c9\u4eceKPI\u91cc\u64a4\u4e0b\u6765",
+          "type": "contrarian",
+          "why_now": "\u804c\u573a\u8bed\u8a00\u8d34\u8fd1\u76ee\u6807\u89c2\u4f17"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://doi.org/10.5664/jcsm.8986",
+          "title": "Edinger et al. 2021, Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline",
+          "used_for": "\u951a\u70b9\u53ef\u4fe1\u5ea6"
+        },
+        {
+          "url": "https://doi.org/10.3109/03014460.2013.807878",
+          "title": "Bianconi et al. 2013, An estimation of the number of cells in the human body",
+          "used_for": "37\u4e07\u4ebf"
+        },
+        {
+          "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+          "title": "AHA: Target heart rates",
+          "used_for": "10\u4e07\u6b21/\u5929"
+        },
+        {
+          "url": "https://doi.org/10.1093/sleep/29.11.1398",
+          "title": "Morin et al. 2006, Psychological and behavioral treatment of insomnia: update of the recent evidence (1998-2004)",
+          "used_for": "CBT-I \u7ec4\u6210\u90e8\u5206"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paradoxical_intention",
+          "title": "Paradoxical intention (overview)",
+          "used_for": "\u6280\u672f\u80cc\u666f"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "decision_log d-000 (approval_policy: full run pre-authorized by user)"
+  }
+}

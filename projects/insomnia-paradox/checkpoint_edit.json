@@ -1,0 +1,142 @@
+{
+  "version": "1.0",
+  "project_id": "insomnia-paradox",
+  "pipeline_type": "animation",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-11-30T09:11:45.397397+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "composition_mode": "atelier",
+      "cuts": [
+        {
+          "id": "s01_hook",
+          "source": "scenes (atelier) \u00b7 s01_hook",
+          "in_seconds": 0.0,
+          "out_seconds": 6.0,
+          "reason": "\u5173\u706f(0.5) \u2192 \u8eba\u4e0b(1.5) \u2192 \u95ed\u773c(2.5) \u2192 silence \u2192 eyes snap open (3.5): \u7136\u540e\uff0c\u4f60\u9192\u4e86\u3002"
+        },
+        {
+          "id": "s01b_belike",
+          "source": "scenes (atelier) \u00b7 s01b_belike",
+          "in_seconds": 6.0,
+          "out_seconds": 8.0,
+          "reason": "Meme freeze-frame of the hook + record scratch: \u63a5\u4e0b\u6765\u7684\u4f60 be like\uff1a"
+        },
+        {
+          "id": "s02_b1_pillow",
+          "source": "scenes (atelier) \u00b7 s02_b1_pillow",
+          "in_seconds": 8.0,
+          "out_seconds": 12.0,
+          "reason": "Top-down bed: every turn twists the blanket tighter until it is a \u9ebb\u82b1 rope around the sleeper"
+        },
+        {
+          "id": "s03_b2_replay",
+          "source": "scenes (atelier) \u00b7 s03_b2_replay",
+          "in_seconds": 12.0,
+          "out_seconds": 16.0,
+          "reason": "Closed-eye profile; rumination thought bubbles pile up faster and faster"
+        },
+        {
+          "id": "s04_b3_clock",
+          "source": "scenes (atelier) \u00b7 s04_b3_clock",
+          "in_seconds": 16.0,
+          "out_seconds": 20.0,
+          "reason": "Equation 07:00 \u2212 02:00 = 5\u5c0f\u65f6, remaining-sleep readout starts"
+        },
+        {
+          "id": "s05_b4_music",
+          "source": "scenes (atelier) \u00b7 s05_b4_music",
+          "in_seconds": 20.0,
+          "out_seconds": 24.0,
+          "reason": "Sleep-music spectrum getting sharper instead of softer"
+        },
+        {
+          "id": "s06_b5_phone",
+          "source": "scenes (atelier) \u00b7 s06_b5_phone",
+          "in_seconds": 24.0,
+          "out_seconds": 28.0,
+          "reason": "Phone feed scrolling, glare + \u6e05\u9192\u5ea6 meter maxing out"
+        },
+        {
+          "id": "s07_reveal",
+          "source": "scenes (atelier) \u00b7 s07_reveal",
+          "in_seconds": 28.0,
+          "out_seconds": 34.0,
+          "reason": "Five behaviour icons go dark; empty box lights up \u4ec0\u4e48\u90fd\u4e0d\u505a"
+        },
+        {
+          "id": "s08_rx",
+          "source": "scenes (atelier) \u00b7 s08_rx",
+          "in_seconds": 34.0,
+          "out_seconds": 40.0,
+          "reason": "Playful prescription slip: Rx \u77db\u76fe\u610f\u5411\u6cd5, \u7761\u7720\u79d1 stamp"
+        },
+        {
+          "id": "s09_paradox",
+          "source": "scenes (atelier) \u00b7 s09_paradox",
+          "in_seconds": 40.0,
+          "out_seconds": 46.0,
+          "reason": "\u602a\u5708 \u2460\u2461 feedback gauges"
+        },
+        {
+          "id": "s10_autonomic",
+          "source": "scenes (atelier) \u00b7 s10_autonomic",
+          "in_seconds": 46.0,
+          "out_seconds": 52.0,
+          "reason": "Body OS process monitor; \u610f\u8bc6 \u7ba1\u4e0d\u4e86"
+        },
+        {
+          "id": "s11_scale",
+          "source": "scenes (atelier) \u00b7 s11_scale",
+          "in_seconds": 52.0,
+          "out_seconds": 60.0,
+          "reason": "37\u4e07\u4ebf particles -> heart ring 10\u4e07\u6b21 -> \u5168\u81ea\u52a8 stamp"
+        },
+        {
+          "id": "s12_test",
+          "source": "scenes (atelier) \u00b7 s12_test",
+          "in_seconds": 60.0,
+          "out_seconds": 78.0,
+          "reason": "Live test: watch your breath (two breaths of silence) -> reticle -> \u4e00\u76ef\u5c31\u4e71 -> collapse -> blackout"
+        },
+        {
+          "id": "s13_truth",
+          "source": "scenes (atelier) \u00b7 s13_truth",
+          "in_seconds": 78.0,
+          "out_seconds": 86.0,
+          "reason": "Drop: lever \u81ea\u52a8 -> \u5f3a\u5236, \u903c\u81ea\u5df1\u7761\u7740"
+        },
+        {
+          "id": "s14_permit",
+          "source": "scenes (atelier) \u00b7 s14_permit",
+          "in_seconds": 86.0,
+          "out_seconds": 94.0,
+          "reason": "Breathing ring, outline \u6211\u504f\u4e0d\u7761 + Rx stamp"
+        },
+        {
+          "id": "s15_task",
+          "source": "scenes (atelier) \u00b7 s15_task",
+          "in_seconds": 94.0,
+          "out_seconds": 102.0,
+          "reason": "Tonight's tasks deleted -> \u4eca\u665a\u4efb\u52a1\uff1a\u65e0 -> \u8eab\u4f53\u63a5\u7ba1\u4e2d"
+        },
+        {
+          "id": "s16_release",
+          "source": "scenes (atelier) \u00b7 s16_release",
+          "in_seconds": 102.0,
+          "out_seconds": 108.0,
+          "reason": "Red lines relax, quote, lever back to \u81ea\u52a8"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "local_render": "user-reported: 23 Doubao 3.0 VO lines, no OVER (T3 tempo 1.001), 1080x1920 30fps 108.05 s, -16.6 LUFS, true peak -0.7 dBFS; keyframe + sync checks passed"
+  }
+}

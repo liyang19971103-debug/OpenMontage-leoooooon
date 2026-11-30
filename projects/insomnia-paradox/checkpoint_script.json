@@ -1,0 +1,184 @@
+{
+  "version": "1.0",
+  "project_id": "insomnia-paradox",
+  "pipeline_type": "animation",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-11-30T06:17:56.866997+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "\u8d8a\u52aa\u529b\uff0c\u8d8a\u7761\u4e0d\u7740",
+      "total_duration_seconds": 108,
+      "sections": [
+        {
+          "id": "H1",
+          "text": "\u5173\u706f\uff0c",
+          "start_seconds": 0.4,
+          "end_seconds": 1.35,
+          "speaker_directions": "\u5e73\u9759\u3001\u653e\u677e\uff0c\u50cf\u51c6\u5907\u7761\u89c9"
+        },
+        {
+          "id": "H2",
+          "text": "\u8eba\u4e0b\uff0c",
+          "start_seconds": 1.4,
+          "end_seconds": 2.35,
+          "speaker_directions": "\u66f4\u8f7b\u3001\u66f4\u653e\u677e"
+        },
+        {
+          "id": "H3",
+          "text": "\u95ed\u773c\u2014\u2014",
+          "start_seconds": 2.4,
+          "end_seconds": 3.3,
+          "speaker_directions": "\u6700\u8f7b\uff0c\u50cf\u5feb\u7761\u7740"
+        },
+        {
+          "id": "H4",
+          "text": "\u7136\u540e\uff0c\u4f60\u9192\u4e86\u3002",
+          "start_seconds": 3.55,
+          "end_seconds": 5.9,
+          "speaker_directions": "\u505c\u534a\u62cd\u540e\uff0c\u5e73\u6de1\u5730\u8bf4\u51fa\u53cd\u8f6c\uff0c\u5e26\u4e00\u70b9\u65e0\u5948\u7684\u597d\u7b11"
+        },
+        {
+          "id": "B1",
+          "text": "\u5341\u4e8c\u70b9\u534a\uff0c\u7ffb\u5230\u88ab\u5b50\u62e7\u6210\u4e86\u9ebb\u82b1\u3002",
+          "start_seconds": 8.1,
+          "end_seconds": 11.95,
+          "speaker_directions": "\u5e73\u5b9e\u3001\u7565\u75b2\u60eb\uff0c\u5e26\u70b9\u81ea\u5632"
+        },
+        {
+          "id": "B2",
+          "text": "\u4e00\u70b9\u5341\u4e94\uff0c\u5f00\u59cb\u590d\u76d8\u767d\u5929\u8bf4\u9519\u7684\u8bdd\u3002",
+          "start_seconds": 12.1,
+          "end_seconds": 15.95,
+          "speaker_directions": "\u7565\u5e26\u65e0\u5948"
+        },
+        {
+          "id": "B3",
+          "text": "\u4e24\u70b9\uff0c\u770b\u773c\u65f6\u95f4\uff0c\u7b97\u8fd8\u80fd\u7761\u591a\u4e45\u3002",
+          "start_seconds": 16.1,
+          "end_seconds": 19.95,
+          "speaker_directions": "\u5f00\u59cb\u7126\u8651"
+        },
+        {
+          "id": "B4",
+          "text": "\u4e09\u70b9\uff0c\u653e\u4e0a\u52a9\u7720\u97f3\u4e50\uff0c\u53cd\u800c\u66f4\u6e05\u9192\u3002",
+          "start_seconds": 20.1,
+          "end_seconds": 23.95,
+          "speaker_directions": "\u66f4\u7126\u8651"
+        },
+        {
+          "id": "B5",
+          "text": "\u56db\u70b9\uff0c\u62ff\u8d77\u624b\u673a\uff0c\u8d8a\u5237\u8d8a\u7cbe\u795e\u3002",
+          "start_seconds": 24.1,
+          "end_seconds": 27.95,
+          "speaker_directions": "\u653e\u5f03\u4e86\u3001\u81ea\u5632"
+        },
+        {
+          "id": "R1",
+          "text": "\u4f60\u505a\u4e86\u8fd9\u4e48\u591a\uff0c\u552f\u72ec\u6ca1\u505a\u4e00\u4ef6\u4e8b\uff1a",
+          "start_seconds": 28.1,
+          "end_seconds": 31.3,
+          "speaker_directions": "\u653e\u6162\uff0c\u50cf\u70b9\u7834"
+        },
+        {
+          "id": "R2",
+          "text": "\u4ec0\u4e48\u90fd\u4e0d\u505a\u3002",
+          "start_seconds": 31.5,
+          "end_seconds": 33.9,
+          "speaker_directions": "\u8f7b\u800c\u80af\u5b9a"
+        },
+        {
+          "id": "L02",
+          "text": "\u5fc3\u7406\u5b66\u7ed9\u5931\u7720\u5f00\u8fc7\u4e00\u5f20\u602a\u5904\u65b9\uff1a\u77db\u76fe\u610f\u5411\u6cd5\u3002",
+          "start_seconds": 34.1,
+          "end_seconds": 39.9,
+          "speaker_directions": "\u5e26\u70b9\u795e\u79d8\u548c\u597d\u5947\uff0c'\u602a\u5904\u65b9'\u7a0d\u91cd\uff0c'\u77db\u76fe\u610f\u5411\u6cd5'\u4e00\u5b57\u4e00\u987f"
+        },
+        {
+          "id": "L03",
+          "text": "\u4e13\u6cbb\u8fd9\u79cd\u602a\u5708\uff1a\u8d8a\u60f3\u7761\uff0c\u8d8a\u6e05\u9192\uff1b\u8d8a\u60f3\u4e0d\u7d27\u5f20\uff0c\u624b\u8d8a\u6296\u3002",
+          "start_seconds": 40.1,
+          "end_seconds": 45.95,
+          "speaker_directions": "\u8282\u594f\u611f\uff0c\u4e24\u4e2a\u5206\u53e5\u5bf9\u79f0"
+        },
+        {
+          "id": "L04",
+          "text": "\u56e0\u4e3a\u7761\u7720\u548c\u547c\u5438\u3001\u5fc3\u8df3\u4e00\u6837\uff0c\u5f52\u81ea\u52a8\u7cfb\u7edf\u7ba1\uff0c\u4e0d\u5f52\u610f\u8bc6\u7ba1\u3002",
+          "start_seconds": 46.1,
+          "end_seconds": 51.9,
+          "speaker_directions": "\u50cf\u5728\u8bb2\u4e00\u6761\u7cfb\u7edf\u89c4\u5219"
+        },
+        {
+          "id": "L05",
+          "text": "\u4f60\u8eab\u4f53\u91cc37\u4e07\u4ebf\u4e2a\u7ec6\u80de\uff0c\u4e00\u592910\u4e07\u6b21\u5fc3\u8df3\uff0c\u5168\u662f\u81ea\u5df1\u5728\u8dd1\u2014\u2014\u6ca1\u4eba\u7ba1\uff0c\u53cd\u800c\u6700\u7a33\u3002",
+          "start_seconds": 52.1,
+          "end_seconds": 59.9,
+          "speaker_directions": "\u6570\u5b57\u6709\u5206\u91cf\uff0c'\u6ca1\u4eba\u7ba1\uff0c\u53cd\u800c\u6700\u7a33'\u653e\u8f7b"
+        },
+        {
+          "id": "T1",
+          "text": "\u4e0d\u4fe1\uff0c\u4f60\u73b0\u5728\u8bd5\u8bd5\u3002",
+          "start_seconds": 60.3,
+          "end_seconds": 62.2,
+          "speaker_directions": "\u8f7b\uff0c\u50cf\u5f15\u5bfc\u51a5\u60f3"
+        },
+        {
+          "id": "T2",
+          "text": "\u76ef\u7740\u4f60\u7684\u547c\u5438\u3002",
+          "start_seconds": 62.4,
+          "end_seconds": 64.0,
+          "speaker_directions": "\u8f7b\u3001\u6162"
+        },
+        {
+          "id": "T3",
+          "text": "\u662f\u4e0d\u662f\u2026\u2026\u6709\u70b9\u522b\u626d\u4e86\uff1f",
+          "start_seconds": 72.2,
+          "end_seconds": 74.4,
+          "speaker_directions": "\u8f7b\u58f0\u3001\u5e26\u70b9\u7b11\u610f"
+        },
+        {
+          "id": "T4",
+          "text": "\u7761\u89c9\u4e5f\u4e00\u6837\u3002\u4e00\u76ef\uff0c\u5c31\u4e71\u3002",
+          "start_seconds": 74.6,
+          "end_seconds": 77.4,
+          "speaker_directions": "'\u4e00\u76ef\uff0c\u5c31\u4e71'\u5e72\u8106"
+        },
+        {
+          "id": "L07",
+          "text": "\u6240\u4ee5\uff0c\u95ee\u9898\u4ece\u6765\u4e0d\u662f\u4f60\u7761\u4e0d\u7740\uff0c\u800c\u662f\u4f60\u4e00\u76f4\u5728\u903c\u81ea\u5df1\u7761\u7740\u3002",
+          "start_seconds": 78.1,
+          "end_seconds": 85.9,
+          "speaker_directions": "\u843d\u62cd\u540e\u6709\u529b\uff0c'\u903c\u81ea\u5df1\u7761\u7740'\u91cd\u97f3"
+        },
+        {
+          "id": "L08",
+          "text": "\u4eca\u665a\u8eba\u4e0b\uff0c\u522b\u50ac\u81ea\u5df1\uff0c\u9ed8\u5ff5\u5904\u65b9\u4e0a\u90a3\u53e5\uff1a\u6211\u504f\u4e0d\u7761\u3002",
+          "start_seconds": 86.3,
+          "end_seconds": 93.0,
+          "speaker_directions": "\u8f7b\u3001\u6162\u3001\u6e29\u67d4\uff0c'\u6211\u504f\u4e0d\u7761'\u50cf\u8033\u8bed"
+        },
+        {
+          "id": "L09",
+          "text": "\u4e0d\u662f\u771f\u71ac\u591c\uff0c\u53ea\u662f\u4e0d\u518d\u628a\u201c\u7761\u7740\u201d\u5f53\u6210\u4efb\u52a1\u2014\u2014\u6ca1\u4e86\u4efb\u52a1\uff0c\u8eab\u4f53\u81ea\u5df1\u5c31\u4f1a\u63a5\u7ba1\u3002",
+          "start_seconds": 94.1,
+          "end_seconds": 101.9,
+          "speaker_directions": "\u8f7b\u677e\uff0c\u540e\u534a\u53e5\u7b03\u5b9a"
+        },
+        {
+          "id": "L10",
+          "text": "\u653e\u624b\uff0c\u624d\u662f\u6700\u9ad8\u7ea7\u7684\u63a7\u5236\u3002",
+          "start_seconds": 102.4,
+          "end_seconds": 107.0,
+          "speaker_directions": "\u6700\u6162\u3001\u6700\u7a33\uff0c'\u653e\u624b'\u540e\u505c\u534a\u62cd"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "decision_log d-000 (approval_policy: full run pre-authorized by user)"
+  }
+}

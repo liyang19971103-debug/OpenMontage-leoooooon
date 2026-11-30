@@ -352,3 +352,8 @@ The templated→atelier inversion (`AGENT_GUIDE.md` → "Composition Authoring M
 
 ### At publish stage (when composition_mode == "atelier"):
 1. All six atelier compose-stage checks above (existence of `atelier` block, stock_reuse, art_direction_declared, scene_distinctness, captions/text dedup, human distinctness review) must show `resolved` in the review record. Any unresolved: **CRITICAL** — "Cannot publish atelier piece with unresolved doctrine or distinctness findings."
+
+
+## Narrative craft review
+
+For any script or scene-plan review, also run the five checks in `skills/meta/narrative-craft-lessons.md` (plain narration, resonance first, literal visuals, diagnosis before options, full-script pass after every edit).

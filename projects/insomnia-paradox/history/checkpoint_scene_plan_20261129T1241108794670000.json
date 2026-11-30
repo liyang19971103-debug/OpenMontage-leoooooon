@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "project_id": "insomnia-paradox",
+  "pipeline_type": "animation",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-11-29T12:41:10.879467+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "s01_hook",
+          "type": "animation",
+          "description": "Kinetic type slam + flat EEG trace that spikes into a red ERROR",
+          "start_seconds": 0,
+          "end_seconds": 4
+        },
+        {
+          "id": "s02_anchor",
+          "type": "animation",
+          "description": "Classified clinical dossier decrypting over a points-wave field",
+          "start_seconds": 4,
+          "end_seconds": 12
+        },
+        {
+          "id": "s03_paradox",
+          "type": "animation",
+          "description": "Two feedback gauges: intent up -> arousal up; calm-intent up -> tremor up",
+          "start_seconds": 12,
+          "end_seconds": 16
+        },
+        {
+          "id": "s04_autonomic",
+          "type": "animation",
+          "description": "Body OS process monitor: BREATH / HEARTBEAT / SLEEP owned by AUTONOMIC, conscious = no permission",
+          "start_seconds": 16,
+          "end_seconds": 22
+        },
+        {
+          "id": "s05_scale",
+          "type": "animation",
+          "description": "Particle swarm + rolling counters 37\u4e07\u4ebf / 10\u4e07\u6b21, NO SIGNATURE REQUIRED stamp",
+          "start_seconds": 22,
+          "end_seconds": 30
+        },
+        {
+          "id": "s06_override",
+          "type": "animation",
+          "description": "Red cursor drags into the calm wave -> MANUAL OVERRIDE -> signal corruption -> blackout",
+          "start_seconds": 30,
+          "end_seconds": 36
+        },
+        {
+          "id": "s07_rename",
+          "type": "animation",
+          "description": "Drop: \u7761\u4e0d\u7740 struck out, giant \u534a\u591c\u52a0\u73ed over a 03:47 overtime punch clock",
+          "start_seconds": 36,
+          "end_seconds": 44
+        },
+        {
+          "id": "s08_permit",
+          "type": "animation",
+          "description": "Breakdown void: one breathing ring, whispered \u6211\u504f\u4e0d\u7761 in outline type",
+          "start_seconds": 44,
+          "end_seconds": 50
+        },
+        {
+          "id": "s09_kpi",
+          "type": "animation",
+          "description": "Tonight's KPI list, the \u7761\u7740 item is deleted and flies out",
+          "start_seconds": 50,
+          "end_seconds": 54
+        },
+        {
+          "id": "s10_release",
+          "type": "animation",
+          "description": "Cursor lets go, chaotic red lines relax into one cyan wave, final quote + \u6743\u9650\u5df2\u5f52\u8fd8",
+          "start_seconds": 54,
+          "end_seconds": 59
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "decision_log d-000 (approval_policy: full run pre-authorized by user)"
+  }
+}
