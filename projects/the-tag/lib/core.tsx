@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile, useCurrentFrame, random, continueRender, delayRender, interpolate } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame, random, interpolate } from "remotion";
 import { DATA } from "./data.gen";
 import { FONT_DATA } from "./fonts.gen";
 
@@ -111,25 +111,32 @@ const b64ToBuf = (b64: string) => {
 };
 let fontsRequested = false;
 /**
- * Registers the font subsets straight from bytes embedded in the bundle (lib/fonts.gen.ts):
- * no fetch, no URL @font-face, no timers — nothing a throttled background tab can stall.
- * The render lock waits only for the in-memory decode, and is released on success or error.
+ * Registers the font subsets embedded in the bundle (lib/fonts.gen.ts) the moment the module
+ * loads — synchronously, with NO delayRender: nothing can hold a render lock, so nothing can
+ * time out. Two independent paths: FontFace(ArrayBuffer) added to document.fonts, plus an
+ * inline @font-face <style> with data: URLs. If both somehow fail, the CSS stacks fall back to
+ * system CJK fonts (Songti SC / PingFang SC) and a "[the-tag] font" warning is logged.
  */
 export const ensureFonts = () => {
   if (fontsRequested || typeof document === "undefined") return;
   fontsRequested = true;
-  const faces = FONTS.map(([fam, key, weight]) => {
+  const css: string[] = [];
+  for (const [fam, key, weight] of FONTS) {
     try {
-      const ff = new FontFace(fam, b64ToBuf(FONT_DATA[key]), { weight });
-      (document as any).fonts.add(ff);
-      return ff.loaded.catch((e: unknown) => console.warn(`[the-tag] font failed: ${key}`, e));
+      (document as any).fonts.add(new FontFace(fam, b64ToBuf(FONT_DATA[key]), { weight }));
     } catch (e) {
-      console.warn(`[the-tag] font failed: ${key}`, e);
-      return Promise.resolve();
+      console.warn(`[the-tag] font FontFace failed: ${key}`, e);
     }
-  });
-  const h = delayRender("fonts (embedded)");
-  Promise.all(faces).then(() => continueRender(h), () => continueRender(h));
+    css.push(`@font-face{font-family:'${fam}';font-weight:${weight};font-style:normal;font-display:block;src:url(data:font/woff2;base64,${FONT_DATA[key]}) format('woff2');}`);
+  }
+  try {
+    const st = document.createElement("style");
+    st.setAttribute("data-the-tag-fonts", "1");
+    st.textContent = css.join("\n");
+    document.head.appendChild(st);
+  } catch (e) {
+    console.warn("[the-tag] font style failed", e);
+  }
 };
 
 // ---------------------------------------------------------------------------
