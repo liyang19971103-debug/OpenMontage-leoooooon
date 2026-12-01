@@ -1093,11 +1093,16 @@ class VideoCompose(BaseTool):
             cmd.append(f"--crf={bespoke['crf']}")
         if bespoke.get("concurrency"):
             cmd.append(f"--concurrency={bespoke['concurrency']}")
+        # Per-frame delayRender timeout (ms) — heavy canvas frames on slow machines.
+        if bespoke.get("delay_timeout_ms"):
+            cmd.append(f"--timeout={int(bespoke['delay_timeout_ms'])}")
+        # Whole-render subprocess timeout; long hand-painted pieces exceed 30 min.
+        render_timeout = int(bespoke.get("timeout_s") or 1800)
 
         try:
             # Run from inside the composer dir so npx resolves the local
             # remotion binary (mirrors _remotion_render).
-            self.run_command(cmd, timeout=1800, cwd=composer_dir)
+            self.run_command(cmd, timeout=render_timeout, cwd=composer_dir)
         except Exception as e:
             return ToolResult(success=False, error=f"Atelier (bespoke) Remotion render failed: {e}")
 

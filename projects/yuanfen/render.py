@@ -22,6 +22,7 @@ def main():
     ap.add_argument("--draft", action="store_true")
     ap.add_argument("--concurrency", type=int, default=0, help="Remotion workers (0 = Remotion default)")
     ap.add_argument("--browser-executable", help="optional Chrome/Chromium binary for Remotion")
+    ap.add_argument("--timeout-min", type=int, default=240, help="whole-render time limit in minutes (default 240)")
     args = ap.parse_args()
 
     props = PROJ / "artifacts" / "props.json"
@@ -41,6 +42,8 @@ def main():
         "public_dir": str(PROJ / "public"),
         "art_direction": str(PROJ / "art-direction.md"),
         "crf": 18,
+        "timeout_s": args.timeout_min * 60,
+        "delay_timeout_ms": 120000,
     }
     if args.draft:
         bespoke["scale"] = 0.5

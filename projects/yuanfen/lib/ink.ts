@@ -38,7 +38,7 @@ export const applyCam = (ctx: CanvasRenderingContext2D, cam: Cam, W: number, H: 
 const ink = (a: number) => `rgba(22,20,15,${a})`;
 
 /** One mountain range. Ridge drawn dark, washing out to paper (mist) below. */
-export const mountains = (
+const paintMountains = (
   ctx: CanvasRenderingContext2D,
   o: { seed: number; x0: number; x1: number; base: number; amp: number; freq: number; alpha: number; fade: number; blur?: number; peaks?: number; texture?: number; color?: string },
 ) => {
@@ -55,7 +55,6 @@ export const mountains = (
     top = Math.min(top, y);
   }
   ctx.save();
-  if (o.blur) ctx.filter = `blur(${o.blur}px)`;
   const g = ctx.createLinearGradient(0, top, 0, base + fade);
   const col = o.color ?? "22,20,15";
   g.addColorStop(0, `rgba(${col},${alpha})`);
@@ -104,6 +103,41 @@ export const mountains = (
   }
   ctx.restore();
   return pts;
+};
+
+type MountainOpts = Parameters<typeof paintMountains>[1];
+const MOUNTAIN_CACHE = new Map<string, { img: HTMLCanvasElement; ox: number; oy: number; pts: [number, number][] }>();
+
+/** One mountain range (cached). The layer is static in world space, so it is
+ * painted (and blurred) once into an offscreen canvas and then just drawn
+ * through the current camera transform every frame — ~10× faster renders. */
+export const mountains = (ctx: CanvasRenderingContext2D, o: MountainOpts) => {
+  const key = JSON.stringify(o);
+  let c = MOUNTAIN_CACHE.get(key);
+  if (!c) {
+    const pad = 40 + (o.blur ?? 0) * 4;
+    const ox = o.x0 - pad, oy = o.base - o.amp * 2.2 - pad;
+    const w = Math.ceil(o.x1 - o.x0 + pad * 2), h = Math.ceil(o.base + o.fade - oy + pad);
+    const raw = document.createElement("canvas");
+    raw.width = w;
+    raw.height = h;
+    const rc = raw.getContext("2d")!;
+    rc.translate(-ox, -oy);
+    const pts = paintMountains(rc, o);
+    let img = raw;
+    if (o.blur) {
+      img = document.createElement("canvas");
+      img.width = w;
+      img.height = h;
+      const bc = img.getContext("2d")!;
+      bc.filter = `blur(${o.blur}px)`;
+      bc.drawImage(raw, 0, 0);
+    }
+    c = { img, ox, oy, pts };
+    MOUNTAIN_CACHE.set(key, c);
+  }
+  ctx.drawImage(c.img, c.ox, c.oy);
+  return c.pts;
 };
 
 /** Soft horizontal mist band drifting with time. */

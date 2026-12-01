@@ -22,6 +22,9 @@ python projects/yuanfen/render.py --draft
 python projects/yuanfen/render.py
 ```
 The output goes to `renders/final.mp4` (1920×1080, 30 fps, crf 18).
+On a laptop, add `--concurrency 4`. Too much concurrency runs out of memory and stalls frames. The whole render may take
+up to `--timeout-min` minutes (default 240). If you pass `--browser-executable`, the system Chrome is slower than
+Remotion's bundled headless shell, so use it only when the default browser does not work.
 
 To preview in Studio, first stage the sources by running one render (or copy this folder to
 `remotion-composer/projects/yuanfen/`). Then run:
