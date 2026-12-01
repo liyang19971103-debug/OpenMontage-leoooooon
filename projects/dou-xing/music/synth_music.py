@@ -527,6 +527,10 @@ def render_sfx():
     add(sfx, T(B["help_step"]), s_step(), 0.9)
     add(sfx, T(B["help_fall"]) - 0.35, s_whoosh(0.35, rise=False), 0.35)
     add(sfx, T(B["help_fall"]), s_slap(), 0.95)
+    b = B["own_walk"][0] + 0.5
+    while b < B["own_walk"][1] - 0.3:
+        add(sfx, T(b), s_step(), 0.35)
+        b += 0.5
     b = B["exit_walk"][0]
     while b < B["exit_walk"][1]:
         add(sfx, T(b), s_step(), 0.4)

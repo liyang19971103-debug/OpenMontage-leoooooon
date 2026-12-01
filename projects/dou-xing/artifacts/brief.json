@@ -1,0 +1,16 @@
+{
+  "title": "都行",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_s": 82.2
+  },
+  "theme": "每一次“都行”，都在把我改成别人门的形状；等我想做回自己的时候，已经穿不过自己的门了。",
+  "one_line": "人不是突然变成别人的，是一次次迁就之后，回不去了。没有一扇门是坏人开的。",
+  "hook": "0–4 s: flash-forward of the ending — a crooked man cannot fit the 大-shaped door marked 我; '这是我自己的门。/ 可我，已经穿不过去了。' then a rewind of his whole life.",
+  "style": "hand-drawn ink line minimalism on paper; boiling lines; beat-locked micro-motion",
+  "platform": "short-video, landscape",
+  "pipeline": "character-animation (Ink Theater + Ink Puppet mocap, atelier, HyperFrames)",
+  "narration": "none — captions + door plaques carry the words (plain language; metaphors only in the picture)"
+}

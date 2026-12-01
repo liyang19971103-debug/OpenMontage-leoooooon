@@ -99,7 +99,7 @@
   {
    "name": "reveal",
    "from": 80,
-   "to": 92,
+   "to": 94,
    "layers": [
     "pad",
     "piano"
