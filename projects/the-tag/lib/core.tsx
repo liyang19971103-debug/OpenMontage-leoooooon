@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, random, continueRender, delayRender, interpolate } from "remotion";
 import { DATA } from "./data.gen";
+import { FONT_DATA } from "./fonts.gen";
 
 // ---------------------------------------------------------------------------
 // Engine plumbing for 《别等以后》: canvas, beat grid, palette, envelopes, FX.
@@ -97,37 +98,38 @@ export const SERIF = "'TagSerif', 'Noto Serif SC', 'Songti SC', serif";
 export const HAND = "'TagHand', 'LXGW WenKai TC', 'Kaiti SC', cursive";
 export const SANS = "'TagSans', 'Noto Sans SC', 'PingFang SC', sans-serif";
 const FONTS: [string, string, string][] = [
-  ["TagSerif", "fonts/serif-900.woff2", "900"],
-  ["TagSerif", "fonts/serif-600.woff2", "600"],
-  ["TagHand", "fonts/hand-400.woff2", "400"],
-  ["TagSans", "fonts/sans-400.woff2", "400"],
+  ["TagSerif", "serif-900", "900"],
+  ["TagSerif", "serif-600", "600"],
+  ["TagHand", "hand-400", "400"],
+  ["TagSans", "sans-400", "400"],
 ];
+const b64ToBuf = (b64: string) => {
+  const bin = atob(b64);
+  const u8 = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+  return u8.buffer;
+};
 let fontsRequested = false;
-const withTimeout = <T,>(p: Promise<T>, ms: number, label: string) =>
-  new Promise<T | undefined>((res) => {
-    const id = setTimeout(() => { console.warn(`[the-tag] font timeout: ${label}`); res(undefined); }, ms);
-    p.then((v) => { clearTimeout(id); res(v); }).catch((e) => { clearTimeout(id); console.warn(`[the-tag] font failed: ${label}`, e); res(undefined); });
-  });
 /**
- * Loads the bundled font subsets. Fonts are fetched as bytes and registered from an
- * ArrayBuffer (no URL-based @font-face loading, which hung on some macOS Chrome builds).
- * Each font has a 10 s budget and the render lock is ALWAYS released; on failure the
- * CSS stacks fall back to system CJK fonts (Songti SC / PingFang SC / Noto).
+ * Registers the font subsets straight from bytes embedded in the bundle (lib/fonts.gen.ts):
+ * no fetch, no URL @font-face, no timers — nothing a throttled background tab can stall.
+ * The render lock waits only for the in-memory decode, and is released on success or error.
  */
 export const ensureFonts = () => {
   if (fontsRequested || typeof document === "undefined") return;
   fontsRequested = true;
-  const h = delayRender("fonts", { timeoutInMilliseconds: 60000 });
-  const loadOne = ([fam, file, weight]: [string, string, string]) =>
-    withTimeout(
-      fetch(staticFile(file))
-        .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.arrayBuffer(); })
-        .then((buf) => new FontFace(fam, buf, { weight }).load())
-        .then((ff) => { (document as any).fonts.add(ff); return ff; }),
-      10000,
-      `${fam} ${weight} (${file})`,
-    );
-  Promise.all(FONTS.map(loadOne)).finally(() => continueRender(h));
+  const faces = FONTS.map(([fam, key, weight]) => {
+    try {
+      const ff = new FontFace(fam, b64ToBuf(FONT_DATA[key]), { weight });
+      (document as any).fonts.add(ff);
+      return ff.loaded.catch((e: unknown) => console.warn(`[the-tag] font failed: ${key}`, e));
+    } catch (e) {
+      console.warn(`[the-tag] font failed: ${key}`, e);
+      return Promise.resolve();
+    }
+  });
+  const h = delayRender("fonts (embedded)");
+  Promise.all(faces).then(() => continueRender(h), () => continueRender(h));
 };
 
 // ---------------------------------------------------------------------------
