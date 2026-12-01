@@ -2,7 +2,7 @@
 // library (self-extending: no code changes, just data). Then copy clips.js into
 // your project.
 //
-//   node add-motion.mjs <name> <source> [category] [description]
+//   node add-motion.mjs <name> <source> [category] [description] [--view side] [--skip N] [--flip]
 //
 // <source> is one of:
 //   • a CMU id     "05_02"  or  "005/05_02"  → fetched from una-dinosauria/cmu-mocap
@@ -17,7 +17,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const [, , name, source, category = "action", desc = ""] = process.argv;
+const [, , name, source, category = "action", desc = "", ...extra] = process.argv;   // extra flags pass to bvh2clip (e.g. --view side --skip 1)
 if (!name || !source) { console.error("usage: node add-motion.mjs <name> <source> [category] [description]"); process.exit(1); }
 
 async function resolveBvh(src) {
@@ -33,7 +33,7 @@ async function resolveBvh(src) {
 }
 
 const bvh = await resolveBvh(source);
-execFileSync("node", [join(here, "bvh2clip.mjs"), bvh, join(here, "clips", name + ".json"), "--fps", "30", "--max", "180", "--name", name], { stdio: "inherit" });
+execFileSync("node", [join(here, "bvh2clip.mjs"), bvh, join(here, "clips", name + ".json"), "--fps", "30", "--max", "180", "--name", name, ...extra], { stdio: "inherit" });
 
 const clipsDir = join(here, "clips");
 const clips = {};

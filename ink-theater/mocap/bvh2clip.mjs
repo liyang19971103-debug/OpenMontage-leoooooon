@@ -2,6 +2,7 @@
 // Ink Theater puppet can play. Offline, run once per motion.
 //
 //   node bvh2clip.mjs <in.bvh> <out.json> [--axis auto|xy|zy] [--fps 30] [--lockx]
+//                     [--view front|side] [--skip N] [--flip]
 //
 // Output: { name, fps, height, groundY, frames:[ {hips,chest,neck,head,
 //   shR,elR,haR, shL,elL,haL, hipR,knR,ftR, hipL,knL,ftL, rootY} ] } in px,
@@ -17,6 +18,9 @@ for (let i = 0; i < rest.length; i++) {
   else if (rest[i] === "--nolockx") opt.lockx = false;
   else if (rest[i] === "--max") opt.max = +rest[++i];
   else if (rest[i] === "--name") opt.name = rest[++i];
+  else if (rest[i] === "--view") opt.view = rest[++i];          // front (default) | side
+  else if (rest[i] === "--skip") opt.skip = +rest[++i];         // drop N leading frames (e.g. a T-pose frame 0)
+  else if (rest[i] === "--flip") opt.flip = true;               // mirror horizontally
 }
 
 // ---- parse BVH ----
@@ -130,7 +134,28 @@ let upAxis = spread[1] >= spread[2] ? 1 : 2;      // Y or Z, whichever spans hea
 if (opt.axis === "xy") upAxis = 1; if (opt.axis === "zy") upAxis = 2;
 const horizAxis = 0;                              // X = left/right (arms)
 const upSign = (p0[JN.head][upAxis] - p0[JN.ftR][upAxis]) > 0 ? 1 : -1;
-function proj(P) { return [P[horizAxis], -upSign * P[upAxis]]; }
+// side view: screen-x = the direction the actor travels (or faces), so a walk reads
+// as a profile walking to the RIGHT. Front view (default) keeps world X (arms spread).
+const hz = [0, 1, 2].filter((a) => a !== upAxis);
+let fwd = null;
+if (opt.view === "side") {
+  const pA = fk(motion[0])[JN.hips], pB = fk(motion[motion.length - 1])[JN.hips];
+  let d = [pB[hz[0]] - pA[hz[0]], pB[hz[1]] - pA[hz[1]]];
+  const restH = Math.abs(p0[JN.head][upAxis] - p0[JN.ftR][upAxis]);
+  if (Math.hypot(d[0], d[1]) < restH * 0.4) {                 // in-place take: use facing (hipL->hipR rotated)
+    const r = [p0[JN.hipR][hz[0]] - p0[JN.hipL][hz[0]], p0[JN.hipR][hz[1]] - p0[JN.hipL][hz[1]]];
+    d = [-r[1], r[0]];
+    // pick the sign so the nose (head ahead of neck) points forward
+    const hn = [p0[JN.head][hz[0]] - p0[JN.neck][hz[0]], p0[JN.head][hz[1]] - p0[JN.neck][hz[1]]];
+    if (d[0] * hn[0] + d[1] * hn[1] < 0) d = [-d[0], -d[1]];
+  }
+  const L = Math.hypot(d[0], d[1]) || 1; fwd = [d[0] / L, d[1] / L];
+}
+const flipS = opt.flip ? -1 : 1;
+function proj(P) {
+  const x = fwd ? P[hz[0]] * fwd[0] + P[hz[1]] * fwd[1] : P[horizAxis];
+  return [flipS * x, -upSign * P[upAxis]];
+}
 
 // scale from the SKELETON rest height (rotation-free FK) so every clip of the
 // same skeleton renders the figure at an identical size.
@@ -145,9 +170,9 @@ const heightUnits = Math.max(...restUp) - Math.min(...restUp);
 const scale = 520 / heightUnits;
 
 const step = Math.max(1, Math.round((1 / frameTime) / opt.fps));
-const hips0 = proj(p0[JN.hips]);
+const hips0 = proj(fk(motion[opt.skip || 0])[JN.hips]);
 let frames = [];
-for (let f = 0; f < motion.length; f += step) {
+for (let f = opt.skip || 0; f < motion.length; f += step) {
   const P = fk(motion[f]);
   const h = proj(P[JN.hips]);
   const rootY = (h[1] - hips0[1]) * scale;         // vertical root motion (jumps)

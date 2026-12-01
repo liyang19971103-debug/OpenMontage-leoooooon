@@ -29,6 +29,7 @@ tests/qa/output/
 projects/*
 !projects/《温差》/
 !projects/insomnia-paradox/
+!projects/dou-xing/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even
