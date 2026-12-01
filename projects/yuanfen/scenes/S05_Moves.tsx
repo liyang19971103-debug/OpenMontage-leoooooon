@@ -13,7 +13,7 @@ import { BCX, BCY, CELL, PAIR, T_A, T_B, crowd } from "./S02_Board";
 
 // an opening spiral from the pair, snapped to the grid, ~2 cells per move — the
 // red thread grows outward like the ensō of the meeting scene
-const PATH: [number, number][] = (() => {
+export const PATH: [number, number][] = (() => {
   const pts: [number, number][] = [PAIR.a, PAIR.b];
   const seen = new Set(pts.map((p) => p.join(",")));
   const cx = 9.5, cy = 9;

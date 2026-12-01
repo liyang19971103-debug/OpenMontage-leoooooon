@@ -24,7 +24,7 @@ SRC = {
 
 def used_chars() -> str:
     text = (PROJ / "timeline.json").read_text(encoding="utf-8")
-    for p in list(PROJ.glob("scenes/*.tsx")) + list(PROJ.glob("lib/*.tsx")) + [PROJ / "Composition.tsx"]:
+    for p in list(PROJ.glob("scenes/*.tsx")) + list(PROJ.glob("lib/*.tsx")) + list(PROJ.glob("covers/*.tsx")) + [PROJ / "Composition.tsx"]:
         text += p.read_text(encoding="utf-8")
     chars = {c for c in text if ord(c) > 0x2E7F}
     chars |= set("0123456789·—-：:，,。.！!？?；;、“”\"'（）() ")
