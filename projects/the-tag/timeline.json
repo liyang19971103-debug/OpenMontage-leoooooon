@@ -1,0 +1,681 @@
+{
+ "_doc": "Builds timeline.json — the single source of truth (beat grid, scenes, VO lines, SFX cues).\nTimes are authored in film bars/beats and converted to seconds here.\nMusic: Pixabay \"Sad Soul Hip Hop\" (AlexGrohl), 70.0 BPM (fitted to the backbeat, 5 ms residual), film t=0 == music 6.860 s (music bar 2).",
+ "bpm": 70.0,
+ "beat_s": 0.85714,
+ "bar_s": 3.42857,
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "music": {
+  "file": "music_src.mp3",
+  "title": "Sad Soul Hip Hop",
+  "artist": "AlexGrohl",
+  "source": "Pixabay",
+  "license": "Pixabay Content License",
+  "offset_s": 6.86,
+  "sections": [
+   {
+    "name": "hook_intro",
+    "from_bar": 0,
+    "to_bar": 2
+   },
+   {
+    "name": "light_groove",
+    "from_bar": 2,
+    "to_bar": 6
+   },
+   {
+    "name": "full_groove",
+    "from_bar": 6,
+    "to_bar": 18
+   },
+   {
+    "name": "breakdown",
+    "from_bar": 18,
+    "to_bar": 22
+   },
+   {
+    "name": "return",
+    "from_bar": 22,
+    "to_bar": 30
+   },
+   {
+    "name": "outro",
+    "from_bar": 30,
+    "to_bar": 32
+   }
+  ]
+ },
+ "duration_s": 108.343,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "start": 0.0,
+   "end": 6.857,
+   "start_bar": 0,
+   "subject": "Dark wardrobe doors swing open, warm light spills, a new coat hangs inside with a gold tag swinging; 是新的 punches on the bar-1 downbeat; push in to the tag: 吊牌都还没剪"
+  },
+  {
+   "id": "s02_shoes",
+   "start": 6.857,
+   "end": 10.286,
+   "start_bar": 2,
+   "subject": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag 舍不得穿"
+  },
+  {
+   "id": "s03_bowls",
+   "start": 10.286,
+   "end": 13.714,
+   "start_bar": 3,
+   "subject": "Glass cabinet, a stack of good bowls with blue rims, dust motes, tag 来客人再用"
+  },
+  {
+   "id": "s04_perfume",
+   "start": 13.714,
+   "end": 17.143,
+   "start_bar": 4,
+   "subject": "Perfume bottle, cap still sealed with ribbon, tag 没开封"
+  },
+  {
+   "id": "s05_note",
+   "start": 17.143,
+   "end": 20.571,
+   "start_bar": 5,
+   "subject": "Close-up of the tag, grandma's handwriting writes itself: 留着，以后用"
+  },
+  {
+   "id": "s06_empty",
+   "start": 20.571,
+   "end": 24.0,
+   "start_bar": 6,
+   "subject": "Wide empty room: wardrobe, chair, window; the tag swings slower and stops; light dims; 以后 fades"
+  },
+  {
+   "id": "s07_mirror",
+   "start": 24.0,
+   "end": 27.429,
+   "start_bar": 7,
+   "subject": "An oval mirror turns toward the viewer: 可我们自己呢？"
+  },
+  {
+   "id": "s08_dress",
+   "start": 27.429,
+   "end": 30.857,
+   "start_bar": 8,
+   "subject": "A dress on a hanger, tag 等瘦了"
+  },
+  {
+   "id": "s09_place",
+   "start": 30.857,
+   "end": 34.286,
+   "start_bar": 9,
+   "subject": "A train ticket over a map; route line draws to a pin; tag 等有空"
+  },
+  {
+   "id": "s10_gift",
+   "start": 34.286,
+   "end": 37.714,
+   "start_bar": 10,
+   "subject": "A gift box addressed 给自己, tag 等以后"
+  },
+  {
+   "id": "s11_tagrain",
+   "start": 37.714,
+   "end": 41.143,
+   "start_bar": 11,
+   "subject": "Tags rain down on each beat and pile up: 等发工资 / 等忙完这阵 / 等孩子大了 / 等退休 ..."
+  },
+  {
+   "id": "s12_eat_wear_use",
+   "start": 41.143,
+   "end": 48.0,
+   "start_bar": 12,
+   "subject": "Three huge serif characters 吃 / 穿 / 用 slam in on beats, each with a line icon and a 舍不得 seal"
+  },
+  {
+   "id": "s13_ledger",
+   "start": 48.0,
+   "end": 51.429,
+   "start_bar": 14,
+   "subject": "A savings passbook; digits roll up; 省下的 ≠ 钱 — digits dissolve"
+  },
+  {
+   "id": "s14_lifetag",
+   "start": 51.429,
+   "end": 61.714,
+   "start_bar": 15,
+   "subject": "Giant tag 一生: price 无价 struck through in gold, red seal 廉价 slams; then 最好的→以后 / 最差的→今天"
+  },
+  {
+   "id": "s15_path",
+   "start": 61.714,
+   "end": 68.571,
+   "start_bar": 18,
+   "subject": "A gold thread runs from 今天 into depth toward a far rocking chair 老了; it snaps halfway; the far end fades"
+  },
+  {
+   "id": "s16_curtain",
+   "start": 68.571,
+   "end": 75.429,
+   "start_bar": 20,
+   "subject": "Stage curtain falls from the top (落幕) and closes to black; near silence"
+  },
+  {
+   "id": "s17_everyday",
+   "start": 75.429,
+   "end": 82.286,
+   "start_bar": 22,
+   "subject": "From black a single line 一辈子 draws across; on 每一天 it breaks into day ticks; dawn warmth begins; repeated 每一天 typography"
+  },
+  {
+   "id": "s18_snip",
+   "start": 82.286,
+   "end": 85.714,
+   "start_bar": 24,
+   "subject": "Scissors snip the dress tag; the tag falls; dress swings; 今天就穿"
+  },
+  {
+   "id": "s19_go",
+   "start": 85.714,
+   "end": 89.143,
+   "start_bar": 25,
+   "subject": "The ticket gets a stamp 今天出发; route line runs"
+  },
+  {
+   "id": "s20_use",
+   "start": 89.143,
+   "end": 92.571,
+   "start_bar": 26,
+   "subject": "Table set with the good bowls, steam rises; the perfume is sprayed (mist): 好东西今天就用"
+  },
+  {
+   "id": "s21_calendar",
+   "start": 92.571,
+   "end": 96.0,
+   "start_bar": 27,
+   "subject": "Tear-off calendar pages fly off on every beat: 别再等以后了"
+  },
+  {
+   "id": "s22_today",
+   "start": 96.0,
+   "end": 102.857,
+   "start_bar": 28,
+   "subject": "On cream paper a new tag writes 今天 in handwriting: 就是你一直在等的那个以后"
+  },
+  {
+   "id": "s23_end",
+   "start": 102.857,
+   "end": 108.343,
+   "start_bar": 30,
+   "subject": "End card 别等以后 / 过好的不是一辈子，而是每一天"
+  }
+ ],
+ "lines": [
+  {
+   "id": "H1",
+   "start": 0.3,
+   "slot_end": 3.214,
+   "text": "最扎心的遗物，不是旧东西，",
+   "delivery": "低沉、轻声、克制，像在讲一个秘密",
+   "caption": true
+  },
+  {
+   "id": "H2",
+   "start": 3.429,
+   "slot_end": 4.414,
+   "text": "是新的。",
+   "delivery": "停顿后一字一顿，轻轻落下",
+   "caption": false
+  },
+  {
+   "id": "H3",
+   "start": 4.629,
+   "slot_end": 6.857,
+   "text": "吊牌，都还没剪。",
+   "delivery": "平静，带一点哽咽",
+   "caption": true
+  },
+  {
+   "id": "L01",
+   "start": 7.071,
+   "slot_end": 10.286,
+   "text": "舍不得穿的皮鞋，",
+   "delivery": "温柔，回忆的语气",
+   "caption": true
+  },
+  {
+   "id": "L02",
+   "start": 10.457,
+   "slot_end": 13.714,
+   "text": "等来客人才用的好碗，",
+   "delivery": "温柔，回忆的语气",
+   "caption": true
+  },
+  {
+   "id": "L03",
+   "start": 13.886,
+   "slot_end": 17.143,
+   "text": "还有一瓶，从来没开过的香水。",
+   "delivery": "温柔，略放慢",
+   "caption": true
+  },
+  {
+   "id": "L04",
+   "start": 17.357,
+   "slot_end": 20.571,
+   "text": "她总说：留着，以后用。",
+   "delivery": "模仿老人的口吻，温和慈祥",
+   "caption": false
+  },
+  {
+   "id": "L05",
+   "start": 20.871,
+   "slot_end": 24.0,
+   "text": "可那个以后，她没等到。",
+   "delivery": "低沉，停顿，惋惜",
+   "caption": true
+  },
+  {
+   "id": "L06",
+   "start": 24.171,
+   "slot_end": 27.429,
+   "text": "我们总笑她太省。可我们自己呢？",
+   "delivery": "先轻笑般，再转为认真的反问",
+   "caption": true
+  },
+  {
+   "id": "L07",
+   "start": 27.6,
+   "slot_end": 30.857,
+   "text": "等瘦了再穿的裙子，",
+   "delivery": "自然，像跟朋友聊天",
+   "caption": true
+  },
+  {
+   "id": "L08",
+   "start": 31.029,
+   "slot_end": 34.286,
+   "text": "等有空再去的地方，",
+   "delivery": "自然，像跟朋友聊天",
+   "caption": true
+  },
+  {
+   "id": "L09",
+   "start": 34.457,
+   "slot_end": 37.714,
+   "text": "等以后，再对自己好一点。",
+   "delivery": "自然，略带自嘲",
+   "caption": true
+  },
+  {
+   "id": "L10",
+   "start": 41.229,
+   "slot_end": 42.857,
+   "text": "吃也舍不得吃，",
+   "delivery": "有节奏感，坚定",
+   "caption": false
+  },
+  {
+   "id": "L11",
+   "start": 42.943,
+   "slot_end": 44.571,
+   "text": "穿也舍不得穿，",
+   "delivery": "有节奏感，坚定",
+   "caption": false
+  },
+  {
+   "id": "L12",
+   "start": 44.657,
+   "slot_end": 48.0,
+   "text": "用也舍不得用。",
+   "delivery": "有节奏感，坚定，收住",
+   "caption": false
+  },
+  {
+   "id": "L13",
+   "start": 48.171,
+   "slot_end": 51.429,
+   "text": "省下的，其实不是钱，",
+   "delivery": "放慢，认真",
+   "caption": true
+  },
+  {
+   "id": "L14",
+   "start": 51.6,
+   "slot_end": 54.857,
+   "text": "而是自己廉价的一生。",
+   "delivery": "一字一顿，沉重有力",
+   "caption": false,
+   "speech_rate": -12
+  },
+  {
+   "id": "L15",
+   "start": 55.029,
+   "slot_end": 58.286,
+   "text": "最好的，都留给了以后；",
+   "delivery": "平静地陈述",
+   "caption": false
+  },
+  {
+   "id": "L16",
+   "start": 58.457,
+   "slot_end": 61.714,
+   "text": "最差的，给了每一个今天。",
+   "delivery": "平静地陈述，带一点心疼",
+   "caption": false
+  },
+  {
+   "id": "L17",
+   "start": 61.886,
+   "slot_end": 64.457,
+   "text": "可是，有的人，",
+   "delivery": "很轻，放慢",
+   "caption": true
+  },
+  {
+   "id": "L18",
+   "start": 64.543,
+   "slot_end": 68.571,
+   "text": "连老了的机会都没有。",
+   "delivery": "很轻，放慢，沉默感",
+   "caption": true,
+   "speech_rate": -15
+  },
+  {
+   "id": "L19",
+   "start": 68.829,
+   "slot_end": 73.286,
+   "text": "生命，随时都可能落幕。",
+   "delivery": "极轻，近乎耳语",
+   "caption": true,
+   "speech_rate": -15
+  },
+  {
+   "id": "L20",
+   "start": 75.6,
+   "slot_end": 78.857,
+   "text": "所以，我们要过好的，",
+   "delivery": "重新抬起来，温暖有力",
+   "caption": true
+  },
+  {
+   "id": "L21",
+   "start": 78.943,
+   "slot_end": 80.571,
+   "text": "不是一辈子，",
+   "delivery": "温暖有力",
+   "caption": false
+  },
+  {
+   "id": "L22",
+   "start": 80.657,
+   "slot_end": 82.286,
+   "text": "而是每一天。",
+   "delivery": "温暖，坚定，微笑感",
+   "caption": false
+  },
+  {
+   "id": "L23",
+   "start": 82.5,
+   "slot_end": 85.714,
+   "text": "喜欢的裙子，今天就穿。",
+   "delivery": "轻快，明亮",
+   "caption": true
+  },
+  {
+   "id": "L24",
+   "start": 85.886,
+   "slot_end": 89.143,
+   "text": "想去的地方，这周就去。",
+   "delivery": "轻快，明亮",
+   "caption": true
+  },
+  {
+   "id": "L25",
+   "start": 89.314,
+   "slot_end": 92.571,
+   "text": "好东西，今天就用。",
+   "delivery": "轻快，明亮",
+   "caption": true
+  },
+  {
+   "id": "L26",
+   "start": 92.829,
+   "slot_end": 96.0,
+   "text": "别再等以后了。",
+   "delivery": "温柔而肯定",
+   "caption": true
+  },
+  {
+   "id": "L27",
+   "start": 96.257,
+   "slot_end": 102.171,
+   "text": "因为今天，就是你一直在等的那个以后。",
+   "delivery": "温柔，真诚，结尾放慢",
+   "caption": false,
+   "speech_rate": -8
+  }
+ ],
+ "sfx": [
+  {
+   "id": "door_creak_00",
+   "kind": "door_creak",
+   "t": 0.086
+  },
+  {
+   "id": "light_swell_01",
+   "kind": "light_swell",
+   "t": 0.343
+  },
+  {
+   "id": "tag_tick_02",
+   "kind": "tag_tick",
+   "t": 3.429
+  },
+  {
+   "id": "hit_soft_03",
+   "kind": "hit_soft",
+   "t": 3.429
+  },
+  {
+   "id": "tag_tick_04",
+   "kind": "tag_tick",
+   "t": 5.143
+  },
+  {
+   "id": "box_lid_05",
+   "kind": "box_lid",
+   "t": 6.857
+  },
+  {
+   "id": "paper_06",
+   "kind": "paper",
+   "t": 7.114
+  },
+  {
+   "id": "glass_07",
+   "kind": "glass",
+   "t": 10.286
+  },
+  {
+   "id": "glass_clink_08",
+   "kind": "glass_clink",
+   "t": 12.0
+  },
+  {
+   "id": "bottle_09",
+   "kind": "bottle",
+   "t": 13.714
+  },
+  {
+   "id": "pen_10",
+   "kind": "pen",
+   "t": 17.314
+  },
+  {
+   "id": "tag_tick_11",
+   "kind": "tag_tick",
+   "t": 20.571
+  },
+  {
+   "id": "room_tone_12",
+   "kind": "room_tone",
+   "t": 20.571
+  },
+  {
+   "id": "whoosh_13",
+   "kind": "whoosh",
+   "t": 24.0
+  },
+  {
+   "id": "mirror_14",
+   "kind": "mirror",
+   "t": 24.086
+  },
+  {
+   "id": "tag_tick_15",
+   "kind": "tag_tick",
+   "t": 27.429
+  },
+  {
+   "id": "ticket_16",
+   "kind": "ticket",
+   "t": 30.857
+  },
+  {
+   "id": "ribbon_17",
+   "kind": "ribbon",
+   "t": 34.286
+  },
+  {
+   "id": "tag_drop_18",
+   "kind": "tag_drop",
+   "t": 37.714
+  },
+  {
+   "id": "tag_drop_19",
+   "kind": "tag_drop",
+   "t": 38.571
+  },
+  {
+   "id": "tag_drop_20",
+   "kind": "tag_drop",
+   "t": 39.429
+  },
+  {
+   "id": "tag_drop_21",
+   "kind": "tag_drop",
+   "t": 40.286
+  },
+  {
+   "id": "slam_22",
+   "kind": "slam",
+   "t": 41.143
+  },
+  {
+   "id": "slam_23",
+   "kind": "slam",
+   "t": 42.857
+  },
+  {
+   "id": "slam_24",
+   "kind": "slam",
+   "t": 44.571
+  },
+  {
+   "id": "type_roll_25",
+   "kind": "type_roll",
+   "t": 48.0
+  },
+  {
+   "id": "tag_flip_26",
+   "kind": "tag_flip",
+   "t": 51.429
+  },
+  {
+   "id": "pen_strike_27",
+   "kind": "pen_strike",
+   "t": 53.657
+  },
+  {
+   "id": "stamp_28",
+   "kind": "stamp",
+   "t": 54.343
+  },
+  {
+   "id": "thread_snap_29",
+   "kind": "thread_snap",
+   "t": 65.143
+  },
+  {
+   "id": "curtain_30",
+   "kind": "curtain",
+   "t": 70.286
+  },
+  {
+   "id": "thud_low_31",
+   "kind": "thud_low",
+   "t": 72.429
+  },
+  {
+   "id": "line_draw_32",
+   "kind": "line_draw",
+   "t": 75.429
+  },
+  {
+   "id": "chime_33",
+   "kind": "chime",
+   "t": 80.657
+  },
+  {
+   "id": "snip_34",
+   "kind": "snip",
+   "t": 82.714
+  },
+  {
+   "id": "tag_drop_35",
+   "kind": "tag_drop",
+   "t": 83.057
+  },
+  {
+   "id": "stamp_36",
+   "kind": "stamp",
+   "t": 87.0
+  },
+  {
+   "id": "spray_37",
+   "kind": "spray",
+   "t": 90.857
+  },
+  {
+   "id": "page_38",
+   "kind": "page",
+   "t": 92.571
+  },
+  {
+   "id": "page_39",
+   "kind": "page",
+   "t": 93.429
+  },
+  {
+   "id": "page_40",
+   "kind": "page",
+   "t": 94.286
+  },
+  {
+   "id": "page_41",
+   "kind": "page",
+   "t": 95.143
+  },
+  {
+   "id": "pen_42",
+   "kind": "pen",
+   "t": 96.171
+  },
+  {
+   "id": "chime_43",
+   "kind": "chime",
+   "t": 102.857
+  }
+ ]
+}

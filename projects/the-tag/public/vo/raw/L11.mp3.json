@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 7,
+    "task_id": "4deca705-e841-44e4-a432-2c0edc17a0ba",
+    "audio_duration_seconds": 1.66,
+    "sentences": [
+      {
+        "text": "穿也舍不得穿，",
+        "startTime": 0,
+        "endTime": 1.155,
+        "words": [
+          {
+            "word": "穿",
+            "startTime": 0,
+            "endTime": 0.315,
+            "confidence": 0.84240276
+          },
+          {
+            "word": "也",
+            "startTime": 0.315,
+            "endTime": 0.435,
+            "confidence": 0.7331012
+          },
+          {
+            "confidence": 0.621344,
+            "word": "舍",
+            "startTime": 0.435,
+            "endTime": 0.625
+          },
+          {
+            "word": "不",
+            "startTime": 0.625,
+            "endTime": 0.755,
+            "confidence": 0.9071918
+          },
+          {
+            "endTime": 0.885,
+            "confidence": 0.911121,
+            "word": "得",
+            "startTime": 0.755
+          },
+          {
+            "word": "穿，",
+            "startTime": 0.885,
+            "endTime": 1.155,
+            "confidence": 0.92605597
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 10,
+    "task_id": "51a676b2-23a5-43e4-85a7-3c1655108e46",
+    "audio_duration_seconds": 1.85,
+    "sentences": [
+      {
+        "text": "等来客人才用的好碗，",
+        "startTime": 0.055,
+        "endTime": 1.405,
+        "words": [
+          {
+            "endTime": 0.215,
+            "confidence": 0.70062476,
+            "word": "等",
+            "startTime": 0.055
+          },
+          {
+            "word": "来",
+            "startTime": 0.215,
+            "endTime": 0.365,
+            "confidence": 0.66720897
+          },
+          {
+            "word": "客",
+            "startTime": 0.365,
+            "endTime": 0.515,
+            "confidence": 0.8899505
+          },
+          {
+            "word": "人",
+            "startTime": 0.515,
+            "endTime": 0.655,
+            "confidence": 0.93942577
+          },
+          {
+            "startTime": 0.655,
+            "endTime": 0.815,
+            "confidence": 0.90416527,
+            "word": "才"
+          },
+          {
+            "word": "用",
+            "startTime": 0.815,
+            "endTime": 0.935,
+            "confidence": 0.9487276
+          },
+          {
+            "word": "的",
+            "startTime": 0.935,
+            "endTime": 0.995,
+            "confidence": 0.8574664
+          },
+          {
+            "confidence": 0.8806677,
+            "word": "好",
+            "startTime": 0.995,
+            "endTime": 1.225
+          },
+          {
+            "endTime": 1.405,
+            "confidence": 0.79508203,
+            "word": "碗，",
+            "startTime": 1.225
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

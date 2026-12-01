@@ -1,0 +1,41 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 4,
+    "task_id": "af9881c3-b5cb-4648-b667-f1c247b244ed",
+    "audio_duration_seconds": 1.25,
+    "sentences": [
+      {
+        "text": "是新的。",
+        "startTime": 0.065,
+        "endTime": 0.885,
+        "words": [
+          {
+            "word": "是",
+            "startTime": 0.065,
+            "endTime": 0.365,
+            "confidence": 0.81326604
+          },
+          {
+            "word": "新",
+            "startTime": 0.365,
+            "endTime": 0.655,
+            "confidence": 0.94480383
+          },
+          {
+            "word": "的。",
+            "startTime": 0.655,
+            "endTime": 0.885,
+            "confidence": 0.96765494
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 8,
+    "task_id": "95724c17-e16a-410e-b94f-806f7de9ffd7",
+    "audio_duration_seconds": 1.85,
+    "sentences": [
+      {
+        "text": "舍不得穿的皮鞋，",
+        "startTime": 0.055,
+        "endTime": 1.445,
+        "words": [
+          {
+            "startTime": 0.055,
+            "endTime": 0.345,
+            "confidence": 0.5684546,
+            "word": "舍"
+          },
+          {
+            "word": "不",
+            "startTime": 0.345,
+            "endTime": 0.475,
+            "confidence": 0.8083574
+          },
+          {
+            "word": "得",
+            "startTime": 0.475,
+            "endTime": 0.585,
+            "confidence": 0.92231154
+          },
+          {
+            "endTime": 0.765,
+            "confidence": 0.9426655,
+            "word": "穿",
+            "startTime": 0.585
+          },
+          {
+            "word": "的",
+            "startTime": 0.765,
+            "endTime": 0.855,
+            "confidence": 0.8818089
+          },
+          {
+            "word": "皮",
+            "startTime": 0.855,
+            "endTime": 1.055,
+            "confidence": 0.97909915
+          },
+          {
+            "word": "鞋，",
+            "startTime": 1.055,
+            "endTime": 1.445,
+            "confidence": 0.85939974
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

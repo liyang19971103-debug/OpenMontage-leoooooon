@@ -1,0 +1,108 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 15,
+    "task_id": "9f251017-c912-498f-9719-68fa5cbf753d",
+    "audio_duration_seconds": 3.84,
+    "sentences": [
+      {
+        "text": "我们总笑她太省。",
+        "startTime": 0.175,
+        "endTime": 1.215,
+        "words": [
+          {
+            "word": "我",
+            "startTime": 0.175,
+            "endTime": 0.225,
+            "confidence": 0.6446354
+          },
+          {
+            "endTime": 0.335,
+            "confidence": 0.84541905,
+            "word": "们",
+            "startTime": 0.225
+          },
+          {
+            "word": "总",
+            "startTime": 0.335,
+            "endTime": 0.495,
+            "confidence": 0.9372832
+          },
+          {
+            "word": "笑",
+            "startTime": 0.495,
+            "endTime": 0.665,
+            "confidence": 0.9154059
+          },
+          {
+            "confidence": 0.8977224,
+            "word": "她",
+            "startTime": 0.665,
+            "endTime": 0.785
+          },
+          {
+            "word": "太",
+            "startTime": 0.785,
+            "endTime": 0.995,
+            "confidence": 0.9730155
+          },
+          {
+            "word": "省。",
+            "startTime": 0.995,
+            "endTime": 1.215,
+            "confidence": 0.7936916
+          }
+        ]
+      },
+      {
+        "text": "可我们自己呢？",
+        "startTime": 2.6050417,
+        "endTime": 3.4950418,
+        "words": [
+          {
+            "confidence": 0.47272888,
+            "word": "可",
+            "startTime": 2.6050417,
+            "endTime": 2.7150416
+          },
+          {
+            "word": "我",
+            "startTime": 2.7150416,
+            "endTime": 2.7950416,
+            "confidence": 0.69576955
+          },
+          {
+            "word": "们",
+            "startTime": 2.7950416,
+            "endTime": 2.9050417,
+            "confidence": 0.823648
+          },
+          {
+            "endTime": 3.0650415,
+            "confidence": 0.91203576,
+            "word": "自",
+            "startTime": 2.9050417
+          },
+          {
+            "confidence": 0.984172,
+            "word": "己",
+            "startTime": 3.0650415,
+            "endTime": 3.2650418
+          },
+          {
+            "endTime": 3.4950418,
+            "confidence": 0.9742135,
+            "word": "呢？",
+            "startTime": 3.2650418
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

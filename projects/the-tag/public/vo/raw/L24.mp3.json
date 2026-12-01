@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 11,
+    "task_id": "78f3394f-92d6-4e80-b444-761abe020a73",
+    "audio_duration_seconds": 2.26,
+    "sentences": [
+      {
+        "text": "想去的地方，这周就去。",
+        "startTime": 0,
+        "endTime": 1.845,
+        "words": [
+          {
+            "endTime": 0.285,
+            "confidence": 0.86606324,
+            "word": "想",
+            "startTime": 0
+          },
+          {
+            "word": "去",
+            "startTime": 0.285,
+            "endTime": 0.435,
+            "confidence": 0.97837365
+          },
+          {
+            "word": "的",
+            "startTime": 0.435,
+            "endTime": 0.525,
+            "confidence": 0.9578886
+          },
+          {
+            "confidence": 0.97285753,
+            "word": "地",
+            "startTime": 0.525,
+            "endTime": 0.645
+          },
+          {
+            "word": "方，",
+            "startTime": 0.645,
+            "endTime": 0.885,
+            "confidence": 0.97043496
+          },
+          {
+            "word": "这",
+            "startTime": 1.215,
+            "endTime": 1.385,
+            "confidence": 0.9698348
+          },
+          {
+            "startTime": 1.385,
+            "endTime": 1.505,
+            "confidence": 0.73648065,
+            "word": "周"
+          },
+          {
+            "word": "就",
+            "startTime": 1.505,
+            "endTime": 1.615,
+            "confidence": 0.9764409
+          },
+          {
+            "word": "去。",
+            "startTime": 1.615,
+            "endTime": 1.845,
+            "confidence": 0.89726275
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

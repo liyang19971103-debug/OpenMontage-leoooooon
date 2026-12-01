@@ -1,0 +1,266 @@
+{
+ "version": "1.0",
+ "project_id": "the-tag",
+ "decisions": [
+  {
+   "decision_id": "d-000",
+   "stage": "research",
+   "category": "approval_policy",
+   "subject": "Full-run pre-authorization",
+   "options_considered": [
+    {
+     "option_id": "preauth",
+     "label": "Agent decides every gate up to render",
+     "score": 1.0,
+     "reason": "User: 中间我不会做任何的决策参与…计划也由你自己出，直到做到需要渲染那一步"
+    }
+   ],
+   "selected": "preauth",
+   "reason": "User explicitly pre-authorized all creative/production decisions; user renders the final locally.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 1.0
+  },
+  {
+   "decision_id": "d-001",
+   "stage": "proposal",
+   "category": "concept_selection",
+   "subject": "Concept",
+   "options_considered": [
+    {
+     "option_id": "tag",
+     "label": "《别等以后》— 吊牌 (the price tag still on)",
+     "score": 0.95,
+     "reason": "Literal object everyone has seen at a grandparent's home; carries setup → payoff (cut the tag)"
+    },
+    {
+     "option_id": "ledger",
+     "label": "人生账本 — life as a savings ledger",
+     "score": 0.6,
+     "reason": "",
+     "rejected_because": "abstract; viewer must decode the metaphor"
+    },
+    {
+     "option_id": "candle",
+     "label": "蜡烛 — a burning candle as lifetime",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "cliché; no resonance hook in the first 4 s"
+    },
+    {
+     "option_id": "calendar",
+     "label": "撕日历 — tear-off calendar countdown",
+     "score": 0.55,
+     "reason": "",
+     "rejected_because": "kept only as one beat (s21)"
+    }
+   ],
+   "selected": "tag",
+   "reason": "Strongest 0–4 s hook (最扎心的遗物不是旧东西，是新的), resonance first, every visual literal.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-002",
+   "stage": "proposal",
+   "category": "render_runtime_selection",
+   "subject": "Composition runtime",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "Remotion (atelier)",
+     "score": 0.9,
+     "reason": "Frame-exact beat locking from a generated data grid; the user already renders Remotion atelier projects locally (insomnia-paradox)"
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "HyperFrames (HTML/GSAP)",
+     "score": 0.75,
+     "reason": "Great kinetic type",
+     "rejected_because": "user's proven local render path is Remotion; keeps one toolchain"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "FFmpeg",
+     "score": 0.1,
+     "reason": "",
+     "rejected_because": "cannot author motion graphics"
+    }
+   ],
+   "selected": "remotion",
+   "reason": "Beat-locked micro-animation needs per-frame math; Remotion atelier is the user's working local path.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-003",
+   "stage": "proposal",
+   "category": "composition_mode",
+   "subject": "Authoring mode",
+   "options_considered": [
+    {
+     "option_id": "atelier",
+     "label": "Atelier (hand-authored)",
+     "score": 0.95,
+     "reason": "Hero emotional short; must look one-off"
+    },
+    {
+     "option_id": "templated",
+     "label": "Stock cut.types",
+     "score": 0.2,
+     "reason": "",
+     "rejected_because": "generic look"
+    }
+   ],
+   "selected": "atelier",
+   "reason": "Hero piece; reuse engine knowledge + 素材库 techniques, not stock components.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-004",
+   "stage": "proposal",
+   "category": "voice_selection",
+   "subject": "Narration TTS provider",
+   "options_considered": [
+    {
+     "option_id": "doubao3_ruyayichen",
+     "label": "Doubao Seed-TTS 3.0 · multi_male_ruyayichen_v3 (儒雅逸辰)",
+     "score": 0.9,
+     "reason": "Mature, refined male voice suits a late-night 情感 monologue; per-line delivery instructions"
+    },
+    {
+     "option_id": "doubao3_vv",
+     "label": "Doubao 3.0 · multi_female_vv_v3",
+     "score": 0.8,
+     "reason": "Warm female alternative (one flag: --voice)"
+    },
+    {
+     "option_id": "doubao3_wennuanahu",
+     "label": "Doubao 3.0 · multi_male_wennuanahu_v3 (温暖阿虎)",
+     "score": 0.75,
+     "reason": "Warmer, younger"
+    }
+   ],
+   "selected": "doubao3_ruyayichen",
+   "reason": "Synthesized here through the connected Volcengine credential; re-voice locally with --voice.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-005",
+   "stage": "proposal",
+   "category": "music_source",
+   "subject": "Score",
+   "options_considered": [
+    {
+     "option_id": "c09",
+     "label": "Pixabay · Sad Soul Hip Hop (AlexGrohl), 70 BPM",
+     "score": 0.92,
+     "reason": "Strongest beat pulse of 42 analysed tracks (5.3×), soul-sad harmony, built-in 4-bar drumless breakdown at 68.7 s"
+    },
+    {
+     "option_id": "c22",
+     "label": "Pixabay · Lofi Polaroids (FASSounds), 86 BPM",
+     "score": 0.7,
+     "reason": "Lofi with break",
+     "rejected_because": "weaker pulse, lighter emotion"
+    },
+    {
+     "option_id": "c00",
+     "label": "Pixabay · Emotional Piano (AtlasAudio)",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "no drums → no 律动"
+    },
+    {
+     "option_id": "synth",
+     "label": "Procedural score (synth_music.py style)",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "lower production quality than a produced track"
+    }
+   ],
+   "selected": "c09",
+   "reason": "Film t=0 = music bar 2 so drums enter at 6.86 s right after the hook; breakdown carries the mortality beat.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "proposal",
+   "category": "playbook_override",
+   "subject": "Art direction",
+   "options_considered": [
+    {
+     "option_id": "dark_line_gold",
+     "label": "暗底线描 + gold tag, night→dawn palette arc",
+     "score": 0.9,
+     "reason": "Library card reference:firewater-dark-line-style + MotionGit 线稿故事; elegant without photo assets (no image/video gen configured)"
+    },
+    {
+     "option_id": "photo_collage",
+     "label": "Film-photo collage (时光碎片)",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "needs photographic assets; 0/31 image providers configured"
+    }
+   ],
+   "selected": "dark_line_gold",
+   "reason": "See art-direction.md.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "script",
+   "category": "concept_selection",
+   "subject": "Hook copy (0–4 s)",
+   "options_considered": [
+    {
+     "option_id": "new",
+     "label": "最扎心的遗物，不是旧东西，是新的。",
+     "score": 1.0,
+     "reason": "共鸣+冲突+悬念 in 3.4 s; punch lands on bar-1 downbeat"
+    },
+    {
+     "option_id": "quote",
+     "label": "人如果吃也舍不得吃…",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "quote-first opens with a lecture, not recognition"
+    }
+   ],
+   "selected": "new",
+   "reason": "Resonance before argument (narrative-craft-lessons §2).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  },
+  {
+   "decision_id": "d-008",
+   "stage": "assets",
+   "category": "capability_extension",
+   "subject": "Fonts bundled offline",
+   "options_considered": [
+    {
+     "option_id": "local_subset",
+     "label": "Google Fonts subsets saved to public/fonts",
+     "score": 0.9,
+     "reason": "Render must not depend on fonts.googleapis.com (may be unreachable locally)"
+    }
+   ],
+   "selected": "local_subset",
+   "reason": "Noto Serif SC, Noto Sans SC, LXGW WenKai TC subsets for exactly the glyphs used.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.85
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 7,
+    "task_id": "a4dec474-8657-4625-b54e-a7a0fa64498e",
+    "audio_duration_seconds": 1.46,
+    "sentences": [
+      {
+        "text": "用也舍不得用。",
+        "startTime": 0.175,
+        "endTime": 0.995,
+        "words": [
+          {
+            "startTime": 0.175,
+            "endTime": 0.325,
+            "confidence": 0.6599956,
+            "word": "用"
+          },
+          {
+            "word": "也",
+            "startTime": 0.325,
+            "endTime": 0.415,
+            "confidence": 0.734987
+          },
+          {
+            "word": "舍",
+            "startTime": 0.415,
+            "endTime": 0.605,
+            "confidence": 0.713292
+          },
+          {
+            "word": "不",
+            "startTime": 0.605,
+            "endTime": 0.705,
+            "confidence": 0.9480049
+          },
+          {
+            "word": "得",
+            "startTime": 0.705,
+            "endTime": 0.855,
+            "confidence": 0.8557598
+          },
+          {
+            "word": "用。",
+            "startTime": 0.855,
+            "endTime": 0.995,
+            "confidence": 0.6355982
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

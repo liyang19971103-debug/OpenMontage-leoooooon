@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 7,
+    "task_id": "ea3a11d5-cce7-4635-a720-a234719de817",
+    "audio_duration_seconds": 1.66,
+    "sentences": [
+      {
+        "text": "吃也舍不得吃，",
+        "startTime": 0.045,
+        "endTime": 1.215,
+        "words": [
+          {
+            "endTime": 0.365,
+            "confidence": 0.882058,
+            "word": "吃",
+            "startTime": 0.045
+          },
+          {
+            "confidence": 0.82995737,
+            "word": "也",
+            "startTime": 0.365,
+            "endTime": 0.435
+          },
+          {
+            "endTime": 0.645,
+            "confidence": 0.73638976,
+            "word": "舍",
+            "startTime": 0.435
+          },
+          {
+            "confidence": 0.9398387,
+            "word": "不",
+            "startTime": 0.645,
+            "endTime": 0.775
+          },
+          {
+            "word": "得",
+            "startTime": 0.775,
+            "endTime": 0.885,
+            "confidence": 0.8331796
+          },
+          {
+            "word": "吃，",
+            "startTime": 0.885,
+            "endTime": 1.215,
+            "confidence": 0.93583643
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

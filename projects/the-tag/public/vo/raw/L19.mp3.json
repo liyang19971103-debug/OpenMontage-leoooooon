@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -15,
+    "text_length": 11,
+    "task_id": "ed5a5fa9-c2e0-4c73-974c-699f2e352e36",
+    "audio_duration_seconds": 3.58,
+    "sentences": [
+      {
+        "text": "生命，随时都可能落幕。",
+        "startTime": 0.065,
+        "endTime": 3.095,
+        "words": [
+          {
+            "startTime": 0.065,
+            "endTime": 0.395,
+            "confidence": 0.6600516,
+            "word": "生"
+          },
+          {
+            "word": "命，",
+            "startTime": 0.395,
+            "endTime": 0.455,
+            "confidence": 0.30469897
+          },
+          {
+            "word": "随",
+            "startTime": 1.375,
+            "endTime": 1.765,
+            "confidence": 0.80272096
+          },
+          {
+            "word": "时",
+            "startTime": 1.765,
+            "endTime": 2.015,
+            "confidence": 0.89105684
+          },
+          {
+            "confidence": 0.83435863,
+            "word": "都",
+            "startTime": 2.015,
+            "endTime": 2.205
+          },
+          {
+            "confidence": 0.9187239,
+            "word": "可",
+            "startTime": 2.205,
+            "endTime": 2.385
+          },
+          {
+            "endTime": 2.615,
+            "confidence": 0.94963914,
+            "word": "能",
+            "startTime": 2.385
+          },
+          {
+            "endTime": 2.795,
+            "confidence": 0.7906395,
+            "word": "落",
+            "startTime": 2.615
+          },
+          {
+            "endTime": 3.095,
+            "confidence": 0.8669446,
+            "word": "幕。",
+            "startTime": 2.795
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

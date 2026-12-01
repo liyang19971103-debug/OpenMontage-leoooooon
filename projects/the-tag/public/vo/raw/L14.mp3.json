@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -12,
+    "text_length": 10,
+    "task_id": "41afa6a5-2707-4758-a70c-4db0eebdd9ed",
+    "audio_duration_seconds": 3.94,
+    "sentences": [
+      {
+        "text": "而是自己廉价的一生。",
+        "startTime": 0.095,
+        "endTime": 3.475,
+        "words": [
+          {
+            "word": "而",
+            "startTime": 0.095,
+            "endTime": 0.215,
+            "confidence": 0.71592826
+          },
+          {
+            "word": "是",
+            "startTime": 0.215,
+            "endTime": 0.445,
+            "confidence": 0.8647109
+          },
+          {
+            "endTime": 0.685,
+            "confidence": 0.9094597,
+            "word": "自",
+            "startTime": 0.445
+          },
+          {
+            "word": "己",
+            "startTime": 0.685,
+            "endTime": 1.165,
+            "confidence": 0.9733306
+          },
+          {
+            "word": "廉",
+            "startTime": 1.885,
+            "endTime": 2.315,
+            "confidence": 0.63513374
+          },
+          {
+            "startTime": 2.315,
+            "endTime": 2.645,
+            "confidence": 0.82352585,
+            "word": "价"
+          },
+          {
+            "word": "的",
+            "startTime": 2.715,
+            "endTime": 2.845,
+            "confidence": 0.8221303
+          },
+          {
+            "confidence": 0.758318,
+            "word": "一",
+            "startTime": 2.845,
+            "endTime": 3.025
+          },
+          {
+            "word": "生。",
+            "startTime": 3.025,
+            "endTime": 3.475,
+            "confidence": 0.96405244
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

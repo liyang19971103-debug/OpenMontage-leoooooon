@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 10,
+    "task_id": "dbf83f3e-279c-460a-9682-65fd689216b5",
+    "audio_duration_seconds": 2.86,
+    "sentences": [
+      {
+        "text": "省下的，其实不是钱，",
+        "startTime": 0,
+        "endTime": 2.505,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.355,
+            "confidence": 0.81433934,
+            "word": "省"
+          },
+          {
+            "word": "下",
+            "startTime": 0.355,
+            "endTime": 0.615,
+            "confidence": 0.903756
+          },
+          {
+            "word": "的，",
+            "startTime": 0.615,
+            "endTime": 0.965,
+            "confidence": 0.9500121
+          },
+          {
+            "word": "其",
+            "startTime": 1.385,
+            "endTime": 1.645,
+            "confidence": 0.83542037
+          },
+          {
+            "word": "实",
+            "startTime": 1.645,
+            "endTime": 1.825,
+            "confidence": 0.9862093
+          },
+          {
+            "startTime": 1.825,
+            "endTime": 2.035,
+            "confidence": 0.8783565,
+            "word": "不"
+          },
+          {
+            "confidence": 0.9623786,
+            "word": "是",
+            "startTime": 2.035,
+            "endTime": 2.205
+          },
+          {
+            "word": "钱，",
+            "startTime": 2.205,
+            "endTime": 2.505,
+            "confidence": 0.9587571
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

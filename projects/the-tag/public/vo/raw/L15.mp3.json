@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 11,
+    "task_id": "558dfc45-e6cb-4f2e-bace-a6db07827ae6",
+    "audio_duration_seconds": 3.24,
+    "sentences": [
+      {
+        "text": "最好的，都留给了以后；",
+        "startTime": 0,
+        "endTime": 2.825,
+        "words": [
+          {
+            "word": "最",
+            "startTime": 0,
+            "endTime": 0.265,
+            "confidence": 0.89138156
+          },
+          {
+            "endTime": 0.485,
+            "confidence": 0.9284221,
+            "word": "好",
+            "startTime": 0.265
+          },
+          {
+            "confidence": 0.9528558,
+            "word": "的，",
+            "startTime": 0.485,
+            "endTime": 0.765
+          },
+          {
+            "word": "都",
+            "startTime": 1.745,
+            "endTime": 1.915,
+            "confidence": 0.85652137
+          },
+          {
+            "word": "留",
+            "startTime": 1.915,
+            "endTime": 2.105,
+            "confidence": 0.9554622
+          },
+          {
+            "word": "给",
+            "startTime": 2.105,
+            "endTime": 2.255,
+            "confidence": 0.9200683
+          },
+          {
+            "word": "了",
+            "startTime": 2.255,
+            "endTime": 2.415,
+            "confidence": 0.8780892
+          },
+          {
+            "endTime": 2.525,
+            "confidence": 0.76385254,
+            "word": "以",
+            "startTime": 2.415
+          },
+          {
+            "word": "后；",
+            "startTime": 2.525,
+            "endTime": 2.825,
+            "confidence": 0.9490868
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 13,
+    "task_id": "fec320e7-d7dc-47d2-8991-83672fff2a15",
+    "audio_duration_seconds": 3.48,
+    "sentences": [
+      {
+        "text": "最扎心的遗物，不是旧东西，",
+        "startTime": 0,
+        "endTime": 2.955,
+        "words": [
+          {
+            "word": "最",
+            "startTime": 0,
+            "endTime": 0.265,
+            "confidence": 0.8764163
+          },
+          {
+            "word": "扎",
+            "startTime": 0.265,
+            "endTime": 0.485,
+            "confidence": 0.8899981
+          },
+          {
+            "word": "心",
+            "startTime": 0.485,
+            "endTime": 0.655,
+            "confidence": 0.7788391
+          },
+          {
+            "word": "的",
+            "startTime": 0.655,
+            "endTime": 0.765,
+            "confidence": 0.83435166
+          },
+          {
+            "word": "遗",
+            "startTime": 0.765,
+            "endTime": 0.895,
+            "confidence": 0.7527947
+          },
+          {
+            "endTime": 1.315,
+            "confidence": 0.8353992,
+            "word": "物，",
+            "startTime": 0.895
+          },
+          {
+            "word": "不",
+            "startTime": 2.085,
+            "endTime": 2.205,
+            "confidence": 0.8164523
+          },
+          {
+            "word": "是",
+            "startTime": 2.205,
+            "endTime": 2.375,
+            "confidence": 0.92661035
+          },
+          {
+            "word": "旧",
+            "startTime": 2.375,
+            "endTime": 2.505,
+            "confidence": 0.69777215
+          },
+          {
+            "word": "东",
+            "startTime": 2.505,
+            "endTime": 2.675,
+            "confidence": 0.8778769
+          },
+          {
+            "startTime": 2.675,
+            "endTime": 2.955,
+            "confidence": 0.78613365,
+            "word": "西，"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 12,
+    "task_id": "0c64044c-91f6-4e3d-afe3-207f29218aa5",
+    "audio_duration_seconds": 2.86,
+    "sentences": [
+      {
+        "text": "最差的，给了每一个今天。",
+        "startTime": 0,
+        "endTime": 2.305,
+        "words": [
+          {
+            "word": "最",
+            "startTime": 0,
+            "endTime": 0.185,
+            "confidence": 0.9204976
+          },
+          {
+            "word": "差",
+            "startTime": 0.185,
+            "endTime": 0.405,
+            "confidence": 0.9601992
+          },
+          {
+            "word": "的，",
+            "startTime": 0.405,
+            "endTime": 0.735,
+            "confidence": 0.95862764
+          },
+          {
+            "word": "给",
+            "startTime": 1.405,
+            "endTime": 1.485,
+            "confidence": 0.72596693
+          },
+          {
+            "word": "了",
+            "startTime": 1.485,
+            "endTime": 1.595,
+            "confidence": 0.9642174
+          },
+          {
+            "startTime": 1.595,
+            "endTime": 1.745,
+            "confidence": 0.94605494,
+            "word": "每"
+          },
+          {
+            "endTime": 1.815,
+            "confidence": 0.9477246,
+            "word": "一",
+            "startTime": 1.745
+          },
+          {
+            "confidence": 0.95420915,
+            "word": "个",
+            "startTime": 1.815,
+            "endTime": 1.915
+          },
+          {
+            "endTime": 2.075,
+            "confidence": 0.86137074,
+            "word": "今",
+            "startTime": 1.915
+          },
+          {
+            "endTime": 2.305,
+            "confidence": 0.93887615,
+            "word": "天。",
+            "startTime": 2.075
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

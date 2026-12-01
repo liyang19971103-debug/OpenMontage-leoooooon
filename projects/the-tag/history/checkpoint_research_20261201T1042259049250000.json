@@ -1,0 +1,150 @@
+{
+  "version": "1.0",
+  "project_id": "the-tag",
+  "pipeline_type": "animation",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-12-01T10:42:25.904925+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "\u522b\u7b49\u4ee5\u540e\uff1a\u820d\u4e0d\u5f97\u5403\u7a7f\u7528\uff0c\u7701\u4e0b\u7684\u662f\u5ec9\u4ef7\u7684\u4e00\u751f",
+      "research_date": "2026-12-01",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "\u60c5\u611f\u53f7 quote-over-footage",
+            "source": "Douyin/Bilibili genre survey (agent knowledge)",
+            "angle": "read the quote verbatim",
+            "what_it_covers": "the words"
+          },
+          {
+            "title": "talking-head \u9e21\u6c64",
+            "source": "Douyin/Bilibili genre survey (agent knowledge)",
+            "angle": "lecture",
+            "what_it_covers": "the advice"
+          },
+          {
+            "title": "handwritten quote slideshow",
+            "source": "Douyin/Bilibili genre survey (agent knowledge)",
+            "angle": "calligraphy",
+            "what_it_covers": "the mood"
+          }
+        ],
+        "saturated_angles": [
+          "reading the quote verbatim over sunsets",
+          "\u751f\u547d\u65e0\u5e38 candle imagery"
+        ],
+        "underserved_gaps": [
+          "start from a concrete object everyone has seen (a coat with the tag still on)",
+          "visual payoff: actually cutting the tag"
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "Source quote supplied by the user (\u7f51\u7edc\u7cbe\u53e5): \u5403\u4e5f\u820d\u4e0d\u5f97\u5403\u2026\u8fc7\u597d\u7684\u4e0d\u662f\u4e00\u8f88\u5b50\uff0c\u800c\u662f\u6bcf\u4e00\u5929",
+          "source_url": "https://claude.ai/code",
+          "source_name": "user brief",
+          "credibility": "primary_source",
+          "usable_as": "script_anchor"
+        },
+        {
+          "claim": "Music c09 measures 70.00 BPM (backbeat fit residual 5 ms) with a drumless 4-bar breakdown at music 68.7\u201382.4 s",
+          "source_url": "https://pixabay.com/music/",
+          "source_name": "local analysis, music/prepare_music.py",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "structure"
+        },
+        {
+          "claim": "Of 42 analysed Pixabay candidates, c09 had the highest beat-pulse ratio (5.3\u00d7) among tracks with drums",
+          "source_url": "https://pixabay.com/music/",
+          "source_name": "local analysis",
+          "credibility": "primary_source",
+          "usable_as": "music choice"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "\u6211\u662f\u4e0d\u662f\u4e5f\u5728\u2018\u7559\u7740\u4ee5\u540e\u2019\uff1f",
+          "\u8282\u4fed\u6709\u9519\u5417\uff1f",
+          "\u600e\u6837\u624d\u7b97\u8fc7\u597d\u6bcf\u4e00\u5929\uff1f"
+        ],
+        "misconceptions": [
+          {
+            "myth": "\u8282\u4fed\u5c31\u662f\u5bf9\u672a\u6765\u8d1f\u8d23",
+            "reality": "\u628a\u6700\u597d\u7684\u90fd\u7559\u7ed9\u4ee5\u540e\uff0c\u7b49\u4e8e\u628a\u6700\u5dee\u7684\u7ed9\u4e86\u6bcf\u4e00\u4e2a\u4eca\u5929"
+          }
+        ],
+        "knowledge_level": "general"
+      },
+      "angles_discovered": [
+        {
+          "name": "\u540a\u724c",
+          "hook": "\u6700\u624e\u5fc3\u7684\u9057\u7269\uff0c\u4e0d\u662f\u65e7\u4e1c\u897f\uff0c\u662f\u65b0\u7684\u3002",
+          "type": "narrative",
+          "why_now": "evergreen; year-end \u6574\u7406/\u65ad\u820d\u79bb season"
+        },
+        {
+          "name": "\u4eba\u751f\u8d26\u672c",
+          "hook": "\u4f60\u8fd9\u8f88\u5b50\uff0c\u5b58\u4e0b\u4e86\u4ec0\u4e48\uff1f",
+          "type": "contrarian",
+          "why_now": "year-end bookkeeping"
+        },
+        {
+          "name": "\u6495\u65e5\u5386",
+          "hook": "\u8fd9\u672c\u65e5\u5386\uff0c\u4f60\u8fd8\u5269\u591a\u5c11\u9875\uff1f",
+          "type": "evergreen",
+          "why_now": "new-year calendars"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ows269ELo/",
+          "title": "\u7d20\u6750\u5e93 card reference:firewater-dark-line-style (\u6697\u5e95\u7ebf\u63cf\u77e5\u8bc6\u52a8\u753b)",
+          "used_for": "palette + linework language",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://motiongit.com/@fangcs/0109010001-line-story",
+          "title": "\u7d20\u6750\u5e93 card motion:560983 MotionGit \u7ebf\u7a3f\u6545\u4e8b",
+          "used_for": "self-drawing gold line idea",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://github.com/codrops/ScrollBlurTypography",
+          "title": "Codrops Scroll Blur Typography (\u7d20\u6750\u5e93 Codrops card)",
+          "used_for": "per-character blur reveal, ported to frame time",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://github.com/codrops/TypeShuffleAnimation",
+          "title": "Codrops Type Shuffle Animation",
+          "used_for": "passbook digit shuffle",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://github.com/codrops/RepetitiveTypography",
+          "title": "Codrops Repetitive Typography",
+          "used_for": "\u6bcf\u4e00\u5929 stacked repetition",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://atlas.letz.ai/effect/film-grain",
+          "title": "LetzAI Atlas film grain / halation / light leaks (\u7d20\u6750\u5e93 atlas cards)",
+          "used_for": "texture + lens look",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://pixabay.com/music/",
+          "title": "Pixabay \u00b7 Sad Soul Hip Hop (AlexGrohl)",
+          "used_for": "score",
+          "reliability": "primary"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 9,
+    "task_id": "4665e593-2f13-425e-a742-ccc7905bfee6",
+    "audio_duration_seconds": 1.66,
+    "sentences": [
+      {
+        "text": "等有空再去的地方，",
+        "startTime": 0,
+        "endTime": 1.245,
+        "words": [
+          {
+            "confidence": 0.8094103,
+            "word": "等",
+            "startTime": 0,
+            "endTime": 0.135
+          },
+          {
+            "word": "有",
+            "startTime": 0.135,
+            "endTime": 0.275,
+            "confidence": 0.93713015
+          },
+          {
+            "endTime": 0.455,
+            "confidence": 0.9771216,
+            "word": "空",
+            "startTime": 0.275
+          },
+          {
+            "word": "再",
+            "startTime": 0.455,
+            "endTime": 0.575,
+            "confidence": 0.9600625
+          },
+          {
+            "word": "去",
+            "startTime": 0.575,
+            "endTime": 0.735,
+            "confidence": 0.9562571
+          },
+          {
+            "word": "的",
+            "startTime": 0.735,
+            "endTime": 0.825,
+            "confidence": 0.9409243
+          },
+          {
+            "word": "地",
+            "startTime": 0.825,
+            "endTime": 0.945,
+            "confidence": 0.96811944
+          },
+          {
+            "startTime": 0.945,
+            "endTime": 1.245,
+            "confidence": 0.96121234,
+            "word": "方，"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

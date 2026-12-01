@@ -1,0 +1,53 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 6,
+    "task_id": "b66a81e5-e0ef-432b-a20b-e087d46e0111",
+    "audio_duration_seconds": 1.06,
+    "sentences": [
+      {
+        "text": "不是一辈子，",
+        "startTime": 0,
+        "endTime": 0.745,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.105,
+            "confidence": 0.8814826,
+            "word": "不"
+          },
+          {
+            "word": "是",
+            "startTime": 0.105,
+            "endTime": 0.285,
+            "confidence": 0.8785354
+          },
+          {
+            "word": "一",
+            "startTime": 0.285,
+            "endTime": 0.365,
+            "confidence": 0.8670986
+          },
+          {
+            "word": "辈",
+            "startTime": 0.365,
+            "endTime": 0.545,
+            "confidence": 0.92020106
+          },
+          {
+            "word": "子，",
+            "startTime": 0.545,
+            "endTime": 0.745,
+            "confidence": 0.8676791
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

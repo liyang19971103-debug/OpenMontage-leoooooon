@@ -1,0 +1,166 @@
+{
+ "version": "1.0",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "type": "animation",
+   "description": "Dark wardrobe doors swing open, warm light spills, a new coat hangs inside with a gold tag swinging; 是新的 punches on the bar-1 downbeat; push in to the tag: 吊牌都还没剪",
+   "start_seconds": 0.0,
+   "end_seconds": 6.857
+  },
+  {
+   "id": "s02_shoes",
+   "type": "animation",
+   "description": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag 舍不得穿",
+   "start_seconds": 6.857,
+   "end_seconds": 10.286
+  },
+  {
+   "id": "s03_bowls",
+   "type": "animation",
+   "description": "Glass cabinet, a stack of good bowls with blue rims, dust motes, tag 来客人再用",
+   "start_seconds": 10.286,
+   "end_seconds": 13.714
+  },
+  {
+   "id": "s04_perfume",
+   "type": "animation",
+   "description": "Perfume bottle, cap still sealed with ribbon, tag 没开封",
+   "start_seconds": 13.714,
+   "end_seconds": 17.143
+  },
+  {
+   "id": "s05_note",
+   "type": "animation",
+   "description": "Close-up of the tag, grandma's handwriting writes itself: 留着，以后用",
+   "start_seconds": 17.143,
+   "end_seconds": 20.571
+  },
+  {
+   "id": "s06_empty",
+   "type": "animation",
+   "description": "Wide empty room: wardrobe, chair, window; the tag swings slower and stops; light dims; 以后 fades",
+   "start_seconds": 20.571,
+   "end_seconds": 24.0
+  },
+  {
+   "id": "s07_mirror",
+   "type": "animation",
+   "description": "An oval mirror turns toward the viewer: 可我们自己呢？",
+   "start_seconds": 24.0,
+   "end_seconds": 27.429
+  },
+  {
+   "id": "s08_dress",
+   "type": "animation",
+   "description": "A dress on a hanger, tag 等瘦了",
+   "start_seconds": 27.429,
+   "end_seconds": 30.857
+  },
+  {
+   "id": "s09_place",
+   "type": "animation",
+   "description": "A train ticket over a map; route line draws to a pin; tag 等有空",
+   "start_seconds": 30.857,
+   "end_seconds": 34.286
+  },
+  {
+   "id": "s10_gift",
+   "type": "animation",
+   "description": "A gift box addressed 给自己, tag 等以后",
+   "start_seconds": 34.286,
+   "end_seconds": 37.714
+  },
+  {
+   "id": "s11_tagrain",
+   "type": "animation",
+   "description": "Tags rain down on each beat and pile up: 等发工资 / 等忙完这阵 / 等孩子大了 / 等退休 ...",
+   "start_seconds": 37.714,
+   "end_seconds": 41.143
+  },
+  {
+   "id": "s12_eat_wear_use",
+   "type": "animation",
+   "description": "Three huge serif characters 吃 / 穿 / 用 slam in on beats, each with a line icon and a 舍不得 seal",
+   "start_seconds": 41.143,
+   "end_seconds": 48.0
+  },
+  {
+   "id": "s13_ledger",
+   "type": "animation",
+   "description": "A savings passbook; digits roll up; 省下的 ≠ 钱 — digits dissolve",
+   "start_seconds": 48.0,
+   "end_seconds": 51.429
+  },
+  {
+   "id": "s14_lifetag",
+   "type": "animation",
+   "description": "Giant tag 一生: price 无价 struck through in gold, red seal 廉价 slams; then 最好的→以后 / 最差的→今天",
+   "start_seconds": 51.429,
+   "end_seconds": 61.714
+  },
+  {
+   "id": "s15_path",
+   "type": "animation",
+   "description": "A gold thread runs from 今天 into depth toward a far rocking chair 老了; it snaps halfway; the far end fades",
+   "start_seconds": 61.714,
+   "end_seconds": 68.571
+  },
+  {
+   "id": "s16_curtain",
+   "type": "animation",
+   "description": "Stage curtain falls from the top (落幕) and closes to black; near silence",
+   "start_seconds": 68.571,
+   "end_seconds": 75.429
+  },
+  {
+   "id": "s17_everyday",
+   "type": "animation",
+   "description": "From black a single line 一辈子 draws across; on 每一天 it breaks into day ticks; dawn warmth begins; repeated 每一天 typography",
+   "start_seconds": 75.429,
+   "end_seconds": 82.286
+  },
+  {
+   "id": "s18_snip",
+   "type": "animation",
+   "description": "Scissors snip the dress tag; the tag falls; dress swings; 今天就穿",
+   "start_seconds": 82.286,
+   "end_seconds": 85.714
+  },
+  {
+   "id": "s19_go",
+   "type": "animation",
+   "description": "The ticket gets a stamp 今天出发; route line runs",
+   "start_seconds": 85.714,
+   "end_seconds": 89.143
+  },
+  {
+   "id": "s20_use",
+   "type": "animation",
+   "description": "Table set with the good bowls, steam rises; the perfume is sprayed (mist): 好东西今天就用",
+   "start_seconds": 89.143,
+   "end_seconds": 92.571
+  },
+  {
+   "id": "s21_calendar",
+   "type": "animation",
+   "description": "Tear-off calendar pages fly off on every beat: 别再等以后了",
+   "start_seconds": 92.571,
+   "end_seconds": 96.0
+  },
+  {
+   "id": "s22_today",
+   "type": "animation",
+   "description": "On cream paper a new tag writes 今天 in handwriting: 就是你一直在等的那个以后",
+   "start_seconds": 96.0,
+   "end_seconds": 102.857
+  },
+  {
+   "id": "s23_end",
+   "type": "animation",
+   "description": "End card 别等以后 / 过好的不是一辈子，而是每一天",
+   "start_seconds": 102.857,
+   "end_seconds": 108.343
+  }
+ ]
+}

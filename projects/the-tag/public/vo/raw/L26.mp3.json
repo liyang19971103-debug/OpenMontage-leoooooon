@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 7,
+    "task_id": "8a82039b-f1c0-4447-8330-cd8707ca6b85",
+    "audio_duration_seconds": 1.27,
+    "sentences": [
+      {
+        "text": "别再等以后了。",
+        "startTime": 0,
+        "endTime": 0.965,
+        "words": [
+          {
+            "word": "别",
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.64548564
+          },
+          {
+            "word": "再",
+            "startTime": 0.155,
+            "endTime": 0.295,
+            "confidence": 0.880471
+          },
+          {
+            "confidence": 0.87299716,
+            "word": "等",
+            "startTime": 0.295,
+            "endTime": 0.435
+          },
+          {
+            "word": "以",
+            "startTime": 0.435,
+            "endTime": 0.545,
+            "confidence": 0.82513374
+          },
+          {
+            "startTime": 0.545,
+            "endTime": 0.775,
+            "confidence": 0.94850373,
+            "word": "后"
+          },
+          {
+            "startTime": 0.775,
+            "endTime": 0.965,
+            "confidence": 0.89258534,
+            "word": "了。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

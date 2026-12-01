@@ -29,6 +29,8 @@ tests/qa/output/
 projects/*
 !projects/《温差》/
 !projects/insomnia-paradox/
+!projects/the-tag/
+projects/the-tag/renders/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even

@@ -1,0 +1,53 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 6,
+    "task_id": "a38c8cb5-5944-4ae3-8cd2-afda11367d3c",
+    "audio_duration_seconds": 1.46,
+    "sentences": [
+      {
+        "text": "而是每一天。",
+        "startTime": 0.045,
+        "endTime": 1.015,
+        "words": [
+          {
+            "word": "而",
+            "startTime": 0.045,
+            "endTime": 0.115,
+            "confidence": 0.87699765
+          },
+          {
+            "confidence": 0.9588303,
+            "word": "是",
+            "startTime": 0.115,
+            "endTime": 0.335
+          },
+          {
+            "word": "每",
+            "startTime": 0.335,
+            "endTime": 0.565,
+            "confidence": 0.9465543
+          },
+          {
+            "word": "一",
+            "startTime": 0.595,
+            "endTime": 0.705,
+            "confidence": 0.96152806
+          },
+          {
+            "word": "天。",
+            "startTime": 0.705,
+            "endTime": 1.015,
+            "confidence": 0.96344066
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

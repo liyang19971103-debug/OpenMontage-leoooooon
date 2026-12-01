@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 11,
+    "task_id": "0d63dc6f-9e0f-4a3f-91ba-04b0f0571795",
+    "audio_duration_seconds": 3.24,
+    "sentences": [
+      {
+        "text": "她总说：留着，以后用。",
+        "startTime": 0,
+        "endTime": 2.715,
+        "words": [
+          {
+            "endTime": 0.195,
+            "confidence": 0.93346715,
+            "word": "她",
+            "startTime": 0
+          },
+          {
+            "confidence": 0.8658499,
+            "word": "总",
+            "startTime": 0.195,
+            "endTime": 0.395
+          },
+          {
+            "word": "说：",
+            "startTime": 0.395,
+            "endTime": 0.425,
+            "confidence": 0.15119413
+          },
+          {
+            "word": "留",
+            "startTime": 1.225,
+            "endTime": 1.515,
+            "confidence": 0.87766606
+          },
+          {
+            "startTime": 1.515,
+            "endTime": 1.655,
+            "confidence": 0.7992141,
+            "word": "着，"
+          },
+          {
+            "word": "以",
+            "startTime": 2.065,
+            "endTime": 2.285,
+            "confidence": 0.8371201
+          },
+          {
+            "word": "后",
+            "startTime": 2.285,
+            "endTime": 2.605,
+            "confidence": 0.9546124
+          },
+          {
+            "confidence": 0.65142274,
+            "word": "用。",
+            "startTime": 2.605,
+            "endTime": 2.715
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
