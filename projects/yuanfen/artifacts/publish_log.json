@@ -1,0 +1,17 @@
+{
+ "version": "1.0",
+ "status": "kit_ready",
+ "covers": {
+  "recommended": "A_bridge_burn",
+  "files": [
+   "covers/A_bridge_burn_3x4",
+   "covers/A_bridge_burn_4x3",
+   "covers/B_board_thread_3x4",
+   "covers/B_board_thread_4x3",
+   "covers/C_shizairenwei_3x4",
+   "covers/C_shizairenwei_4x3"
+  ]
+ },
+ "title_recommended": "相遇那一刻，缘分就用完了",
+ "copy": "covers/README.md"
+}

@@ -1,7 +1,9 @@
 # 《相遇那一刻，缘分就用完了》: 16:9 · 90 s · Remotion atelier
 
-Status: **render-ready.** Picture, score, SFX, captions and fonts are all in this folder. The narration is synthesized on
-your machine with your Doubao voice. Then you render.
+Status: **done.** The final cut was rendered locally: 1920×1080, 30 fps, 90.0 s, −15.8 LUFS, with 31 Doubao 3.0
+narration lines (only L20 is sped up, ×1.13). The publish kit (3 cover directions in 3:4 and 4:3, titles, captions
+and hashtags) is in [`covers/`](covers/README.md). Render and publish records are in `artifacts/render_report.json`
+and `artifacts/publish_log.json`.
 
 ## On your machine (from the repo root)
 
