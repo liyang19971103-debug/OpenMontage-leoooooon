@@ -21,7 +21,7 @@ Every image is a literal picture of the line being spoken, so the film reads wit
 ## Library reuse (local/素材库(motion))
 | card | used as |
 |---|---|
-| motion:112052 水墨书法标题卡 | `BrushTitle` + `Seal` (all titles; 事在人为 at 76 s) |
+| motion:112052 水墨书法标题卡 | `BrushTitle` + `Seal` (all titles; 事在人为 at 68 s) |
 | motion:394243 宣纸手卷 · 品牌叙事 | S07 hand-scroll unroll, painted half and blank half (留白) |
 | motion:878 面板擦除 · 墨色竖条 | ink-bar wipe into the drop (36 s) |
 | atlas:ink-bleed 墨水洇开 | ink-blot and paper-wash cuts (6 / 18 / 28 / 62 / 76 s) |
