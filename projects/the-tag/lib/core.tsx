@@ -103,16 +103,31 @@ const FONTS: [string, string, string][] = [
   ["TagSans", "fonts/sans-400.woff2", "400"],
 ];
 let fontsRequested = false;
+const withTimeout = <T,>(p: Promise<T>, ms: number, label: string) =>
+  new Promise<T | undefined>((res) => {
+    const id = setTimeout(() => { console.warn(`[the-tag] font timeout: ${label}`); res(undefined); }, ms);
+    p.then((v) => { clearTimeout(id); res(v); }).catch((e) => { clearTimeout(id); console.warn(`[the-tag] font failed: ${label}`, e); res(undefined); });
+  });
+/**
+ * Loads the bundled font subsets. Fonts are fetched as bytes and registered from an
+ * ArrayBuffer (no URL-based @font-face loading, which hung on some macOS Chrome builds).
+ * Each font has a 10 s budget and the render lock is ALWAYS released; on failure the
+ * CSS stacks fall back to system CJK fonts (Songti SC / PingFang SC / Noto).
+ */
 export const ensureFonts = () => {
   if (fontsRequested || typeof document === "undefined") return;
   fontsRequested = true;
-  const h = delayRender("fonts");
-  Promise.all(
-    FONTS.map(([fam, file, weight]) => {
-      const f = new FontFace(fam, `url(${staticFile(file)}) format('woff2')`, { weight });
-      return f.load().then((ff) => (document as any).fonts.add(ff)).catch(() => undefined);
-    }),
-  ).then(() => continueRender(h));
+  const h = delayRender("fonts", { timeoutInMilliseconds: 60000 });
+  const loadOne = ([fam, file, weight]: [string, string, string]) =>
+    withTimeout(
+      fetch(staticFile(file))
+        .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.arrayBuffer(); })
+        .then((buf) => new FontFace(fam, buf, { weight }).load())
+        .then((ff) => { (document as any).fonts.add(ff); return ff; }),
+      10000,
+      `${fam} ${weight} (${file})`,
+    );
+  Promise.all(FONTS.map(loadOne)).finally(() => continueRender(h));
 };
 
 // ---------------------------------------------------------------------------
