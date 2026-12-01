@@ -23,15 +23,15 @@ Every image is a literal picture of the line being spoken, so the film reads wit
 |---|---|
 | motion:112052 水墨书法标题卡 | `BrushTitle` + `Seal` (all titles; 事在人为 at 76 s) |
 | motion:394243 宣纸手卷 · 品牌叙事 | S07 hand-scroll unroll, painted half and blank half (留白) |
-| motion:878 面板擦除 · 墨色竖条 | ink-bar wipe into the drop (44 s) |
-| atlas:ink-bleed 墨水洇开 | ink-blot and paper-wash cuts (6 / 20 / 34 / 68 / 80 s) |
+| motion:878 面板擦除 · 墨色竖条 | ink-bar wipe into the drop (36 s) |
+| atlas:ink-bleed 墨水洇开 | ink-blot and paper-wash cuts (6 / 18 / 28 / 62 / 76 s) |
 | atlas:selective-color 局部保色 | vermilion-only colour rule |
 | atlas:silhouette-animation 剪影动画 | 点景人物 figures (斗笠 / 油纸伞) |
 | atlas:cinemagraph 局部动态照片 | mist drift and ripples on otherwise still paintings |
 
 ## Motion on the music (120 BPM, 1 beat = 15 frames)
 - Taiko kicks give a global 0.8 % camera breath (`kickPulse`). Each Go stone lands exactly on a beat, with a clack SFX and an ink ripple ring.
-- Big moments sit on bar downbeats: the thread burns at 3.0 s, the strike-out at 37.0 s, the drop at 44.0 s, 约 / 让 / 等 / 改 at 48, 52, 56 and 57.5 s, 事在人为 with gong and tutti at 76.0 s, and the meeting knot with a gong at 86.0 s.
+- Big moments sit on bar downbeats: the thread burns at 3.0 s, the strike-out at 30.5 s, the drop at 36.0 s, 约 / 让 / 等 / 改 at 40, 44, 48 and 49.5 s, 事在人为 with gong and tutti at 68.0 s, and the meeting knot with a gong at 82.0 s. Long shots are broken into beat cuts or punch-ins (board labels, the four drift shots).
 - Cuts are on bar lines and covered by ink transitions.
 
 ## Composition rules

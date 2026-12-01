@@ -7,80 +7,412 @@
  "height": 1080,
  "duration_s": 90,
  "scenes": [
-  {"id": "s01_hook",    "start": 0,  "end": 6,  "subject": "Ink bridge in mist. Two tiny figures walk toward each other along a glowing vermilion thread. They touch at 3.0 s: the thread burns out from the knot to both ends, ash rises. 缘分 用完了 slams in."},
-  {"id": "s02_board",   "start": 6,  "end": 20, "subject": "Ash becomes ink rain on a Go board = 茫茫人海 (8,000,000,000). One black and one white stone land side by side. 同一年 / 同一座城 / 同一个路口 stamp in. A vermilion ensō circles the pair: 这就是缘分."},
-  {"id": "s03_drift",   "start": 20, "end": 34, "subject": "Ink river between mountains. Two small boats drift apart. Paper slips float past: 毕业快乐！常联系 (2022·06), 下次一起吃饭？, a ♡ that never gets filled in."},
-  {"id": "s04_turn",    "start": 34, "end": 44, "subject": "Calligraphy 缘尽 appears; a vermilion brush strikes it out. Flashback of the bridge in grey ink: the thread burning at the moment of meeting. 缘分，相遇即止。"},
-  {"id": "s05_moves",   "start": 44, "end": 60, "subject": "Go board, top-down. Black and white stones alternate on every beat; a vermilion brush line links them — the thread rebuilt move by move. Big labels: 约 / 让 / 等 / 改."},
-  {"id": "s06_reverse", "start": 60, "end": 68, "subject": "Moves stop. The red line un-draws backwards stone by stone, stones fade; the camera rises and the two stones are lost among the crowd of ink dots again. Mist."},
-  {"id": "s07_thesis",  "start": 68, "end": 80, "subject": "A paper hand-scroll unrolls: the bridge meeting (缘分让你们相遇). Riser. On the 76 s downbeat: ink-brush title 事在人为 sweeps in with a vermilion line and seal."},
-  {"id": "s08_outro",   "start": 80, "end": 90, "subject": "Dusk landscape, vermilion sun. The two figures walk toward each other and draw the red thread themselves as they go. End card: 想见的人，今天就去见。 + seal."}
+  {
+   "id": "s01_hook",
+   "start": 0,
+   "end": 6,
+   "subject": "Ink bridge in mist. Two tiny figures walk toward each other along a glowing vermilion thread. They touch at 3.0 s: the thread burns out from the knot to both ends, ash rises. 缘分 用完了 slams in."
+  },
+  {
+   "id": "s02_board",
+   "start": 6,
+   "end": 18,
+   "subject": "Ash becomes ink rain on a Go board = 茫茫人海 (8,000,000,000). One black and one white stone land side by side. 同一年 / 同一座城 / 同一个路口 stamp in. A vermilion ensō circles the pair: 这就是缘分."
+  },
+  {
+   "id": "s03_drift",
+   "start": 18,
+   "end": 28,
+   "subject": "Ink river between mountains. Two small boats drift apart. Paper slips float past: 毕业快乐！常联系 (2022·06), 下次一起吃饭？, a ♡ that never gets filled in."
+  },
+  {
+   "id": "s04_turn",
+   "start": 28,
+   "end": 36,
+   "subject": "Calligraphy 缘尽 appears; a vermilion brush strikes it out. Flashback of the bridge in grey ink: the thread burning at the moment of meeting. 缘分，相遇即止。"
+  },
+  {
+   "id": "s05_moves",
+   "start": 36,
+   "end": 56,
+   "subject": "Go board, top-down. Black and white stones alternate on every beat; a vermilion brush line links them — the thread rebuilt move by move. Big labels: 约 / 让 / 等 / 改."
+  },
+  {
+   "id": "s06_reverse",
+   "start": 56,
+   "end": 62,
+   "subject": "Moves stop. The red line un-draws backwards stone by stone, stones fade; the camera rises and the two stones are lost among the crowd of ink dots again. Mist."
+  },
+  {
+   "id": "s07_thesis",
+   "start": 62,
+   "end": 76,
+   "subject": "A paper hand-scroll unrolls: the bridge meeting (缘分让你们相遇). Riser. On the 76 s downbeat: ink-brush title 事在人为 sweeps in with a vermilion line and seal."
+  },
+  {
+   "id": "s08_outro",
+   "start": 76,
+   "end": 90,
+   "subject": "Dusk landscape, vermilion sun. The two figures walk toward each other and draw the red thread themselves as they go. End card: 想见的人，今天就去见。 + seal."
+  }
  ],
  "lines": [
-  {"id": "L01", "start": 0.25, "slot_end": 3.0,  "text": "相遇的那一刻，",           "delivery": "低沉、笃定，像揭开一个秘密，语速中等"},
-  {"id": "L02", "start": 3.05, "slot_end": 4.7,  "text": "缘分就用完了。",           "delivery": "一字一顿，落在“完”上，坚决"},
-  {"id": "L03", "start": 4.75, "slot_end": 5.95, "text": "那剩下的呢？",             "delivery": "轻，带一点追问的悬念"},
-
-  {"id": "L04", "start": 6.3,  "slot_end": 8.0,  "text": "八十亿人，",               "delivery": "开阔、平静"},
-  {"id": "L05", "start": 8.0,  "slot_end": 10.0, "text": "偏偏是你们，",             "delivery": "微微强调“偏偏”"},
-  {"id": "L06", "start": 10.2, "slot_end": 14.4, "text": "同一年，同一座城，同一个路口，撞见了。", "delivery": "节奏感强，三个“同一”一个比一个近"},
-  {"id": "L07", "start": 14.6, "slot_end": 16.4, "text": "这就是缘分。",             "delivery": "温柔、肯定"},
-  {"id": "L08", "start": 16.5, "slot_end": 19.9, "text": "它只做这一件事：让你们遇见。", "delivery": "平静，在“遇见”处收住"},
-
-  {"id": "L09", "start": 20.3, "slot_end": 21.9, "text": "后来呢？",                 "delivery": "停顿感，带一点叹息"},
-  {"id": "L10", "start": 22.1, "slot_end": 27.6, "text": "说好常联系的人，聊天记录停在了三年前；", "delivery": "回忆的口吻，不煽情"},
-  {"id": "L11", "start": 28.1, "slot_end": 33.6, "text": "无话不谈的朋友，现在连点个赞都要犹豫。", "delivery": "轻轻的遗憾"},
-
-  {"id": "L12", "start": 34.2, "slot_end": 36.8, "text": "我们管这叫：缘分尽了。",   "delivery": "像在复述大家的说法，略带无奈"},
-  {"id": "L13", "start": 37.0, "slot_end": 39.4, "text": "其实不是缘分尽了，",       "delivery": "转折，坚定"},
-  {"id": "L14", "start": 39.5, "slot_end": 43.8, "text": "是缘分在你们相遇那天，就已经用完了。", "delivery": "清楚、有力，点题"},
-
-  {"id": "L15", "start": 44.2, "slot_end": 47.8, "text": "相遇之后的每一步，都得靠人走。", "delivery": "起势，坚定，进入节奏"},
-  {"id": "L16", "start": 48.05,"slot_end": 51.8, "text": "有人主动约，才有下一次见面；", "delivery": "踩着节拍，干脆"},
-  {"id": "L17", "start": 52.05,"slot_end": 55.8, "text": "有人先低头，吵完架才能和好；", "delivery": "踩着节拍，干脆"},
-  {"id": "L18", "start": 56.05,"slot_end": 58.4, "text": "有人肯等，有人肯改，",     "delivery": "踩着节拍，越来越暖"},
-  {"id": "L19", "start": 58.45,"slot_end": 59.95,"text": "才走得长久。",             "delivery": "落下来，稳"},
-
-  {"id": "L20", "start": 60.3, "slot_end": 63.7, "text": "可要是一个不回，一个不问，", "delivery": "放慢，变冷"},
-  {"id": "L21", "start": 63.9, "slot_end": 67.8, "text": "再深的缘分，也会散在人海里。", "delivery": "轻，像散开的雾"},
-
-  {"id": "L22", "start": 68.3, "slot_end": 69.6, "text": "所以，",                   "delivery": "停一下，收"},
-  {"id": "L23", "start": 69.8, "slot_end": 72.9, "text": "缘分让你们相遇，",         "delivery": "温和、笃定"},
-  {"id": "L24", "start": 73.1, "slot_end": 74.9, "text": "剩下的，",                 "delivery": "蓄力，留白"},
-  {"id": "L25", "start": 76.0, "slot_end": 79.2, "text": "都是事在人为。",           "delivery": "全片最重的一句，一字一字落下"},
-
-  {"id": "L26", "start": 80.4, "slot_end": 83.8, "text": "想见的人，别等缘分，",     "delivery": "温暖，像对朋友说"},
-  {"id": "L27", "start": 84.0, "slot_end": 86.4, "text": "今天就去见。",             "delivery": "轻快、肯定，收尾"}
+  {
+   "id": "L01",
+   "start": 0.25,
+   "slot_end": 3.0,
+   "text": "相遇的那一刻，",
+   "delivery": "低沉、笃定，像揭开一个秘密，语速中等"
+  },
+  {
+   "id": "L02",
+   "start": 3.05,
+   "slot_end": 4.7,
+   "text": "缘分就用完了。",
+   "delivery": "一字一顿，落在“完”上，坚决"
+  },
+  {
+   "id": "L03",
+   "start": 4.75,
+   "slot_end": 5.95,
+   "text": "那剩下的呢？",
+   "delivery": "轻，带一点追问的悬念"
+  },
+  {
+   "id": "L04",
+   "start": 6.2,
+   "slot_end": 7.5,
+   "text": "八十亿人，",
+   "delivery": "开阔、平静"
+  },
+  {
+   "id": "L05",
+   "start": 7.55,
+   "slot_end": 9.0,
+   "text": "偏偏是你们，",
+   "delivery": "微微强调“偏偏”"
+  },
+  {
+   "id": "L06",
+   "start": 9.1,
+   "slot_end": 12.9,
+   "text": "同一年，同一座城，同一个路口，撞见了。",
+   "delivery": "节奏感强，三个“同一”一个比一个近"
+  },
+  {
+   "id": "L07",
+   "start": 13.0,
+   "slot_end": 14.3,
+   "text": "这就是缘分。",
+   "delivery": "温柔、肯定"
+  },
+  {
+   "id": "L08",
+   "start": 14.4,
+   "slot_end": 17.9,
+   "text": "它只做这一件事：让你们遇见。",
+   "delivery": "平静，在“遇见”处收住"
+  },
+  {
+   "id": "L09",
+   "start": 18.1,
+   "slot_end": 19.2,
+   "text": "后来呢？",
+   "delivery": "停顿感，带一点叹息"
+  },
+  {
+   "id": "L10",
+   "start": 19.3,
+   "slot_end": 23.7,
+   "text": "说好常联系的人，聊天记录停在了三年前；",
+   "delivery": "回忆的口吻，不煽情"
+  },
+  {
+   "id": "L11",
+   "start": 23.8,
+   "slot_end": 27.95,
+   "text": "无话不谈的朋友，现在连点个赞都要犹豫。",
+   "delivery": "轻轻的遗憾"
+  },
+  {
+   "id": "L12",
+   "start": 28.1,
+   "slot_end": 30.4,
+   "text": "我们管这叫：缘分尽了。",
+   "delivery": "像在复述大家的说法，略带无奈"
+  },
+  {
+   "id": "L13",
+   "start": 30.5,
+   "slot_end": 32.5,
+   "text": "其实不是缘分尽了，",
+   "delivery": "转折，坚定"
+  },
+  {
+   "id": "L14",
+   "start": 32.6,
+   "slot_end": 35.95,
+   "text": "是缘分在你们相遇那天，就已经用完了。",
+   "delivery": "清楚、有力，点题"
+  },
+  {
+   "id": "L15",
+   "start": 36.1,
+   "slot_end": 39.8,
+   "text": "相遇之后的每一步，都得靠人走。",
+   "delivery": "起势，坚定，进入节奏"
+  },
+  {
+   "id": "L16",
+   "start": 40.05,
+   "slot_end": 43.8,
+   "text": "有人主动约，才有下一次见面；",
+   "delivery": "踩着节拍，干脆"
+  },
+  {
+   "id": "L17",
+   "start": 44.05,
+   "slot_end": 47.8,
+   "text": "有人先低头，吵完架才能和好；",
+   "delivery": "踩着节拍，干脆"
+  },
+  {
+   "id": "L18",
+   "start": 48.05,
+   "slot_end": 50.4,
+   "text": "有人肯等，有人肯改，",
+   "delivery": "踩着节拍，越来越暖"
+  },
+  {
+   "id": "L19",
+   "start": 50.45,
+   "slot_end": 51.95,
+   "text": "才走得长久。",
+   "delivery": "落下来，稳"
+  },
+  {
+   "id": "L19a",
+   "start": 52.05,
+   "slot_end": 53.9,
+   "text": "你一步，我一步，",
+   "delivery": "踩拍，轻快，像在落子"
+  },
+  {
+   "id": "L19b",
+   "start": 54.0,
+   "slot_end": 55.9,
+   "text": "线就这么连上了。",
+   "delivery": "落下来，温暖"
+  },
+  {
+   "id": "L20",
+   "start": 56.1,
+   "slot_end": 58.9,
+   "text": "可要是一个不回，一个不问，",
+   "delivery": "放慢，变冷"
+  },
+  {
+   "id": "L21",
+   "start": 59.0,
+   "slot_end": 61.95,
+   "text": "再深的缘分，也会散在人海里。",
+   "delivery": "轻，像散开的雾"
+  },
+  {
+   "id": "L22",
+   "start": 62.2,
+   "slot_end": 63.0,
+   "text": "所以，",
+   "delivery": "停一下，收"
+  },
+  {
+   "id": "L23",
+   "start": 63.1,
+   "slot_end": 65.4,
+   "text": "缘分让你们相遇，",
+   "delivery": "温和、笃定"
+  },
+  {
+   "id": "L24",
+   "start": 65.6,
+   "slot_end": 66.9,
+   "text": "剩下的，",
+   "delivery": "蓄力，留白"
+  },
+  {
+   "id": "L25",
+   "start": 68.0,
+   "slot_end": 70.6,
+   "text": "都是事在人为。",
+   "delivery": "全片最重的一句，一字一字落下"
+  },
+  {
+   "id": "L25a",
+   "start": 70.9,
+   "slot_end": 75.6,
+   "text": "后来的故事，是两个人一笔一笔写出来的。",
+   "delivery": "温和、笃定，娓娓道来"
+  },
+  {
+   "id": "L26",
+   "start": 76.4,
+   "slot_end": 79.6,
+   "text": "想见的人，别等缘分，",
+   "delivery": "温暖，像对朋友说"
+  },
+  {
+   "id": "L27",
+   "start": 79.8,
+   "slot_end": 81.7,
+   "text": "今天就去见。",
+   "delivery": "轻快、肯定，收尾"
+  },
+  {
+   "id": "L28",
+   "start": 83.0,
+   "slot_end": 86.6,
+   "text": "把这条，转给那个你想见的人。",
+   "delivery": "轻声，像对朋友说，收尾"
+  }
  ],
  "music": [
-  {"id": "hook",    "start": 0,  "end": 6,  "feel": "drone + 古琴泛音; 1.0–3.0 accelerating heartbeat taiko; 3.0 big drum + cymbal + burn crackle; 4.0–6.0 guzheng gliss tail"},
-  {"id": "meet",    "start": 6,  "end": 20, "feel": "guzheng pentatonic arpeggio (D 宫), woodblock on beats, soft frame-drum on bar 1 from 10 s, stone clacks"},
-  {"id": "drift",   "start": 20, "end": 34, "feel": "xiao melody, sparse guzheng, string pad, half-time pulse (kick 1, rim 3)"},
-  {"id": "turn",    "start": 34, "end": 44, "feel": "pad + low drone, 37.0 hit on the strike-out, 42–44 drum roll riser"},
-  {"id": "moves",   "start": 44, "end": 60, "feel": "DROP: taiko groove, claps on 2/4, guzheng 16th ostinato, bass, dizi lead; stone clack on every beat"},
-  {"id": "reverse", "start": 60, "end": 68, "feel": "filter down, drums out, heartbeat taiko only, reversed guzheng, wind"},
-  {"id": "thesis",  "start": 68, "end": 80, "feel": "pad + guzheng swell, 74–76 riser, 76.0 gong + tutti for 事在人为, 76–80 full groove"},
-  {"id": "outro",   "start": 80, "end": 90, "feel": "groove continues to 84, then guzheng + xiao resolve, 86.0 last gong, ring out"}
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 6,
+   "feel": "drone + 古琴; accelerating heartbeat taiko; 3.0 big drum + gong + burn; guzheng gliss tail"
+  },
+  {
+   "id": "meet",
+   "start": 6,
+   "end": 18,
+   "feel": "guzheng 8th arpeggio, woodblock on beats, taiko from 8 s, stone clacks 8.5 / 9.0"
+  },
+  {
+   "id": "drift",
+   "start": 18,
+   "end": 28,
+   "feel": "xiao melody, guzheng, half-time pulse, hits on shot cuts 19.3 / 23.8"
+  },
+  {
+   "id": "turn",
+   "start": 28,
+   "end": 36,
+   "feel": "drone + pad, 30.5 strike hit, 33.5 burn accent, 34–36 roll riser"
+  },
+  {
+   "id": "moves",
+   "start": 36,
+   "end": 56,
+   "feel": "DROP 10 bars: taiko groove, claps, guzheng 16ths, bass, dizi; stone on every beat from 38"
+  },
+  {
+   "id": "reverse",
+   "start": 56,
+   "end": 62,
+   "feel": "filter down, heartbeat taiko, reversed guzheng"
+  },
+  {
+   "id": "thesis",
+   "start": 62,
+   "end": 76,
+   "feel": "guzheng/xiao, 66–68 riser, 68.0 gong + tutti 事在人为, groove 70–76"
+  },
+  {
+   "id": "outro",
+   "start": 76,
+   "end": 90,
+   "feel": "groove to 82, 82.0 gong at the meeting, resolve, last guqin 88"
+  }
  ],
  "sfx": [
-  {"t": 0.0,  "type": "wind"},
-  {"t": 3.0,  "type": "burn"},
-  {"t": 6.0,  "type": "rain"},
-  {"t": 10.0, "type": "stone"},
-  {"t": 10.5, "type": "stone"},
-  {"t": 11.0, "type": "stamp"},
-  {"t": 12.0, "type": "stamp"},
-  {"t": 13.0, "type": "stamp"},
-  {"t": 14.6, "type": "brush"},
-  {"t": 20.0, "type": "water"},
-  {"t": 34.4, "type": "brush"},
-  {"t": 37.0, "type": "slash"},
-  {"t": 39.5, "type": "burn"},
-  {"t": 44.0, "type": "brush"},
-  {"t": 60.0, "type": "downer"},
-  {"t": 68.0, "type": "scroll"},
-  {"t": 76.0, "type": "brush"},
-  {"t": 77.6, "type": "stamp"},
-  {"t": 86.0, "type": "stamp"}
+  {
+   "t": 0.0,
+   "type": "wind"
+  },
+  {
+   "t": 3.0,
+   "type": "burn"
+  },
+  {
+   "t": 6.0,
+   "type": "rain"
+  },
+  {
+   "t": 8.5,
+   "type": "stone"
+  },
+  {
+   "t": 9.0,
+   "type": "stone"
+  },
+  {
+   "t": 9.5,
+   "type": "stamp"
+  },
+  {
+   "t": 10.5,
+   "type": "stamp"
+  },
+  {
+   "t": 11.5,
+   "type": "stamp"
+  },
+  {
+   "t": 13.0,
+   "type": "brush"
+  },
+  {
+   "t": 18.0,
+   "type": "water"
+  },
+  {
+   "t": 19.3,
+   "type": "brush"
+  },
+  {
+   "t": 23.8,
+   "type": "brush"
+  },
+  {
+   "t": 28.3,
+   "type": "brush"
+  },
+  {
+   "t": 30.5,
+   "type": "slash"
+  },
+  {
+   "t": 33.5,
+   "type": "burn"
+  },
+  {
+   "t": 36.0,
+   "type": "brush"
+  },
+  {
+   "t": 56.0,
+   "type": "downer"
+  },
+  {
+   "t": 62.0,
+   "type": "scroll"
+  },
+  {
+   "t": 68.0,
+   "type": "brush"
+  },
+  {
+   "t": 69.6,
+   "type": "stamp"
+  },
+  {
+   "t": 82.0,
+   "type": "stamp"
+  },
+  {
+   "t": 83.6,
+   "type": "stamp"
+  }
  ]
 }

@@ -50,11 +50,11 @@ const SCENES: Record<string, React.FC<{ at: number }>> = {
 // transitions (from 素材库: atlas:ink-bleed 墨水洇开, motion:878 墨色竖条擦除)
 const CUTS: { t: number; type: "ink" | "wash" | "brush" }[] = [
   { t: 6, type: "ink" },
-  { t: 20, type: "wash" },
-  { t: 34, type: "ink" },
-  { t: 44, type: "brush" },
-  { t: 68, type: "ink" },
-  { t: 80, type: "wash" },
+  { t: 18, type: "wash" },
+  { t: 28, type: "ink" },
+  { t: 36, type: "brush" },
+  { t: 62, type: "ink" },
+  { t: 76, type: "wash" },
 ];
 
 const InkCuts: React.FC = () => {

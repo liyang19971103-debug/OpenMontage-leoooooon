@@ -197,6 +197,32 @@
    "user_visible": true,
    "user_approved": true,
    "confidence": 0.9
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "edit",
+   "category": "pacing",
+   "subject": "Pacing revision",
+   "options_considered": [
+    {
+     "option_id": "tighten_90",
+     "label": "Keep 90 s; denser VO, beat cuts, drop moved to 36 s",
+     "score": 0.9,
+     "reason": "User: 按你的方案整体收紧，保持90秒"
+    },
+    {
+     "option_id": "cut_60",
+     "label": "Cut to ~60 s",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "User keeps 90 s; resonance beats would be lost"
+    }
+   ],
+   "selected": "tighten_90",
+   "reason": "VO share 45% → ~65%; 4 new lines (L19a, L19b, L25a, L28); scenes retimed; score re-arranged.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
   }
  ]
 }

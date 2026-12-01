@@ -11,42 +11,42 @@
   {
    "id": "s02_board",
    "start": 6,
-   "end": 20,
+   "end": 18,
    "subject": "Ash becomes ink rain on a Go board = 茫茫人海 (8,000,000,000). One black and one white stone land side by side. 同一年 / 同一座城 / 同一个路口 stamp in. A vermilion ensō circles the pair: 这就是缘分."
   },
   {
    "id": "s03_drift",
-   "start": 20,
-   "end": 34,
+   "start": 18,
+   "end": 28,
    "subject": "Ink river between mountains. Two small boats drift apart. Paper slips float past: 毕业快乐！常联系 (2022·06), 下次一起吃饭？, a ♡ that never gets filled in."
   },
   {
    "id": "s04_turn",
-   "start": 34,
-   "end": 44,
+   "start": 28,
+   "end": 36,
    "subject": "Calligraphy 缘尽 appears; a vermilion brush strikes it out. Flashback of the bridge in grey ink: the thread burning at the moment of meeting. 缘分，相遇即止。"
   },
   {
    "id": "s05_moves",
-   "start": 44,
-   "end": 60,
+   "start": 36,
+   "end": 56,
    "subject": "Go board, top-down. Black and white stones alternate on every beat; a vermilion brush line links them — the thread rebuilt move by move. Big labels: 约 / 让 / 等 / 改."
   },
   {
    "id": "s06_reverse",
-   "start": 60,
-   "end": 68,
+   "start": 56,
+   "end": 62,
    "subject": "Moves stop. The red line un-draws backwards stone by stone, stones fade; the camera rises and the two stones are lost among the crowd of ink dots again. Mist."
   },
   {
    "id": "s07_thesis",
-   "start": 68,
-   "end": 80,
+   "start": 62,
+   "end": 76,
    "subject": "A paper hand-scroll unrolls: the bridge meeting (缘分让你们相遇). Riser. On the 76 s downbeat: ink-brush title 事在人为 sweeps in with a vermilion line and seal."
   },
   {
    "id": "s08_outro",
-   "start": 80,
+   "start": 76,
    "end": 90,
    "subject": "Dusk landscape, vermilion sun. The two figures walk toward each other and draw the red thread themselves as they go. End card: 想见的人，今天就去见。 + seal."
   }
@@ -57,23 +57,23 @@
    "type": "ink blots"
   },
   {
-   "t": 20,
+   "t": 18,
    "type": "paper wash"
   },
   {
-   "t": 34,
+   "t": 28,
    "type": "ink blots"
   },
   {
-   "t": 44,
+   "t": 36,
    "type": "ink bar wipe"
   },
   {
-   "t": 68,
+   "t": 62,
    "type": "ink blots"
   },
   {
-   "t": 80,
+   "t": 76,
    "type": "paper wash"
   }
  ]

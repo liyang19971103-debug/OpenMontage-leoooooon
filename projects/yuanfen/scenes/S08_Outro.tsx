@@ -4,10 +4,10 @@ import { BrushTitle, CanvasLayer, FPS, H, Paper, Seal, SERIF, W, C, ease, kickPu
 import { applyCam } from "../lib/ink";
 import { BRIDGE, paintBridgeScene } from "../lib/landscape";
 
-// 80–90 s. Dusk, vermilion sun. The two figures walk toward each other again —
-// each one's steps leave a red line on the bridge. When they meet (86.0) the two
+// 76–90 s. Dusk, vermilion sun. The two figures walk toward each other again —
+// each one's steps leave a red line on the bridge. When they meet (82.0) the two
 // lines join into one thread: this time it was made by walking, so it holds.
-const MEET = 86.0;
+const MEET = 82.0;
 
 export const S08Outro: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame();
@@ -17,13 +17,13 @@ export const S08Outro: React.FC<{ at: number }> = ({ at }) => {
   const c = clapPulse(at + f);
 
   const draw = (ctx: CanvasRenderingContext2D) => {
-    const p = prog(t, 80.2, MEET, ease.soft);
+    const p = prog(t, 76.2, MEET, ease.soft);
     const x0a = BRIDGE.cx - BRIDGE.w / 2 - 20, x0b = BRIDGE.cx + BRIDGE.w / 2 + 20;
     const ax = lerp(x0a, 931, p), bx = lerp(x0b, 985, p);
-    const cam = { x: 960, y: lerp(560, 600, prog(t, 80, 90, ease.soft)), z: lerp(1.0, 1.22, prog(t, 80, 90, ease.soft)) + k * 0.008 };
+    const cam = { x: 960, y: lerp(560, 600, prog(t, 76, 90, ease.soft)), z: lerp(1.0, 1.22, prog(t, 76, 90, ease.soft)) + k * 0.008 };
     const res = paintBridgeScene(ctx, {
       t, cam, ax, bx, walkA: p * 9, walkB: p * 9 + 0.5, W, H, thread: "none",
-      sun: prog(t, 80, 82, ease.out),
+      sun: prog(t, 76, 78, ease.out),
     });
     // red trails along the deck (drawn on top of the bridge, under the feet)
     applyCam(ctx, cam, W, H);
@@ -63,10 +63,10 @@ export const S08Outro: React.FC<{ at: number }> = ({ at }) => {
     <AbsoluteFill>
       <Paper tone="#ECE1CC" dark={0.08} />
       <CanvasLayer draw={draw} />
-      <BrushTitle text="今天就去见" start={lf(84.0)} dur={16} size={150} letterSpacing={0.05}
+      <BrushTitle text="今天就去见" start={lf(79.8)} dur={14} size={150} letterSpacing={0.05}
         style={{ left: 0, right: 0, top: 90, justifyContent: "center" }} />
-      <Seal text="事在人为" start={lf(86.3)} size={92} style={{ left: 1440, top: 104 }} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 268, textAlign: "center", fontFamily: SERIF, fontSize: 34, letterSpacing: 8, color: C.ink2, opacity: prog(t, 87.0, 87.6) }}>— 转给那个你想见的人 —</div>
+      <Seal text="事在人为" start={lf(82.3)} size={92} style={{ left: 1440, top: 104 }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 268, textAlign: "center", fontFamily: SERIF, fontSize: 34, letterSpacing: 8, color: C.ink2, opacity: prog(t, 83.6, 84.2) }}>— 转给那个你想见的人 —</div>
       <AbsoluteFill style={{ background: C.paper, opacity: fadeOut }} />
     </AbsoluteFill>
   );

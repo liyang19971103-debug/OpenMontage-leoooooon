@@ -9,7 +9,7 @@ import { applyCam, board, dryBrush, hash, ring, stone } from "../lib/ink";
 export const CELL = 54;
 export const BCX = 960, BCY = 540;
 export const PAIR = { a: [9, 9] as [number, number], b: [10, 9] as [number, number] };
-export const T_A = 10.0, T_B = 10.5;
+export const T_A = 8.5, T_B = 9.0;
 
 /** the crowd: ink dots raining onto the board */
 export const crowd = (ctx: CanvasRenderingContext2D, t: number, t0: number, t1: number, alpha: number, n = 520) => {
@@ -50,18 +50,20 @@ export const S02Board: React.FC<{ at: number }> = ({ at }) => {
   const t = (at + f) / FPS;
 
   const draw = (ctx: CanvasRenderingContext2D) => {
-    const dive = prog(t, 8.0, 10.1, ease.inOut);
-    const drift = prog(t, 10.1, 20, ease.soft);
+    const dive = prog(t, 7.5, 8.5, ease.inOut);
+    const drift = prog(t, 9.0, 18, ease.soft);
+    // punch-in on every beat hit: 同一年 / 同一座城 / 同一个路口 / ensō
+    const punch = [9.5, 10.5, 11.5, 13.0].reduce((v, h) => v + prog(t, h, h + 0.22, ease.out) * 0.1, 0);
     const cam = {
       x: lerp(960, BCX + CELL * 0.5, dive),
       y: lerp(560, BCY, dive),
-      z: lerp(0.92, 2.1, dive) + drift * 0.35 + prog(t, 6, 8, ease.soft) * 0.04,
+      z: lerp(0.92, 2.1, dive) + drift * 0.25 + punch + prog(t, 6, 7.5, ease.soft) * 0.05,
       rot: lerp(-0.03, 0, dive),
     };
     applyCam(ctx, cam, W, H);
     const pos = board(ctx, BCX, BCY, CELL, prog(t, 6.0, 7.4, ease.out));
-    const dim = lerp(0.95, 0.16, prog(t, 8.6, 10.0));
-    crowd(ctx, t, 6.15, 9.2, dim);
+    const dim = lerp(0.95, 0.16, prog(t, 7.6, 8.6));
+    crowd(ctx, t, 6.1, 7.6, dim);
     const A = pos(...PAIR.a), B = pos(...PAIR.b);
     const r = CELL * 0.47;
     for (const [P, tl, black] of [[A, T_A, true], [B, T_B, false]] as const) {
@@ -73,8 +75,8 @@ export const S02Board: React.FC<{ at: number }> = ({ at }) => {
         ring(ctx, P.x, P.y, r + age * 50, (1 - age / 1.2) * 0.3, "22,20,15", 1.2);
       }
     }
-    // vermilion ensō around the pair (14.6 →)
-    const ep = prog(t, 14.6, 15.4, ease.inOut);
+    // vermilion ensō around the pair (13.0 →)
+    const ep = prog(t, 12.9, 13.6, ease.inOut);
     if (ep > 0) dryBrush(ctx, ensoPts((A.x + B.x) / 2, A.y, CELL * 1.75), 16, "rgba(194,49,31,0.92)", 9, ep);
   };
 
@@ -83,16 +85,16 @@ export const S02Board: React.FC<{ at: number }> = ({ at }) => {
     <AbsoluteFill>
       <Paper />
       <CanvasLayer draw={draw} />
-      <BrushTitle text="八十亿人" vertical start={lf(6.35)} dur={14} size={118} out={lf(9.6)} style={{ left: 150, top: 150 }} />
+      <BrushTitle text="八十亿人" vertical start={lf(6.25)} dur={10} size={118} out={lf(8.4)} style={{ left: 150, top: 150 }} />
       {[
-        { text: "同一年", t: 11.0, x: 1590 },
-        { text: "同一座城", t: 12.0, x: 1480 },
-        { text: "同一个路口", t: 13.0, x: 1370 },
+        { text: "同一年", t: 9.5, x: 1590 },
+        { text: "同一座城", t: 10.5, x: 1480 },
+        { text: "同一个路口", t: 11.5, x: 1370 },
       ].map((c) => (
-        <BrushTitle key={c.text} text={c.text} vertical start={lf(c.t)} dur={8} size={74} out={lf(19.2)} style={{ left: c.x, top: 150 }} />
+        <BrushTitle key={c.text} text={c.text} vertical start={lf(c.t)} dur={6} size={74} out={lf(17.4)} style={{ left: c.x, top: 150 }} />
       ))}
-      <Seal text="缘" start={lf(15.3)} size={86} style={{ left: 1210, top: 640 }} />
-      <BrushTitle text="遇见" vertical start={lf(18.35)} dur={10} size={150} style={{ left: 250, top: 250 }} color={C.ink} />
+      <Seal text="缘" start={lf(13.6)} size={86} style={{ left: 1210, top: 640 }} />
+      <BrushTitle text="遇见" vertical start={lf(16.9)} dur={10} size={150} style={{ left: 250, top: 250 }} color={C.ink} />
     </AbsoluteFill>
   );
 };

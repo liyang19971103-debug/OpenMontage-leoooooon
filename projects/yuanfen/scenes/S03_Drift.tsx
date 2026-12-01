@@ -9,12 +9,12 @@ import { pine } from "../lib/landscape";
 // starts to fill with ink and drains back — the like that never gets sent.
 const WY = 700;
 
-const Slip: React.FC<{ t: number; t0: number; t1: number; x0: number; x1: number; y: number; rot: number; children: React.ReactNode; w: number; h: number; wash?: number }> = ({
-  t, t0, t1, x0, x1, y, rot, children, w, h, wash = 0,
+const Slip: React.FC<{ t: number; t0: number; t1: number; x0: number; x1: number; y: number; rot: number; children: React.ReactNode; w: number; h: number; wash?: number; cut?: boolean }> = ({
+  t, t0, t1, x0, x1, y, rot, children, w, h, wash = 0, cut = false,
 }) => {
-  if (t < t0 - 0.1 || t > t1 + 0.6) return null;
+  if (t < t0 || t >= t1 + (cut ? 0 : 0.6)) return null;
   const p = prog(t, t0, t1, (x) => x);
-  const a = prog(t, t0, t0 + 0.5) * (1 - prog(t, t1 - 0.2, t1 + 0.5));
+  const a = cut ? 1 : prog(t, t0, t0 + 0.5) * (1 - prog(t, t1 - 0.2, t1 + 0.5));
   const x = lerp(x0, x1, p);
   const bob = Math.sin(t * 2.1 + x0) * 5;
   return (
@@ -57,10 +57,18 @@ const Heart: React.FC<{ fill: number }> = ({ fill }) => (
 export const S03Drift: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame();
   const t = (at + f) / FPS;
-  const apart = prog(t, 20.6, 33.5, ease.inOut);
+  const apart = prog(t, 18.3, 27.8, ease.inOut);
+  // four shots on the beat: wide → slip close-up (19.3) → ♡ close-up (23.8) → wide, far apart (27.0)
+  const shot = t < 19.3 ? 0 : t < 23.8 ? 1 : t < 27.0 ? 2 : 3;
 
   const draw = (ctx: CanvasRenderingContext2D) => {
-    const cam = { x: 960 + Math.sin(t * 0.25) * 20, y: 540 - prog(t, 20, 34, ease.soft) * 30, z: lerp(1.18, 1.0, prog(t, 20, 34, ease.soft)) };
+    const cams = [
+      { x: 960, y: 560, z: lerp(1.3, 1.22, prog(t, 18, 19.3)) },
+      { x: 960 + (t - 19.3) * 12, y: 880, z: 2.3 },
+      { x: 900 - (t - 23.8) * 10, y: 900, z: 2.6 },
+      { x: 960, y: 520, z: lerp(0.98, 0.94, prog(t, 27, 28)) },
+    ];
+    const cam = cams[shot];
     applyCam(ctx, cam, W, H, 0.3);
     mountains(ctx, { seed: 61, x0: -500, x1: 2400, base: 560, amp: 300, freq: 0.0034, alpha: 0.2, fade: 160, blur: 2.5, peaks: 0.9, texture: 0.4 });
     mist(ctx, 900 + t * 6, 520, 2400, 170, 0.85);
@@ -80,22 +88,22 @@ export const S03Drift: React.FC<{ at: number }> = ({ at }) => {
     mist(ctx, 960, 760, 300 + apart * 900, 90 + apart * 40, 0.6 * apart);
   };
 
-  const wash1 = prog(t, 25.2, 27.6, ease.in);
-  const fill = prog(t, 30.3, 31.3, ease.inOut) * 0.62 * (1 - prog(t, 31.7, 32.9, ease.inOut));
+  const wash1 = prog(t, 21.6, 23.5, ease.in);
+  const fill = prog(t, 25.1, 25.9, ease.inOut) * 0.62 * (1 - prog(t, 26.2, 26.95, ease.inOut));
   return (
     <AbsoluteFill>
       <Paper />
       <CanvasLayer draw={draw} />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, ${PAPER(0)} 70%, ${PAPER(0.35)} 100%)` }} />
-      <Slip t={t} t0={22.0} t1={28.0} x0={1360} x1={720} y={890} rot={-4} w={660} h={170} wash={wash1}>
-        <div style={{ fontFamily: BRUSH, fontSize: 64, color: C.ink, opacity: 1 - wash1 * 0.75 }}>毕业快乐！以后常联系</div>
-        <div style={{ fontFamily: SERIF, fontSize: 24, color: INK(0.55), marginTop: 10, letterSpacing: 2, opacity: 1 - wash1 * 0.4 }}>2022 · 06 · 18</div>
+      <Slip t={t} t0={19.3} t1={23.8} x0={1060} x1={860} y={520} rot={-4} w={1000} h={260} wash={wash1} cut>
+        <div style={{ fontFamily: BRUSH, fontSize: 96, color: C.ink, opacity: 1 - wash1 * 0.8 }}>毕业快乐！以后常联系</div>
+        <div style={{ fontFamily: SERIF, fontSize: 34, color: INK(0.55), marginTop: 14, letterSpacing: 4, opacity: 1 - wash1 * 0.4 }}>2022 · 06 · 18</div>
       </Slip>
-      <Slip t={t} t0={28.0} t1={33.8} x0={1300} x1={900} y={880} rot={3} w={280} h={215}>
-        <div style={{ transform: `scale(${1 + 0.06 * Math.sin(clamp((t - 30.3) / 1) * Math.PI)})` }}>
+      <Slip t={t} t0={23.8} t1={27.0} x0={1000} x1={920} y={520} rot={3} w={460} h={380} cut>
+        <div style={{ transform: `scale(${1.9 + 0.12 * Math.sin(clamp((t - 25.1) / 1) * Math.PI)})`, marginBottom: 60 }}>
           <Heart fill={fill} />
         </div>
-        <div style={{ fontFamily: SERIF, fontSize: 26, color: INK(0.6), marginTop: 2, letterSpacing: 6 }}>赞</div>
+        <div style={{ fontFamily: SERIF, fontSize: 40, color: INK(0.6), letterSpacing: 10 }}>赞</div>
       </Slip>
     </AbsoluteFill>
   );

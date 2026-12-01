@@ -20,7 +20,7 @@ export const Captions: React.FC<{ vo: VoClip[] }> = ({ vo }) => {
   });
   if (!cur) return null;
   const a = prog(t, cur.start, cur.start + 0.18, ease.out);
-  const dark = t >= 68 && t < 80;
+  const dark = t >= 62 && t < 76;
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 62, pointerEvents: "none" }}>
       <div

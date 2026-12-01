@@ -27,171 +27,199 @@
   },
   {
    "id": "L04",
-   "start": 6.3,
-   "slot_end": 8.0,
+   "start": 6.2,
+   "slot_end": 7.5,
    "text": "八十亿人，",
    "delivery": "开阔、平静"
   },
   {
    "id": "L05",
-   "start": 8.0,
-   "slot_end": 10.0,
+   "start": 7.55,
+   "slot_end": 9.0,
    "text": "偏偏是你们，",
    "delivery": "微微强调“偏偏”"
   },
   {
    "id": "L06",
-   "start": 10.2,
-   "slot_end": 14.4,
+   "start": 9.1,
+   "slot_end": 12.9,
    "text": "同一年，同一座城，同一个路口，撞见了。",
    "delivery": "节奏感强，三个“同一”一个比一个近"
   },
   {
    "id": "L07",
-   "start": 14.6,
-   "slot_end": 16.4,
+   "start": 13.0,
+   "slot_end": 14.3,
    "text": "这就是缘分。",
    "delivery": "温柔、肯定"
   },
   {
    "id": "L08",
-   "start": 16.5,
-   "slot_end": 19.9,
+   "start": 14.4,
+   "slot_end": 17.9,
    "text": "它只做这一件事：让你们遇见。",
    "delivery": "平静，在“遇见”处收住"
   },
   {
    "id": "L09",
-   "start": 20.3,
-   "slot_end": 21.9,
+   "start": 18.1,
+   "slot_end": 19.2,
    "text": "后来呢？",
    "delivery": "停顿感，带一点叹息"
   },
   {
    "id": "L10",
-   "start": 22.1,
-   "slot_end": 27.6,
+   "start": 19.3,
+   "slot_end": 23.7,
    "text": "说好常联系的人，聊天记录停在了三年前；",
    "delivery": "回忆的口吻，不煽情"
   },
   {
    "id": "L11",
-   "start": 28.1,
-   "slot_end": 33.6,
+   "start": 23.8,
+   "slot_end": 27.95,
    "text": "无话不谈的朋友，现在连点个赞都要犹豫。",
    "delivery": "轻轻的遗憾"
   },
   {
    "id": "L12",
-   "start": 34.2,
-   "slot_end": 36.8,
+   "start": 28.1,
+   "slot_end": 30.4,
    "text": "我们管这叫：缘分尽了。",
    "delivery": "像在复述大家的说法，略带无奈"
   },
   {
    "id": "L13",
-   "start": 37.0,
-   "slot_end": 39.4,
+   "start": 30.5,
+   "slot_end": 32.5,
    "text": "其实不是缘分尽了，",
    "delivery": "转折，坚定"
   },
   {
    "id": "L14",
-   "start": 39.5,
-   "slot_end": 43.8,
+   "start": 32.6,
+   "slot_end": 35.95,
    "text": "是缘分在你们相遇那天，就已经用完了。",
    "delivery": "清楚、有力，点题"
   },
   {
    "id": "L15",
-   "start": 44.2,
-   "slot_end": 47.8,
+   "start": 36.1,
+   "slot_end": 39.8,
    "text": "相遇之后的每一步，都得靠人走。",
    "delivery": "起势，坚定，进入节奏"
   },
   {
    "id": "L16",
-   "start": 48.05,
-   "slot_end": 51.8,
+   "start": 40.05,
+   "slot_end": 43.8,
    "text": "有人主动约，才有下一次见面；",
    "delivery": "踩着节拍，干脆"
   },
   {
    "id": "L17",
-   "start": 52.05,
-   "slot_end": 55.8,
+   "start": 44.05,
+   "slot_end": 47.8,
    "text": "有人先低头，吵完架才能和好；",
    "delivery": "踩着节拍，干脆"
   },
   {
    "id": "L18",
-   "start": 56.05,
-   "slot_end": 58.4,
+   "start": 48.05,
+   "slot_end": 50.4,
    "text": "有人肯等，有人肯改，",
    "delivery": "踩着节拍，越来越暖"
   },
   {
    "id": "L19",
-   "start": 58.45,
-   "slot_end": 59.95,
+   "start": 50.45,
+   "slot_end": 51.95,
    "text": "才走得长久。",
    "delivery": "落下来，稳"
   },
   {
+   "id": "L19a",
+   "start": 52.05,
+   "slot_end": 53.9,
+   "text": "你一步，我一步，",
+   "delivery": "踩拍，轻快，像在落子"
+  },
+  {
+   "id": "L19b",
+   "start": 54.0,
+   "slot_end": 55.9,
+   "text": "线就这么连上了。",
+   "delivery": "落下来，温暖"
+  },
+  {
    "id": "L20",
-   "start": 60.3,
-   "slot_end": 63.7,
+   "start": 56.1,
+   "slot_end": 58.9,
    "text": "可要是一个不回，一个不问，",
    "delivery": "放慢，变冷"
   },
   {
    "id": "L21",
-   "start": 63.9,
-   "slot_end": 67.8,
+   "start": 59.0,
+   "slot_end": 61.95,
    "text": "再深的缘分，也会散在人海里。",
    "delivery": "轻，像散开的雾"
   },
   {
    "id": "L22",
-   "start": 68.3,
-   "slot_end": 69.6,
+   "start": 62.2,
+   "slot_end": 63.0,
    "text": "所以，",
    "delivery": "停一下，收"
   },
   {
    "id": "L23",
-   "start": 69.8,
-   "slot_end": 72.9,
+   "start": 63.1,
+   "slot_end": 65.4,
    "text": "缘分让你们相遇，",
    "delivery": "温和、笃定"
   },
   {
    "id": "L24",
-   "start": 73.1,
-   "slot_end": 74.9,
+   "start": 65.6,
+   "slot_end": 66.9,
    "text": "剩下的，",
    "delivery": "蓄力，留白"
   },
   {
    "id": "L25",
-   "start": 76.0,
-   "slot_end": 79.2,
+   "start": 68.0,
+   "slot_end": 70.6,
    "text": "都是事在人为。",
    "delivery": "全片最重的一句，一字一字落下"
   },
   {
+   "id": "L25a",
+   "start": 70.9,
+   "slot_end": 75.6,
+   "text": "后来的故事，是两个人一笔一笔写出来的。",
+   "delivery": "温和、笃定，娓娓道来"
+  },
+  {
    "id": "L26",
-   "start": 80.4,
-   "slot_end": 83.8,
+   "start": 76.4,
+   "slot_end": 79.6,
    "text": "想见的人，别等缘分，",
    "delivery": "温暖，像对朋友说"
   },
   {
    "id": "L27",
-   "start": 84.0,
-   "slot_end": 86.4,
+   "start": 79.8,
+   "slot_end": 81.7,
    "text": "今天就去见。",
    "delivery": "轻快、肯定，收尾"
+  },
+  {
+   "id": "L28",
+   "start": 83.0,
+   "slot_end": 86.6,
+   "text": "把这条，转给那个你想见的人。",
+   "delivery": "轻声，像对朋友说，收尾"
   }
  ],
  "logic": [

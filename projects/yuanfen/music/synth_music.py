@@ -325,7 +325,7 @@ def sec_hook():
     guqin(5.2, 59, 1.6, 0.6, glide=-2.0)
 
 
-def sec_meet(s=6, e=20):
+def sec_meet(s=6, e=18):
     for b, bi in bars(s, e):
         c = chord(bi)
         pad(b, c["pad"], BAR + 0.4, 0.8, cutoff=1800)
@@ -336,16 +336,21 @@ def sec_meet(s=6, e=20):
             guzheng(b + k * BEAT / 2, m, 1.2, 0.55 + (0.15 if k == 0 else 0), pan=-0.3 + 0.6 * (k / 7))
         for k in range(4):
             woodblock(b + k * BEAT, 0.55 if k % 2 == 0 else 0.35, pan=0.35)
-        if b >= 10:
-            taiko(b, 0.55)
+        if b >= 8:
+            taiko(b, 0.6)
             frame_drum(b + 2 * BEAT, 0.6)
-        if b >= 14:
             taiko(b + 3.5 * BEAT, 0.35)
-        bass(b, c["root"], BAR * 0.95, 0.6 if b >= 10 else 0.0)
-    cymbal(20.0, 0.6, reverse=True, sec=1.5)
+        if b >= 12:
+            clap(b + 3 * BEAT, 0.45)
+        bass(b, c["root"], BAR * 0.95, 0.6 if b >= 8 else 0.0)
+    # punch on the three 同一… labels (9.5 / 10.5 / 11.5) and the ensō (13.0)
+    for t in (9.5, 10.5, 11.5):
+        frame_drum(t, 0.9)
+    taiko(13.0, 0.9, big=True)
+    cymbal(18.0, 0.6, reverse=True, sec=1.5)
 
 
-XIAO_DRIFT = [  # (beat offset from 20 s, midi, beats)
+XIAO_DRIFT = [  # (beat offset from 18 s, midi, beats)
     (0, 71, 3), (3, 69, 1), (4, 66, 4),
     (8, 64, 2), (10, 66, 1), (11, 69, 1), (12, 66, 4),
     (16, 71, 2), (18, 74, 2), (20, 71, 1.5), (21.5, 69, 0.5), (22, 66, 2),
@@ -353,41 +358,49 @@ XIAO_DRIFT = [  # (beat offset from 20 s, midi, beats)
 ]
 
 
-def sec_drift(s=20, e=34):
+def sec_drift(s=18, e=28):
     for b, bi in bars(s, e):
         c = chord(bi)
         pad(b, c["pad"], BAR + 0.6, 0.55, cutoff=1200, a=0.6)
         guzheng(b, c["arp"][0], 2.2, 0.6, pan=-0.2, vib=0.3)
         guzheng(b + 1.5 * BEAT, c["arp"][2], 1.6, 0.4, pan=0.2)
         guzheng(b + 3 * BEAT, c["arp"][3], 1.4, 0.35, pan=0.3, bend=1 if bi % 2 else 0, bend_at=0.2)
-        taiko(b, 0.3)
+        taiko(b, 0.4)
         woodblock(b + 2 * BEAT, 0.4, pan=0.3, high=False)
-        frame_drum(b + 2 * BEAT, 0.25)
+        frame_drum(b + 2 * BEAT, 0.3)
+        frame_drum(b + 3.5 * BEAT, 0.2)
         bass(b, c["root"], BAR * 0.9, 0.35)
     for off, m, ln in XIAO_DRIFT:
-        flute(s + off * BEAT, m, ln * BEAT + 0.15, 0.6, -0.1, "xiao")
+        if off < 20:
+            flute(s + off * BEAT, m, min(ln, 20 - off) * BEAT + 0.15, 0.6, -0.1, "xiao")
+    for t in (19.3, 23.8):  # shot cuts
+        taiko(t, 0.6)
 
 
-def sec_turn(s=34, e=44):
+def sec_turn(s=28, e=36):
     drone(s, 35, e - s + 1, 1.2)
-    pad(s, [59, 62, 66], 3.0, 0.9, cutoff=1200)
-    guqin(34.2, 47, 2.8, 0.8)
-    pad(37, [55, 59, 62, 66], 3.0, 0.9, cutoff=1300)
-    taiko(37.0, 1.0, big=True)
-    cymbal(37.0, 0.7, sec=2.0)
-    beats["accent"].append({"t": 37.0, "type": "slash"})
-    guqin(37.2, 43, 3.0, 0.8, glide=-1)
-    pad(40, [57, 62, 66, 69], 4.0, 1.0, cutoff=1600)
+    pad(s, [59, 62, 66], 2.6, 0.9, cutoff=1200)
+    guqin(28.2, 47, 2.4, 0.8)
+    for b in (28.0, 29.0):
+        taiko(b, 0.35)
+    pad(30.5, [55, 59, 62, 66], 2.4, 0.9, cutoff=1300)
+    taiko(30.5, 1.0, big=True)
+    cymbal(30.5, 0.7, sec=2.0)
+    beats["accent"].append({"t": 30.5, "type": "slash"})
+    guqin(30.7, 43, 2.4, 0.8, glide=-1)
+    pad(32.5, [57, 62, 66, 69], 3.6, 1.0, cutoff=1600)
+    taiko(33.5, 0.8)
+    beats["accent"].append({"t": 33.5, "type": "burn"})
     for k, m in enumerate([66, 69, 71, 74]):
-        guzheng(39.5 + k * BEAT, m, 1.6, 0.45, pan=-0.3 + 0.2 * k)
-    # 42–44 drum roll riser
-    t = 42.0
-    while t < 44.0 - 1e-6:
-        prog = (t - 42) / 2
+        guzheng(32.5 + k * BEAT, m, 1.6, 0.45, pan=-0.3 + 0.2 * k)
+    # 34–36 drum roll riser
+    t = 34.0
+    while t < 36.0 - 1e-6:
+        prog = (t - 34) / 2
         frame_drum(t, 0.25 + 0.6 * prog)
         t += S16 if prog > 0.5 else BEAT / 2
-    riser(42.0, 2.0, 1.0)
-    cymbal(44.0, 0.8, reverse=True, sec=1.6)
+    riser(34.0, 2.0, 1.0)
+    cymbal(36.0, 0.8, reverse=True, sec=1.6)
 
 
 DIZI_LEAD = [  # (beat offset from 44, midi, beats) — 8 bars
@@ -426,77 +439,87 @@ def groove_bar(b, bi, intensity=1.0, lead=True):
     pad(b, c["pad"], BAR + 0.3, 0.9, cutoff=2600, a=0.15)
 
 
-def sec_moves(s=44, e=60):
+def sec_moves(s=36, e=56):
     for b, bi in bars(s, e):
         groove_bar(b, bi)
-    for off, m, ln in DIZI_LEAD:
+    lead = list(DIZI_LEAD) + [(32 + off, m, ln) for off, m, ln in DIZI_LEAD if off < 8]
+    for off, m, ln in lead:
         flute(s + off * BEAT, m, ln * BEAT + 0.05, 0.75, 0.15, "dizi", slide_from=m - 2 if ln >= 1.5 else None)
-    # stones: one per beat from 46.0 to 59.5 (visual + SFX)
-    t = 46.0
-    while t < 60.0 - 1e-6:
+    # stones: one per beat from 38.0 to 55.5 (visual + SFX)
+    t = 38.0
+    while t < 56.0 - 1e-6:
         beats["stone"].append(round(t, 3))
         t += BEAT
-    gliss(59.4, [62, 64, 66, 69, 71, 74, 76, 78, 81, 83], step=0.04, gain=0.7)
+    gliss(55.4, [62, 64, 66, 69, 71, 74, 76, 78, 81, 83], step=0.04, gain=0.7)
 
 
-def sec_reverse(s=60, e=68):
-    drone(s, 35, 9, 1.3)
+def sec_reverse(s=56, e=62):
+    drone(s, 35, 7, 1.3)
     for b, bi in bars(s, e):
         c = chord(bi)
         pad(b, c["pad"], BAR + 0.6, 0.9, cutoff=900, a=0.4)
-        # heartbeat only
         taiko(b, 0.5)
         taiko(b + 0.28, 0.32)
+        taiko(b + 2 * BEAT, 0.35)
         rev = pluck_string(c["arp"][2], 1.4, bright=0.6, tau=0.8)[::-1]
         add(music, b + 2 * BEAT - 1.4 + 0.5, rev, 0.25, 0.3)
-    guqin(63.9, 43, 4.0, 0.8, glide=-2)
+    guqin(59.0, 43, 3.0, 0.8, glide=-2)
 
 
-def sec_thesis(s=68, e=80):
-    pad(68, [59, 62, 66], 2.2, 1.0, cutoff=1300)
-    guqin(68.3, 47, 2.0, 0.7)
+def sec_thesis(s=62, e=76):
+    pad(62, [59, 62, 66], 1.6, 1.0, cutoff=1300)
+    guqin(62.2, 47, 1.6, 0.7)
+    taiko(62.0, 0.5)
     for k, m in enumerate([62, 66, 69, 71, 74, 78]):
-        guzheng(69.8 + k * BEAT / 2, m, 1.4, 0.5, pan=-0.4 + 0.16 * k)
-    pad(70, [55, 59, 62, 66], 2.2, 1.0, cutoff=1600)
-    pad(72, [57, 62, 66, 69], 2.2, 1.0, cutoff=1900)
-    flute(70.0, 71, 2.5, 0.8, 0, "xiao")
-    flute(72.5, 74, 1.4, 0.8, 0, "xiao")
-    # 74–76 build
-    pad(74, [57, 61, 64, 69], 2.0, 1.1, cutoff=2400)
-    t = 74.0
-    while t < 76.0 - 1e-6:
-        prog = (t - 74) / 2
+        guzheng(63.1 + k * BEAT / 2, m, 1.4, 0.5, pan=-0.4 + 0.16 * k)
+    pad(63.5, [55, 59, 62, 66], 2.2, 1.0, cutoff=1600)
+    for t in (64.0, 65.0):
+        taiko(t, 0.45)
+        frame_drum(t + BEAT, 0.35)
+    flute(63.2, 71, 2.0, 0.8, 0, "xiao")
+    flute(65.6, 74, 1.2, 0.8, 0, "xiao")
+    # 66–68 build
+    pad(66, [57, 61, 64, 69], 2.0, 1.1, cutoff=2400)
+    t = 66.0
+    while t < 68.0 - 1e-6:
+        prog = (t - 66) / 2
         taiko(t, 0.3 + 0.6 * prog)
         t += S16 if prog > 0.5 else BEAT / 2
-    riser(74.0, 2.0, 1.2)
-    cymbal(76.0, 1.0, reverse=True, sec=1.8)
-    # 76 — 事在人为
-    taiko(76.0, 1.3, big=True)
-    gong(76.0, 1.1, 7.0)
-    cymbal(76.0, 1.0, sec=3.0)
-    beats["accent"].append({"t": 76.0, "type": "title"})
-    gliss(76.02, [86, 83, 81, 78, 76, 74, 71, 69, 66, 64, 62, 59], step=0.035, gain=0.9)
-    for b, bi in bars(78, 80):
-        groove_bar(b, bi + 2, 1.0)
-    for off, m, ln in [(0, 78, 2), (2, 81, 1), (3, 83, 1)]:
-        flute(78 + off * BEAT, m, ln * BEAT + 0.05, 0.75, 0.15, "dizi")
+    riser(66.0, 2.0, 1.2)
+    cymbal(68.0, 1.0, reverse=True, sec=1.8)
+    # 68 — 事在人为
+    taiko(68.0, 1.3, big=True)
+    gong(68.0, 1.1, 7.0)
+    cymbal(68.0, 1.0, sec=3.0)
+    beats["accent"].append({"t": 68.0, "type": "title"})
+    gliss(68.02, [86, 83, 81, 78, 76, 74, 71, 69, 66, 64, 62, 59], step=0.035, gain=0.9)
+    for b, bi in bars(70, 76):
+        groove_bar(b, bi + 2, 0.9)
+    for off, m, ln in DIZI_LEAD[:14]:
+        flute(70 + off * BEAT, m, ln * BEAT + 0.05, 0.65, 0.15, "dizi")
 
 
-def sec_outro(s=80, e=90):
-    for b, bi in bars(80, 84):
+def sec_outro(s=76, e=90):
+    for b, bi in bars(76, 82):
         groove_bar(b, bi + 2, 0.85)
-    for off, m, ln in [(0, 86, 2), (2, 83, 1), (3, 81, 1), (4, 78, 3), (7, 76, 1)]:
-        flute(80 + off * BEAT, m, ln * BEAT + 0.05, 0.7, 0.15, "dizi")
-    pad(84, [62, 66, 69, 74], 6.0, 1.1, cutoff=2000, a=0.4, r=3.0)
+    for off, m, ln in [(0, 86, 2), (2, 83, 1), (3, 81, 1), (4, 78, 3), (7, 76, 1), (8, 78, 2), (10, 81, 2)]:
+        flute(76 + off * BEAT, m, ln * BEAT + 0.05, 0.7, 0.15, "dizi")
+    # 82 — the meeting; then resolve
+    taiko(82.0, 1.0, big=True)
+    gong(82.0, 0.95, 6.0)
+    beats["accent"].append({"t": 82.0, "type": "meet"})
+    gliss(82.02, [83, 81, 78, 76, 74, 71, 69, 66, 64, 62], step=0.04, gain=0.7)
+    pad(82, [62, 66, 69, 74], 8.0, 1.1, cutoff=2000, a=0.4, r=3.0)
+    for b in (84.0, 86.0):
+        taiko(b, 0.45)
+        frame_drum(b + 2 * BEAT, 0.35)
     for k, m in enumerate([74, 71, 69, 66, 62]):
-        guzheng(84.0 + k * BEAT / 2, m, 2.0, 0.55, pan=0.3 - 0.15 * k)
-    flute(84.5, 78, 1.4, 0.8, 0, "xiao")
-    flute(85.25, 74, 2.2, 0.8, 0, "xiao")
-    taiko(86.0, 0.9, big=True)
-    gong(86.0, 0.9, 6.0)
-    guqin(86.0, 38, 4.0, 0.9)
-    guzheng(86.0, 74, 3.5, 0.6, vib=0.25)
-    bass(86.0, 38, 3.0, 0.8)
+        guzheng(83.0 + k * BEAT / 2, m, 2.0, 0.55, pan=0.3 - 0.15 * k)
+    flute(84.0, 78, 1.4, 0.8, 0, "xiao")
+    flute(84.75, 74, 2.2, 0.8, 0, "xiao")
+    guqin(88.0, 38, 3.0, 0.9)
+    guzheng(88.0, 74, 2.5, 0.6, vib=0.25)
+    bass(88.0, 38, 2.0, 0.8)
 
 
 # ───────────────────────────────────────────── SFX
@@ -605,8 +628,8 @@ def main():
     for t in beats["stone"]:
         sx_stone(t, 0.85)
     # 反过来: soft reverse clicks as the line un-draws
-    for k in range(13):
-        sx_stone(60.5 + k * BEAT, 0.25)
+    for k in range(11):
+        sx_stone(56.5 + k * BEAT, 0.25)
 
     global music, sfx
     music = reverb_stereo(music, decay=2.8, mix=0.28)
