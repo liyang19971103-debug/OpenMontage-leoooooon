@@ -1,5 +1,254 @@
 {
-  "vo": [],
+  "vo": [
+    {
+      "id": "L01",
+      "file": "vo/L01.wav",
+      "start": 0.25,
+      "duration": 1.033,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L02",
+      "file": "vo/L02.wav",
+      "start": 3.05,
+      "duration": 1.238,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L03",
+      "file": "vo/L03.wav",
+      "start": 4.75,
+      "duration": 1.035,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L04",
+      "file": "vo/L04.wav",
+      "start": 6.2,
+      "duration": 0.574,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L05",
+      "file": "vo/L05.wav",
+      "start": 7.55,
+      "duration": 0.969,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L06",
+      "file": "vo/L06.wav",
+      "start": 9.1,
+      "duration": 2.654,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L07",
+      "file": "vo/L07.wav",
+      "start": 13.0,
+      "duration": 0.863,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L08",
+      "file": "vo/L08.wav",
+      "start": 14.4,
+      "duration": 2.053,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L09",
+      "file": "vo/L09.wav",
+      "start": 18.1,
+      "duration": 0.841,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L10",
+      "file": "vo/L10.wav",
+      "start": 19.3,
+      "duration": 2.803,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L11",
+      "file": "vo/L11.wav",
+      "start": 23.8,
+      "duration": 2.842,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L12",
+      "file": "vo/L12.wav",
+      "start": 28.1,
+      "duration": 2.02,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L13",
+      "file": "vo/L13.wav",
+      "start": 30.5,
+      "duration": 1.228,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L14",
+      "file": "vo/L14.wav",
+      "start": 32.6,
+      "duration": 2.179,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L15",
+      "file": "vo/L15.wav",
+      "start": 36.1,
+      "duration": 2.25,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L16",
+      "file": "vo/L16.wav",
+      "start": 40.05,
+      "duration": 2.261,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L17",
+      "file": "vo/L17.wav",
+      "start": 44.05,
+      "duration": 2.06,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L18",
+      "file": "vo/L18.wav",
+      "start": 48.05,
+      "duration": 1.86,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L19",
+      "file": "vo/L19.wav",
+      "start": 50.45,
+      "duration": 1.201,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L19a",
+      "file": "vo/L19a.wav",
+      "start": 52.05,
+      "duration": 1.512,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L19b",
+      "file": "vo/L19b.wav",
+      "start": 54.0,
+      "duration": 1.053,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L20",
+      "file": "vo/L20.wav",
+      "start": 56.1,
+      "duration": 2.718,
+      "tempo": 1.131,
+      "over_by": 0.0
+    },
+    {
+      "id": "L21",
+      "file": "vo/L21.wav",
+      "start": 59.0,
+      "duration": 2.165,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L22",
+      "file": "vo/L22.wav",
+      "start": 62.2,
+      "duration": 0.646,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L23",
+      "file": "vo/L23.wav",
+      "start": 63.1,
+      "duration": 1.17,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L24",
+      "file": "vo/L24.wav",
+      "start": 65.6,
+      "duration": 0.938,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L25",
+      "file": "vo/L25.wav",
+      "start": 68.0,
+      "duration": 1.353,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L25a",
+      "file": "vo/L25a.wav",
+      "start": 70.9,
+      "duration": 3.043,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L26",
+      "file": "vo/L26.wav",
+      "start": 76.4,
+      "duration": 1.685,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L27",
+      "file": "vo/L27.wav",
+      "start": 79.8,
+      "duration": 0.738,
+      "tempo": 1.0,
+      "over_by": 0.0
+    },
+    {
+      "id": "L28",
+      "file": "vo/L28.wav",
+      "start": 83.0,
+      "duration": 2.055,
+      "tempo": 1.0,
+      "over_by": 0.0
+    }
+  ],
   "musicVolume": 0.7,
   "duckTo": 0.32,
   "sfxVolume": 0.8,
