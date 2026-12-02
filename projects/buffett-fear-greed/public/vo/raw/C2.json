@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 13,
+    "task_id": "19ca0ff3-8ac4-41d2-bdaf-7457d0c32e05",
+    "audio_duration_seconds": 2.4,
+    "sentences": [
+      {
+        "text": "他却在报纸上写：我在买入。",
+        "startTime": 0,
+        "endTime": 2.215,
+        "words": [
+          {
+            "word": "他",
+            "startTime": 0,
+            "endTime": 0.215,
+            "confidence": 0.8077587
+          },
+          {
+            "word": "却",
+            "startTime": 0.215,
+            "endTime": 0.355,
+            "confidence": 0.80229414
+          },
+          {
+            "word": "在",
+            "startTime": 0.355,
+            "endTime": 0.475,
+            "confidence": 0.9436435
+          },
+          {
+            "startTime": 0.475,
+            "endTime": 0.615,
+            "confidence": 0.97703713,
+            "word": "报"
+          },
+          {
+            "word": "纸",
+            "startTime": 0.615,
+            "endTime": 0.715,
+            "confidence": 0.94358885
+          },
+          {
+            "word": "上",
+            "startTime": 0.715,
+            "endTime": 0.845,
+            "confidence": 0.9583686
+          },
+          {
+            "word": "写：",
+            "startTime": 0.845,
+            "endTime": 0.875,
+            "confidence": 0.17730495
+          },
+          {
+            "startTime": 1.415,
+            "endTime": 1.585,
+            "confidence": 0.93451,
+            "word": "我"
+          },
+          {
+            "word": "在",
+            "startTime": 1.585,
+            "endTime": 1.795,
+            "confidence": 0.9667486
+          },
+          {
+            "startTime": 1.795,
+            "endTime": 1.955,
+            "confidence": 0.9311254,
+            "word": "买"
+          },
+          {
+            "startTime": 1.955,
+            "endTime": 2.215,
+            "confidence": 0.9128528,
+            "word": "入。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

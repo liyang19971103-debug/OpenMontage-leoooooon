@@ -1,0 +1,113 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 15,
+    "text_length": 17,
+    "task_id": "6730b8b5-463e-47a0-a4df-9f4ad8f420fd",
+    "audio_duration_seconds": 2.66,
+    "sentences": [
+      {
+        "text": "大家都不敢动的时候，机会反而最多。",
+        "startTime": 0,
+        "endTime": 2.395,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.95007324,
+            "word": "大"
+          },
+          {
+            "word": "家",
+            "startTime": 0.135,
+            "endTime": 0.255,
+            "confidence": 0.9781315
+          },
+          {
+            "confidence": 0.94706786,
+            "word": "都",
+            "startTime": 0.255,
+            "endTime": 0.365
+          },
+          {
+            "endTime": 0.445,
+            "confidence": 0.9508577,
+            "word": "不",
+            "startTime": 0.365
+          },
+          {
+            "word": "敢",
+            "startTime": 0.445,
+            "endTime": 0.585,
+            "confidence": 0.9298465
+          },
+          {
+            "word": "动",
+            "startTime": 0.585,
+            "endTime": 0.755,
+            "confidence": 0.96984226
+          },
+          {
+            "word": "的",
+            "startTime": 0.755,
+            "endTime": 0.835,
+            "confidence": 0.8944853
+          },
+          {
+            "endTime": 0.985,
+            "confidence": 0.9759535,
+            "word": "时",
+            "startTime": 0.835
+          },
+          {
+            "word": "候，",
+            "startTime": 0.985,
+            "endTime": 1.255,
+            "confidence": 0.75923944
+          },
+          {
+            "word": "机",
+            "startTime": 1.485,
+            "endTime": 1.655,
+            "confidence": 0.89761513
+          },
+          {
+            "word": "会",
+            "startTime": 1.655,
+            "endTime": 1.775,
+            "confidence": 0.97784394
+          },
+          {
+            "endTime": 1.905,
+            "confidence": 0.73930126,
+            "word": "反",
+            "startTime": 1.775
+          },
+          {
+            "word": "而",
+            "startTime": 1.905,
+            "endTime": 2.005,
+            "confidence": 0.8662812
+          },
+          {
+            "word": "最",
+            "startTime": 2.005,
+            "endTime": 2.155,
+            "confidence": 0.89963466
+          },
+          {
+            "confidence": 0.9644889,
+            "word": "多。",
+            "startTime": 2.155,
+            "endTime": 2.395
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

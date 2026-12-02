@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>A_heartbeat_tribute</title>
+<style>
+:root { --w: 1200px; --h: 1600px; }
+
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Sans";
+  src: url("../../public/fonts/sans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Sans";
+  src: url("../../public/fonts/sans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Mono";
+  src: url("../../public/fonts/mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: #0C0A08;
+  color: #EDE3D1;
+  font-family: "BF Serif", "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+  -webkit-font-smoothing: antialiased;
+}
+.canvas {
+  position: relative;
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: radial-gradient(ellipse 80% 65% at 50% 42%, #1A140D 0%, #0E0B09 55%, #090705 100%);
+}
+.vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 88% 85% at 50% 50%, transparent 45%, rgba(0,0,0,0.68) 100%);
+}
+.grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.serif { font-family: "BF Serif", "Noto Serif CJK SC", "Songti SC", "STSong", serif; }
+.sans  { font-family: "BF Sans", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+.mono  { font-family: "BF Mono", "Noto Sans Mono CJK SC", Menlo, monospace; }
+.gold  { color: #D2AA5F; }
+.red   { color: #E5534B; }
+.green { color: #3DB07D; }
+.dim   { color: rgba(237, 227, 209, 0.58); }
+
+
+    .eyebrow {
+      position: absolute;
+      top: 130px;
+      left: 0; right: 0;
+      text-align: center;
+      font-size: 26px;
+      letter-spacing: 0.42em;
+      color: rgba(210, 170, 95, 0.72);
+    }
+    .ecg-wrap {
+      position: absolute;
+      top: 290px;
+      left: 0; width: 100%; height: 330px;
+    }
+    .hero {
+      position: absolute;
+      top: 700px;
+      left: 0; right: 0;
+      text-align: center;
+      line-height: 1.24;
+    }
+    .hero-line {
+      font-size: 148px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-shadow: 0 12px 42px rgba(0, 0, 0, 0.75);
+    }
+    .hero-line .green {
+      text-shadow: 0 0 38px rgba(61, 176, 125, 0.36), 0 10px 36px rgba(0,0,0,0.75);
+    }
+    .hero-line .red {
+      text-shadow: 0 0 42px rgba(229, 83, 75, 0.40), 0 10px 36px rgba(0,0,0,0.75);
+    }
+    .footer {
+      position: absolute;
+      top: 1230px;
+      left: 0; right: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .rule {
+      width: 140px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #D2AA5F, transparent);
+    }
+    .tribute {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      color: #D2AA5F;
+    }
+    .sub-en {
+      font-size: 20px;
+      letter-spacing: 0.34em;
+      color: rgba(237, 227, 209, 0.42);
+    }
+    
+</style>
+</head>
+<body>
+<div class="canvas">
+
+    <div class="eyebrow mono">1930 — 2026 &nbsp;·&nbsp; R.I.P.</div>
+    <div class="ecg-wrap">
+      <svg width="1200" height="330" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="goldGlow" x="-20%" y="-40%" width="140%" height="180%">
+            <feGaussianBlur stdDeviation="7" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <linearGradient id="ecgFade" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#D2AA5F" stop-opacity="0.08"/>
+            <stop offset="18%" stop-color="#D2AA5F" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#F6DF9F" stop-opacity="1"/>
+          </linearGradient>
+        </defs>
+        <line x1="96" y1="105" x2="96" y2="205" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="87" y="130" width="18" height="56" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="156" y1="130" x2="156" y2="215" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="147" y="150" width="18" height="44" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="216" y1="95" x2="216" y2="198" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="207" y="118" width="18" height="62" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="276" y1="122" x2="276" y2="215" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="267" y="145" width="18" height="50" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="336" y1="110" x2="336" y2="190" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="327" y="132" width="18" height="38" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="396" y1="82" x2="396" y2="192" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="387" y="102" width="18" height="68" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="456" y1="108" x2="456" y2="195" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="447" y="128" width="18" height="42" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="516" y1="92" x2="516" y2="188" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="507" y="112" width="18" height="54" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="576" y1="132" x2="576" y2="232" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="567" y="152" width="18" height="62" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="636" y1="112" x2="636" y2="205" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="627" y="136" width="18" height="48" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="696" y1="95" x2="696" y2="196" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="687" y="118" width="18" height="60" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="756" y1="122" x2="756" y2="215" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="747" y="144" width="18" height="52" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="816" y1="138" x2="816" y2="240" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="807" y="162" width="18" height="58" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="876" y1="155" x2="876" y2="244" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="867" y="178" width="18" height="46" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="936" y1="130" x2="936" y2="235" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="927" y="152" width="18" height="64" rx="2" fill="rgba(61,176,125,0.20)"/>
+<line x1="1008" y1="116" x2="1008" y2="214" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="999" y="138" width="18" height="56" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="1068" y1="136" x2="1068" y2="226" stroke="rgba(229,83,75,0.22)" stroke-width="2.5"/><rect x="1059" y="158" width="18" height="50" rx="2" fill="rgba(229,83,75,0.22)"/>
+<line x1="1128" y1="126" x2="1128" y2="208" stroke="rgba(61,176,125,0.20)" stroke-width="2.5"/><rect x="1119" y="146" width="18" height="42" rx="2" fill="rgba(61,176,125,0.20)"/>
+        <path d="M 0.0,175.0 L 108.0,175.0 L 144.0,164.0 L 174.0,175.0 L 192.0,186.0 L 216.0,62.0 L 240.0,228.0 L 264.0,175.0 L 300.0,155.0 L 342.0,175.0 L 396.0,175.0 L 426.0,164.0 L 450.0,175.0 L 468.0,188.0 L 492.0,48.0 L 516.0,236.0 L 540.0,175.0 L 576.0,152.0 L 618.0,175.0 L 672.0,175.0 L 702.0,165.0 L 726.0,175.0 L 744.0,186.0 L 768.0,72.0 L 792.0,222.0 L 816.0,175.0 L 852.0,160.0 L 894.0,175.0 L 1020.0,175.0" fill="none" stroke="url(#ecgFade)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#goldGlow)"/>
+        <circle cx="1020.0" cy="175" r="18" fill="rgba(210,170,95,0.22)"/>
+        <circle cx="1020.0" cy="175" r="7.5" fill="#FFF3D1" filter="url(#goldGlow)"/>
+      </svg>
+    </div>
+    <div class="hero serif">
+      <div class="hero-line">别人<span class="green">恐惧</span>时，</div>
+      <div class="hero-line">我<span class="red">贪婪</span></div>
+    </div>
+    <div class="footer">
+      <div class="rule"></div>
+      <div class="tribute serif">致敬 · 沃伦·巴菲特</div>
+      <div class="sub-en mono">WARREN E. BUFFETT</div>
+    </div>
+    
+<div class="vignette"></div>
+<div class="grain"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+ "version": "1.0",
+ "render_runtime": "remotion",
+ "composition_mode": "atelier",
+ "cuts": [
+  {
+   "id": "s01_news",
+   "source": "scenes (atelier) · s01_news",
+   "in_seconds": 0.0,
+   "out_seconds": 3.7895,
+   "reason": "Gold market line beating like an ECG on every beat → flatlines on 走了; 突发 chyron; 1930—2026; 他留下一句话："
+  },
+  {
+   "id": "s02_quote",
+   "source": "scenes (atelier) · s02_quote",
+   "in_seconds": 3.7895,
+   "out_seconds": 9.4737,
+   "reason": "The quote slams in word by word on the spoken frame (贪婪 red / 恐惧 green), seesaw tips; 可大多数人，正好做反了 — 我恐惧/我贪婪 flip upside down"
+  },
+  {
+   "id": "s03_market",
+   "source": "scenes (atelier) · s03_market",
+   "in_seconds": 9.4737,
+   "out_seconds": 23.7529,
+   "reason": "One continuous chart: friends' gains pop in, red line climbs, 你 jumps in at the top (山顶), then it falls green, 你 bails at the bottom (最低), line rebounds"
+  },
+  {
+   "id": "s04_mirror",
+   "source": "scenes (atelier) · s04_mirror",
+   "in_seconds": 23.7529,
+   "out_seconds": 28.1465,
+   "reason": "The quote again, edited live: 我恐惧 struck → 你更贪婪, 我贪婪 struck → 你更恐惧"
+  },
+  {
+   "id": "s05_crowd",
+   "source": "scenes (atelier) · s05_crowd",
+   "in_seconds": 28.1465,
+   "out_seconds": 34.7368,
+   "reason": "A flock of dots drifting together with 你 inside (安全感); greed (red) then fear (green) ripples through it like contagion"
+  },
+  {
+   "id": "s06_buffett",
+   "source": "scenes (atelier) · s06_buffett",
+   "in_seconds": 34.7368,
+   "out_seconds": 47.9176,
+   "reason": "One gold dot walks against the crowd; 2008 crash + headlines; newspaper column 我在买入 (Buy American. I am.); 3000亿+ cash counter, 一动不动"
+  },
+  {
+   "id": "s07_life",
+   "source": "scenes (atelier) · s07_life",
+   "in_seconds": 47.9176,
+   "out_seconds": 62.746,
+   "reason": "Chart dissolves to a road: crowd squeezes onto one lane, gold dot pauses; empty lane lights up (机会); temperature dial 热→冷静 / 冷→勇敢"
+  },
+  {
+   "id": "s08_tribute",
+   "source": "scenes (atelier) · s08_tribute",
+   "in_seconds": 62.746,
+   "out_seconds": 75.3776,
+   "reason": "Lights down; the flat line returns; crowd runs one way faintly; final quote card + 致敬 沃伦·巴菲特 1930—2026; one last heartbeat"
+  }
+ ]
+}

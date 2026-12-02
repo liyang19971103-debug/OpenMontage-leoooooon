@@ -1,0 +1,47 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 9,
+    "text_length": 5,
+    "task_id": "0e03ef3b-4292-435a-873b-b5575bdd289c",
+    "audio_duration_seconds": 1.18,
+    "sentences": [
+      {
+        "text": "不是你笨。",
+        "startTime": 0,
+        "endTime": 0.915,
+        "words": [
+          {
+            "word": "不",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.8929966
+          },
+          {
+            "startTime": 0.115,
+            "endTime": 0.325,
+            "confidence": 0.98075855,
+            "word": "是"
+          },
+          {
+            "word": "你",
+            "startTime": 0.325,
+            "endTime": 0.515,
+            "confidence": 0.96383667
+          },
+          {
+            "word": "笨。",
+            "startTime": 0.515,
+            "endTime": 0.915,
+            "confidence": 0.8992303
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

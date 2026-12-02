@@ -1,0 +1,125 @@
+{
+ "version": "1.0",
+ "topic": "巴菲特去世 · 别人贪婪时我恐惧，别人恐惧时我贪婪",
+ "research_date": "2026-12-02",
+ "landscape": {
+  "existing_content": [
+   {
+    "title": "巴菲特名言合集",
+    "source": "douyin",
+    "angle": "quote cards",
+    "what_it_covers": "the quote, read aloud",
+    "what_it_misses": "never shows why most people do the opposite"
+   },
+   {
+    "title": "股神是怎么炼成的",
+    "source": "bilibili",
+    "angle": "biography",
+    "what_it_covers": "life timeline",
+    "what_it_misses": "no takeaway for the viewer"
+   },
+   {
+    "title": "逆向投资讲解",
+    "source": "blog",
+    "angle": "finance explainer",
+    "what_it_covers": "contrarian investing",
+    "what_it_misses": "too technical, stocks only"
+   }
+  ],
+  "saturated_angles": [
+   "Buffett's net worth",
+   "Buffett's lifestyle trivia"
+  ],
+  "underserved_gaps": [
+   "Show the viewer doing the opposite (高买低卖) before preaching",
+   "Carry the rule beyond stocks into life choices"
+  ]
+ },
+ "data_points": [
+  {
+   "claim": "Buffett's op-ed 'Buy American. I Am.' ran in October 2008, at the height of the financial crisis",
+   "source_url": "https://www.nytimes.com/2008/10/17/opinion/17buffett.html",
+   "credibility": "primary_source"
+  },
+  {
+   "claim": "Berkshire Hathaway's cash pile hit a record $381.7B in Q3 2025 (above $300B since 2024)",
+   "source_url": "https://fortune.com/2025/11/01/warren-buffett-berkshire-hathaway-q3-earnings-cash-pile-382-billion-brk-stock-buybacks/",
+   "credibility": "secondary_source"
+  },
+  {
+   "claim": "Lehman Brothers filed for bankruptcy in September 2008",
+   "source_url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+   "credibility": "secondary_source"
+  },
+  {
+   "claim": "Warren Buffett born 30 Aug 1930; death on 2026-12-02 as stated by the user (not independently confirmed by search at production time)",
+   "source_url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "credibility": "anecdotal"
+  }
+ ],
+ "audience_insights": {
+  "common_questions": [
+   "这句话到底什么意思？",
+   "普通人怎么用？",
+   "为什么明知道还做不到？"
+  ],
+  "misconceptions": [
+   {
+    "myth": "这只是炒股技巧",
+    "reality": "it is about not being carried by crowd emotion — in any decision"
+   },
+   {
+    "myth": "逆向 = 永远和别人对着干",
+    "reality": "it is about the extremes: calm when everyone is hot, brave when everyone is frozen"
+   }
+  ],
+  "knowledge_level": "general"
+ },
+ "angles_discovered": [
+  {
+   "name": "大多数人做反了",
+   "hook": "他留下一句话，大多数人，一辈子都做反了。",
+   "type": "contrarian",
+   "why_now": "news of his death today"
+  },
+  {
+   "name": "不只是股票",
+   "hook": "这句话，从来不只是关于股票。",
+   "type": "evergreen",
+   "why_now": "tribute pieces flood feeds with finance-only takes"
+  },
+  {
+   "name": "逆着人群",
+   "hook": "所有人都在逃的时候，他在报纸上写：我在买入。",
+   "type": "narrative",
+   "why_now": "his best-known act of courage, retold on the day he died"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.nytimes.com/2008/10/17/opinion/17buffett.html",
+   "title": "Buy American. I Am. (W. Buffett, 2008)",
+   "used_for": "proof beat"
+  },
+  {
+   "url": "https://fortune.com/2025/11/01/warren-buffett-berkshire-hathaway-q3-earnings-cash-pile-382-billion-brk-stock-buybacks/",
+   "title": "Berkshire cash pile $382B",
+   "used_for": "三千多亿美元现金"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2025-05-03/buffett-s-berkshire-boosts-cash-hoard-to-record-347-7-billion",
+   "title": "Berkshire cash record $347.7B (May 2025)",
+   "used_for": "cash figure cross-check"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+   "title": "Bankruptcy of Lehman Brothers",
+   "used_for": "2008 headline"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "title": "Warren Buffett",
+   "used_for": "birth year 1930, quote attribution"
+  }
+ ]
+}

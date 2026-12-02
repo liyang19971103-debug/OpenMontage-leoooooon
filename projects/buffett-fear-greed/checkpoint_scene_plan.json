@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+  "project_id": "buffett-fear-greed",
+  "pipeline_type": "animation",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-12-02T01:52:25.360773+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "s01_news",
+          "type": "animation",
+          "description": "Gold market line beating like an ECG on every beat \u2192 flatlines on \u8d70\u4e86; \u7a81\u53d1 chyron; 1930\u20142026; \u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd\uff1a",
+          "start_seconds": 0.0,
+          "end_seconds": 3.7895
+        },
+        {
+          "id": "s02_quote",
+          "type": "animation",
+          "description": "The quote slams in word by word on the spoken frame (\u8d2a\u5a6a red / \u6050\u60e7 green), seesaw tips; \u53ef\u5927\u591a\u6570\u4eba\uff0c\u6b63\u597d\u505a\u53cd\u4e86 \u2014 \u6211\u6050\u60e7/\u6211\u8d2a\u5a6a flip upside down",
+          "start_seconds": 3.7895,
+          "end_seconds": 9.4737
+        },
+        {
+          "id": "s03_market",
+          "type": "animation",
+          "description": "One continuous chart: friends' gains pop in, red line climbs, \u4f60 jumps in at the top (\u5c71\u9876), then it falls green, \u4f60 bails at the bottom (\u6700\u4f4e), line rebounds",
+          "start_seconds": 9.4737,
+          "end_seconds": 23.7529
+        },
+        {
+          "id": "s04_mirror",
+          "type": "animation",
+          "description": "The quote again, edited live: \u6211\u6050\u60e7 struck \u2192 \u4f60\u66f4\u8d2a\u5a6a, \u6211\u8d2a\u5a6a struck \u2192 \u4f60\u66f4\u6050\u60e7",
+          "start_seconds": 23.7529,
+          "end_seconds": 28.1465
+        },
+        {
+          "id": "s05_crowd",
+          "type": "animation",
+          "description": "A flock of dots drifting together with \u4f60 inside (\u5b89\u5168\u611f); greed (red) then fear (green) ripples through it like contagion",
+          "start_seconds": 28.1465,
+          "end_seconds": 34.7368
+        },
+        {
+          "id": "s06_buffett",
+          "type": "animation",
+          "description": "One gold dot walks against the crowd; 2008 crash + headlines; newspaper column \u6211\u5728\u4e70\u5165 (Buy American. I am.); 3000\u4ebf+ cash counter, \u4e00\u52a8\u4e0d\u52a8",
+          "start_seconds": 34.7368,
+          "end_seconds": 47.9176
+        },
+        {
+          "id": "s07_life",
+          "type": "animation",
+          "description": "Chart dissolves to a road: crowd squeezes onto one lane, gold dot pauses; empty lane lights up (\u673a\u4f1a); temperature dial \u70ed\u2192\u51b7\u9759 / \u51b7\u2192\u52c7\u6562",
+          "start_seconds": 47.9176,
+          "end_seconds": 62.746
+        },
+        {
+          "id": "s08_tribute",
+          "type": "animation",
+          "description": "Lights down; the flat line returns; crowd runs one way faintly; final quote card + \u81f4\u656c \u6c83\u4f26\u00b7\u5df4\u83f2\u7279 1930\u20142026; one last heartbeat",
+          "start_seconds": 62.746,
+          "end_seconds": 75.3776
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "user pre-authorized full run (d-000)"
+  }
+}

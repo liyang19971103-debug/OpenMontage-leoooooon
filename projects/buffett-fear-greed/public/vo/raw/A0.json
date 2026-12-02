@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 12,
+    "task_id": "d3e4a91f-ec35-4aa4-9c0a-83c2d910de9f",
+    "audio_duration_seconds": 2.74,
+    "sentences": [
+      {
+        "text": "可大多数人，正好做反了。",
+        "startTime": 0.045,
+        "endTime": 2.445,
+        "words": [
+          {
+            "word": "可",
+            "startTime": 0.045,
+            "endTime": 0.325,
+            "confidence": 0.8786119
+          },
+          {
+            "word": "大",
+            "startTime": 0.325,
+            "endTime": 0.515,
+            "confidence": 0.91005856
+          },
+          {
+            "word": "多",
+            "startTime": 0.515,
+            "endTime": 0.665,
+            "confidence": 0.9732991
+          },
+          {
+            "word": "数",
+            "startTime": 0.665,
+            "endTime": 0.835,
+            "confidence": 0.9185556
+          },
+          {
+            "word": "人，",
+            "startTime": 0.835,
+            "endTime": 1.175,
+            "confidence": 0.9661974
+          },
+          {
+            "word": "正",
+            "startTime": 1.415,
+            "endTime": 1.585,
+            "confidence": 0.86413926
+          },
+          {
+            "word": "好",
+            "startTime": 1.585,
+            "endTime": 1.745,
+            "confidence": 0.8517856
+          },
+          {
+            "word": "做",
+            "startTime": 1.745,
+            "endTime": 1.925,
+            "confidence": 0.96274745
+          },
+          {
+            "startTime": 1.925,
+            "endTime": 2.155,
+            "confidence": 0.88593215,
+            "word": "反"
+          },
+          {
+            "word": "了。",
+            "startTime": 2.155,
+            "endTime": 2.445,
+            "confidence": 0.9035328
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

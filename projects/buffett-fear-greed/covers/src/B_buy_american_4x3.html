@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>B_buy_american</title>
+<style>
+:root { --w: 1600px; --h: 1200px; }
+
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Sans";
+  src: url("../../public/fonts/sans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Sans";
+  src: url("../../public/fonts/sans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Mono";
+  src: url("../../public/fonts/mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: #0C0A08;
+  color: #EDE3D1;
+  font-family: "BF Serif", "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+  -webkit-font-smoothing: antialiased;
+}
+.canvas {
+  position: relative;
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: radial-gradient(ellipse 80% 65% at 50% 42%, #1A140D 0%, #0E0B09 55%, #090705 100%);
+}
+.vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 88% 85% at 50% 50%, transparent 45%, rgba(0,0,0,0.68) 100%);
+}
+.grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.serif { font-family: "BF Serif", "Noto Serif CJK SC", "Songti SC", "STSong", serif; }
+.sans  { font-family: "BF Sans", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+.mono  { font-family: "BF Mono", "Noto Sans Mono CJK SC", Menlo, monospace; }
+.gold  { color: #D2AA5F; }
+.red   { color: #E5534B; }
+.green { color: #3DB07D; }
+.dim   { color: rgba(237, 227, 209, 0.58); }
+
+
+        .bg-dots { position: absolute; inset: 0; pointer-events: none; }
+        .paper {
+          position: absolute;
+          top: 50%; left: 120px;
+          width: 610px; height: 740px;
+          transform: translateY(-50%) rotate(-2.4deg);
+          background: linear-gradient(155deg, #EFE6D4 0%, #E5DAC4 100%);
+          color: #221B13;
+          padding: 50px 52px;
+          box-shadow: 0 36px 90px rgba(0,0,0,0.75), 0 0 0 1px rgba(255,255,255,0.08);
+        }
+        .paper-head {
+          display: flex; justify-content: space-between;
+          font-size: 20px; letter-spacing: 0.24em;
+          color: rgba(34,27,19,0.68);
+          padding-bottom: 18px;
+          border-bottom: 2.5px solid #221B13;
+        }
+        .paper-title {
+          margin-top: 40px;
+          font-family: Georgia, "Times New Roman", "BF Serif", serif;
+          font-size: 84px;
+          font-weight: 900;
+          line-height: 1.05;
+          letter-spacing: -0.02em;
+          color: #1D1710;
+        }
+        .hl {
+          display: inline-block;
+          background: linear-gradient(180deg, transparent 48%, rgba(210,170,95,0.62) 48%, rgba(210,170,95,0.62) 92%, transparent 92%);
+          padding: 0 8px 0 2px;
+        }
+        .paper-by {
+          margin-top: 28px;
+          font-size: 19px; letter-spacing: 0.16em;
+          color: rgba(34,27,19,0.65);
+        }
+        .paper-lines {
+          margin-top: 38px;
+          display: flex; flex-direction: column; gap: 16px;
+        }
+        .pline { height: 10px; background: rgba(34,27,19,0.20); border-radius: 1px; }
+        .right-col {
+          position: absolute;
+          top: 50%; left: 790px; right: 90px;
+          transform: translateY(-50%);
+          display: flex; flex-direction: column; align-items: center; text-align: center;
+        }
+        .eyebrow {
+          font-size: 22px; letter-spacing: 0.34em;
+          color: rgba(237, 227, 209, 0.50);
+          margin-bottom: 36px;
+        }
+        .hero-gold {
+          font-size: 146px;
+          font-weight: 900;
+          letter-spacing: 0.04em;
+          color: #E2BE74;
+          text-shadow: 0 0 48px rgba(210, 170, 95, 0.45), 0 10px 32px rgba(0,0,0,0.8);
+          white-space: nowrap;
+        }
+        .sub {
+          margin-top: 34px;
+          font-size: 32px;
+          line-height: 1.6;
+          letter-spacing: 0.08em;
+          color: rgba(237, 227, 209, 0.72);
+        }
+        .buffett-dot {
+          margin-top: 64px;
+          display: inline-flex; flex-direction: column; align-items: center; gap: 16px;
+        }
+        .gdot {
+          width: 24px; height: 24px; border-radius: 50%;
+          background: #E8C57B;
+          box-shadow: 0 0 26px rgba(210, 170, 95, 0.85);
+        }
+        
+</style>
+</head>
+<body>
+<div class="canvas">
+
+        <svg class="bg-dots" width="1600" height="1200" xmlns="http://www.w3.org/2000/svg"><circle cx="128.0" cy="144.0" r="6" fill="rgba(61,176,125,0.25)"/>
+<circle cx="240.0" cy="264.0" r="4" fill="rgba(61,176,125,0.18)"/>
+<circle cx="352.0" cy="96.0" r="5" fill="rgba(61,176,125,0.22)"/>
+<circle cx="1312.0" cy="168.0" r="7" fill="rgba(61,176,125,0.28)"/>
+<circle cx="1440.0" cy="288.0" r="5" fill="rgba(61,176,125,0.22)"/>
+<circle cx="1216.0" cy="360.0" r="4" fill="rgba(61,176,125,0.18)"/>
+<circle cx="1408.0" cy="504.0" r="6" fill="rgba(61,176,125,0.26)"/>
+<circle cx="176.0" cy="624.0" r="5" fill="rgba(61,176,125,0.2)"/>
+<circle cx="288.0" cy="792.0" r="7" fill="rgba(61,176,125,0.22)"/>
+<circle cx="1344.0" cy="744.0" r="5" fill="rgba(61,176,125,0.24)"/>
+<circle cx="1472.0" cy="900.0" r="6" fill="rgba(61,176,125,0.2)"/>
+<circle cx="1184.0" cy="984.0" r="4" fill="rgba(61,176,125,0.18)"/>
+<circle cx="224.0" cy="1008.0" r="6" fill="rgba(61,176,125,0.24)"/>
+<circle cx="432.0" cy="1092.0" r="5" fill="rgba(61,176,125,0.18)"/>
+<circle cx="1024.0" cy="144.0" r="5" fill="rgba(61,176,125,0.2)"/>
+<circle cx="768.0" cy="96.0" r="4" fill="rgba(61,176,125,0.16)"/>
+<circle cx="1488.0" cy="660.0" r="4" fill="rgba(61,176,125,0.18)"/>
+<circle cx="96.0" cy="432.0" r="5" fill="rgba(61,176,125,0.22)"/>
+<circle cx="1104.0" cy="552.0" r="6" fill="rgba(61,176,125,0.2)"/>
+<circle cx="512.0" cy="912.0" r="4" fill="rgba(61,176,125,0.16)"/></svg>
+        <div class="paper">
+          <div class="paper-head mono"><span>OPINION</span><span>OCT. 2008</span></div>
+          <div class="paper-title">Buy<br/>American.<br/><span class="hl">I Am.</span></div>
+          <div class="paper-by mono">By WARREN E. BUFFETT</div>
+          <div class="paper-lines">
+            <div class="pline" style="width:94%"></div>
+            <div class="pline" style="width:88%"></div>
+            <div class="pline" style="width:92%"></div>
+            <div class="pline" style="width:76%"></div>
+            <div class="pline" style="width:85%"></div>
+            <div class="pline" style="width:68%"></div>
+          </div>
+        </div>
+        <div class="right-col">
+          <div class="eyebrow mono">2008 · FINANCIAL CRISIS</div>
+          <div class="hero-gold serif">我在买入。</div>
+          <div class="sub sans">所有人都在逃的时候<br/>他一辈子都在逆着人群走</div>
+          <div class="buffett-dot">
+            <div class="gdot"></div>
+            <div class="serif gold" style="font-size:32px;letter-spacing:0.24em;padding-left:0.24em;">巴菲特 · 1930—2026</div>
+          </div>
+        </div>
+        
+<div class="vignette"></div>
+<div class="grain"></div>
+</div>
+</body>
+</html>

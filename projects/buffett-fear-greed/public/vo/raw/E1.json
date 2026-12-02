@@ -1,0 +1,41 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -2,
+    "text_length": 4,
+    "task_id": "6a589fff-2615-41ed-acbf-a580de3af78f",
+    "audio_duration_seconds": 1.49,
+    "sentences": [
+      {
+        "text": "他走了。",
+        "startTime": 0.055,
+        "endTime": 1.155,
+        "words": [
+          {
+            "word": "他",
+            "startTime": 0.055,
+            "endTime": 0.345,
+            "confidence": 0.85377496
+          },
+          {
+            "word": "走",
+            "startTime": 0.345,
+            "endTime": 0.755,
+            "confidence": 0.797733
+          },
+          {
+            "word": "了。",
+            "startTime": 0.755,
+            "endTime": 1.155,
+            "confidence": 0.9363482
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

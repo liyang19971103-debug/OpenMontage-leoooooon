@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 9,
+    "task_id": "da0478e3-02a5-437c-b6fa-8b53dde3e44f",
+    "audio_duration_seconds": 2.04,
+    "sentences": [
+      {
+        "text": "今天，巴菲特走了。",
+        "startTime": 0,
+        "endTime": 1.695,
+        "words": [
+          {
+            "word": "今",
+            "startTime": 0,
+            "endTime": 0.195,
+            "confidence": 0.9343649
+          },
+          {
+            "word": "天，",
+            "startTime": 0.195,
+            "endTime": 0.525,
+            "confidence": 0.9843902
+          },
+          {
+            "word": "巴",
+            "startTime": 0.815,
+            "endTime": 0.965,
+            "confidence": 0.9206753
+          },
+          {
+            "endTime": 1.085,
+            "confidence": 0.8924348,
+            "word": "菲",
+            "startTime": 0.965
+          },
+          {
+            "word": "特",
+            "startTime": 1.085,
+            "endTime": 1.245,
+            "confidence": 0.90485394
+          },
+          {
+            "endTime": 1.465,
+            "confidence": 0.9409773,
+            "word": "走",
+            "startTime": 1.245
+          },
+          {
+            "word": "了。",
+            "startTime": 1.465,
+            "endTime": 1.695,
+            "confidence": 0.9766098
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

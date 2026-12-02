@@ -1,0 +1,107 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 21,
+    "text_length": 16,
+    "task_id": "9194f525-b144-4530-9e21-04cc93ffedcb",
+    "audio_duration_seconds": 3.05,
+    "sentences": [
+      {
+        "text": "身边人都在赚钱的时候，你最心动。",
+        "startTime": 0.045,
+        "endTime": 2.885,
+        "words": [
+          {
+            "startTime": 0.045,
+            "endTime": 0.355,
+            "confidence": 0.894128,
+            "word": "身"
+          },
+          {
+            "word": "边",
+            "startTime": 0.355,
+            "endTime": 0.565,
+            "confidence": 0.94880575
+          },
+          {
+            "startTime": 0.565,
+            "endTime": 0.695,
+            "confidence": 0.93461674,
+            "word": "人"
+          },
+          {
+            "endTime": 0.845,
+            "confidence": 0.950856,
+            "word": "都",
+            "startTime": 0.695
+          },
+          {
+            "word": "在",
+            "startTime": 0.845,
+            "endTime": 0.995,
+            "confidence": 0.9800187
+          },
+          {
+            "word": "赚",
+            "startTime": 0.995,
+            "endTime": 1.175,
+            "confidence": 0.96343
+          },
+          {
+            "word": "钱",
+            "startTime": 1.175,
+            "endTime": 1.355,
+            "confidence": 0.98119533
+          },
+          {
+            "confidence": 0.9503972,
+            "word": "的",
+            "startTime": 1.355,
+            "endTime": 1.455
+          },
+          {
+            "endTime": 1.575,
+            "confidence": 0.9392558,
+            "word": "时",
+            "startTime": 1.455
+          },
+          {
+            "word": "候，",
+            "startTime": 1.575,
+            "endTime": 1.815,
+            "confidence": 0.6716334
+          },
+          {
+            "confidence": 0.95045906,
+            "word": "你",
+            "startTime": 1.915,
+            "endTime": 2.145
+          },
+          {
+            "confidence": 0.7542799,
+            "word": "最",
+            "startTime": 2.145,
+            "endTime": 2.385
+          },
+          {
+            "startTime": 2.385,
+            "endTime": 2.605,
+            "confidence": 0.9523981,
+            "word": "心"
+          },
+          {
+            "confidence": 0.98670256,
+            "word": "动。",
+            "startTime": 2.605,
+            "endTime": 2.885
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

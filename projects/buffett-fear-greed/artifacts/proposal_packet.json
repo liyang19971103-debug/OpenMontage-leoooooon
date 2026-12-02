@@ -1,0 +1,107 @@
+{
+ "version": "1.0",
+ "concept_options": [
+  {
+   "id": "c1",
+   "title": "做反了 — 高买低卖的你 vs 逆着人群的他",
+   "hook": "今天，巴菲特走了。他留下一句话，大多数人，一辈子都做反了。",
+   "narrative_structure": "myth_busting",
+   "visual_approach": "Remotion atelier, dark-line style; one chart where 你 buys the top and sells the bottom; crowd of dots for herd + contagion; gold dot = Buffett against the flow",
+   "target_duration_seconds": 75,
+   "why_this_works": "Resonance first (the viewer's own 高买低卖), then why (herd + contagion), proof (2008 / cash), life meaning, tribute",
+   "key_points": [
+    "你买在山顶、卖在最低",
+    "贪婪和恐惧会传染",
+    "2008 我在买入 / 3000亿现金",
+    "热的时候冷静，冷的时候勇敢"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "名言碑文 · 纯排版致敬",
+   "hook": "别人贪婪时我恐惧",
+   "narrative_structure": "story",
+   "visual_approach": "Kinetic typography only",
+   "target_duration_seconds": 45,
+   "why_this_works": "Elegant but no story",
+   "key_points": [
+    "quote typeset as monument",
+    "1930—2026"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "一生逆行 · 传记蒙太奇",
+   "hook": "九十六年，他一直在逆着人群走",
+   "narrative_structure": "timeline",
+   "visual_approach": "Timeline of his big contrarian calls",
+   "target_duration_seconds": 120,
+   "why_this_works": "Rich, but about him, not the viewer",
+   "key_points": [
+    "1960s/1970s/2008 calls",
+    "ends with the quote"
+   ]
+  }
+ ],
+ "selected_concept": {
+  "concept_id": "c1",
+  "rationale": "Only concept that makes the quote understandable and personal",
+  "modifications": []
+ },
+ "production_plan": {
+  "pipeline": "animation",
+  "stages": [
+   {
+    "stage": "assets",
+    "tools": [
+     {
+      "tool_name": "doubao_tts",
+      "role": "narration (28 lines, word timestamps)",
+      "provider": "doubao",
+      "available": true
+     },
+     {
+      "tool_name": "synth_music.py",
+      "role": "95 BPM score + SFX",
+      "provider": "local",
+      "available": true
+     }
+    ],
+    "approach": "TTS in-session via connected Doubao 3.0; score synthesized from timeline"
+   },
+   {
+    "stage": "compose",
+    "tools": [
+     {
+      "tool_name": "video_compose",
+      "role": "Remotion atelier render",
+      "provider": "remotion",
+      "available": true
+     }
+    ],
+    "approach": "render_runtime=remotion, composition_mode=atelier; rendered by the user locally"
+   }
+  ],
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "renderer_family": "animation-first",
+  "art_direction": "projects/buffett-fear-greed/art-direction.md",
+  "decision_log_ref": "artifacts/decision_log.json"
+ },
+ "cost_estimate": {
+  "total_estimated_usd": 0.01,
+  "line_items": [
+   {
+    "tool": "doubao_tts",
+    "operation": "28 narration lines (~500 chars, two passes)",
+    "quantity": 56,
+    "estimated_usd": 0.01
+   }
+  ],
+  "budget_verdict": "within_budget"
+ },
+ "approval": {
+  "status": "approved",
+  "user_notes": "Pre-authorized by user for full run (decision d-000)"
+ }
+}

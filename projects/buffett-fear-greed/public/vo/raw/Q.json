@@ -1,0 +1,119 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 8,
+    "text_length": 18,
+    "task_id": "76bc4d77-cb6d-4992-a5bd-6232833fba88",
+    "audio_duration_seconds": 3.02,
+    "sentences": [
+      {
+        "text": "别人贪婪时我恐惧，别人恐惧时我贪婪。",
+        "startTime": 0.055,
+        "endTime": 2.715,
+        "words": [
+          {
+            "endTime": 0.185,
+            "confidence": 0.9346329,
+            "word": "别",
+            "startTime": 0.055
+          },
+          {
+            "confidence": 0.92687285,
+            "word": "人",
+            "startTime": 0.185,
+            "endTime": 0.275
+          },
+          {
+            "word": "贪",
+            "startTime": 0.275,
+            "endTime": 0.425,
+            "confidence": 0.8118859
+          },
+          {
+            "confidence": 0.6812447,
+            "word": "婪",
+            "startTime": 0.425,
+            "endTime": 0.545
+          },
+          {
+            "startTime": 0.545,
+            "endTime": 0.745,
+            "confidence": 0.8112595,
+            "word": "时"
+          },
+          {
+            "endTime": 0.845,
+            "confidence": 0.78384405,
+            "word": "我",
+            "startTime": 0.745
+          },
+          {
+            "word": "恐",
+            "startTime": 0.845,
+            "endTime": 1.035,
+            "confidence": 0.94805086
+          },
+          {
+            "word": "惧，",
+            "startTime": 1.035,
+            "endTime": 1.305,
+            "confidence": 0.938454
+          },
+          {
+            "word": "别",
+            "startTime": 1.495,
+            "endTime": 1.635,
+            "confidence": 0.96746105
+          },
+          {
+            "word": "人",
+            "startTime": 1.635,
+            "endTime": 1.705,
+            "confidence": 0.89746845
+          },
+          {
+            "word": "恐",
+            "startTime": 1.705,
+            "endTime": 1.905,
+            "confidence": 0.9160135
+          },
+          {
+            "word": "惧",
+            "startTime": 1.905,
+            "endTime": 2.065,
+            "confidence": 0.96588594
+          },
+          {
+            "word": "时",
+            "startTime": 2.065,
+            "endTime": 2.175,
+            "confidence": 0.75791234
+          },
+          {
+            "confidence": 0.8693572,
+            "word": "我",
+            "startTime": 2.175,
+            "endTime": 2.285
+          },
+          {
+            "word": "贪",
+            "startTime": 2.285,
+            "endTime": 2.475,
+            "confidence": 0.80528784
+          },
+          {
+            "word": "婪。",
+            "startTime": 2.475,
+            "endTime": 2.715,
+            "confidence": 0.9209825
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
