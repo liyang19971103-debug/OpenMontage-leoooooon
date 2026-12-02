@@ -363,7 +363,7 @@
     }
    ],
    "selected": "faster_track",
-   "reason": "108 s → 94 s including the new 5.6 s opening.",
+   "reason": "108 s → 94.5 s including the new 6.3 s opening (question 6 beats + bridge 3 beats, per user: ~6 s, slower cuts).",
    "user_visible": true,
    "user_approved": true,
    "confidence": 1.0

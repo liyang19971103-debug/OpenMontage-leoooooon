@@ -68,7 +68,7 @@ dec("d-010", "proposal", "music_source", "Score",
 dec("d-011", "edit", "budget_tradeoff", "Pacing",
     [{"option_id": "faster_track", "label": "Faster score (86 BPM), keep all content, VO +10%", "score": 0.9, "reason": "User choice: 换更快的配乐，内容不删"},
      {"option_id": "cut", "label": "Delete perfume/gift/ledger scenes", "score": 0.6, "reason": "", "rejected_because": "user wants to keep content"}],
-    "faster_track", "108 s → 94 s including the new 5.6 s opening.", 1.0)
+    "faster_track", "108 s → 94.5 s including the new 6.3 s opening (question 6 beats + bridge 3 beats, per user: ~6 s, slower cuts).", 1.0)
 dl = dump("decision_log", {"version": "1.0", "project_id": "the-tag", "decisions": D})
 (P / "decision_log.json").write_text(json.dumps(dl, ensure_ascii=False, indent=1), encoding="utf-8")
 

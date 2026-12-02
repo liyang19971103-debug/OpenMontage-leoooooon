@@ -17,10 +17,10 @@
    "type": "narration",
    "path": "projects/the-tag/public/vo/B1.wav",
    "source_tool": "doubao_tts",
-   "scene_id": "s00_bridge",
+   "scene_id": "s00_now",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.5,
+   "duration_seconds": 2.431,
    "format": "wav"
   },
   {
@@ -75,7 +75,7 @@
    "scene_id": "s04_perfume",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.571,
+   "duration_seconds": 2.57,
    "format": "wav"
   },
   {
@@ -108,7 +108,7 @@
    "scene_id": "s07_mirror",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.567,
+   "duration_seconds": 2.566,
    "format": "wav"
   },
   {
@@ -207,7 +207,7 @@
    "scene_id": "s14_lifetag",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.573,
+   "duration_seconds": 2.571,
    "format": "wav"
   },
   {
@@ -229,7 +229,7 @@
    "scene_id": "s15_path",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.224,
+   "duration_seconds": 2.226,
    "format": "wav"
   },
   {
@@ -351,7 +351,7 @@
    "provider": "pixabay",
    "license": "Pixabay Content License",
    "original_url": "https://pixabay.com/music/",
-   "duration_seconds": 93.766,
+   "duration_seconds": 94.464,
    "format": "mp3",
    "generation_summary": "Trap Instrumental Chill Sad, spliced on bar lines per timeline.music.edit (86 BPM), VO carve-out baked in"
   },
@@ -363,7 +363,7 @@
    "scene_id": "all",
    "provider": "local",
    "format": "mp3",
-   "generation_summary": "56 procedural cues on the beat grid"
+   "generation_summary": "55 procedural cues on the beat grid"
   },
   {
    "id": "font_serif-900",

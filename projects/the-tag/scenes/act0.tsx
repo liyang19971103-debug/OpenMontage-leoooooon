@@ -7,7 +7,7 @@ import { Svg, useT, SceneP } from "./act1";
 import { DRESS, TICKET } from "./act2";
 
 // ---------------------------------------------------------------------------
-// s00 — 你有多久，没好好享受当下了？  Four everyday vignettes, one per beat.
+// s00 — 你有多久，没好好享受当下了？  Three everyday vignettes, two beats each.
 // ---------------------------------------------------------------------------
 const CX = 960, CY = 740; // vignette centre (below the question)
 
@@ -68,15 +68,15 @@ const Night: React.FC<{ t: number; a: number; c: string; g: string }> = ({ t, a,
     <text x={CX} y={CY + 215} textAnchor="middle" fontFamily={SANS} fontSize={26} fill={c} opacity={fadeIn(t, a + 0.15, 0.15) * 0.75}>23:40 · 还在加班</text>
   </g>
 );
-const VIGS = [Phone, Laptop, Takeaway, Night];
+const VIGS = [Phone, Takeaway, Night]; // two beats each (Laptop kept for reuse)
 
 export const S00Now: React.FC<SceneP> = ({ s, e }) => {
   const t = useT(s);
   const P = pal(t);
-  const beat = clamp(Math.floor((t - s) / BEAT), 0, 3);
-  const at = s + beat * BEAT;
+  const beat = clamp(Math.floor((t - s) / (2 * BEAT)), 0, VIGS.length - 1);
+  const at = s + beat * 2 * BEAT;
   const V = VIGS[beat];
-  const pop = 1 + 0.05 * (1 - easeOutExpo(prog(t, at, 0.25)));
+  const pop = 1 + 0.05 * (1 - easeOutExpo(prog(t, at, 0.3)));
   const k = kickEnv(t);
   return (
     <Room t={t} cx={50} cy={62} glow={0.9}>
@@ -89,8 +89,8 @@ export const S00Now: React.FC<SceneP> = ({ s, e }) => {
       </AbsoluteFill>
       {/* beat counter dots: 4 vignettes */}
       <Svg>
-        {[0, 1, 2, 3].map((i) => (
-          <circle key={i} cx={930 + i * 20} cy={1010} r={4} fill={i <= beat ? P.gold : "none"} stroke={P.gold} strokeWidth={1.5} opacity={0.8} />
+        {[0, 1, 2].map((i) => (
+          <circle key={i} cx={940 + i * 20} cy={1052} r={4} fill={i <= beat ? P.gold : "none"} stroke={P.gold} strokeWidth={1.5} opacity={0.8} />
         ))}
       </Svg>
       <AbsoluteFill style={{ alignItems: "center", top: 110 }}>
@@ -111,13 +111,13 @@ const MINI_PHONE: Stroke[] = [
 export const S00Bridge: React.FC<SceneP> = ({ s, e }) => {
   const t = useT(s);
   const P = pal(t);
-  const push = easeInCubic(prog(t, tbAbs(1, 3), BEAT));
+  const push = easeInCubic(prog(t, tbAbs(1.5, 2.45), BEAT * 0.55));
   const items = [
     { x: 470, hang: [96, -120] },
     { x: 960, hang: [300, -20] },
     { x: 1450, hang: [60, -10] },
   ];
-  const snap = (i: number) => tbAbs(1, i);
+  const snap = (i: number) => tbAbs(1.5, i);
   return (
     <Room t={t} cx={50} cy={50}>
       <AbsoluteFill style={{ transform: `scale(${lerp(1, 2.6, push)})`, transformOrigin: "75% 50%", opacity: 1 - push * 0.6 }}>

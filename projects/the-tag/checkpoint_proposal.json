@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "proposal",
   "status": "completed",
-  "timestamp": "2026-12-02T00:40:59.937738+00:00",
+  "timestamp": "2026-12-02T01:11:59.625110+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -492,7 +492,7 @@
             }
           ],
           "selected": "faster_track",
-          "reason": "108 s \u2192 94 s including the new 5.6 s opening.",
+          "reason": "108 s \u2192 94.5 s including the new 6.3 s opening (question 6 beats + bridge 3 beats, per user: ~6 s, slower cuts).",
           "user_visible": true,
           "user_approved": true,
           "confidence": 1.0

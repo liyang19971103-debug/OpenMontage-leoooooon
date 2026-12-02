@@ -4,177 +4,177 @@
   {
    "id": "s00_now",
    "type": "animation",
-   "description": "Question: 你有多久，没好好享受当下了？ — four line-art vignettes, one per beat: snoozed alarm / 99+ unread / takeaway gone cold / window already dark",
+   "description": "Question: 你有多久，没好好享受当下了？ — three line-art vignettes, two beats each: snoozed alarm / takeaway gone cold / still working at 23:40",
    "start_seconds": 0.0,
-   "end_seconds": 2.791
+   "end_seconds": 4.186
   },
   {
    "id": "s00_bridge",
    "type": "animation",
    "description": "我们总说：等以后吧。— three 以后 tags snap onto a phone, a ticket, a new dress on beats 0/1/2, push into the last",
-   "start_seconds": 2.791,
-   "end_seconds": 5.581
+   "start_seconds": 4.186,
+   "end_seconds": 6.279
   },
   {
    "id": "s01_hook",
    "type": "animation",
    "description": "Grandma's wardrobe opens on a new coat with the tag still on; push in to the tag 二〇〇九 · ¥398",
-   "start_seconds": 5.581,
-   "end_seconds": 11.163
+   "start_seconds": 6.279,
+   "end_seconds": 11.86
   },
   {
    "id": "s02_shoes",
    "type": "animation",
    "description": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag 舍不得穿",
-   "start_seconds": 11.163,
-   "end_seconds": 13.953
+   "start_seconds": 11.86,
+   "end_seconds": 14.651
   },
   {
    "id": "s03_bowls",
    "type": "animation",
    "description": "Glass cabinet, a stack of good bowls with gold rims, dust motes, tag 来客人用",
-   "start_seconds": 13.953,
-   "end_seconds": 16.744
+   "start_seconds": 14.651,
+   "end_seconds": 17.442
   },
   {
    "id": "s04_perfume",
    "type": "animation",
    "description": "Perfume bottle, cap still sealed with ribbon, tag 没开封",
-   "start_seconds": 16.744,
-   "end_seconds": 19.535
+   "start_seconds": 17.442,
+   "end_seconds": 20.232
   },
   {
    "id": "s05_note",
    "type": "animation",
    "description": "Close-up of the tag, grandma's handwriting writes itself: 留着，以后用",
-   "start_seconds": 19.535,
-   "end_seconds": 22.325
+   "start_seconds": 20.232,
+   "end_seconds": 23.023
   },
   {
    "id": "s06_empty",
    "type": "animation",
    "description": "Empty room: the tag swings slower and stops; light dims; 以后 fades",
-   "start_seconds": 22.325,
-   "end_seconds": 25.116
+   "start_seconds": 23.023,
+   "end_seconds": 25.814
   },
   {
    "id": "s07_mirror",
    "type": "animation",
    "description": "An oval mirror turns toward the viewer: ？",
-   "start_seconds": 25.116,
-   "end_seconds": 27.907
+   "start_seconds": 25.814,
+   "end_seconds": 28.604
   },
   {
    "id": "s08_dress",
    "type": "animation",
    "description": "A dress on a hanger, tag 等瘦了 (808 drop)",
-   "start_seconds": 27.907,
-   "end_seconds": 30.697
+   "start_seconds": 28.604,
+   "end_seconds": 31.395
   },
   {
    "id": "s09_place",
    "type": "animation",
    "description": "A train ticket over a map; route line draws to a pin; tag 等有空",
-   "start_seconds": 30.697,
-   "end_seconds": 33.488
+   "start_seconds": 31.395,
+   "end_seconds": 34.186
   },
   {
    "id": "s10_gift",
    "type": "animation",
    "description": "A gift box addressed 给自己, tag 等以后",
-   "start_seconds": 33.488,
-   "end_seconds": 36.279
+   "start_seconds": 34.186,
+   "end_seconds": 36.976
   },
   {
    "id": "s11_tagrain",
    "type": "animation",
    "description": "Tags rain down on each beat and pile up",
-   "start_seconds": 36.279,
-   "end_seconds": 39.069
+   "start_seconds": 36.976,
+   "end_seconds": 39.767
   },
   {
    "id": "s12_eat_wear_use",
    "type": "animation",
    "description": "吃 / 穿 / 用 slam in on beats, 舍不得 seals",
-   "start_seconds": 39.069,
-   "end_seconds": 44.651
+   "start_seconds": 39.767,
+   "end_seconds": 45.348
   },
   {
    "id": "s13_ledger",
    "type": "animation",
    "description": "Passbook digits roll up, then blow away",
-   "start_seconds": 44.651,
-   "end_seconds": 47.441
+   "start_seconds": 45.348,
+   "end_seconds": 48.139
   },
   {
    "id": "s14_lifetag",
    "type": "animation",
    "description": "Giant tag 一生 · 无价 struck through, 廉价 seal; 最好的→以后 / 最差的→今天",
-   "start_seconds": 47.441,
-   "end_seconds": 55.813
+   "start_seconds": 48.139,
+   "end_seconds": 56.511
   },
   {
    "id": "s15_path",
    "type": "animation",
    "description": "Drumless break: a thread of days toward 老了 snaps",
-   "start_seconds": 55.813,
-   "end_seconds": 61.394
+   "start_seconds": 56.511,
+   "end_seconds": 62.092
   },
   {
    "id": "s16_curtain",
    "type": "animation",
    "description": "The curtain falls (落幕) over the tag; black",
-   "start_seconds": 61.394,
-   "end_seconds": 66.976
+   "start_seconds": 62.092,
+   "end_seconds": 67.673
   },
   {
    "id": "s17_everyday",
    "type": "animation",
    "description": "808 returns: one line 一辈子 breaks into days 每一天; dawn",
-   "start_seconds": 66.976,
-   "end_seconds": 72.557
+   "start_seconds": 67.673,
+   "end_seconds": 73.255
   },
   {
    "id": "s18_snip",
    "type": "animation",
    "description": "Scissors snip the dress tag; dress swings free",
-   "start_seconds": 72.557,
-   "end_seconds": 75.348
+   "start_seconds": 73.255,
+   "end_seconds": 76.045
   },
   {
    "id": "s19_go",
    "type": "animation",
    "description": "Ticket stamped 出发",
-   "start_seconds": 75.348,
-   "end_seconds": 78.138
+   "start_seconds": 76.045,
+   "end_seconds": 78.836
   },
   {
    "id": "s20_use",
    "type": "animation",
    "description": "Good bowls on today's table, perfume sprayed",
-   "start_seconds": 78.138,
-   "end_seconds": 80.929
+   "start_seconds": 78.836,
+   "end_seconds": 81.627
   },
   {
    "id": "s21_calendar",
    "type": "animation",
    "description": "Calendar pages fly off on each beat → 今天",
-   "start_seconds": 80.929,
-   "end_seconds": 83.72
+   "start_seconds": 81.627,
+   "end_seconds": 84.417
   },
   {
    "id": "s22_today",
    "type": "animation",
    "description": "New tag 今天: 就是你一直在等的那个以后",
-   "start_seconds": 83.72,
-   "end_seconds": 89.301
+   "start_seconds": 84.417,
+   "end_seconds": 89.999
   },
   {
    "id": "s23_end",
    "type": "animation",
    "description": "End card 别等以后",
-   "start_seconds": 89.301,
-   "end_seconds": 93.766
+   "start_seconds": 89.999,
+   "end_seconds": 94.464
   }
  ]
 }
