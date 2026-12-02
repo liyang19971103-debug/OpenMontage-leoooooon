@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, b, pb, prog, ease, kickPulse, Backdrop, Rise, wb, Mono } from "../lib/core";
+import { C, SERIF, b, pb, prog, ease, kickPulse, Backdrop, Rise, wb, Mono, designF } from "../lib/core";
 
 /** The quote, edited live: Buffett's half is struck out and rewritten as what most people actually do. */
 const Edited: React.FC<{
@@ -63,7 +63,7 @@ const Edited: React.FC<{
 };
 
 export const S04Mirror: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const inn = pb(F, 50, 50.6);
   const a1 = wb("A8", "你更贪婪");
   const a2 = wb("A8", "你更恐惧");

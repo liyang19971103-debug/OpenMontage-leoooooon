@@ -5,51 +5,51 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": -10,
+    "speech_rate": 3,
     "text_length": 7,
-    "task_id": "eb366f06-b38e-4940-b14d-8a60edc1353e",
-    "audio_duration_seconds": 1.39,
+    "task_id": "a8ba828e-2ec5-488e-898d-c8a8d6254d18",
+    "audio_duration_seconds": 1.22,
     "sentences": [
       {
         "text": "想想他这句话。",
-        "startTime": 0.045,
-        "endTime": 1.025,
+        "startTime": 0,
+        "endTime": 0.875,
         "words": [
           {
+            "endTime": 0.185,
+            "confidence": 0.8458319,
             "word": "想",
-            "startTime": 0.045,
-            "endTime": 0.205,
-            "confidence": 0.8306655
+            "startTime": 0
           },
           {
             "word": "想",
-            "startTime": 0.205,
-            "endTime": 0.375,
-            "confidence": 0.8335083
+            "startTime": 0.185,
+            "endTime": 0.345,
+            "confidence": 0.84483385
           },
           {
-            "endTime": 0.505,
-            "confidence": 0.9354481,
             "word": "他",
-            "startTime": 0.375
+            "startTime": 0.345,
+            "endTime": 0.455,
+            "confidence": 0.9533321
           },
           {
-            "endTime": 0.635,
-            "confidence": 0.9780031,
             "word": "这",
-            "startTime": 0.505
+            "startTime": 0.455,
+            "endTime": 0.575,
+            "confidence": 0.97982645
           },
           {
             "word": "句",
-            "startTime": 0.635,
-            "endTime": 0.755,
-            "confidence": 0.97300655
+            "startTime": 0.575,
+            "endTime": 0.675,
+            "confidence": 0.9670555
           },
           {
-            "confidence": 0.91548854,
             "word": "话。",
-            "startTime": 0.755,
-            "endTime": 1.025
+            "startTime": 0.675,
+            "endTime": 0.875,
+            "confidence": 0.9621858
           }
         ]
       }

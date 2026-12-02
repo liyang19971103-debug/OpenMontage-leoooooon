@@ -5,87 +5,87 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 8,
+    "speech_rate": 24,
     "text_length": 12,
-    "task_id": "f96044c6-9094-41e0-9366-3dfc2faeada3",
-    "audio_duration_seconds": 1.92,
+    "task_id": "ebd27e64-9447-4e2f-b03a-b647ef4fc2c4",
+    "audio_duration_seconds": 1.68,
     "sentences": [
       {
         "text": "等你终于忍不住冲进去——",
         "startTime": 0,
-        "endTime": 1.755,
+        "endTime": 1.595,
         "words": [
           {
-            "confidence": 0.9012759,
             "word": "等",
             "startTime": 0,
-            "endTime": 0.135
+            "endTime": 0.145,
+            "confidence": 0.8557226
           },
           {
             "word": "你",
-            "startTime": 0.135,
-            "endTime": 0.285,
-            "confidence": 0.94618994
+            "startTime": 0.145,
+            "endTime": 0.275,
+            "confidence": 0.9412264
           },
           {
             "word": "终",
-            "startTime": 0.285,
+            "startTime": 0.275,
             "endTime": 0.475,
-            "confidence": 0.9260365
+            "confidence": 0.915168
           },
           {
-            "confidence": 0.8894274,
-            "word": "于",
             "startTime": 0.475,
-            "endTime": 0.575
+            "endTime": 0.535,
+            "confidence": 0.88331723,
+            "word": "于"
           },
           {
-            "word": "忍",
-            "startTime": 0.575,
-            "endTime": 0.725,
-            "confidence": 0.8782169
+            "startTime": 0.535,
+            "endTime": 0.655,
+            "confidence": 0.8446877,
+            "word": "忍"
           },
           {
-            "confidence": 0.92737204,
             "word": "不",
-            "startTime": 0.725,
-            "endTime": 0.805
+            "startTime": 0.655,
+            "endTime": 0.745,
+            "confidence": 0.88751304
           },
           {
+            "confidence": 0.9512376,
             "word": "住",
-            "startTime": 0.805,
-            "endTime": 0.915,
-            "confidence": 0.9396225
+            "startTime": 0.745,
+            "endTime": 0.835
           },
           {
             "word": "冲",
-            "startTime": 0.915,
-            "endTime": 1.145,
-            "confidence": 0.9191382
+            "startTime": 0.835,
+            "endTime": 1.035,
+            "confidence": 0.97479737
           },
           {
             "word": "进",
-            "startTime": 1.145,
-            "endTime": 1.305,
-            "confidence": 0.91374767
+            "startTime": 1.035,
+            "endTime": 1.155,
+            "confidence": 0.9374838
           },
           {
+            "endTime": 1.315,
+            "confidence": 0.8993906,
             "word": "去",
-            "startTime": 1.305,
-            "endTime": 1.485,
-            "confidence": 0.88738334
+            "startTime": 1.155
           },
           {
-            "confidence": 0.3357766,
+            "confidence": 0.3914771,
             "word": "—",
-            "startTime": 1.485,
-            "endTime": 1.515
+            "startTime": 1.315,
+            "endTime": 1.345
           },
           {
             "word": "—",
-            "startTime": 1.725,
-            "endTime": 1.755,
-            "confidence": 0.32331136
+            "startTime": 1.565,
+            "endTime": 1.595,
+            "confidence": 0.3773931
           }
         ]
       }

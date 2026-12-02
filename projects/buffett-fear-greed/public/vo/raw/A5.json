@@ -5,93 +5,93 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 5,
+    "speech_rate": 21,
     "text_length": 15,
-    "task_id": "7c1b950f-ee3b-4f75-bc2d-0b6a12e8ac0b",
-    "audio_duration_seconds": 2.54,
+    "task_id": "17643bcc-6fac-481a-882e-85f8e7d65478",
+    "audio_duration_seconds": 2.21,
     "sentences": [
       {
         "text": "身边人都在跑的时候，你最害怕。",
-        "startTime": 0,
-        "endTime": 2.315,
+        "startTime": 0.045,
+        "endTime": 1.945,
         "words": [
           {
-            "word": "身",
-            "startTime": 0,
-            "endTime": 0.315,
-            "confidence": 0.89602876
+            "startTime": 0.045,
+            "endTime": 0.235,
+            "confidence": 0.9108828,
+            "word": "身"
           },
           {
+            "endTime": 0.375,
+            "confidence": 0.95053875,
             "word": "边",
-            "startTime": 0.315,
-            "endTime": 0.475,
-            "confidence": 0.946378
+            "startTime": 0.235
           },
           {
             "word": "人",
-            "startTime": 0.475,
-            "endTime": 0.575,
-            "confidence": 0.88271433
+            "startTime": 0.375,
+            "endTime": 0.455,
+            "confidence": 0.8406606
           },
           {
-            "endTime": 0.705,
-            "confidence": 0.9548845,
             "word": "都",
-            "startTime": 0.575
+            "startTime": 0.455,
+            "endTime": 0.575,
+            "confidence": 0.9123281
           },
           {
-            "confidence": 0.96180344,
             "word": "在",
-            "startTime": 0.705,
-            "endTime": 0.815
+            "startTime": 0.575,
+            "endTime": 0.685,
+            "confidence": 0.9900171
           },
           {
-            "confidence": 0.9519827,
             "word": "跑",
-            "startTime": 0.815,
-            "endTime": 1.025
+            "startTime": 0.685,
+            "endTime": 0.855,
+            "confidence": 0.96477205
           },
           {
             "word": "的",
-            "startTime": 1.025,
-            "endTime": 1.095,
-            "confidence": 0.9379508
+            "startTime": 0.855,
+            "endTime": 0.935,
+            "confidence": 0.95547557
           },
           {
+            "confidence": 0.94598776,
             "word": "时",
-            "startTime": 1.095,
-            "endTime": 1.235,
-            "confidence": 0.96256274
+            "startTime": 0.935,
+            "endTime": 1.055
           },
           {
-            "endTime": 1.405,
-            "confidence": 0.7781621,
             "word": "候，",
-            "startTime": 1.235
+            "startTime": 1.055,
+            "endTime": 1.225,
+            "confidence": 0.81813705
           },
           {
-            "confidence": 0.97626317,
             "word": "你",
-            "startTime": 1.565,
-            "endTime": 1.715
+            "startTime": 1.335,
+            "endTime": 1.505,
+            "confidence": 0.9723723
           },
           {
-            "endTime": 1.915,
-            "confidence": 0.92064303,
-            "word": "最",
-            "startTime": 1.715
+            "startTime": 1.505,
+            "endTime": 1.645,
+            "confidence": 0.9278691,
+            "word": "最"
           },
           {
-            "endTime": 2.075,
-            "confidence": 0.77679366,
+            "endTime": 1.775,
+            "confidence": 0.8514345,
             "word": "害",
-            "startTime": 1.915
+            "startTime": 1.645
           },
           {
-            "confidence": 0.9401083,
             "word": "怕。",
-            "startTime": 2.075,
-            "endTime": 2.315
+            "startTime": 1.775,
+            "endTime": 1.945,
+            "confidence": 0.84173954
           }
         ]
       }

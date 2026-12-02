@@ -5,75 +5,75 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 8,
+    "speech_rate": 24,
     "text_length": 10,
-    "task_id": "33731e44-543f-4b81-ab40-5d994f2828ed",
-    "audio_duration_seconds": 1.92,
+    "task_id": "e04cd9f4-d0cd-41b1-b4b2-ea427ead554b",
+    "audio_duration_seconds": 1.51,
     "sentences": [
       {
         "text": "等你终于咬牙割肉——",
-        "startTime": 0.085,
-        "endTime": 1.855,
+        "startTime": 0,
+        "endTime": 1.455,
         "words": [
           {
             "word": "等",
-            "startTime": 0.085,
-            "endTime": 0.255,
-            "confidence": 0.62268656
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.8801197
           },
           {
             "word": "你",
-            "startTime": 0.255,
-            "endTime": 0.415,
-            "confidence": 0.83995086
+            "startTime": 0.155,
+            "endTime": 0.295,
+            "confidence": 0.88329333
           },
           {
+            "confidence": 0.8770302,
             "word": "终",
-            "startTime": 0.455,
-            "endTime": 0.675,
-            "confidence": 0.90304655
+            "startTime": 0.325,
+            "endTime": 0.535
           },
           {
-            "confidence": 0.8938906,
             "word": "于",
-            "startTime": 0.675,
-            "endTime": 0.875
+            "startTime": 0.535,
+            "endTime": 0.655,
+            "confidence": 0.9515278
           },
           {
+            "endTime": 0.795,
+            "confidence": 0.9030216,
             "word": "咬",
-            "startTime": 0.875,
-            "endTime": 1.055,
-            "confidence": 0.8791876
+            "startTime": 0.655
           },
           {
-            "endTime": 1.175,
-            "confidence": 0.8549635,
             "word": "牙",
-            "startTime": 1.055
+            "startTime": 0.795,
+            "endTime": 0.885,
+            "confidence": 0.8319232
           },
           {
+            "endTime": 1.085,
+            "confidence": 0.8104999,
             "word": "割",
-            "startTime": 1.175,
-            "endTime": 1.375,
-            "confidence": 0.8251274
+            "startTime": 0.945
           },
           {
-            "endTime": 1.505,
-            "confidence": 0.7377744,
+            "endTime": 1.195,
+            "confidence": 0.7152309,
             "word": "肉",
-            "startTime": 1.375
+            "startTime": 1.085
           },
           {
             "word": "—",
-            "startTime": 1.505,
-            "endTime": 1.535,
-            "confidence": 0.3355238
+            "startTime": 1.195,
+            "endTime": 1.225,
+            "confidence": 0.2831649
           },
           {
             "word": "—",
-            "startTime": 1.825,
-            "endTime": 1.855,
-            "confidence": 0.32367665
+            "startTime": 1.425,
+            "endTime": 1.455,
+            "confidence": 0.35538608
           }
         ]
       }

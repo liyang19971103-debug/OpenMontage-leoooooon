@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "proposal",
   "status": "completed",
-  "timestamp": "2026-12-02T00:42:08.699236+00:00",
+  "timestamp": "2026-12-02T01:35:35.593687+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -18,7 +18,7 @@
           "hook": "\u4eca\u5929\uff0c\u5df4\u83f2\u7279\u8d70\u4e86\u3002\u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd\uff0c\u5927\u591a\u6570\u4eba\uff0c\u4e00\u8f88\u5b50\u90fd\u505a\u53cd\u4e86\u3002",
           "narrative_structure": "myth_busting",
           "visual_approach": "Remotion atelier, dark-line style; one chart where \u4f60 buys the top and sells the bottom; crowd of dots for herd + contagion; gold dot = Buffett against the flow",
-          "target_duration_seconds": 91,
+          "target_duration_seconds": 75,
           "why_this_works": "Resonance first (the viewer's own \u9ad8\u4e70\u4f4e\u5356), then why (herd + contagion), proof (2008 / cash), life meaning, tribute",
           "key_points": [
             "\u4f60\u4e70\u5728\u5c71\u9876\u3001\u5356\u5728\u6700\u4f4e",

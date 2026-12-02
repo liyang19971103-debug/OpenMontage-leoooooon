@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "edit",
   "status": "completed",
-  "timestamp": "2026-12-02T00:42:09.214391+00:00",
+  "timestamp": "2026-12-02T01:35:36.121439+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -18,56 +18,56 @@
           "id": "s01_news",
           "source": "scenes (atelier) \u00b7 s01_news",
           "in_seconds": 0.0,
-          "out_seconds": 7.5789,
-          "reason": "Gold market line beating like an ECG on every beat \u2192 flatlines on \u8d70\u4e86; \u7a81\u53d1 chyron; 1930\u20142026; \u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd / \u5927\u591a\u6570\u4eba\u4e00\u8f88\u5b50\u90fd\u505a\u53cd\u4e86 (\u53cd flips)"
+          "out_seconds": 3.1579,
+          "reason": "Gold market line beating like an ECG on every beat \u2192 flatlines on \u8d70\u4e86; \u7a81\u53d1 chyron; 1930\u20142026; \u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd\uff1a"
         },
         {
           "id": "s02_quote",
           "source": "scenes (atelier) \u00b7 s02_quote",
-          "in_seconds": 7.5789,
-          "out_seconds": 15.1579,
-          "reason": "The quote typeset as a monument; \u8d2a\u5a6a red (\u6da8) / \u6050\u60e7 green (\u8dcc); a balance beam tips on each half"
+          "in_seconds": 3.1579,
+          "out_seconds": 8.8421,
+          "reason": "The quote slams in word by word on the spoken frame (\u8d2a\u5a6a red / \u6050\u60e7 green), seesaw tips; \u53ef\u5927\u591a\u6570\u4eba\uff0c\u6b63\u597d\u505a\u53cd\u4e86 \u2014 \u6211\u6050\u60e7/\u6211\u8d2a\u5a6a flip upside down"
         },
         {
           "id": "s03_market",
           "source": "scenes (atelier) \u00b7 s03_market",
-          "in_seconds": 15.1579,
-          "out_seconds": 31.5789,
+          "in_seconds": 8.8421,
+          "out_seconds": 23.1213,
           "reason": "One continuous chart: friends' gains pop in, red line climbs, \u4f60 jumps in at the top (\u5c71\u9876), then it falls green, \u4f60 bails at the bottom (\u6700\u4f4e), line rebounds"
         },
         {
           "id": "s04_mirror",
           "source": "scenes (atelier) \u00b7 s04_mirror",
-          "in_seconds": 31.5789,
-          "out_seconds": 36.6316,
+          "in_seconds": 23.1213,
+          "out_seconds": 27.5149,
           "reason": "The quote again, edited live: \u6211\u6050\u60e7 struck \u2192 \u4f60\u66f4\u8d2a\u5a6a, \u6211\u8d2a\u5a6a struck \u2192 \u4f60\u66f4\u6050\u60e7"
         },
         {
           "id": "s05_crowd",
           "source": "scenes (atelier) \u00b7 s05_crowd",
-          "in_seconds": 36.6316,
-          "out_seconds": 44.2105,
+          "in_seconds": 27.5149,
+          "out_seconds": 34.1053,
           "reason": "A flock of dots drifting together with \u4f60 inside (\u5b89\u5168\u611f); greed (red) then fear (green) ripples through it like contagion"
         },
         {
           "id": "s06_buffett",
           "source": "scenes (atelier) \u00b7 s06_buffett",
-          "in_seconds": 44.2105,
-          "out_seconds": 59.3684,
+          "in_seconds": 34.1053,
+          "out_seconds": 47.286,
           "reason": "One gold dot walks against the crowd; 2008 crash + headlines; newspaper column \u6211\u5728\u4e70\u5165 (Buy American. I am.); 3000\u4ebf+ cash counter, \u4e00\u52a8\u4e0d\u52a8"
         },
         {
           "id": "s07_life",
           "source": "scenes (atelier) \u00b7 s07_life",
-          "in_seconds": 59.3684,
-          "out_seconds": 76.4211,
+          "in_seconds": 47.286,
+          "out_seconds": 62.1144,
           "reason": "Chart dissolves to a road: crowd squeezes onto one lane, gold dot pauses; empty lane lights up (\u673a\u4f1a); temperature dial \u70ed\u2192\u51b7\u9759 / \u51b7\u2192\u52c7\u6562"
         },
         {
           "id": "s08_tribute",
           "source": "scenes (atelier) \u00b7 s08_tribute",
-          "in_seconds": 76.4211,
-          "out_seconds": 90.9474,
+          "in_seconds": 62.1144,
+          "out_seconds": 74.746,
           "reason": "Lights down; the flat line returns; crowd runs one way faintly; final quote card + \u81f4\u656c \u6c83\u4f26\u00b7\u5df4\u83f2\u7279 1930\u20142026; one last heartbeat"
         }
       ]

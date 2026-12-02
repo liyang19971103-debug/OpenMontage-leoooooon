@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Marker, Backdrop, Rise, Mono, noise1, clamp, mix, wb, BEAT_F, seeded, dot, lerpColor } from "../lib/core";
+import { C, SERIF, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Marker, Backdrop, Rise, Mono, noise1, clamp, mix, wb, BEAT_F, seeded, dot, lerpColor, designF } from "../lib/core";
 
 // ── part A: the rule is bigger than stocks
 const WORDS = [
@@ -33,7 +33,7 @@ const needleAngle = (Fb: number, start: number, release: number, target: number)
 };
 
 export const S07Life: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const Fb = F / BEAT_F;
 
   // ── A

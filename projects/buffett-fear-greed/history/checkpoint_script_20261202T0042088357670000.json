@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "project_id": "buffett-fear-greed",
+  "pipeline_type": "animation",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-12-02T00:42:08.835767+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "\u522b\u4eba\u6050\u60e7\u65f6\uff0c\u6211\u8d2a\u5a6a \u2014 \u81f4\u656c\u5df4\u83f2\u7279",
+      "total_duration_seconds": 90.95,
+      "sections": [
+        {
+          "id": "H1",
+          "text": "\u4eca\u5929\uff0c\u5df4\u83f2\u7279\u8d70\u4e86\u3002",
+          "start_seconds": 0.3158,
+          "end_seconds": 2.107,
+          "speaker_directions": "\u5e73\u9759\uff0c\u5e26\u4e00\u70b9\u6c89\uff0c\u65b0\u95fb\u611f\u4f46\u6709\u6e29\u5ea6"
+        },
+        {
+          "id": "H2",
+          "text": "\u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd\uff0c",
+          "start_seconds": 2.5263,
+          "end_seconds": 3.396,
+          "speaker_directions": "\u8f7b\uff0c\u7559\u60ac\u5ff5"
+        },
+        {
+          "id": "H3",
+          "text": "\u5927\u591a\u6570\u4eba\uff0c\u4e00\u8f88\u5b50\u90fd\u505a\u53cd\u4e86\u3002",
+          "start_seconds": 4.1053,
+          "end_seconds": 6.389,
+          "speaker_directions": "\u7b03\u5b9a\uff0c\u7565\u5e26\u60cb\u60dc"
+        },
+        {
+          "id": "Q1",
+          "text": "\u522b\u4eba\u8d2a\u5a6a\u65f6\uff0c\u6211\u6050\u60e7\uff1b",
+          "start_seconds": 7.5789,
+          "end_seconds": 11.266,
+          "speaker_directions": "\u6162\uff0c\u90d1\u91cd\uff0c\u50cf\u5ff5\u4e00\u53e5\u7891\u6587"
+        },
+        {
+          "id": "Q2",
+          "text": "\u522b\u4eba\u6050\u60e7\u65f6\uff0c\u6211\u8d2a\u5a6a\u3002",
+          "start_seconds": 11.6842,
+          "end_seconds": 14.859,
+          "speaker_directions": "\u6162\uff0c\u90d1\u91cd\uff0c\u843d\u5730"
+        },
+        {
+          "id": "A1",
+          "text": "\u600e\u4e48\u4e2a\u53cd\u6cd5\uff1f",
+          "start_seconds": 15.4737,
+          "end_seconds": 16.633,
+          "speaker_directions": "\u8f7b\u677e\u3001\u50cf\u670b\u53cb\u804a\u5929"
+        },
+        {
+          "id": "A2",
+          "text": "\u8eab\u8fb9\u4eba\u90fd\u5728\u8d5a\u94b1\u7684\u65f6\u5019\uff0c\u4f60\u6700\u5fc3\u52a8\u3002",
+          "start_seconds": 16.6737,
+          "end_seconds": 19.124,
+          "speaker_directions": "\u751f\u6d3b\u5316\uff0c\u5e26\u4e00\u70b9\u8c03\u4f83"
+        },
+        {
+          "id": "A3",
+          "text": "\u7b49\u4f60\u7ec8\u4e8e\u5fcd\u4e0d\u4f4f\u51b2\u8fdb\u53bb\u2014\u2014",
+          "start_seconds": 19.5789,
+          "end_seconds": 21.119,
+          "speaker_directions": "\u52a0\u901f\u3001\u6709\u51b2\u52b2"
+        },
+        {
+          "id": "A4",
+          "text": "\u521a\u597d\uff0c\u7ad9\u5728\u4e86\u5c71\u9876\u3002",
+          "start_seconds": 21.7895,
+          "end_seconds": 23.739,
+          "speaker_directions": "\u505c\u987f\u540e\u8f7b\u53f9"
+        },
+        {
+          "id": "A5",
+          "text": "\u8eab\u8fb9\u4eba\u90fd\u5728\u8dd1\u7684\u65f6\u5019\uff0c\u4f60\u6700\u5bb3\u6015\u3002",
+          "start_seconds": 24.0,
+          "end_seconds": 26.29,
+          "speaker_directions": "\u7d27\u5f20\u4e00\u70b9"
+        },
+        {
+          "id": "A6",
+          "text": "\u7b49\u4f60\u7ec8\u4e8e\u54ac\u7259\u5272\u8089\u2014\u2014",
+          "start_seconds": 27.1579,
+          "end_seconds": 28.646,
+          "speaker_directions": "\u54ac\u7259\u3001\u51b3\u7edd"
+        },
+        {
+          "id": "A7",
+          "text": "\u521a\u597d\uff0c\u5356\u5728\u4e86\u6700\u4f4e\u3002",
+          "start_seconds": 29.0526,
+          "end_seconds": 31.316,
+          "speaker_directions": "\u65e0\u5948\u7684\u8f7b\u7b11"
+        },
+        {
+          "id": "A8",
+          "text": "\u522b\u4eba\u8d2a\u5a6a\uff0c\u4f60\u66f4\u8d2a\u5a6a\uff1b\u522b\u4eba\u6050\u60e7\uff0c\u4f60\u66f4\u6050\u60e7\u3002",
+          "start_seconds": 31.5789,
+          "end_seconds": 36.4,
+          "speaker_directions": "\u4e00\u9488\u89c1\u8840\uff0c\u8282\u594f\u5206\u660e"
+        },
+        {
+          "id": "B1",
+          "text": "\u4e0d\u662f\u4f60\u7b28\u3002",
+          "start_seconds": 36.9474,
+          "end_seconds": 37.98,
+          "speaker_directions": "\u6e29\u67d4\uff0c\u5b89\u6170"
+        },
+        {
+          "id": "B2",
+          "text": "\u662f\u56e0\u4e3a\u8ddf\u7740\u4eba\u7fa4\u8d70\uff0c\u6700\u6709\u5b89\u5168\u611f\u3002",
+          "start_seconds": 38.2105,
+          "end_seconds": 40.912,
+          "speaker_directions": "\u6e29\u548c\uff0c\u7406\u89e3"
+        },
+        {
+          "id": "B3",
+          "text": "\u800c\u8d2a\u5a6a\u548c\u6050\u60e7\uff0c\u90fd\u4f1a\u4f20\u67d3\u3002",
+          "start_seconds": 41.0526,
+          "end_seconds": 43.848,
+          "speaker_directions": "\u4f4e\u4e00\u70b9\uff0c\u63d0\u9192"
+        },
+        {
+          "id": "C0",
+          "text": "\u800c\u5df4\u83f2\u7279\uff0c\u4e00\u8f88\u5b50\u90fd\u5728\u9006\u7740\u4eba\u7fa4\u8d70\u3002",
+          "start_seconds": 44.2105,
+          "end_seconds": 47.094,
+          "speaker_directions": "\u8f6c\u6298\uff0c\u656c\u610f"
+        },
+        {
+          "id": "C1",
+          "text": "2008\u5e74\uff0c\u91d1\u878d\u5371\u673a\uff0c\u6240\u6709\u4eba\u90fd\u5728\u9003\u3002",
+          "start_seconds": 47.3684,
+          "end_seconds": 50.445,
+          "speaker_directions": "\u7d27\u5f20\uff0c\u753b\u9762\u611f"
+        },
+        {
+          "id": "C2",
+          "text": "\u4ed6\u5374\u5728\u62a5\u7eb8\u4e0a\u5199\uff1a\u6211\u5728\u4e70\u5165\u3002",
+          "start_seconds": 51.1579,
+          "end_seconds": 53.617,
+          "speaker_directions": "\u575a\u5b9a\uff0c\u6700\u540e\u56db\u4e2a\u5b57\u6709\u529b\u91cf"
+        },
+        {
+          "id": "C3",
+          "text": "\u800c\u5e02\u573a\u6700\u70ed\u95f9\u7684\u65f6\u5019\uff0c\u4ed6\u6512\u7740\u4e09\u5343\u591a\u4ebf\u7f8e\u5143\u73b0\u91d1\uff0c\u4e00\u52a8\u4e0d\u52a8\u3002",
+          "start_seconds": 54.3158,
+          "end_seconds": 58.846,
+          "speaker_directions": "\u6c89\u7a33\uff0c\u4f69\u670d"
+        },
+        {
+          "id": "D1",
+          "text": "\u8fd9\u53e5\u8bdd\uff0c\u4ece\u6765\u4e0d\u53ea\u662f\u5173\u4e8e\u80a1\u7968\u3002",
+          "start_seconds": 59.6842,
+          "end_seconds": 63.009,
+          "speaker_directions": "\u653e\u6162\uff0c\u8d70\u5fc3"
+        },
+        {
+          "id": "D2",
+          "text": "\u5927\u5bb6\u90fd\u6324\u5411\u540c\u4e00\u6761\u8def\u65f6\uff0c\u5148\u505c\u4e00\u505c\uff1b",
+          "start_seconds": 63.1579,
+          "end_seconds": 65.981,
+          "speaker_directions": "\u6e29\u67d4\u5730\u529d"
+        },
+        {
+          "id": "D3",
+          "text": "\u5927\u5bb6\u90fd\u4e0d\u6562\u52a8\u7684\u65f6\u5019\uff0c\u673a\u4f1a\u53cd\u800c\u6700\u591a\u3002",
+          "start_seconds": 66.3158,
+          "end_seconds": 69.144,
+          "speaker_directions": "\u7ed9\u4eba\u5e0c\u671b"
+        },
+        {
+          "id": "D4",
+          "text": "\u70ed\u7684\u65f6\u5019\uff0c\u51b7\u9759\u4e00\u70b9\u3002",
+          "start_seconds": 69.4737,
+          "end_seconds": 72.507,
+          "speaker_directions": "\u6162\uff0c\u50cf\u53ee\u5631"
+        },
+        {
+          "id": "D5",
+          "text": "\u51b7\u7684\u65f6\u5019\uff0c\u52c7\u6562\u4e00\u70b9\u3002",
+          "start_seconds": 72.6316,
+          "end_seconds": 75.027,
+          "speaker_directions": "\u6162\uff0c\u50cf\u9f13\u52b1"
+        },
+        {
+          "id": "E1",
+          "text": "\u4ed6\u8d70\u4e86\u3002",
+          "start_seconds": 76.4211,
+          "end_seconds": 77.639,
+          "speaker_directions": "\u5f88\u8f7b\uff0c\u5f88\u6162"
+        },
+        {
+          "id": "E2",
+          "text": "\u4f46\u4e0b\u4e00\u6b21\uff0c\u5f53\u6240\u6709\u4eba\u90fd\u5f80\u4e00\u4e2a\u65b9\u5411\u8dd1\u7684\u65f6\u5019\uff0c",
+          "start_seconds": 78.3158,
+          "end_seconds": 81.763,
+          "speaker_directions": "\u8f7b\uff0c\u5a13\u5a13\u9053\u6765"
+        },
+        {
+          "id": "E3",
+          "text": "\u60f3\u60f3\u4ed6\u8fd9\u53e5\u8bdd\u3002",
+          "start_seconds": 82.1053,
+          "end_seconds": 83.115,
+          "speaker_directions": "\u6e29\u6696\uff0c\u6536\u5c3e"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "user pre-authorized full run (d-000)"
+  }
+}

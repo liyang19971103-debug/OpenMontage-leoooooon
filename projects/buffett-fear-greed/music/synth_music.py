@@ -636,7 +636,7 @@ def sfx_heartbeat(t):
 
 SFX = {
     "blip": sfx_blip, "flatline": sfx_flatline, "whoosh": sfx_whoosh, "paper": sfx_paper, "flip": sfx_flip,
-    "riser": sfx_riser, "stamp": sfx_stamp, "thock": sfx_thock, "chime": sfx_chime,
+    "riser": sfx_riser, "riser_short": lambda t: sfx_riser(t, 0.62), "stamp": sfx_stamp, "thock": sfx_thock, "chime": sfx_chime,
     "pop": sfx_pop, "popdark": lambda t: sfx_pop(t, True), "jump": sfx_jump, "impact": sfx_impact,
     "tapestop": sfx_tapestop, "thud": sfx_thud, "whoosh_up": lambda t: sfx_whoosh(t, 0.9, True, 0.8),
     "strike": sfx_strike, "swell": sfx_swell, "slam": sfx_slam, "ticks": sfx_ticks, "shimmer": sfx_shimmer,

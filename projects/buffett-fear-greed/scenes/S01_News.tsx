@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, SANS, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Rise, Mono, Backdrop, Rule, seeded, noise1, clamp, mix, wb, BEAT_F } from "../lib/core";
+import { C, SERIF, SANS, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Rise, Mono, Backdrop, Rule, seeded, noise1, clamp, mix, wb, BEAT_F, designF } from "../lib/core";
 
 // ─── edit here if the news wording needs to change ────────────────────────
 export const NEWS = {
@@ -33,10 +33,11 @@ const traceY = (u: number) => {
 };
 
 export const S01News: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const flat = pb(F, FLAT_BEAT, FLAT_BEAT + 1.2, ease.inOut); // 0→1 after the line dies
-  const toText = pb(F, 4, 5, ease.inOut); // trace contracts into a rule
-  const out = pb(F, 11.4, 12, ease.in);
+  const h2 = wb("H2", "他");
+  const toText = pb(F, h2, h2 + 0.8, ease.inOut); // trace contracts into a rule
+  const out = pb(F, 4.75, 5.15, ease.in);
 
   const draw = (ctx: CanvasRenderingContext2D) => {
     // faint candlesticks behind: the market
@@ -106,19 +107,14 @@ export const S01News: React.FC<{ at: number }> = ({ at }) => {
 
   // chyron
   const chIn = pb(F, 0.6, 1.4, ease.out);
-  const chOut = pb(F, 4, 4.8, ease.in);
+  const chOut = pb(F, h2, h2 + 0.6, ease.in);
   const blink = Math.floor(F / (BEAT_F / 2)) % 2 === 0;
 
   // 1930 — 2026
-  const yrs = Math.min(pb(F, FLAT_BEAT + 0.4, FLAT_BEAT + 1.6), 1 - pb(F, 4, 4.7, ease.in));
+  const yrs = Math.min(pb(F, FLAT_BEAT + 0.15, FLAT_BEAT + 0.9), 1 - out);
 
-  // H2/H3 typography
-  const l1 = b(wb("H2", "他"));
-  const l2 = b(wb("H3", "大"));
-  const fanF = b(wb("H3", "反"));
-  const flip = prog(F, fanF - 1, fanF + 9, ease.back);
-  const grow = pb(F, 9.5, 12, ease.inOut);
-
+  // H2
+  const l1 = b(h2);
   return (
     <AbsoluteFill>
       <Backdrop F={F} intensity={1 - flat * 0.6} />
@@ -171,34 +167,19 @@ export const S01News: React.FC<{ at: number }> = ({ at }) => {
       </div>
 
       {/* years, after the flatline */}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 330, textAlign: "center", opacity: yrs }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 96 - 20 * toText, textAlign: "center", opacity: yrs, transform: `scale(${1 - 0.2 * toText})` }}>
         <Mono style={{ color: C.gold, fontSize: 24, letterSpacing: 14, marginBottom: 18 }}>R . I . P .</Mono>
         <div style={{ fontFamily: SERIF, fontWeight: 500, fontSize: 84, letterSpacing: 18, color: C.ink, transform: `translateY(${(1 - yrs) * 16}px)` }}>
           1930 — 2026
         </div>
       </div>
 
-      {/* 他留下一句话 / 大多数人，一辈子都做反了。 */}
-      <AbsoluteFill style={{ transform: `scale(${1 + grow * 0.05})`, opacity: 1 - out, filter: out > 0 ? `blur(${out * 12}px)` : undefined }}>
-        <div style={{ position: "absolute", left: 0, right: 0, top: 330, textAlign: "center", fontFamily: SERIF, fontWeight: 900, fontSize: 92, color: C.ink, letterSpacing: 6 }}>
-          <Rise text="他留下一句话，" F={F} at={l1} stagger={2.2} />
+      {/* 他留下一句话： */}
+      <AbsoluteFill style={{ opacity: 1 - out, filter: out > 0 ? `blur(${out * 12}px)` : undefined, transform: `scale(${1 + out * 0.06})` }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 360, textAlign: "center", fontFamily: SERIF, fontWeight: 900, fontSize: 104, color: C.ink, letterSpacing: 8 }}>
+          <Rise text="他留下一句话：" F={F} at={l1} stagger={1.6} dur={9} />
         </div>
         <Rule y={BASE_Y - 1} w={220} p={toText} color={C.gold} />
-        <div style={{ position: "absolute", left: 0, right: 0, top: 590, textAlign: "center", fontFamily: SERIF, fontWeight: 900, fontSize: 92, color: C.ink, letterSpacing: 6 }}>
-          <Rise text="大多数人，一辈子都做" F={F} at={l2} stagger={2.6} />
-          <span
-            style={{
-              display: "inline-block",
-              opacity: prog(F, fanF - 3, fanF + 2),
-              transform: `rotate(${flip * 180}deg) scale(${1 + 0.1 * Math.exp(-Math.max(0, F - fanF) / 6) * (F > fanF ? 1 : 0)})`,
-              color: flip > 0.5 ? C.gold : C.ink,
-              textShadow: flip > 0.5 ? `0 0 30px ${C.goldDim}` : undefined,
-            }}
-          >
-            反
-          </span>
-          <Rise text="了。" F={F} at={fanF + 4} stagger={2.6} />
-        </div>
       </AbsoluteFill>
     </AbsoluteFill>
   );

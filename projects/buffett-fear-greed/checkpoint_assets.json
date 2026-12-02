@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "assets",
   "status": "completed",
-  "timestamp": "2026-12-02T00:42:09.073808+00:00",
+  "timestamp": "2026-12-02T01:35:35.968067+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -41,32 +41,18 @@
           "scene_id": "s01_news"
         },
         {
-          "id": "vo_H3",
+          "id": "vo_Q",
           "type": "narration",
-          "path": "projects/buffett-fear-greed/public/vo/H3.wav",
-          "source_tool": "doubao_tts",
-          "scene_id": "s01_news"
-        },
-        {
-          "id": "vo_Q1",
-          "type": "narration",
-          "path": "projects/buffett-fear-greed/public/vo/Q1.wav",
+          "path": "projects/buffett-fear-greed/public/vo/Q.wav",
           "source_tool": "doubao_tts",
           "scene_id": "s02_quote"
         },
         {
-          "id": "vo_Q2",
+          "id": "vo_A0",
           "type": "narration",
-          "path": "projects/buffett-fear-greed/public/vo/Q2.wav",
+          "path": "projects/buffett-fear-greed/public/vo/A0.wav",
           "source_tool": "doubao_tts",
           "scene_id": "s02_quote"
-        },
-        {
-          "id": "vo_A1",
-          "type": "narration",
-          "path": "projects/buffett-fear-greed/public/vo/A1.wav",
-          "source_tool": "doubao_tts",
-          "scene_id": "s03_market"
         },
         {
           "id": "vo_A2",

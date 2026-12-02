@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, SANS, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Marker, Backdrop, Mono, Slam, Rise, noise1, clamp, mix, wb, BEAT_F, seeded, dot, lerpColor } from "../lib/core";
+import { C, SERIF, SANS, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Marker, Backdrop, Mono, Slam, Rise, noise1, clamp, mix, wb, BEAT_F, seeded, dot, lerpColor, designF } from "../lib/core";
 
 const N = 150;
 const STREAM = Array.from({ length: N }, (_, i) => ({
@@ -69,7 +69,7 @@ const Paper: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }
 );
 
 export const S06Buffett: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const Fb = F / BEAT_F;
 
   // ── gold dot position over the scene

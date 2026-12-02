@@ -1,13 +1,13 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, MONO, W, H, b, pb, prog, ease, CanvasLayer, Backdrop, Rise, Mono, Rule, noise1, clamp, mix, BEAT_F, seeded, dot, wb } from "../lib/core";
+import { C, SERIF, MONO, W, H, b, pb, prog, ease, CanvasLayer, Backdrop, Rise, Mono, Rule, noise1, clamp, mix, BEAT_F, seeded, dot, wb, designF } from "../lib/core";
 import { NEWS } from "./S01_News";
 
 const ND = 110;
 const RUN = Array.from({ length: ND }, (_, i) => ({ x0: seeded(`tx${i}`) * (W + 300), y: 180 + seeded(`ty${i}`) * 720, v: 3 + seeded(`tv${i}`) * 3, r: 3 + seeded(`tr${i}`) * 4 }));
 
 export const S08Tribute: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const Fb = F / BEAT_F;
   const inn = pb(F, 121, 122.2, ease.inOut);
   const lineY = mix(560, 830, pb(F, 129.4, 130.6, ease.inOut));

@@ -25,7 +25,7 @@ const KEYS: [string, string][] = [
 ];
 
 // lines whose words are already the hero type on screen → no caption (avoid doubling)
-const HIDE = new Set(["H1", "H2", "H3", "Q1", "Q2", "A8", "D4", "D5", "E3"]);
+const HIDE = new Set(["H1", "H2", "Q", "A0", "A8", "D4", "D5", "E3"]);
 
 const splitPhrases = (text: string) => {
   const out: string[] = [];

@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, SANS, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Marker, Mono, Backdrop, noise1, clamp, mix, wb, BEAT_F } from "../lib/core";
+import { C, SERIF, SANS, MONO, W, H, b, pb, prog, ease, kickPulse, CanvasLayer, Marker, Mono, Backdrop, noise1, clamp, mix, wb, BEAT_F, designF } from "../lib/core";
 
 // ─── price path, in WORLD beats (the chart's own clock) ───────────────────
 // greed: 24 → 34 (peak) · freeze (tape-stop) · fear: → 45.2 (bottom) · rebound → 50
@@ -131,7 +131,7 @@ const Pin: React.FC<{ x: number; y: number; F: number; at: number; text: string;
 };
 
 export const S03Market: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const Fb = F / BEAT_F;
   const h = head(Fb);
   const hx = X(h);

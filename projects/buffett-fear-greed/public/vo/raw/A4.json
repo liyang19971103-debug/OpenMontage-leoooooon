@@ -5,57 +5,57 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": -5,
+    "speech_rate": 9,
     "text_length": 9,
-    "task_id": "fd898008-0d1b-4102-9382-768468ec8a58",
-    "audio_duration_seconds": 2.18,
+    "task_id": "ceb324ec-5a00-40de-bfc0-83ef022ab983",
+    "audio_duration_seconds": 1.9,
     "sentences": [
       {
         "text": "刚好，站在了山顶。",
-        "startTime": 0.075,
-        "endTime": 1.825,
+        "startTime": 0,
+        "endTime": 1.535,
         "words": [
           {
+            "endTime": 0.155,
+            "confidence": 0.8558513,
             "word": "刚",
-            "startTime": 0.075,
-            "endTime": 0.245,
-            "confidence": 0.91023487
+            "startTime": 0
           },
           {
-            "confidence": 0.975013,
             "word": "好，",
-            "startTime": 0.245,
-            "endTime": 0.675
+            "startTime": 0.155,
+            "endTime": 0.485,
+            "confidence": 0.89004403
           },
           {
+            "confidence": 0.8162638,
             "word": "站",
-            "startTime": 0.965,
-            "endTime": 1.145,
-            "confidence": 0.9042317
+            "startTime": 0.775,
+            "endTime": 0.935
           },
           {
             "word": "在",
-            "startTime": 1.145,
-            "endTime": 1.295,
-            "confidence": 0.9743581
+            "startTime": 0.935,
+            "endTime": 1.075,
+            "confidence": 0.94075125
           },
           {
+            "endTime": 1.145,
+            "confidence": 0.8859707,
             "word": "了",
-            "startTime": 1.295,
-            "endTime": 1.365,
-            "confidence": 0.93726766
+            "startTime": 1.075
           },
           {
-            "endTime": 1.565,
-            "confidence": 0.87043744,
             "word": "山",
-            "startTime": 1.365
+            "startTime": 1.145,
+            "endTime": 1.345,
+            "confidence": 0.926241
           },
           {
+            "endTime": 1.535,
+            "confidence": 0.8611865,
             "word": "顶。",
-            "startTime": 1.565,
-            "endTime": 1.825,
-            "confidence": 0.86813635
+            "startTime": 1.345
           }
         ]
       }

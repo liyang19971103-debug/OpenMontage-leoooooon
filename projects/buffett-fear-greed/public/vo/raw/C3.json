@@ -5,159 +5,159 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 3,
+    "speech_rate": 18,
     "text_length": 27,
-    "task_id": "6932b9ba-0675-4991-aec0-05ec01c1cf57",
-    "audio_duration_seconds": 4.92,
+    "task_id": "1b89e988-0ec3-4b3a-a3d5-6b022291ac90",
+    "audio_duration_seconds": 4.13,
     "sentences": [
       {
         "text": "而市场最热闹的时候，他攒着三千多亿美元现金，一动不动。",
-        "startTime": 0.125,
-        "endTime": 4.635,
+        "startTime": 0.055,
+        "endTime": 3.925,
         "words": [
           {
-            "confidence": 0.71699226,
             "word": "而",
-            "startTime": 0.125,
-            "endTime": 0.175
+            "startTime": 0.055,
+            "endTime": 0.135,
+            "confidence": 0.9179067
           },
           {
-            "confidence": 0.82722074,
             "word": "市",
-            "startTime": 0.175,
-            "endTime": 0.335
+            "startTime": 0.135,
+            "endTime": 0.305,
+            "confidence": 0.97266614
           },
           {
             "word": "场",
-            "startTime": 0.335,
-            "endTime": 0.515,
-            "confidence": 0.8661139
+            "startTime": 0.305,
+            "endTime": 0.445,
+            "confidence": 0.94849545
           },
           {
-            "endTime": 0.745,
-            "confidence": 0.88771415,
             "word": "最",
-            "startTime": 0.515
+            "startTime": 0.445,
+            "endTime": 0.675,
+            "confidence": 0.91481733
           },
           {
+            "endTime": 0.785,
+            "confidence": 0.8391505,
             "word": "热",
-            "startTime": 0.745,
-            "endTime": 0.875,
-            "confidence": 0.872564
+            "startTime": 0.675
           },
           {
+            "endTime": 0.905,
+            "confidence": 0.86405677,
             "word": "闹",
-            "startTime": 0.875,
-            "endTime": 0.985,
-            "confidence": 0.79948455
+            "startTime": 0.785
           },
           {
-            "endTime": 1.075,
-            "confidence": 0.9418975,
+            "confidence": 0.8890014,
             "word": "的",
-            "startTime": 0.985
+            "startTime": 0.905,
+            "endTime": 0.985
           },
           {
             "word": "时",
-            "startTime": 1.075,
-            "endTime": 1.225,
-            "confidence": 0.980557
+            "startTime": 0.985,
+            "endTime": 1.115,
+            "confidence": 0.9667399
           },
           {
             "word": "候，",
-            "startTime": 1.225,
-            "endTime": 1.525,
-            "confidence": 0.79115
+            "startTime": 1.115,
+            "endTime": 1.355,
+            "confidence": 0.81008506
           },
           {
-            "confidence": 0.98209053,
             "word": "他",
-            "startTime": 1.705,
-            "endTime": 1.865
+            "startTime": 1.465,
+            "endTime": 1.625,
+            "confidence": 0.98186904
           },
           {
             "word": "攒",
-            "startTime": 1.865,
-            "endTime": 2.055,
-            "confidence": 0.7747628
+            "startTime": 1.625,
+            "endTime": 1.775,
+            "confidence": 0.8063914
           },
           {
-            "confidence": 0.80855244,
             "word": "着",
-            "startTime": 2.055,
-            "endTime": 2.195
+            "startTime": 1.775,
+            "endTime": 1.895,
+            "confidence": 0.87857926
           },
           {
             "word": "三",
-            "startTime": 2.195,
-            "endTime": 2.445,
-            "confidence": 0.83652925
+            "startTime": 1.895,
+            "endTime": 2.105,
+            "confidence": 0.8626237
           },
           {
+            "confidence": 0.92177147,
             "word": "千",
-            "startTime": 2.445,
-            "endTime": 2.675,
-            "confidence": 0.8620115
+            "startTime": 2.105,
+            "endTime": 2.305
           },
           {
-            "endTime": 2.845,
-            "confidence": 0.9800644,
             "word": "多",
-            "startTime": 2.675
+            "startTime": 2.305,
+            "endTime": 2.465,
+            "confidence": 0.9713153
           },
           {
+            "endTime": 2.565,
+            "confidence": 0.930259,
             "word": "亿",
-            "startTime": 2.845,
-            "endTime": 2.955,
-            "confidence": 0.9199724
+            "startTime": 2.465
           },
           {
             "word": "美",
-            "startTime": 2.955,
-            "endTime": 3.085,
-            "confidence": 0.92222774
+            "startTime": 2.565,
+            "endTime": 2.665,
+            "confidence": 0.9314741
           },
           {
-            "endTime": 3.205,
-            "confidence": 0.981431,
+            "confidence": 0.96220315,
             "word": "元",
-            "startTime": 3.085
+            "startTime": 2.665,
+            "endTime": 2.775
           },
           {
-            "word": "现",
-            "startTime": 3.205,
-            "endTime": 3.405,
-            "confidence": 0.97792846
+            "startTime": 2.775,
+            "endTime": 2.965,
+            "confidence": 0.97549576,
+            "word": "现"
           },
           {
-            "confidence": 0.9250187,
             "word": "金，",
-            "startTime": 3.405,
-            "endTime": 3.685
+            "startTime": 2.965,
+            "endTime": 3.185,
+            "confidence": 0.8948526
           },
           {
+            "endTime": 3.505,
+            "confidence": 0.80634975,
             "word": "一",
-            "startTime": 3.945,
-            "endTime": 4.115,
-            "confidence": 0.920991
+            "startTime": 3.385
           },
           {
-            "startTime": 4.115,
-            "endTime": 4.325,
-            "confidence": 0.9146455,
-            "word": "动"
+            "word": "动",
+            "startTime": 3.505,
+            "endTime": 3.665,
+            "confidence": 0.95182365
           },
           {
             "word": "不",
-            "startTime": 4.325,
-            "endTime": 4.445,
-            "confidence": 0.9563308
+            "startTime": 3.665,
+            "endTime": 3.775,
+            "confidence": 0.96431345
           },
           {
+            "endTime": 3.925,
+            "confidence": 0.98219603,
             "word": "动。",
-            "startTime": 4.445,
-            "endTime": 4.635,
-            "confidence": 0.977372
+            "startTime": 3.775
           }
         ]
       }

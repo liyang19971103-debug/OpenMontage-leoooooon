@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, staticFile, useCurrentFrame, interpolate } from "remotion";
-import { C, FPS, W, H, sec, Overlays, kickPulse, FontLoader } from "./lib/core";
+import { C, FPS, W, H, sec, Overlays, kickPulseReal, FontLoader } from "./lib/core";
 import { Captions, VoClip } from "./lib/captions";
 import { TIMELINE } from "./lib/data.gen";
 import { S01News } from "./scenes/S01_News";
@@ -13,7 +13,7 @@ import { S07Life } from "./scenes/S07_Life";
 import { S08Tribute } from "./scenes/S08_Tribute";
 
 // ----------------------------------------------------------------------------
-// 《别人恐惧时，我贪婪》 — atelier composition, 1920×1080 @ 30 fps, ≈91 s.
+// 《别人恐惧时，我贪婪》 — atelier composition, 1920×1080 @ 30 fps, ≈75 s.
 // Every cut, word slam, pulse and SFX sits on the 95 BPM grid in timeline.json
 // (built by tools/build_timeline.py from Doubao word timestamps); the score in
 // public/music.wav is synthesized from the same file, so picture, words and
@@ -72,7 +72,7 @@ const CutFlash: React.FC = () => {
 export const Scene: React.FC<SceneProps> = (props) => {
   const p = { ...defaultSceneProps, ...props };
   const f = useCurrentFrame();
-  const k = kickPulse(f);
+  const k = kickPulseReal(f);
   const hasVo = p.vo.length > 0;
 
   const musicVol = (fr: number) => {

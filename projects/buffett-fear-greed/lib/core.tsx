@@ -108,10 +108,21 @@ const decayFrom = (f: number, times: readonly { t: number; s?: number }[], tauF:
   }
   return v;
 };
-export const kickPulse = (f: number) => decayFrom(f, BEATS.kick, 3.4);
-export const snarePulse = (f: number) => decayFrom(f, BEATS.snare, 3);
+// ─── time warp: scenes after the opening are choreographed in DESIGN beats and
+//     played faster (timeline.warp). Scenes work in design frames (designF), all
+//     audio-locked envelopes convert back to real frames.
+const WARP = (TIMELINE as any).warp ?? { design0: 1e9, real0: 1e9, speed: 1 };
+export const toDesignBeat = (r: number) => (r < WARP.real0 ? r : WARP.design0 + (r - WARP.real0) * WARP.speed);
+export const toRealBeat = (d: number) => (d < WARP.design0 ? Math.min(d, WARP.real0) : WARP.real0 + (d - WARP.design0) / WARP.speed);
+/** real (composition) frame → design frame used by the scenes */
+export const designF = (realF: number) => toDesignBeat(realF / BEAT_F) * BEAT_F;
+const realF = (designFrame: number) => toRealBeat(designFrame / BEAT_F) * BEAT_F;
+
+export const kickPulseReal = (f: number) => decayFrom(f, BEATS.kick, 3.4);
+export const kickPulse = (f: number) => kickPulseReal(realF(f));
+export const snarePulse = (f: number) => decayFrom(realF(f), BEATS.snare, 3);
 export const accentPulse = (f: number, type?: string) =>
-  decayFrom(f, BEATS.accent.filter((a) => !type || a.type === type).map((a) => ({ t: a.t, s: 1 })), 5);
+  decayFrom(realF(f), BEATS.accent.filter((a) => !type || a.type === type).map((a) => ({ t: a.t, s: 1 })), 5);
 /** gentle 0..1 sway locked to the bar (for idle "breathing") */
 export const sway = (f: number, phase = 0) => Math.sin(((f / BEAT_F) * Math.PI) / 2 + phase);
 
@@ -341,7 +352,7 @@ export const lerpColor = (a: string, z: string, p: number) => {
 
 // ─── word clock: the beat at which a word is SPOKEN (from Doubao timestamps) ──
 const BEAT_S = 60 / TIMELINE.bpm;
-export const wb = (lineId: string, needle: string): number => {
+export const wb = (lineId: string, needle: string, nth = 0): number => {
   const line = (TIMELINE.lines as readonly any[]).find((l) => l.id === lineId);
   if (!line) throw new Error(`no line ${lineId}`);
   let acc = "";
@@ -350,12 +361,13 @@ export const wb = (lineId: string, needle: string): number => {
     for (let i = 0; i < w.w.length; i++) starts.push(w.t);
     acc += w.w;
   }
-  const idx = acc.indexOf(needle);
-  if (idx < 0) return line.start / BEAT_S;
-  return starts[idx] / BEAT_S;
+  let idx = acc.indexOf(needle);
+  for (let k = 0; k < nth && idx >= 0; k++) idx = acc.indexOf(needle, idx + 1);
+  if (idx < 0) return toDesignBeat(line.start / BEAT_S);
+  return toDesignBeat(starts[idx] / BEAT_S);
 };
 /** beat at which a line starts */
 export const lb = (lineId: string): number => {
   const line = (TIMELINE.lines as readonly any[]).find((l) => l.id === lineId);
-  return line ? line.start / BEAT_S : 0;
+  return line ? toDesignBeat(line.start / BEAT_S) : 0;
 };

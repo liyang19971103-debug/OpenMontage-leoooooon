@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "project_id": "buffett-fear-greed",
+  "pipeline_type": "animation",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-12-02T00:42:08.623148+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "\u5df4\u83f2\u7279\u53bb\u4e16 \u00b7 \u522b\u4eba\u8d2a\u5a6a\u65f6\u6211\u6050\u60e7\uff0c\u522b\u4eba\u6050\u60e7\u65f6\u6211\u8d2a\u5a6a",
+      "research_date": "2026-12-02",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "\u5df4\u83f2\u7279\u540d\u8a00\u5408\u96c6",
+            "source": "douyin",
+            "angle": "quote cards",
+            "what_it_covers": "the quote, read aloud",
+            "what_it_misses": "never shows why most people do the opposite"
+          },
+          {
+            "title": "\u80a1\u795e\u662f\u600e\u4e48\u70bc\u6210\u7684",
+            "source": "bilibili",
+            "angle": "biography",
+            "what_it_covers": "life timeline",
+            "what_it_misses": "no takeaway for the viewer"
+          },
+          {
+            "title": "\u9006\u5411\u6295\u8d44\u8bb2\u89e3",
+            "source": "blog",
+            "angle": "finance explainer",
+            "what_it_covers": "contrarian investing",
+            "what_it_misses": "too technical, stocks only"
+          }
+        ],
+        "saturated_angles": [
+          "Buffett's net worth",
+          "Buffett's lifestyle trivia"
+        ],
+        "underserved_gaps": [
+          "Show the viewer doing the opposite (\u9ad8\u4e70\u4f4e\u5356) before preaching",
+          "Carry the rule beyond stocks into life choices"
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "Buffett's op-ed 'Buy American. I Am.' ran in October 2008, at the height of the financial crisis",
+          "source_url": "https://www.nytimes.com/2008/10/17/opinion/17buffett.html",
+          "credibility": "primary_source"
+        },
+        {
+          "claim": "Berkshire Hathaway's cash pile hit a record $381.7B in Q3 2025 (above $300B since 2024)",
+          "source_url": "https://fortune.com/2025/11/01/warren-buffett-berkshire-hathaway-q3-earnings-cash-pile-382-billion-brk-stock-buybacks/",
+          "credibility": "secondary_source"
+        },
+        {
+          "claim": "Lehman Brothers filed for bankruptcy in September 2008",
+          "source_url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+          "credibility": "secondary_source"
+        },
+        {
+          "claim": "Warren Buffett born 30 Aug 1930; death on 2026-12-02 as stated by the user (not independently confirmed by search at production time)",
+          "source_url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+          "credibility": "anecdotal"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "\u8fd9\u53e5\u8bdd\u5230\u5e95\u4ec0\u4e48\u610f\u601d\uff1f",
+          "\u666e\u901a\u4eba\u600e\u4e48\u7528\uff1f",
+          "\u4e3a\u4ec0\u4e48\u660e\u77e5\u9053\u8fd8\u505a\u4e0d\u5230\uff1f"
+        ],
+        "misconceptions": [
+          {
+            "myth": "\u8fd9\u53ea\u662f\u7092\u80a1\u6280\u5de7",
+            "reality": "it is about not being carried by crowd emotion \u2014 in any decision"
+          },
+          {
+            "myth": "\u9006\u5411 = \u6c38\u8fdc\u548c\u522b\u4eba\u5bf9\u7740\u5e72",
+            "reality": "it is about the extremes: calm when everyone is hot, brave when everyone is frozen"
+          }
+        ],
+        "knowledge_level": "general"
+      },
+      "angles_discovered": [
+        {
+          "name": "\u5927\u591a\u6570\u4eba\u505a\u53cd\u4e86",
+          "hook": "\u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd\uff0c\u5927\u591a\u6570\u4eba\uff0c\u4e00\u8f88\u5b50\u90fd\u505a\u53cd\u4e86\u3002",
+          "type": "contrarian",
+          "why_now": "news of his death today"
+        },
+        {
+          "name": "\u4e0d\u53ea\u662f\u80a1\u7968",
+          "hook": "\u8fd9\u53e5\u8bdd\uff0c\u4ece\u6765\u4e0d\u53ea\u662f\u5173\u4e8e\u80a1\u7968\u3002",
+          "type": "evergreen",
+          "why_now": "tribute pieces flood feeds with finance-only takes"
+        },
+        {
+          "name": "\u9006\u7740\u4eba\u7fa4",
+          "hook": "\u6240\u6709\u4eba\u90fd\u5728\u9003\u7684\u65f6\u5019\uff0c\u4ed6\u5728\u62a5\u7eb8\u4e0a\u5199\uff1a\u6211\u5728\u4e70\u5165\u3002",
+          "type": "narrative",
+          "why_now": "his best-known act of courage, retold on the day he died"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2008/10/17/opinion/17buffett.html",
+          "title": "Buy American. I Am. (W. Buffett, 2008)",
+          "used_for": "proof beat"
+        },
+        {
+          "url": "https://fortune.com/2025/11/01/warren-buffett-berkshire-hathaway-q3-earnings-cash-pile-382-billion-brk-stock-buybacks/",
+          "title": "Berkshire cash pile $382B",
+          "used_for": "\u4e09\u5343\u591a\u4ebf\u7f8e\u5143\u73b0\u91d1"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2025-05-03/buffett-s-berkshire-boosts-cash-hoard-to-record-347-7-billion",
+          "title": "Berkshire cash record $347.7B (May 2025)",
+          "used_for": "cash figure cross-check"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+          "title": "Bankruptcy of Lehman Brothers",
+          "used_for": "2008 headline"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+          "title": "Warren Buffett",
+          "used_for": "birth year 1930, quote attribution"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "user pre-authorized full run (d-000)"
+  }
+}

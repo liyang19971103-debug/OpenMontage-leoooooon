@@ -5,87 +5,87 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": -5,
+    "speech_rate": 9,
     "text_length": 14,
-    "task_id": "1048ff33-3311-4719-9d2d-9ea5519a608a",
-    "audio_duration_seconds": 3.65,
+    "task_id": "7ee65d75-cdbb-43bf-8837-8d7421c7bca5",
+    "audio_duration_seconds": 2.45,
     "sentences": [
       {
         "text": "这句话，从来不只是关于股票。",
-        "startTime": 0.045,
-        "endTime": 3.385,
+        "startTime": 0.065,
+        "endTime": 2.255,
         "words": [
           {
-            "confidence": 0.8037855,
+            "endTime": 0.215,
+            "confidence": 0.8864848,
             "word": "这",
-            "startTime": 0.045,
-            "endTime": 0.275
+            "startTime": 0.065
           },
           {
             "word": "句",
-            "startTime": 0.275,
-            "endTime": 0.455,
-            "confidence": 0.81291693
+            "startTime": 0.215,
+            "endTime": 0.325,
+            "confidence": 0.9097828
           },
           {
-            "startTime": 0.455,
-            "endTime": 1.025,
-            "confidence": 0.91609836,
+            "startTime": 0.325,
+            "endTime": 0.645,
+            "confidence": 0.97290653,
             "word": "话，"
           },
           {
+            "confidence": 0.96296275,
             "word": "从",
-            "startTime": 1.385,
-            "endTime": 1.755,
-            "confidence": 0.9416593
+            "startTime": 0.825,
+            "endTime": 1.065
           },
           {
+            "endTime": 1.165,
+            "confidence": 0.96417177,
             "word": "来",
-            "startTime": 1.755,
-            "endTime": 2.025,
-            "confidence": 0.95439446
+            "startTime": 1.065
           },
           {
             "word": "不",
-            "startTime": 2.025,
-            "endTime": 2.185,
-            "confidence": 0.9409951
+            "startTime": 1.165,
+            "endTime": 1.295,
+            "confidence": 0.9638684
           },
           {
-            "word": "只",
-            "startTime": 2.185,
-            "endTime": 2.365,
-            "confidence": 0.95301527
+            "startTime": 1.295,
+            "endTime": 1.415,
+            "confidence": 0.95210254,
+            "word": "只"
           },
           {
             "word": "是",
-            "startTime": 2.365,
-            "endTime": 2.555,
-            "confidence": 0.9092942
+            "startTime": 1.415,
+            "endTime": 1.545,
+            "confidence": 0.9649914
           },
           {
-            "endTime": 2.735,
-            "confidence": 0.9367539,
             "word": "关",
-            "startTime": 2.555
+            "startTime": 1.545,
+            "endTime": 1.695,
+            "confidence": 0.97705567
           },
           {
             "word": "于",
-            "startTime": 2.735,
-            "endTime": 2.865,
-            "confidence": 0.9754049
+            "startTime": 1.695,
+            "endTime": 1.775,
+            "confidence": 0.9020356
           },
           {
             "word": "股",
-            "startTime": 2.865,
-            "endTime": 3.035,
-            "confidence": 0.93646026
+            "startTime": 1.775,
+            "endTime": 1.925,
+            "confidence": 0.82569015
           },
           {
             "word": "票。",
-            "startTime": 3.035,
-            "endTime": 3.385,
-            "confidence": 0.9086098
+            "startTime": 1.925,
+            "endTime": 2.255,
+            "confidence": 0.933174
           }
         ]
       }

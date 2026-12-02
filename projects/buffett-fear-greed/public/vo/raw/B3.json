@@ -5,75 +5,75 @@
     "voice_id": "multi_female_vv_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 15,
     "text_length": 12,
-    "task_id": "fb8d3f6a-00fa-4c3a-80d8-a317d58d9b05",
-    "audio_duration_seconds": 3.26,
+    "task_id": "a6df34f8-cf70-437a-af14-83b13103fac7",
+    "audio_duration_seconds": 3.36,
     "sentences": [
       {
         "text": "而贪婪和恐惧，都会传染。",
-        "startTime": 0.095,
-        "endTime": 2.875,
+        "startTime": 0.255,
+        "endTime": 3.195,
         "words": [
           {
             "word": "而",
-            "startTime": 0.095,
-            "endTime": 0.245,
-            "confidence": 0.87810045
+            "startTime": 0.255,
+            "endTime": 0.365,
+            "confidence": 0.74260515
           },
           {
-            "startTime": 0.245,
-            "endTime": 0.615,
-            "confidence": 0.8043068,
+            "startTime": 0.415,
+            "endTime": 0.715,
+            "confidence": 0.7946269,
             "word": "贪"
           },
           {
             "word": "婪",
-            "startTime": 0.615,
-            "endTime": 0.805,
-            "confidence": 0.79555035
+            "startTime": 0.715,
+            "endTime": 1.025,
+            "confidence": 0.68769324
           },
           {
-            "word": "和",
-            "startTime": 0.805,
-            "endTime": 1.015,
-            "confidence": 0.86816084
+            "startTime": 1.025,
+            "endTime": 1.205,
+            "confidence": 0.81278783,
+            "word": "和"
           },
           {
-            "endTime": 1.285,
-            "confidence": 0.9308616,
+            "confidence": 0.929919,
             "word": "恐",
-            "startTime": 1.015
+            "startTime": 1.205,
+            "endTime": 1.515
           },
           {
-            "endTime": 1.735,
-            "confidence": 0.955191,
             "word": "惧，",
-            "startTime": 1.285
+            "startTime": 1.515,
+            "endTime": 1.845,
+            "confidence": 0.9648162
           },
           {
             "word": "都",
-            "startTime": 2.115,
-            "endTime": 2.265,
-            "confidence": 0.95638525
+            "startTime": 2.185,
+            "endTime": 2.415,
+            "confidence": 0.9520844
           },
           {
-            "word": "会",
-            "startTime": 2.265,
-            "endTime": 2.435,
-            "confidence": 0.97915787
+            "startTime": 2.415,
+            "endTime": 2.635,
+            "confidence": 0.9270971,
+            "word": "会"
           },
           {
+            "endTime": 2.915,
+            "confidence": 0.8292458,
             "word": "传",
-            "startTime": 2.435,
-            "endTime": 2.655,
-            "confidence": 0.9121349
+            "startTime": 2.635
           },
           {
             "word": "染。",
-            "startTime": 2.655,
-            "endTime": 2.875,
-            "confidence": 0.818891
+            "startTime": 2.915,
+            "endTime": 3.195,
+            "confidence": 0.8665589
           }
         ]
       }

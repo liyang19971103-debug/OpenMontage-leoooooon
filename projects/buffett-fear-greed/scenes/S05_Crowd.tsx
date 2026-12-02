@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { C, SERIF, MONO, W, H, b, pb, ease, kickPulse, CanvasLayer, Marker, Backdrop, noise1, clamp, mix, wb, BEAT_F, seeded, dot, lerpColor } from "../lib/core";
+import { C, SERIF, MONO, W, H, b, pb, ease, kickPulse, CanvasLayer, Marker, Backdrop, noise1, clamp, mix, wb, BEAT_F, seeded, dot, lerpColor, designF } from "../lib/core";
 
 const N = 170;
 const CX = 960, CY = 480;
@@ -19,7 +19,7 @@ const SRC_F = { x: CX + 340, y: CY - 30 };
 const WAVE = 560; // px per beat
 
 export const S05Crowd: React.FC<{ at: number }> = ({ at }) => {
-  const F = useCurrentFrame() + at;
+  const F = designF(useCurrentFrame() + at);
   const Fb = F / BEAT_F;
   const gAt = wb("B3", "贪婪");
   const fAt = wb("B3", "恐惧");

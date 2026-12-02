@@ -1,202 +1,188 @@
 {
  "version": "1.0",
  "title": "别人恐惧时，我贪婪 — 致敬巴菲特",
- "total_duration_seconds": 90.95,
+ "total_duration_seconds": 74.75,
  "sections": [
   {
    "id": "H1",
    "text": "今天，巴菲特走了。",
    "start_seconds": 0.3158,
-   "end_seconds": 2.107,
+   "end_seconds": 1.944,
    "speaker_directions": "平静，带一点沉，新闻感但有温度"
   },
   {
    "id": "H2",
-   "text": "他留下一句话，",
-   "start_seconds": 2.5263,
-   "end_seconds": 3.396,
-   "speaker_directions": "轻，留悬念"
+   "text": "他留下一句话：",
+   "start_seconds": 2.2105,
+   "end_seconds": 3.127,
+   "speaker_directions": "轻，引出下一句"
   },
   {
-   "id": "H3",
-   "text": "大多数人，一辈子都做反了。",
-   "start_seconds": 4.1053,
-   "end_seconds": 6.389,
-   "speaker_directions": "笃定，略带惋惜"
+   "id": "Q",
+   "text": "别人贪婪时我恐惧，别人恐惧时我贪婪。",
+   "start_seconds": 3.2465,
+   "end_seconds": 5.934,
+   "speaker_directions": "坚定、流畅、一气呵成，不拖沓"
   },
   {
-   "id": "Q1",
-   "text": "别人贪婪时，我恐惧；",
-   "start_seconds": 7.5789,
-   "end_seconds": 11.266,
-   "speaker_directions": "慢，郑重，像念一句碑文"
-  },
-  {
-   "id": "Q2",
-   "text": "别人恐惧时，我贪婪。",
-   "start_seconds": 11.6842,
-   "end_seconds": 14.859,
-   "speaker_directions": "慢，郑重，落地"
-  },
-  {
-   "id": "A1",
-   "text": "怎么个反法？",
-   "start_seconds": 15.4737,
-   "end_seconds": 16.633,
-   "speaker_directions": "轻松、像朋友聊天"
+   "id": "A0",
+   "text": "可大多数人，正好做反了。",
+   "start_seconds": 6.1579,
+   "end_seconds": 8.511,
+   "speaker_directions": "轻松带点惋惜，像朋友聊天"
   },
   {
    "id": "A2",
    "text": "身边人都在赚钱的时候，你最心动。",
-   "start_seconds": 16.6737,
-   "end_seconds": 19.124,
+   "start_seconds": 10.1602,
+   "end_seconds": 12.976,
    "speaker_directions": "生活化，带一点调侃"
   },
   {
    "id": "A3",
    "text": "等你终于忍不住冲进去——",
-   "start_seconds": 19.5789,
-   "end_seconds": 21.119,
+   "start_seconds": 13.0962,
+   "end_seconds": 14.459,
    "speaker_directions": "加速、有冲劲"
   },
   {
    "id": "A4",
    "text": "刚好，站在了山顶。",
-   "start_seconds": 21.7895,
-   "end_seconds": 23.739,
+   "start_seconds": 14.6087,
+   "end_seconds": 16.243,
    "speaker_directions": "停顿后轻叹"
   },
   {
    "id": "A5",
    "text": "身边人都在跑的时候，你最害怕。",
-   "start_seconds": 24.0,
-   "end_seconds": 26.29,
+   "start_seconds": 16.5309,
+   "end_seconds": 18.507,
    "speaker_directions": "紧张一点"
   },
   {
    "id": "A6",
    "text": "等你终于咬牙割肉——",
-   "start_seconds": 27.1579,
-   "end_seconds": 28.646,
+   "start_seconds": 19.2769,
+   "end_seconds": 20.469,
    "speaker_directions": "咬牙、决绝"
   },
   {
    "id": "A7",
    "text": "刚好，卖在了最低。",
-   "start_seconds": 29.0526,
-   "end_seconds": 31.316,
+   "start_seconds": 20.9245,
+   "end_seconds": 22.345,
    "speaker_directions": "无奈的轻笑"
   },
   {
    "id": "A8",
    "text": "别人贪婪，你更贪婪；别人恐惧，你更恐惧。",
-   "start_seconds": 31.5789,
-   "end_seconds": 36.4,
+   "start_seconds": 23.1213,
+   "end_seconds": 26.46,
    "speaker_directions": "一针见血，节奏分明"
   },
   {
    "id": "B1",
    "text": "不是你笨。",
-   "start_seconds": 36.9474,
-   "end_seconds": 37.98,
+   "start_seconds": 27.7895,
+   "end_seconds": 28.747,
    "speaker_directions": "温柔，安慰"
   },
   {
    "id": "B2",
    "text": "是因为跟着人群走，最有安全感。",
-   "start_seconds": 38.2105,
-   "end_seconds": 40.912,
+   "start_seconds": 28.8879,
+   "end_seconds": 30.991,
    "speaker_directions": "温和，理解"
   },
   {
    "id": "B3",
    "text": "而贪婪和恐惧，都会传染。",
-   "start_seconds": 41.0526,
-   "end_seconds": 43.848,
+   "start_seconds": 31.3593,
+   "end_seconds": 34.481,
    "speaker_directions": "低一点，提醒"
   },
   {
    "id": "C0",
    "text": "而巴菲特，一辈子都在逆着人群走。",
-   "start_seconds": 44.2105,
-   "end_seconds": 47.094,
+   "start_seconds": 34.6013,
+   "end_seconds": 37.151,
    "speaker_directions": "转折，敬意"
   },
   {
    "id": "C1",
    "text": "2008年，金融危机，所有人都在逃。",
-   "start_seconds": 47.3684,
-   "end_seconds": 50.445,
+   "start_seconds": 37.2713,
+   "end_seconds": 39.965,
    "speaker_directions": "紧张，画面感"
   },
   {
    "id": "C2",
    "text": "他却在报纸上写：我在买入。",
-   "start_seconds": 51.1579,
-   "end_seconds": 53.617,
+   "start_seconds": 40.1465,
+   "end_seconds": 42.314,
    "speaker_directions": "坚定，最后四个字有力量"
   },
   {
    "id": "C3",
    "text": "而市场最热闹的时候，他攒着三千多亿美元现金，一动不动。",
-   "start_seconds": 54.3158,
-   "end_seconds": 58.846,
+   "start_seconds": 42.8924,
+   "end_seconds": 46.78,
    "speaker_directions": "沉稳，佩服"
   },
   {
    "id": "D1",
    "text": "这句话，从来不只是关于股票。",
-   "start_seconds": 59.6842,
-   "end_seconds": 63.009,
+   "start_seconds": 47.5606,
+   "end_seconds": 49.738,
    "speaker_directions": "放慢，走心"
   },
   {
    "id": "D2",
    "text": "大家都挤向同一条路时，先停一停；",
-   "start_seconds": 63.1579,
-   "end_seconds": 65.981,
+   "start_seconds": 50.5812,
+   "end_seconds": 53.164,
    "speaker_directions": "温柔地劝"
   },
   {
    "id": "D3",
    "text": "大家都不敢动的时候，机会反而最多。",
-   "start_seconds": 66.3158,
-   "end_seconds": 69.144,
+   "start_seconds": 53.3272,
+   "end_seconds": 55.713,
    "speaker_directions": "给人希望"
   },
   {
    "id": "D4",
    "text": "热的时候，冷静一点。",
-   "start_seconds": 69.4737,
-   "end_seconds": 72.507,
+   "start_seconds": 56.0732,
+   "end_seconds": 58.416,
    "speaker_directions": "慢，像叮嘱"
   },
   {
    "id": "D5",
    "text": "冷的时候，勇敢一点。",
-   "start_seconds": 72.6316,
-   "end_seconds": 75.027,
+   "start_seconds": 58.8192,
+   "end_seconds": 61.006,
    "speaker_directions": "慢，像鼓励"
   },
   {
    "id": "E1",
    "text": "他走了。",
-   "start_seconds": 76.4211,
-   "end_seconds": 77.639,
+   "start_seconds": 62.1144,
+   "end_seconds": 63.568,
    "speaker_directions": "很轻，很慢"
   },
   {
    "id": "E2",
    "text": "但下一次，当所有人都往一个方向跑的时候，",
-   "start_seconds": 78.3158,
-   "end_seconds": 81.763,
+   "start_seconds": 63.762,
+   "end_seconds": 66.53,
    "speaker_directions": "轻，娓娓道来"
   },
   {
    "id": "E3",
    "text": "想想他这句话。",
-   "start_seconds": 82.1053,
-   "end_seconds": 83.115,
+   "start_seconds": 67.0572,
+   "end_seconds": 67.933,
    "speaker_directions": "温暖，收尾"
   }
  ]
