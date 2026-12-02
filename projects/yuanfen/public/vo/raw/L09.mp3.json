@@ -1,0 +1,15 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_xiaohe_taiwan_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 4,
+    "task_id": "66a05625-a5fd-473f-a6ee-a398cb3fdc46",
+    "audio_duration_seconds": 0.98,
+    "sentences": [],
+    "usage": null
+  }
+}
