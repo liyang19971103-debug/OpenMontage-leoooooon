@@ -1,0 +1,28 @@
+{
+ "version": "1.0",
+ "outputs": [
+  {
+   "path": "projects/yuanfen/renders/final.mp4 (rendered on the user's machine)",
+   "format": "mp4",
+   "resolution": "1920x1080",
+   "fps": 30,
+   "duration_s": 90.048,
+   "loudness_lufs": -15.8,
+   "lra_lu": 3.5,
+   "render_time_s": 298,
+   "concurrency": 4
+  }
+ ],
+ "narration": {
+  "provider": "Doubao TTS 3.0",
+  "lines": 31,
+  "speech_rate": 10,
+  "sped_up": [
+   {
+    "id": "L20",
+    "tempo": 1.13
+   }
+  ]
+ },
+ "checks": "draft: 19 key frames + 5 audio cue points OK (user's local agent)"
+}

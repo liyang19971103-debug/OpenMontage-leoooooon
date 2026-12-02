@@ -114,3 +114,14 @@ Contradictions that slipped through on this project:
   long clip.
 - Don't treat a brief's duration range as a hard cap if it damages the argument. Flag the trade-off
   and let the user decide (this film went from ≤ 60 s to 108 s and got clearer).
+
+## Lessons from 《相遇那一刻，缘分就用完了》 (`projects/yuanfen/`, 2026-12)
+
+- **Narration share drives perceived pace.** At ~45 % VO coverage over 90 s the cut felt slow even on a 120 BPM grid.
+  Aim for 60–70 % on short-form. Remove gaps between lines before cutting duration; fill leftover holes with lines
+  that pay off the visual (你一步，我一步 / 后来的故事，是两个人一笔一笔写出来的).
+- **No single shot longer than ~4 s without a beat event.** Break long shots into beat cuts (wide → close-up → close-up
+  → wide) or punch-ins on each label. If the energy only lives in the drop, the rest of the film reads as slow.
+- **Canvas performance:** never redraw static, blurred layers every frame. Cache each mountain or background layer in an
+  offscreen canvas once and draw it through the camera. This took 3.3 s per frame down to about 0.2 s. Also set the
+  atelier render `timeout_s` for long pieces; the old hard-coded 30-min limit killed a render at 99 %.

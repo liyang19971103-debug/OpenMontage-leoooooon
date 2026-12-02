@@ -1,0 +1,228 @@
+{
+ "version": "1.0",
+ "project_id": "yuanfen",
+ "decisions": [
+  {
+   "decision_id": "d-000",
+   "stage": "proposal",
+   "category": "approval_policy",
+   "subject": "Run approval policy",
+   "options_considered": [
+    {
+     "option_id": "full_run_preauthorized",
+     "label": "User pre-authorized everything up to render-ready",
+     "score": 1,
+     "reason": "User: 中间我不会做任何的决策参与……直到做到需要渲染那一步"
+    },
+    {
+     "option_id": "gate_each_stage",
+     "label": "Stop at every gate",
+     "score": 0,
+     "reason": "default",
+     "rejected_because": "User explicitly waived intermediate decisions"
+    }
+   ],
+   "selected": "full_run_preauthorized",
+   "reason": "Explicit pre-authorization; final render runs on the user's machine.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-001",
+   "stage": "proposal",
+   "category": "pipeline_selection",
+   "subject": "Production pipeline",
+   "options_considered": [
+    {
+     "option_id": "animation",
+     "label": "animation",
+     "score": 1,
+     "reason": "Code-painted ink animation, no footage"
+    },
+    {
+     "option_id": "cinematic",
+     "label": "cinematic",
+     "score": 0.3,
+     "reason": "Mood-led trailer from generated clips",
+     "rejected_because": "No video/image generation providers configured in this environment; brief asks for reusable motion from the local library"
+    }
+   ],
+   "selected": "animation",
+   "reason": "Hand-painted canvas animation fits 国风笔墨 and needs no generation providers.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-002",
+   "stage": "proposal",
+   "category": "render_runtime_selection",
+   "subject": "Composition runtime",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "Remotion (React + canvas)",
+     "score": 0.9,
+     "reason": "Deterministic per-frame canvas painting; same stack as the previous project, beat envelopes shared with the score"
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "HyperFrames (HTML/GSAP)",
+     "score": 0.6,
+     "reason": "Strong for kinetic type",
+     "rejected_because": "Ink painting is per-frame canvas work; GSAP timelines add nothing and the repo's previous atelier pieces (and the user's render setup) are Remotion"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "FFmpeg only",
+     "score": 0.0,
+     "reason": "Stills + cuts",
+     "rejected_because": "Motion-led brief; still-image fallback is forbidden"
+    }
+   ],
+   "selected": "remotion",
+   "reason": "Remotion canvas gives frame-exact control of brush, thread and stone timing.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-003",
+   "stage": "proposal",
+   "category": "composition_mode",
+   "subject": "Authoring mode",
+   "options_considered": [
+    {
+     "option_id": "atelier",
+     "label": "Atelier (hand-authored)",
+     "score": 1,
+     "reason": "Hero piece; 极高审美 requested"
+    },
+    {
+     "option_id": "templated",
+     "label": "Templated scene types",
+     "score": 0,
+     "reason": "Stock text/stat cards",
+     "rejected_because": "Off-brief look; no ink/山水 vocabulary"
+    }
+   ],
+   "selected": "atelier",
+   "reason": "Bespoke scenes; library entries reused as techniques (see art-direction.md).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-004",
+   "stage": "proposal",
+   "category": "music_source",
+   "subject": "Score",
+   "options_considered": [
+    {
+     "option_id": "synth",
+     "label": "Code-synthesized 国风 score (guzheng/guqin/xiao/dizi/taiko/gong)",
+     "score": 0.85,
+     "reason": "Beat-exact with picture; no music providers or library tracks available here"
+    },
+    {
+     "option_id": "music_library",
+     "label": "music_library/ track",
+     "score": 0,
+     "reason": "none present",
+     "rejected_because": "Folder is empty / absent"
+    },
+    {
+     "option_id": "music_gen",
+     "label": "AI music generation",
+     "score": 0,
+     "reason": "",
+     "rejected_because": "No music provider configured in this environment"
+    }
+   ],
+   "selected": "synth",
+   "reason": "120 BPM grid shared with every visual hit; user can swap in a track later (README).",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-005",
+   "stage": "proposal",
+   "category": "voice_selection",
+   "subject": "Narration TTS provider",
+   "options_considered": [
+    {
+     "option_id": "doubao",
+     "label": "Doubao TTS (tools/audio/doubao_tts.py) on the user's machine",
+     "score": 0.9,
+     "reason": "Same provider and voice the user used on the previous project; Mandarin naturalness"
+    },
+    {
+     "option_id": "none",
+     "label": "Music + captions only",
+     "score": 0.4,
+     "reason": "Film reads with sound off",
+     "rejected_because": "Narration makes the logic land for scrollers"
+    }
+   ],
+   "selected": "doubao",
+   "reason": "Voice is synthesized locally by audio/prepare_audio.py with the user's configured speaker; captions carry the text if TTS is skipped.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "proposal",
+   "category": "concept",
+   "subject": "Core metaphor",
+   "options_considered": [
+    {
+     "option_id": "thread_board",
+     "label": "红线 + 围棋 + 拱桥 (the thread burns at the meeting; afterwards every move is a stone people place; the thread is rebuilt by walking)",
+     "score": 0.95,
+     "reason": "Literal, readable muted, ties 国风 elements into one logic"
+    },
+    {
+     "option_id": "seasons",
+     "label": "Four seasons scroll",
+     "score": 0.5,
+     "reason": "Beautiful but abstract",
+     "rejected_because": "Doesn't show 'used up at the meeting' literally"
+    }
+   ],
+   "selected": "thread_board",
+   "reason": "Hook shows the claim literally in 3 s; every later image pays it off.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "edit",
+   "category": "pacing",
+   "subject": "Pacing revision",
+   "options_considered": [
+    {
+     "option_id": "tighten_90",
+     "label": "Keep 90 s; denser VO, beat cuts, drop moved to 36 s",
+     "score": 0.9,
+     "reason": "User: 按你的方案整体收紧，保持90秒"
+    },
+    {
+     "option_id": "cut_60",
+     "label": "Cut to ~60 s",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "User keeps 90 s; resonance beats would be lost"
+    }
+   ],
+   "selected": "tighten_90",
+   "reason": "VO share 45% → ~65%; 4 new lines (L19a, L19b, L25a, L28); scenes retimed; score re-arranged.",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  }
+ ]
+}

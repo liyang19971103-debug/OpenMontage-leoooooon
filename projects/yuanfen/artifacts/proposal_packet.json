@@ -1,0 +1,18 @@
+{
+ "version": "1.0",
+ "brief": "90 s 横屏短视频。主题：人与人相遇的那一刻缘分就耗尽了，剩下的都是事在人为。国风笔墨山水围棋，强律动、动效卡音乐，前 0–4 s 钩子，逻辑自洽、极高审美。",
+ "audience": "抖音/视频号/B站 横屏信息流，大量静音观看",
+ "hook_test": {
+  "共鸣": "每个人都有走散的人",
+  "冲突": "缘分不是‘尽了’，是一见面就用完了",
+  "悬念": "那剩下的呢？"
+ },
+ "production_plan": {
+  "pipeline": "animation",
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "music": "synthesized 国风 score, 120 BPM",
+  "voice": "Doubao TTS, local",
+  "render": "user's machine"
+ }
+}
