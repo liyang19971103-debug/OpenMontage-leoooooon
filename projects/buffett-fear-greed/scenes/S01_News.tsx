@@ -36,8 +36,8 @@ export const S01News: React.FC<{ at: number }> = ({ at }) => {
   const F = designF(useCurrentFrame() + at);
   const flat = pb(F, FLAT_BEAT, FLAT_BEAT + 1.2, ease.inOut); // 0→1 after the line dies
   const h2 = wb("H2", "他");
-  const toText = pb(F, h2, h2 + 0.8, ease.inOut); // trace contracts into a rule
-  const out = pb(F, 4.75, 5.15, ease.in);
+  const toText = pb(F, h2 - 0.15, h2 + 0.4, ease.inOut); // trace contracts into a rule
+  const out = pb(F, 5.75, 6.15, ease.in);
 
   const draw = (ctx: CanvasRenderingContext2D) => {
     // faint candlesticks behind: the market
@@ -114,7 +114,7 @@ export const S01News: React.FC<{ at: number }> = ({ at }) => {
   const yrs = Math.min(pb(F, FLAT_BEAT + 0.15, FLAT_BEAT + 0.9), 1 - out);
 
   // H2
-  const l1 = b(h2);
+  const l1 = b(h2 + 0.3);
   return (
     <AbsoluteFill>
       <Backdrop F={F} intensity={1 - flat * 0.6} />

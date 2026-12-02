@@ -39,7 +39,7 @@ def word_beat(lid, needle):
 # Everything after it was choreographed in "design beats" (DESIGN0 → 144) and is
 # played SPEED× faster: real = REAL0 + (design − DESIGN0) / SPEED. The music stays at
 # 95 BPM in real time; the scenes convert frames with lib/core.tsx designF().
-DESIGN0, REAL0, SPEED = 24, 14, 1.15
+DESIGN0, REAL0, SPEED = 24, 15, 1.15
 END_DESIGN = 144
 
 
@@ -51,8 +51,8 @@ END_BEAT = round(real(END_DESIGN), 4)
 
 # (scene id, start, end, subject) — the first two in real beats, the rest in design beats
 SCENES = [
-    ("s01_news", 0, 5, "Gold market line beating like an ECG on every beat → flatlines on 走了; 突发 chyron; 1930—2026; 他留下一句话："),
-    ("s02_quote", 5, 14, "The quote slams in word by word on the spoken frame (贪婪 red / 恐惧 green), seesaw tips; 可大多数人，正好做反了 — 我恐惧/我贪婪 flip upside down"),
+    ("s01_news", 0, 6, "Gold market line beating like an ECG on every beat → flatlines on 走了; 突发 chyron; 1930—2026; 他留下一句话："),
+    ("s02_quote", 6, 15, "The quote slams in word by word on the spoken frame (贪婪 red / 恐惧 green), seesaw tips; 可大多数人，正好做反了 — 我恐惧/我贪婪 flip upside down"),
     ("s03_market", 24, 50, "One continuous chart: friends' gains pop in, red line climbs, 你 jumps in at the top (山顶), then it falls green, 你 bails at the bottom (最低), line rebounds"),
     ("s04_mirror", 50, 58, "The quote again, edited live: 我恐惧 struck → 你更贪婪, 我贪婪 struck → 你更恐惧"),
     ("s05_crowd", 58, 70, "A flock of dots drifting together with 你 inside (安全感); greed (red) then fear (green) ripples through it like contagion"),
@@ -63,7 +63,7 @@ SCENES = [
 REAL_SCENES = {"s01_news", "s02_quote"}
 
 # VO line -> start beat (opening: real beats; the rest: design beats)
-VO_REAL = {"H1": 0.5, "H2": 3.5, "Q": 5, "A0": 9.75}
+VO_REAL = {"H1": 0.5, "H2": 4.5, "Q": 6, "A0": 10.75}
 VO_DESIGN = {
     "A2": 26.4, "A3": 31, "A4": 34.5, "A5": 38, "A6": 43, "A7": 46, "A8": 50,
     "B1": 58.5, "B2": 60.5, "B3": 65,
@@ -92,7 +92,7 @@ def place_lines():
 VO = place_lines()
 
 # music sections (groove names are implemented in music/synth_music.py)
-SECTIONS_REAL = [("pulse", 0, 3), ("flat", 3, 4), ("intro", 4, 5), ("groove", 5, 14)]
+SECTIONS_REAL = [("pulse", 0, 3), ("flat", 3, 5), ("intro", 5, 6), ("groove", 6, 15)]
 SECTIONS_DESIGN = [
     ("climb", 24, 34), ("summit", 34, 36), ("gap", 36, 38),
     ("fall", 38, 50),
@@ -105,8 +105,8 @@ SECTIONS_DESIGN = [
 
 # SFX cues: real beats for the opening, design beats ("d", x) afterwards, or (line, word)
 SFX = [
-    *[(b, "blip") for b in (0, 1, 2)], (3, "flatline"), (1, "whoosh"), (3.5, "paper"),
-    (4, "riser_short"), (5, "stamp"), (("Q", "恐惧"), "thock"), (("Q", "我贪婪"), "thock"), (("Q", "贪婪。"), "chime"),
+    *[(b, "blip") for b in (0, 1, 2)], (3, "flatline"), (1, "whoosh"), (4.5, "paper"),
+    (5, "riser_short"), (6, "stamp"), (("Q", "恐惧"), "thock"), (("Q", "我贪婪"), "thock"), (("Q", "贪婪。"), "chime"),
     (("A0", "反"), "flip"),
     *[(("d", x), t) for x, t in [
         (26.5, "pop"), (27.5, "pop"), (28.5, "pop"), (29.5, "pop"), (34, "impact"), (36, "tapestop"),

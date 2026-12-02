@@ -52,8 +52,8 @@ export const S02Quote: React.FC<{ at: number }> = ({ at }) => {
   const lc = F < b(q.k2) ? C.red : C.green;
   const rc = F < b(q.k2) ? (F >= b(q.k1) ? C.green : C.faint) : F >= b(q.g2) ? C.red : C.faint;
   const attr = pb(F, q.g2 + 0.6, q.g2 + 1.2);
-  const out = pb(F, 13.6, 14, ease.in);
-  const push = pb(F, 5, 14, ease.soft);
+  const out = pb(F, 14.6, 15, ease.in);
+  const push = pb(F, 6, 15, ease.soft);
   return (
     <AbsoluteFill>
       <Backdrop F={F} intensity={1.1} />
@@ -79,7 +79,7 @@ export const S02Quote: React.FC<{ at: number }> = ({ at }) => {
           <Rise text="了。" F={F} at={b(fan) + 3} stagger={1.3} dur={7} />
         </div>
       </AbsoluteFill>
-      <Seesaw F={F} tilt={tilt} leftColor={lc} rightColor={rc} alpha={pb(F, 5, 5.6) * (1 - pb(F, a0, a0 + 0.6)) * 0.9} />
+      <Seesaw F={F} tilt={tilt} leftColor={lc} rightColor={rc} alpha={pb(F, 6, 6.6) * (1 - pb(F, a0, a0 + 0.6)) * 0.9} />
     </AbsoluteFill>
   );
 };
