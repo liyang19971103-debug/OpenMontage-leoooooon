@@ -125,3 +125,4 @@ gfpgan/
 .github/workflows/
 projects/the-tag/assets/music/cands*/*.mp3
 projects/the-tag/assets/music/cands*/*.log
+projects/the-tag/music/review/
