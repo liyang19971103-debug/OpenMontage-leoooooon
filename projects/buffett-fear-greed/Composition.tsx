@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, staticFile, useCurrentFrame, interpolate } from "remotion";
-import { C, FPS, W, H, sec, Overlays, kickPulse } from "./lib/core";
+import { C, FPS, W, H, sec, Overlays, kickPulse, FontLoader } from "./lib/core";
 import { Captions, VoClip } from "./lib/captions";
 import { TIMELINE } from "./lib/data.gen";
 import { S01News } from "./scenes/S01_News";
@@ -91,6 +91,7 @@ export const Scene: React.FC<SceneProps> = (props) => {
 
   return (
     <AbsoluteFill style={{ background: C.bg }}>
+      <FontLoader />
       <AbsoluteFill style={{ transform: `scale(${1 + k * 0.004})` }}>
         {TIMELINE.scenes.map((s) => {
           const Comp = SCENES[s.id];

@@ -1,4 +1,4 @@
-import React, { useLayoutEffect, useRef } from "react";
+import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { AbsoluteFill, interpolate, random, useCurrentFrame, Easing, staticFile, delayRender, continueRender } from "remotion";
 import { BEATS, TIMELINE } from "./data.gen";
 
@@ -35,16 +35,41 @@ const FONT_FILES: [string, string, string][] = [
   ["BF Sans", "fonts/sans-500.woff2", "500"],
   ["BF Mono", "fonts/mono-400.woff2", "400"],
 ];
-if (typeof window !== "undefined" && typeof FontFace !== "undefined") {
-  const h = delayRender("bundled fonts");
-  Promise.all(
-    FONT_FILES.map(([fam, file, weight]) =>
-      new FontFace(fam, `url(${staticFile(file)})`, { weight }).load().then((f) => (document.fonts as any).add(f)),
-    ),
-  )
-    .catch((e) => console.warn("font load failed, falling back to system fonts", e))
-    .finally(() => continueRender(h));
-}
+/**
+ * Loads the bundled fonts INSIDE the React tree (never at module scope: a module-level
+ * delayRender() in Remotion 4 is created per tab/evaluation and can be left uncleared,
+ * which times out long renders). Declared via CSS @font-face, then explicitly awaited;
+ * a fallback timer always releases the render so a slow font can never hang it.
+ */
+export const FontLoader: React.FC = () => {
+  const [handle] = useState(() => delayRender("bundled fonts", { timeoutInMilliseconds: 60000 }));
+  useEffect(() => {
+    let done = false;
+    const release = () => {
+      if (!done) {
+        done = true;
+        continueRender(handle);
+      }
+    };
+    const fallback = setTimeout(release, 12000);
+    const loads = FONT_FILES.map(([fam, , weight]) => (document as any).fonts.load(`${weight} 40px "${fam}"`, "别人贪婪时我恐惧Aa1"));
+    Promise.all(loads)
+      .catch((e: unknown) => console.warn("font load failed, falling back to system fonts", e))
+      .finally(() => {
+        clearTimeout(fallback);
+        release();
+      });
+    return () => {
+      clearTimeout(fallback);
+      release();
+    };
+  }, [handle]);
+  const css = FONT_FILES.map(
+    ([fam, file, weight]) =>
+      `@font-face{font-family:"${fam}";src:url("${staticFile(file)}") format("woff2");font-weight:${weight};font-style:normal;font-display:block;}`,
+  ).join("\n");
+  return <style>{css}</style>;
+};
 
 export const FPS = TIMELINE.fps;
 export const W = TIMELINE.width;
