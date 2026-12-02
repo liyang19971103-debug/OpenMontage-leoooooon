@@ -123,3 +123,5 @@ gfpgan/
 
 # Exclude GitHub Actions workflows so PAT without workflow scope can push cleanly
 .github/workflows/
+projects/the-tag/assets/music/cands*/*.mp3
+projects/the-tag/assets/music/cands*/*.log
