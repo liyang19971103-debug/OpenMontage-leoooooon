@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 13,
+    "task_id": "ac93e3cb-f86d-4f7d-9a0e-c2af0a91840d",
+    "audio_duration_seconds": 2.98,
+    "sentences": [
+      {
+        "text": "还有一瓶，从没开过的香水。",
+        "startTime": 0.055,
+        "endTime": 2.615,
+        "words": [
+          {
+            "startTime": 0.055,
+            "endTime": 0.265,
+            "confidence": 0.8652688,
+            "word": "还"
+          },
+          {
+            "startTime": 0.265,
+            "endTime": 0.345,
+            "confidence": 0.9448532,
+            "word": "有"
+          },
+          {
+            "word": "一",
+            "startTime": 0.345,
+            "endTime": 0.425,
+            "confidence": 0.8754499
+          },
+          {
+            "word": "瓶，",
+            "startTime": 0.425,
+            "endTime": 0.835,
+            "confidence": 0.90513504
+          },
+          {
+            "startTime": 1.325,
+            "endTime": 1.575,
+            "confidence": 0.9198533,
+            "word": "从"
+          },
+          {
+            "startTime": 1.575,
+            "endTime": 1.705,
+            "confidence": 0.96452004,
+            "word": "没"
+          },
+          {
+            "confidence": 0.97089344,
+            "word": "开",
+            "startTime": 1.705,
+            "endTime": 1.935
+          },
+          {
+            "confidence": 0.918825,
+            "word": "过",
+            "startTime": 1.935,
+            "endTime": 2.065
+          },
+          {
+            "word": "的",
+            "startTime": 2.065,
+            "endTime": 2.165,
+            "confidence": 0.93127793
+          },
+          {
+            "word": "香",
+            "startTime": 2.165,
+            "endTime": 2.325,
+            "confidence": 0.96526074
+          },
+          {
+            "endTime": 2.615,
+            "confidence": 0.9765042,
+            "word": "水。",
+            "startTime": 2.325
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 18,
+    "task_id": "033618af-7bf3-44a3-88b4-5079c6a08f88",
+    "audio_duration_seconds": 4.46,
+    "sentences": [
+      {
+        "text": "因为今天，就是你一直在等的那个以后。",
+        "startTime": 0.125,
+        "endTime": 3.915,
+        "words": [
+          {
+            "word": "因",
+            "startTime": 0.125,
+            "endTime": 0.205,
+            "confidence": 0.62325644
+          },
+          {
+            "word": "为",
+            "startTime": 0.205,
+            "endTime": 0.285,
+            "confidence": 0.74543524
+          },
+          {
+            "endTime": 0.485,
+            "confidence": 0.7837516,
+            "word": "今",
+            "startTime": 0.285
+          },
+          {
+            "confidence": 0.90248376,
+            "word": "天，",
+            "startTime": 0.485,
+            "endTime": 0.845
+          },
+          {
+            "endTime": 2.095,
+            "confidence": 0.77628314,
+            "word": "就",
+            "startTime": 1.965
+          },
+          {
+            "word": "是",
+            "startTime": 2.095,
+            "endTime": 2.295,
+            "confidence": 0.9872361
+          },
+          {
+            "word": "你",
+            "startTime": 2.295,
+            "endTime": 2.465,
+            "confidence": 0.9463395
+          },
+          {
+            "word": "一",
+            "startTime": 2.495,
+            "endTime": 2.675,
+            "confidence": 0.90364236
+          },
+          {
+            "endTime": 2.855,
+            "confidence": 0.7412097,
+            "word": "直",
+            "startTime": 2.675
+          },
+          {
+            "word": "在",
+            "startTime": 2.855,
+            "endTime": 3.025,
+            "confidence": 0.8964091
+          },
+          {
+            "word": "等",
+            "startTime": 3.025,
+            "endTime": 3.245,
+            "confidence": 0.91001755
+          },
+          {
+            "endTime": 3.345,
+            "confidence": 0.8947087,
+            "word": "的",
+            "startTime": 3.245
+          },
+          {
+            "word": "那",
+            "startTime": 3.345,
+            "endTime": 3.495,
+            "confidence": 0.8808891
+          },
+          {
+            "word": "个",
+            "startTime": 3.495,
+            "endTime": 3.625,
+            "confidence": 0.5568865
+          },
+          {
+            "word": "以",
+            "startTime": 3.625,
+            "endTime": 3.735,
+            "confidence": 0.7264862
+          },
+          {
+            "startTime": 3.735,
+            "endTime": 3.915,
+            "confidence": 0.9632545,
+            "word": "后。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

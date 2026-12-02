@@ -1,0 +1,193 @@
+{
+  "version": "1.0",
+  "project_id": "the-tag",
+  "pipeline_type": "animation",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-12-02T01:11:59.832269+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "s00_now",
+          "type": "animation",
+          "description": "Question: \u4f60\u6709\u591a\u4e45\uff0c\u6ca1\u597d\u597d\u4eab\u53d7\u5f53\u4e0b\u4e86\uff1f \u2014 three line-art vignettes, two beats each: snoozed alarm / takeaway gone cold / still working at 23:40",
+          "start_seconds": 0.0,
+          "end_seconds": 4.186
+        },
+        {
+          "id": "s00_bridge",
+          "type": "animation",
+          "description": "\u6211\u4eec\u603b\u8bf4\uff1a\u7b49\u4ee5\u540e\u5427\u3002\u2014 three \u4ee5\u540e tags snap onto a phone, a ticket, a new dress on beats 0/1/2, push into the last",
+          "start_seconds": 4.186,
+          "end_seconds": 6.279
+        },
+        {
+          "id": "s01_hook",
+          "type": "animation",
+          "description": "Grandma's wardrobe opens on a new coat with the tag still on; push in to the tag \u4e8c\u3007\u3007\u4e5d \u00b7 \u00a5398",
+          "start_seconds": 6.279,
+          "end_seconds": 11.86
+        },
+        {
+          "id": "s02_shoes",
+          "type": "animation",
+          "description": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag \u820d\u4e0d\u5f97\u7a7f",
+          "start_seconds": 11.86,
+          "end_seconds": 14.651
+        },
+        {
+          "id": "s03_bowls",
+          "type": "animation",
+          "description": "Glass cabinet, a stack of good bowls with gold rims, dust motes, tag \u6765\u5ba2\u4eba\u7528",
+          "start_seconds": 14.651,
+          "end_seconds": 17.442
+        },
+        {
+          "id": "s04_perfume",
+          "type": "animation",
+          "description": "Perfume bottle, cap still sealed with ribbon, tag \u6ca1\u5f00\u5c01",
+          "start_seconds": 17.442,
+          "end_seconds": 20.232
+        },
+        {
+          "id": "s05_note",
+          "type": "animation",
+          "description": "Close-up of the tag, grandma's handwriting writes itself: \u7559\u7740\uff0c\u4ee5\u540e\u7528",
+          "start_seconds": 20.232,
+          "end_seconds": 23.023
+        },
+        {
+          "id": "s06_empty",
+          "type": "animation",
+          "description": "Empty room: the tag swings slower and stops; light dims; \u4ee5\u540e fades",
+          "start_seconds": 23.023,
+          "end_seconds": 25.814
+        },
+        {
+          "id": "s07_mirror",
+          "type": "animation",
+          "description": "An oval mirror turns toward the viewer: \uff1f",
+          "start_seconds": 25.814,
+          "end_seconds": 28.604
+        },
+        {
+          "id": "s08_dress",
+          "type": "animation",
+          "description": "A dress on a hanger, tag \u7b49\u7626\u4e86 (808 drop)",
+          "start_seconds": 28.604,
+          "end_seconds": 31.395
+        },
+        {
+          "id": "s09_place",
+          "type": "animation",
+          "description": "A train ticket over a map; route line draws to a pin; tag \u7b49\u6709\u7a7a",
+          "start_seconds": 31.395,
+          "end_seconds": 34.186
+        },
+        {
+          "id": "s10_gift",
+          "type": "animation",
+          "description": "A gift box addressed \u7ed9\u81ea\u5df1, tag \u7b49\u4ee5\u540e",
+          "start_seconds": 34.186,
+          "end_seconds": 36.976
+        },
+        {
+          "id": "s11_tagrain",
+          "type": "animation",
+          "description": "Tags rain down on each beat and pile up",
+          "start_seconds": 36.976,
+          "end_seconds": 39.767
+        },
+        {
+          "id": "s12_eat_wear_use",
+          "type": "animation",
+          "description": "\u5403 / \u7a7f / \u7528 slam in on beats, \u820d\u4e0d\u5f97 seals",
+          "start_seconds": 39.767,
+          "end_seconds": 45.348
+        },
+        {
+          "id": "s13_ledger",
+          "type": "animation",
+          "description": "Passbook digits roll up, then blow away",
+          "start_seconds": 45.348,
+          "end_seconds": 48.139
+        },
+        {
+          "id": "s14_lifetag",
+          "type": "animation",
+          "description": "Giant tag \u4e00\u751f \u00b7 \u65e0\u4ef7 struck through, \u5ec9\u4ef7 seal; \u6700\u597d\u7684\u2192\u4ee5\u540e / \u6700\u5dee\u7684\u2192\u4eca\u5929",
+          "start_seconds": 48.139,
+          "end_seconds": 56.511
+        },
+        {
+          "id": "s15_path",
+          "type": "animation",
+          "description": "Drumless break: a thread of days toward \u8001\u4e86 snaps",
+          "start_seconds": 56.511,
+          "end_seconds": 62.092
+        },
+        {
+          "id": "s16_curtain",
+          "type": "animation",
+          "description": "The curtain falls (\u843d\u5e55) over the tag; black",
+          "start_seconds": 62.092,
+          "end_seconds": 67.673
+        },
+        {
+          "id": "s17_everyday",
+          "type": "animation",
+          "description": "808 returns: one line \u4e00\u8f88\u5b50 breaks into days \u6bcf\u4e00\u5929; dawn",
+          "start_seconds": 67.673,
+          "end_seconds": 73.255
+        },
+        {
+          "id": "s18_snip",
+          "type": "animation",
+          "description": "Scissors snip the dress tag; dress swings free",
+          "start_seconds": 73.255,
+          "end_seconds": 76.045
+        },
+        {
+          "id": "s19_go",
+          "type": "animation",
+          "description": "Ticket stamped \u51fa\u53d1",
+          "start_seconds": 76.045,
+          "end_seconds": 78.836
+        },
+        {
+          "id": "s20_use",
+          "type": "animation",
+          "description": "Good bowls on today's table, perfume sprayed",
+          "start_seconds": 78.836,
+          "end_seconds": 81.627
+        },
+        {
+          "id": "s21_calendar",
+          "type": "animation",
+          "description": "Calendar pages fly off on each beat \u2192 \u4eca\u5929",
+          "start_seconds": 81.627,
+          "end_seconds": 84.417
+        },
+        {
+          "id": "s22_today",
+          "type": "animation",
+          "description": "New tag \u4eca\u5929: \u5c31\u662f\u4f60\u4e00\u76f4\u5728\u7b49\u7684\u90a3\u4e2a\u4ee5\u540e",
+          "start_seconds": 84.417,
+          "end_seconds": 89.999
+        },
+        {
+          "id": "s23_end",
+          "type": "animation",
+          "description": "End card \u522b\u7b49\u4ee5\u540e",
+          "start_seconds": 89.999,
+          "end_seconds": 94.464
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 9,
+    "task_id": "44ce24e3-475e-49a5-864e-99d0d3839012",
+    "audio_duration_seconds": 1.87,
+    "sentences": [
+      {
+        "text": "好东西，今天就用。",
+        "startTime": 0,
+        "endTime": 1.385,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.195,
+            "confidence": 0.8466819,
+            "word": "好"
+          },
+          {
+            "word": "东",
+            "startTime": 0.195,
+            "endTime": 0.315,
+            "confidence": 0.93820274
+          },
+          {
+            "word": "西，",
+            "startTime": 0.315,
+            "endTime": 0.455,
+            "confidence": 0.7388428
+          },
+          {
+            "word": "今",
+            "startTime": 0.785,
+            "endTime": 0.985,
+            "confidence": 0.9340148
+          },
+          {
+            "startTime": 0.985,
+            "endTime": 1.115,
+            "confidence": 0.9736625,
+            "word": "天"
+          },
+          {
+            "word": "就",
+            "startTime": 1.115,
+            "endTime": 1.245,
+            "confidence": 0.971767
+          },
+          {
+            "confidence": 0.86468256,
+            "word": "用。",
+            "startTime": 1.245,
+            "endTime": 1.385
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

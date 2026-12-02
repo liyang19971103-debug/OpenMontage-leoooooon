@@ -1,0 +1,625 @@
+{
+  "version": "1.0",
+  "project_id": "the-tag",
+  "pipeline_type": "animation",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-12-02T01:11:59.941437+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "Q1",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/Q1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s00_now",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.783,
+          "format": "wav"
+        },
+        {
+          "id": "B1",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/B1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s00_now",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.431,
+          "format": "wav"
+        },
+        {
+          "id": "G1",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/G1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s01_hook",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.29,
+          "format": "wav"
+        },
+        {
+          "id": "G2",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/G2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s01_hook",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.131,
+          "format": "wav"
+        },
+        {
+          "id": "L01",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L01.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s02_shoes",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.534,
+          "format": "wav"
+        },
+        {
+          "id": "L02",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L02.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_bowls",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.23,
+          "format": "wav"
+        },
+        {
+          "id": "L03",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L03.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s04_perfume",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.57,
+          "format": "wav"
+        },
+        {
+          "id": "L04",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L04.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s05_note",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.233,
+          "format": "wav"
+        },
+        {
+          "id": "L05",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L05.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s06_empty",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.466,
+          "format": "wav"
+        },
+        {
+          "id": "L06",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L06.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s07_mirror",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.566,
+          "format": "wav"
+        },
+        {
+          "id": "L07",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L07.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s08_dress",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.207,
+          "format": "wav"
+        },
+        {
+          "id": "L08",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L08.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s09_place",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.297,
+          "format": "wav"
+        },
+        {
+          "id": "L09",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L09.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s10_gift",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.344,
+          "format": "wav"
+        },
+        {
+          "id": "L10",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L10.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s12_eat_wear_use",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.082,
+          "format": "wav"
+        },
+        {
+          "id": "L11",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L11.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s12_eat_wear_use",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.059,
+          "format": "wav"
+        },
+        {
+          "id": "L12",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L12.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s12_eat_wear_use",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.234,
+          "format": "wav"
+        },
+        {
+          "id": "L13",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L13.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s13_ledger",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.513,
+          "format": "wav"
+        },
+        {
+          "id": "L14",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L14.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s14_lifetag",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.282,
+          "format": "wav"
+        },
+        {
+          "id": "L15",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L15.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s14_lifetag",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.571,
+          "format": "wav"
+        },
+        {
+          "id": "L16",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L16.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s14_lifetag",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.572,
+          "format": "wav"
+        },
+        {
+          "id": "L17",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L17.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s15_path",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.226,
+          "format": "wav"
+        },
+        {
+          "id": "L18",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L18.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s15_path",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 2.009,
+          "format": "wav"
+        },
+        {
+          "id": "L19",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L19.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s16_curtain",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 3.548,
+          "format": "wav"
+        },
+        {
+          "id": "L20",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L20.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s17_everyday",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.936,
+          "format": "wav"
+        },
+        {
+          "id": "L21",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L21.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s17_everyday",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 0.881,
+          "format": "wav"
+        },
+        {
+          "id": "L22",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L22.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s17_everyday",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.044,
+          "format": "wav"
+        },
+        {
+          "id": "L23",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L23.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s18_snip",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.861,
+          "format": "wav"
+        },
+        {
+          "id": "L24",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L24.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s19_go",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.692,
+          "format": "wav"
+        },
+        {
+          "id": "L25",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L25.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s20_use",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.485,
+          "format": "wav"
+        },
+        {
+          "id": "L26",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L26.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s21_calendar",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 1.021,
+          "format": "wav"
+        },
+        {
+          "id": "L27",
+          "type": "narration",
+          "path": "projects/the-tag/public/vo/L27.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s22_today",
+          "provider": "doubao",
+          "model": "doubao-seed-tts-3.0",
+          "duration_seconds": 4.154,
+          "format": "wav"
+        },
+        {
+          "id": "music",
+          "type": "music",
+          "path": "projects/the-tag/public/music.mp3",
+          "source_tool": "pixabay_music",
+          "scene_id": "all",
+          "provider": "pixabay",
+          "license": "Pixabay Content License",
+          "original_url": "https://pixabay.com/music/",
+          "duration_seconds": 94.464,
+          "format": "mp3",
+          "generation_summary": "Trap Instrumental Chill Sad, spliced on bar lines per timeline.music.edit (86 BPM), VO carve-out baked in"
+        },
+        {
+          "id": "sfx",
+          "type": "sfx",
+          "path": "projects/the-tag/public/sfx.mp3",
+          "source_tool": "music/prepare_music.py",
+          "scene_id": "all",
+          "provider": "local",
+          "format": "mp3",
+          "generation_summary": "55 procedural cues on the beat grid"
+        },
+        {
+          "id": "font_serif-900",
+          "type": "font",
+          "path": "projects/the-tag/public/fonts/serif-900.woff2",
+          "source_tool": "lib/fetch_fonts.py",
+          "scene_id": "all",
+          "provider": "google_fonts",
+          "license": "SIL OFL 1.1",
+          "format": "woff2"
+        },
+        {
+          "id": "font_serif-600",
+          "type": "font",
+          "path": "projects/the-tag/public/fonts/serif-600.woff2",
+          "source_tool": "lib/fetch_fonts.py",
+          "scene_id": "all",
+          "provider": "google_fonts",
+          "license": "SIL OFL 1.1",
+          "format": "woff2"
+        },
+        {
+          "id": "font_hand-400",
+          "type": "font",
+          "path": "projects/the-tag/public/fonts/hand-400.woff2",
+          "source_tool": "lib/fetch_fonts.py",
+          "scene_id": "all",
+          "provider": "google_fonts",
+          "license": "SIL OFL 1.1",
+          "format": "woff2"
+        },
+        {
+          "id": "font_sans-400",
+          "type": "font",
+          "path": "projects/the-tag/public/fonts/sans-400.woff2",
+          "source_tool": "lib/fetch_fonts.py",
+          "scene_id": "all",
+          "provider": "google_fonts",
+          "license": "SIL OFL 1.1",
+          "format": "woff2"
+        },
+        {
+          "id": "scene_s00_now",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s00_now.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s00_now",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s00_bridge",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s00_bridge.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s00_bridge",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s01_hook",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s01_hook.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s01_hook",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s02_shoes",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s02_shoes.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s02_shoes",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s03_bowls",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s03_bowls.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s03_bowls",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s04_perfume",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s04_perfume.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s04_perfume",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s05_note",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s05_note.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s05_note",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s06_empty",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s06_empty.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s06_empty",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s07_mirror",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s07_mirror.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s07_mirror",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s08_dress",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s08_dress.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s08_dress",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s09_place",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s09_place.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s09_place",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s10_gift",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s10_gift.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s10_gift",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s11_tagrain",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s11_tagrain.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s11_tagrain",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s12_eat_wear_use",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s12_eat_wear_use.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s12_eat_wear_use",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s13_ledger",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s13_ledger.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s13_ledger",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s14_lifetag",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s14_lifetag.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s14_lifetag",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s15_path",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s15_path.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s15_path",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s16_curtain",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s16_curtain.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s16_curtain",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s17_everyday",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s17_everyday.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s17_everyday",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s18_snip",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s18_snip.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s18_snip",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s19_go",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s19_go.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s19_go",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s20_use",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s20_use.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s20_use",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s21_calendar",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s21_calendar.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s21_calendar",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s22_today",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s22_today.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s22_today",
+          "format": "tsx"
+        },
+        {
+          "id": "scene_s23_end",
+          "type": "animation",
+          "path": "projects/the-tag/snapshots/s23_end.jpg",
+          "source_tool": "remotion atelier (scenes/*.tsx)",
+          "scene_id": "s23_end",
+          "format": "tsx"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "note": "approved under full-run pre-authorization d-000; snapshots/ holds one still per scene"
+  }
+}

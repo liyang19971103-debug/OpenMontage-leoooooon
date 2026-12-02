@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 10,
+    "task_id": "e899b362-5ecf-4500-8e63-ddc950d5f63e",
+    "audio_duration_seconds": 2.23,
+    "sentences": [
+      {
+        "text": "所以，我们要过好的，",
+        "startTime": 0,
+        "endTime": 1.865,
+        "words": [
+          {
+            "word": "所",
+            "startTime": 0,
+            "endTime": 0.215,
+            "confidence": 0.82466817
+          },
+          {
+            "word": "以，",
+            "startTime": 0.215,
+            "endTime": 0.495,
+            "confidence": 0.9667827
+          },
+          {
+            "confidence": 0.8286111,
+            "word": "我",
+            "startTime": 0.925,
+            "endTime": 1.025
+          },
+          {
+            "startTime": 1.025,
+            "endTime": 1.115,
+            "confidence": 0.95528007,
+            "word": "们"
+          },
+          {
+            "endTime": 1.215,
+            "confidence": 0.9651857,
+            "word": "要",
+            "startTime": 1.115
+          },
+          {
+            "word": "过",
+            "startTime": 1.215,
+            "endTime": 1.365,
+            "confidence": 0.9189015
+          },
+          {
+            "startTime": 1.365,
+            "endTime": 1.635,
+            "confidence": 0.930644,
+            "word": "好"
+          },
+          {
+            "startTime": 1.635,
+            "endTime": 1.865,
+            "confidence": 0.9681588,
+            "word": "的，"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

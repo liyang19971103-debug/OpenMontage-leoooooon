@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 11,
+    "task_id": "5b1b42b7-33fa-419f-ba9a-0674ca062fb9",
+    "audio_duration_seconds": 2.23,
+    "sentences": [
+      {
+        "text": "喜欢的裙子，今天就穿。",
+        "startTime": 0,
+        "endTime": 1.845,
+        "words": [
+          {
+            "word": "喜",
+            "startTime": 0,
+            "endTime": 0.305,
+            "confidence": 0.91633034
+          },
+          {
+            "startTime": 0.305,
+            "endTime": 0.455,
+            "confidence": 0.76438516,
+            "word": "欢"
+          },
+          {
+            "word": "的",
+            "startTime": 0.455,
+            "endTime": 0.545,
+            "confidence": 0.91838735
+          },
+          {
+            "word": "裙",
+            "startTime": 0.545,
+            "endTime": 0.725,
+            "confidence": 0.8683706
+          },
+          {
+            "word": "子，",
+            "startTime": 0.725,
+            "endTime": 0.915,
+            "confidence": 0.80335784
+          },
+          {
+            "word": "今",
+            "startTime": 1.135,
+            "endTime": 1.365,
+            "confidence": 0.8642978
+          },
+          {
+            "word": "天",
+            "startTime": 1.365,
+            "endTime": 1.515,
+            "confidence": 0.9468828
+          },
+          {
+            "word": "就",
+            "startTime": 1.515,
+            "endTime": 1.635,
+            "confidence": 0.81200844
+          },
+          {
+            "word": "穿。",
+            "startTime": 1.635,
+            "endTime": 1.845,
+            "confidence": 0.9013521
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

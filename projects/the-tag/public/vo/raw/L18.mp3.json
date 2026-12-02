@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -10,
+    "text_length": 10,
+    "task_id": "d46e266a-4e2d-498f-a93e-ccb89b4296d8",
+    "audio_duration_seconds": 2.06,
+    "sentences": [
+      {
+        "text": "连老了的机会都没有。",
+        "startTime": 0.225,
+        "endTime": 1.675,
+        "words": [
+          {
+            "word": "连",
+            "startTime": 0.225,
+            "endTime": 0.285,
+            "confidence": 0.36946437
+          },
+          {
+            "word": "老",
+            "startTime": 0.285,
+            "endTime": 0.525,
+            "confidence": 0.95058364
+          },
+          {
+            "confidence": 0.80946267,
+            "word": "了",
+            "startTime": 0.525,
+            "endTime": 0.645
+          },
+          {
+            "word": "的",
+            "startTime": 0.645,
+            "endTime": 0.735,
+            "confidence": 0.73624843
+          },
+          {
+            "word": "机",
+            "startTime": 0.735,
+            "endTime": 0.925,
+            "confidence": 0.6980109
+          },
+          {
+            "endTime": 1.125,
+            "confidence": 0.9316471,
+            "word": "会",
+            "startTime": 0.925
+          },
+          {
+            "confidence": 0.7386685,
+            "word": "都",
+            "startTime": 1.125,
+            "endTime": 1.265
+          },
+          {
+            "word": "没",
+            "startTime": 1.265,
+            "endTime": 1.565,
+            "confidence": 0.9410867
+          },
+          {
+            "startTime": 1.565,
+            "endTime": 1.675,
+            "confidence": 0.89765257,
+            "word": "有。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

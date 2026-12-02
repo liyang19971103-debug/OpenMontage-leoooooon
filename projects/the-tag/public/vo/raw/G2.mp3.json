@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 10,
+    "task_id": "5956b3e7-6ed4-4afb-b2dd-2b3eca52539e",
+    "audio_duration_seconds": 2.42,
+    "sentences": [
+      {
+        "text": "吊牌，到现在都没剪。",
+        "startTime": 0,
+        "endTime": 2.005,
+        "words": [
+          {
+            "word": "吊",
+            "startTime": 0,
+            "endTime": 0.165,
+            "confidence": 0.6988132
+          },
+          {
+            "word": "牌，",
+            "startTime": 0.205,
+            "endTime": 0.575,
+            "confidence": 0.9054132
+          },
+          {
+            "word": "到",
+            "startTime": 1.105,
+            "endTime": 1.235,
+            "confidence": 0.8728932
+          },
+          {
+            "startTime": 1.235,
+            "endTime": 1.425,
+            "confidence": 0.94709766,
+            "word": "现"
+          },
+          {
+            "startTime": 1.425,
+            "endTime": 1.545,
+            "confidence": 0.9657539,
+            "word": "在"
+          },
+          {
+            "word": "都",
+            "startTime": 1.545,
+            "endTime": 1.635,
+            "confidence": 0.84803987
+          },
+          {
+            "word": "没",
+            "startTime": 1.635,
+            "endTime": 1.755,
+            "confidence": 0.94537294
+          },
+          {
+            "word": "剪。",
+            "startTime": 1.755,
+            "endTime": 2.005,
+            "confidence": 0.81280744
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

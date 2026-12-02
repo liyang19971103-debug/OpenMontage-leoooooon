@@ -29,6 +29,8 @@ tests/qa/output/
 projects/*
 !projects/《温差》/
 !projects/insomnia-paradox/
+!projects/the-tag/
+projects/the-tag/renders/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even
@@ -121,3 +123,6 @@ gfpgan/
 
 # Exclude GitHub Actions workflows so PAT without workflow scope can push cleanly
 .github/workflows/
+projects/the-tag/assets/music/cands*/*.mp3
+projects/the-tag/assets/music/cands*/*.log
+projects/the-tag/music/review/

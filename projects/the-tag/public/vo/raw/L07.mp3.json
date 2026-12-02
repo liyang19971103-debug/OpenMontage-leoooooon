@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 9,
+    "task_id": "b6e3b2d7-d089-4fa2-863b-a635aec7463f",
+    "audio_duration_seconds": 1.51,
+    "sentences": [
+      {
+        "text": "等瘦了再穿的裙子，",
+        "startTime": 0.055,
+        "endTime": 1.155,
+        "words": [
+          {
+            "word": "等",
+            "startTime": 0.055,
+            "endTime": 0.155,
+            "confidence": 0.5680524
+          },
+          {
+            "word": "瘦",
+            "startTime": 0.155,
+            "endTime": 0.415,
+            "confidence": 0.90088165
+          },
+          {
+            "word": "了",
+            "startTime": 0.415,
+            "endTime": 0.495,
+            "confidence": 0.959302
+          },
+          {
+            "word": "再",
+            "startTime": 0.495,
+            "endTime": 0.625,
+            "confidence": 0.9259714
+          },
+          {
+            "word": "穿",
+            "startTime": 0.625,
+            "endTime": 0.755,
+            "confidence": 0.9368263
+          },
+          {
+            "word": "的",
+            "startTime": 0.755,
+            "endTime": 0.835,
+            "confidence": 0.95188123
+          },
+          {
+            "word": "裙",
+            "startTime": 0.835,
+            "endTime": 0.995,
+            "confidence": 0.88945657
+          },
+          {
+            "word": "子，",
+            "startTime": 0.995,
+            "endTime": 1.155,
+            "confidence": 0.82289994
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

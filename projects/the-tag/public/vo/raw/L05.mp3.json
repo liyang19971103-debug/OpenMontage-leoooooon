@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 11,
+    "task_id": "f4062012-2c26-41ea-9dc6-e1076317600c",
+    "audio_duration_seconds": 2.95,
+    "sentences": [
+      {
+        "text": "可那个以后，她没等到。",
+        "startTime": 0,
+        "endTime": 2.555,
+        "words": [
+          {
+            "word": "可",
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.8337903
+          },
+          {
+            "word": "那",
+            "startTime": 0.175,
+            "endTime": 0.305,
+            "confidence": 0.8451618
+          },
+          {
+            "confidence": 0.6280636,
+            "word": "个",
+            "startTime": 0.305,
+            "endTime": 0.435
+          },
+          {
+            "endTime": 0.545,
+            "confidence": 0.661075,
+            "word": "以",
+            "startTime": 0.435
+          },
+          {
+            "word": "后，",
+            "startTime": 0.545,
+            "endTime": 0.935,
+            "confidence": 0.96583474
+          },
+          {
+            "endTime": 2.015,
+            "confidence": 0.9240235,
+            "word": "她",
+            "startTime": 1.865
+          },
+          {
+            "startTime": 2.015,
+            "endTime": 2.155,
+            "confidence": 0.7639821,
+            "word": "没"
+          },
+          {
+            "word": "等",
+            "startTime": 2.155,
+            "endTime": 2.315,
+            "confidence": 0.92350656
+          },
+          {
+            "word": "到。",
+            "startTime": 2.315,
+            "endTime": 2.555,
+            "confidence": 0.95823014
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

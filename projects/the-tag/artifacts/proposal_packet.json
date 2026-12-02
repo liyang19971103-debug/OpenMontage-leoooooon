@@ -1,0 +1,118 @@
+{
+ "version": "1.0",
+ "concept_options": [
+  {
+   "id": "tag",
+   "title": "《别等以后》",
+   "hook": "最扎心的遗物，不是旧东西，是新的。",
+   "narrative_structure": "story",
+   "visual_approach": "self-drawing gold line art on warm black, night→dawn palette, beat-locked micro motion",
+   "target_duration_seconds": 108,
+   "why_this_works": "arc: grandma's saved things → us → the quote → mortality (breakdown) → cut the tags → 今天就是那个以后. literal, relatable object; setup/payoff device; music structure mirrors the emotional arc"
+  },
+  {
+   "id": "ledger",
+   "title": "人生账本",
+   "hook": "你这辈子，存下了什么？",
+   "narrative_structure": "comparison",
+   "visual_approach": "typographic ledger",
+   "target_duration_seconds": 75,
+   "why_this_works": "clear math, but abstract"
+  },
+  {
+   "id": "calendar",
+   "title": "撕日历",
+   "hook": "这本日历，你还剩多少页？",
+   "narrative_structure": "timeline",
+   "visual_approach": "paper calendar",
+   "target_duration_seconds": 60,
+   "why_this_works": "rhythmic, but cliché"
+  }
+ ],
+ "selected_concept": {
+  "concept_id": "tag",
+  "rationale": "see decision d-001"
+ },
+ "production_plan": {
+  "pipeline": "animation",
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "renderer_family": "animation-first",
+  "art_direction": "projects/the-tag/art-direction.md",
+  "decision_log_ref": "projects/the-tag/decision_log.json",
+  "taste_profile": {
+   "design_read": "Late-night letter about things kept for later; premium editorial restraint, locked to a 70 BPM soul groove.",
+   "visual_variance": 6,
+   "motion_intensity": 5,
+   "information_density": 2,
+   "palette_discipline": "warm black + warm white line + one gold accent; seal red used once",
+   "layout_variation": "object close-ups, wide room, typographic slams, depth path, curtain, cream dawn",
+   "reference_strategy": "local 素材库 cards (firewater dark linework, MotionGit 线稿故事, Codrops Scroll Blur / Type Shuffle / Repetitive Typography, LetzAI film grain / halation / light leaks)",
+   "anti_patterns": [
+    "stock text cards",
+    "purple gradients",
+    "boxed subtitles",
+    "doubled caption + hero text"
+   ],
+   "quality_gates": [
+    "mute test: each scene readable in 1 s",
+    "every scene entrance lands on a downbeat"
+   ]
+  },
+  "stages": [
+   {
+    "stage": "assets",
+    "tools": [
+     {
+      "tool_name": "doubao_tts",
+      "role": "narration",
+      "provider": "doubao",
+      "available": true
+     },
+     {
+      "tool_name": "pixabay_music",
+      "role": "score",
+      "provider": "pixabay",
+      "available": true
+     }
+    ],
+    "approach": "Doubao 3.0 per-line + slot fit; Pixabay track cut to bar grid; procedural SFX"
+   },
+   {
+    "stage": "compose",
+    "tools": [
+     {
+      "tool_name": "video_compose",
+      "role": "Remotion atelier render",
+      "provider": "remotion",
+      "available": true
+     }
+    ],
+    "approach": "user renders locally via render.py"
+   }
+  ]
+ },
+ "cost_estimate": {
+  "total_estimated_usd": 0.0,
+  "line_items": [
+   {
+    "tool": "doubao_tts",
+    "operation": "Seed-TTS 3.0 narration, 30 lines (~300 chars)",
+    "quantity": 30,
+    "estimated_usd": 0.0,
+    "notes": "3.0 stream reports no usage; account quota"
+   },
+   {
+    "tool": "pixabay_music",
+    "operation": "download 1 licensed track",
+    "quantity": 1,
+    "estimated_usd": 0.0
+   }
+  ],
+  "budget_verdict": "no_budget_set"
+ },
+ "approval": {
+  "status": "approved",
+  "user_notes": "Pre-authorized by user for full run (decision d-000)"
+ }
+}

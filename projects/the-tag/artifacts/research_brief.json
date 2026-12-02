@@ -1,0 +1,137 @@
+{
+ "version": "1.0",
+ "topic": "别等以后：舍不得吃穿用，省下的是廉价的一生",
+ "research_date": "2026-12-02",
+ "landscape": {
+  "existing_content": [
+   {
+    "title": "情感号 quote-over-footage",
+    "source": "Douyin/Bilibili genre survey (agent knowledge)",
+    "angle": "read the quote verbatim",
+    "what_it_covers": "the words"
+   },
+   {
+    "title": "talking-head 鸡汤",
+    "source": "Douyin/Bilibili genre survey (agent knowledge)",
+    "angle": "lecture",
+    "what_it_covers": "the advice"
+   },
+   {
+    "title": "handwritten quote slideshow",
+    "source": "Douyin/Bilibili genre survey (agent knowledge)",
+    "angle": "calligraphy",
+    "what_it_covers": "the mood"
+   }
+  ],
+  "saturated_angles": [
+   "reading the quote verbatim over sunsets",
+   "生命无常 candle imagery"
+  ],
+  "underserved_gaps": [
+   "start from a concrete object everyone has seen (a coat with the tag still on)",
+   "visual payoff: actually cutting the tag"
+  ]
+ },
+ "data_points": [
+  {
+   "claim": "Source quote supplied by the user (网络精句): 吃也舍不得吃…过好的不是一辈子，而是每一天",
+   "source_url": "https://claude.ai/code",
+   "source_name": "user brief",
+   "credibility": "primary_source",
+   "usable_as": "script_anchor"
+  },
+  {
+   "claim": "Music c09 measures 70.00 BPM (backbeat fit residual 5 ms) with a drumless 4-bar breakdown at music 68.7–82.4 s",
+   "source_url": "https://pixabay.com/music/",
+   "source_name": "local analysis, music/prepare_music.py",
+   "credibility": "primary_source",
+   "surprise_factor": "notable",
+   "usable_as": "structure"
+  },
+  {
+   "claim": "Of 42 analysed Pixabay candidates, c09 had the highest beat-pulse ratio (5.3×) among tracks with drums",
+   "source_url": "https://pixabay.com/music/",
+   "source_name": "local analysis",
+   "credibility": "primary_source",
+   "usable_as": "music choice"
+  }
+ ],
+ "audience_insights": {
+  "common_questions": [
+   "我是不是也在‘留着以后’？",
+   "节俭有错吗？",
+   "怎样才算过好每一天？"
+  ],
+  "misconceptions": [
+   {
+    "myth": "节俭就是对未来负责",
+    "reality": "把最好的都留给以后，等于把最差的给了每一个今天"
+   }
+  ],
+  "knowledge_level": "general"
+ },
+ "angles_discovered": [
+  {
+   "name": "吊牌",
+   "hook": "最扎心的遗物，不是旧东西，是新的。",
+   "type": "narrative",
+   "why_now": "evergreen; year-end 整理/断舍离 season"
+  },
+  {
+   "name": "人生账本",
+   "hook": "你这辈子，存下了什么？",
+   "type": "contrarian",
+   "why_now": "year-end bookkeeping"
+  },
+  {
+   "name": "撕日历",
+   "hook": "这本日历，你还剩多少页？",
+   "type": "evergreen",
+   "why_now": "new-year calendars"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.bilibili.com/video/BV1ows269ELo/",
+   "title": "素材库 card reference:firewater-dark-line-style (暗底线描知识动画)",
+   "used_for": "palette + linework language",
+   "reliability": "secondary"
+  },
+  {
+   "url": "https://motiongit.com/@fangcs/0109010001-line-story",
+   "title": "素材库 card motion:560983 MotionGit 线稿故事",
+   "used_for": "self-drawing gold line idea",
+   "reliability": "secondary"
+  },
+  {
+   "url": "https://github.com/codrops/ScrollBlurTypography",
+   "title": "Codrops Scroll Blur Typography (素材库 Codrops card)",
+   "used_for": "per-character blur reveal, ported to frame time",
+   "reliability": "primary"
+  },
+  {
+   "url": "https://github.com/codrops/TypeShuffleAnimation",
+   "title": "Codrops Type Shuffle Animation",
+   "used_for": "passbook digit shuffle",
+   "reliability": "primary"
+  },
+  {
+   "url": "https://github.com/codrops/RepetitiveTypography",
+   "title": "Codrops Repetitive Typography",
+   "used_for": "每一天 stacked repetition",
+   "reliability": "primary"
+  },
+  {
+   "url": "https://atlas.letz.ai/effect/film-grain",
+   "title": "LetzAI Atlas film grain / halation / light leaks (素材库 atlas cards)",
+   "used_for": "texture + lens look",
+   "reliability": "secondary"
+  },
+  {
+   "url": "https://pixabay.com/music/",
+   "title": "Pixabay · Trap Instrumental Chill Sad (v2 score; v1 was Sad Soul Hip Hop by AlexGrohl)",
+   "used_for": "score",
+   "reliability": "primary"
+  }
+ ]
+}

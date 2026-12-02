@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 15,
+    "task_id": "d2b07e03-3498-4cb7-86c5-e3abbc7685ff",
+    "audio_duration_seconds": 2.62,
+    "sentences": [
+      {
+        "text": "奶奶的衣柜里，挂着一件新大衣，",
+        "startTime": 0.065,
+        "endTime": 2.215,
+        "words": [
+          {
+            "word": "奶",
+            "startTime": 0.065,
+            "endTime": 0.205,
+            "confidence": 0.7092623
+          },
+          {
+            "confidence": 0.67683923,
+            "word": "奶",
+            "startTime": 0.205,
+            "endTime": 0.305
+          },
+          {
+            "endTime": 0.445,
+            "confidence": 0.7554683,
+            "word": "的",
+            "startTime": 0.305
+          },
+          {
+            "word": "衣",
+            "startTime": 0.445,
+            "endTime": 0.505,
+            "confidence": 0.6122124
+          },
+          {
+            "confidence": 0.84227103,
+            "word": "柜",
+            "startTime": 0.505,
+            "endTime": 0.715
+          },
+          {
+            "confidence": 0.9111507,
+            "word": "里，",
+            "startTime": 0.715,
+            "endTime": 0.955
+          },
+          {
+            "endTime": 1.385,
+            "confidence": 0.6256298,
+            "word": "挂",
+            "startTime": 1.255
+          },
+          {
+            "word": "着",
+            "startTime": 1.385,
+            "endTime": 1.505,
+            "confidence": 0.432991
+          },
+          {
+            "word": "一",
+            "startTime": 1.505,
+            "endTime": 1.565,
+            "confidence": 0.6445756
+          },
+          {
+            "word": "件",
+            "startTime": 1.565,
+            "endTime": 1.685,
+            "confidence": 0.89786315
+          },
+          {
+            "word": "新",
+            "startTime": 1.685,
+            "endTime": 1.875,
+            "confidence": 0.91651016
+          },
+          {
+            "startTime": 1.875,
+            "endTime": 2.045,
+            "confidence": 0.8824745,
+            "word": "大"
+          },
+          {
+            "word": "衣，",
+            "startTime": 2.045,
+            "endTime": 2.215,
+            "confidence": 0.83613664
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

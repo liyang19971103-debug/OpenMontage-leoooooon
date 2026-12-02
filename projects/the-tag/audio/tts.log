@@ -1,0 +1,68 @@
+Narration:
+  TTS H1  (doubao-seed-tts-3.0)  最扎心的遗物，不是旧东西，
+  H1   3.07s ->  2.83s  slot 2.84s  tempo 1.08  ok
+  TTS H2  (doubao-seed-tts-3.0)  是新的。
+  H2   1.03s ->  0.91s  slot 0.91s  tempo 1.13  ok
+  TTS H3  (doubao-seed-tts-3.0)  吊牌，都还没剪。
+  H3   2.53s ->  2.15s  slot 2.07s  tempo 1.18  OVER
+  TTS L01  (doubao-seed-tts-3.0)  舍不得穿的皮鞋，
+  L01   1.49s ->  1.49s  slot 3.14s  tempo 1.00  ok
+  TTS L02  (doubao-seed-tts-3.0)  等来客人才用的好碗，
+  L02   1.74s ->  1.74s  slot 3.18s  tempo 1.00  ok
+  TTS L03  (doubao-seed-tts-3.0)  还有一瓶，从来没开过的香水。
+  L03   3.29s ->  3.18s  slot 3.18s  tempo 1.03  ok
+  TTS L04  (doubao-seed-tts-3.0)  她总说：留着，以后用。
+  L04   3.06s ->  3.06s  slot 3.14s  tempo 1.00  ok
+  TTS L05  (doubao-seed-tts-3.0)  可那个以后，她没等到。
+  L05   3.45s ->  3.05s  slot 3.05s  tempo 1.13  ok
+  TTS L06  (doubao-seed-tts-3.0)  我们总笑她太省。可我们自己呢？
+  L06   3.43s ->  3.19s  slot 3.18s  tempo 1.08  OVER
+  TTS L07  (doubao-seed-tts-3.0)  等瘦了再穿的裙子，
+  L07   1.45s ->  1.45s  slot 3.18s  tempo 1.00  ok
+  TTS L08  (doubao-seed-tts-3.0)  等有空再去的地方，
+  L08   1.32s ->  1.32s  slot 3.18s  tempo 1.00  ok
+  TTS L09  (doubao-seed-tts-3.0)  等以后，再对自己好一点。
+  L09   2.66s ->  2.66s  slot 3.18s  tempo 1.00  ok
+  TTS L10  (doubao-seed-tts-3.0)  吃也舍不得吃，
+  L10   1.18s ->  1.18s  slot 1.55s  tempo 1.00  ok
+  TTS L11  (doubao-seed-tts-3.0)  穿也舍不得穿，
+  L11   1.24s ->  1.24s  slot 1.55s  tempo 1.00  ok
+  TTS L12  (doubao-seed-tts-3.0)  用也舍不得用。
+  L12   1.22s ->  1.22s  slot 3.27s  tempo 1.00  ok
+  TTS L13  (doubao-seed-tts-3.0)  省下的，其实不是钱，
+  L13   2.59s ->  2.59s  slot 3.18s  tempo 1.00  ok
+  TTS L14  (doubao-seed-tts-3.0)  而是自己廉价的一生。
+  L14   3.07s ->  3.07s  slot 3.18s  tempo 1.00  ok
+  TTS L15  (doubao-seed-tts-3.0)  最好的，都留给了以后；
+  L15   2.97s ->  2.97s  slot 3.18s  tempo 1.00  ok
+  TTS L16  (doubao-seed-tts-3.0)  最差的，给了每一个今天。
+  L16   2.71s ->  2.71s  slot 3.18s  tempo 1.00  ok
+  TTS L17  (doubao-seed-tts-3.0)  可是，有的人，
+  L17   2.43s ->  2.06s  slot 1.64s  tempo 1.18  OVER
+  TTS L18  (doubao-seed-tts-3.0)  连老了的机会都没有。
+  L18   1.67s ->  1.67s  slot 4.30s  tempo 1.00  ok
+  TTS L19  (doubao-seed-tts-3.0)  生命，随时都可能落幕。
+  L19   2.93s ->  2.93s  slot 4.38s  tempo 1.00  ok
+  TTS L20  (doubao-seed-tts-3.0)  所以，我们要过好的，
+  L20   2.36s ->  2.36s  slot 3.18s  tempo 1.00  ok
+  TTS L21  (doubao-seed-tts-3.0)  不是一辈子，
+  L21   1.00s ->  1.00s  slot 1.55s  tempo 1.00  ok
+  TTS L22  (doubao-seed-tts-3.0)  而是每一天。
+  L22   1.16s ->  1.16s  slot 1.55s  tempo 1.00  ok
+  TTS L23  (doubao-seed-tts-3.0)  喜欢的裙子，今天就穿。
+  L23   2.06s ->  2.06s  slot 3.14s  tempo 1.00  ok
+  TTS L24  (doubao-seed-tts-3.0)  想去的地方，这周就去。
+  L24   1.88s ->  1.88s  slot 3.18s  tempo 1.00  ok
+  TTS L25  (doubao-seed-tts-3.0)  好东西，今天就用。
+  L25   2.00s ->  2.00s  slot 3.18s  tempo 1.00  ok
+  TTS L26  (doubao-seed-tts-3.0)  别再等以后了。
+  L26   1.15s ->  1.15s  slot 3.10s  tempo 1.00  ok
+  TTS L27  (doubao-seed-tts-3.0)  因为今天，就是你一直在等的那个以后。
+  L27   4.61s ->  4.61s  slot 5.84s  tempo 1.00  ok
+
+WARNING: these lines still overrun their beat slot even at max tempo:
+  H3 by 0.08s — try a higher --speech-rate or another voice.
+  L06 by 0.00s — try a higher --speech-rate or another voice.
+  L17 by 0.43s — try a higher --speech-rate or another voice.
+
+wrote projects/the-tag/artifacts/props.json  (30 narration clips)

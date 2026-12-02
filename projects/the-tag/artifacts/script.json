@@ -1,0 +1,224 @@
+{
+ "version": "1.0",
+ "title": "别等以后",
+ "total_duration_seconds": 94.464,
+ "sections": [
+  {
+   "id": "Q1",
+   "text": "你有多久，没好好享受当下了？",
+   "start_seconds": 0.07,
+   "end_seconds": 3.872,
+   "speaker_directions": "轻声、真诚地发问，像在问一个朋友"
+  },
+  {
+   "id": "B1",
+   "text": "我们总说：等以后吧。",
+   "start_seconds": 3.907,
+   "end_seconds": 6.419,
+   "speaker_directions": "自然、带一点自嘲"
+  },
+  {
+   "id": "G1",
+   "text": "奶奶的衣柜里，挂着一件新大衣，",
+   "start_seconds": 6.453,
+   "end_seconds": 9.488,
+   "speaker_directions": "温柔，回忆的语气"
+  },
+  {
+   "id": "G2",
+   "text": "吊牌，到现在都没剪。",
+   "start_seconds": 9.558,
+   "end_seconds": 11.86,
+   "speaker_directions": "平静，带一点心疼"
+  },
+  {
+   "id": "L01",
+   "text": "舍不得穿的皮鞋，",
+   "start_seconds": 12.035,
+   "end_seconds": 14.651,
+   "speaker_directions": "温柔，回忆的语气"
+  },
+  {
+   "id": "L02",
+   "text": "等来客人才用的好碗，",
+   "start_seconds": 14.79,
+   "end_seconds": 17.442,
+   "speaker_directions": "温柔，回忆的语气"
+  },
+  {
+   "id": "L03",
+   "text": "还有一瓶，从没开过的香水。",
+   "start_seconds": 17.581,
+   "end_seconds": 20.232,
+   "speaker_directions": "温柔，略放慢"
+  },
+  {
+   "id": "L04",
+   "text": "她总说：留着，以后用。",
+   "start_seconds": 20.407,
+   "end_seconds": 23.023,
+   "speaker_directions": "模仿老人的口吻，温和慈祥"
+  },
+  {
+   "id": "L05",
+   "text": "可那个以后，她没等到。",
+   "start_seconds": 23.267,
+   "end_seconds": 25.814,
+   "speaker_directions": "低沉，停顿，惋惜"
+  },
+  {
+   "id": "L06",
+   "text": "我们笑她太省。可我们自己呢？",
+   "start_seconds": 25.953,
+   "end_seconds": 28.604,
+   "speaker_directions": "先轻笑般，再转为认真的反问"
+  },
+  {
+   "id": "L07",
+   "text": "等瘦了再穿的裙子，",
+   "start_seconds": 28.744,
+   "end_seconds": 31.395,
+   "speaker_directions": "自然，像跟朋友聊天"
+  },
+  {
+   "id": "L08",
+   "text": "等有空再去的地方，",
+   "start_seconds": 31.534,
+   "end_seconds": 34.186,
+   "speaker_directions": "自然，像跟朋友聊天"
+  },
+  {
+   "id": "L09",
+   "text": "等以后，再对自己好一点。",
+   "start_seconds": 34.325,
+   "end_seconds": 36.976,
+   "speaker_directions": "自然，略带自嘲"
+  },
+  {
+   "id": "L10",
+   "text": "吃也舍不得吃，",
+   "start_seconds": 39.837,
+   "end_seconds": 41.162,
+   "speaker_directions": "有节奏感，坚定"
+  },
+  {
+   "id": "L11",
+   "text": "穿也舍不得穿，",
+   "start_seconds": 41.232,
+   "end_seconds": 42.558,
+   "speaker_directions": "有节奏感，坚定"
+  },
+  {
+   "id": "L12",
+   "text": "用也舍不得用。",
+   "start_seconds": 42.627,
+   "end_seconds": 45.348,
+   "speaker_directions": "有节奏感，坚定，收住"
+  },
+  {
+   "id": "L13",
+   "text": "省下的，其实不是钱，",
+   "start_seconds": 45.488,
+   "end_seconds": 48.139,
+   "speaker_directions": "放慢，认真"
+  },
+  {
+   "id": "L14",
+   "text": "而是自己廉价的一生。",
+   "start_seconds": 48.278,
+   "end_seconds": 50.93,
+   "speaker_directions": "一字一顿，沉重有力"
+  },
+  {
+   "id": "L15",
+   "text": "最好的，都留给了以后；",
+   "start_seconds": 51.069,
+   "end_seconds": 53.72,
+   "speaker_directions": "平静地陈述"
+  },
+  {
+   "id": "L16",
+   "text": "最差的，给了每一个今天。",
+   "start_seconds": 53.86,
+   "end_seconds": 56.511,
+   "speaker_directions": "平静地陈述，带一点心疼"
+  },
+  {
+   "id": "L17",
+   "text": "可是，有的人，",
+   "start_seconds": 56.65,
+   "end_seconds": 58.953,
+   "speaker_directions": "很轻，放慢"
+  },
+  {
+   "id": "L18",
+   "text": "连老了的机会都没有。",
+   "start_seconds": 59.022,
+   "end_seconds": 62.092,
+   "speaker_directions": "很轻，放慢，沉默感"
+  },
+  {
+   "id": "L19",
+   "text": "生命，随时都可能落幕。",
+   "start_seconds": 62.301,
+   "end_seconds": 65.929,
+   "speaker_directions": "极轻，近乎耳语"
+  },
+  {
+   "id": "L20",
+   "text": "所以，我们要过好的，",
+   "start_seconds": 67.813,
+   "end_seconds": 70.464,
+   "speaker_directions": "重新抬起来，温暖有力"
+  },
+  {
+   "id": "L21",
+   "text": "不是一辈子，",
+   "start_seconds": 70.534,
+   "end_seconds": 71.859,
+   "speaker_directions": "温暖有力"
+  },
+  {
+   "id": "L22",
+   "text": "而是每一天。",
+   "start_seconds": 71.929,
+   "end_seconds": 73.255,
+   "speaker_directions": "温暖，坚定，微笑感"
+  },
+  {
+   "id": "L23",
+   "text": "喜欢的裙子，今天就穿。",
+   "start_seconds": 73.429,
+   "end_seconds": 76.045,
+   "speaker_directions": "轻快，明亮"
+  },
+  {
+   "id": "L24",
+   "text": "想去的地方，这周就去。",
+   "start_seconds": 76.185,
+   "end_seconds": 78.836,
+   "speaker_directions": "轻快，明亮"
+  },
+  {
+   "id": "L25",
+   "text": "好东西，今天就用。",
+   "start_seconds": 78.976,
+   "end_seconds": 81.627,
+   "speaker_directions": "轻快，明亮"
+  },
+  {
+   "id": "L26",
+   "text": "别再等以后了。",
+   "start_seconds": 81.836,
+   "end_seconds": 84.417,
+   "speaker_directions": "温柔而肯定"
+  },
+  {
+   "id": "L27",
+   "text": "因为今天，就是你一直在等的那个以后。",
+   "start_seconds": 84.627,
+   "end_seconds": 89.441,
+   "speaker_directions": "温柔，真诚，结尾放慢"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 12,
+    "task_id": "7fdbcb72-8c65-4ab7-ae84-3bc1c846277c",
+    "audio_duration_seconds": 2.59,
+    "sentences": [
+      {
+        "text": "等以后，再对自己好一点。",
+        "startTime": 0,
+        "endTime": 2.315,
+        "words": [
+          {
+            "word": "等",
+            "startTime": 0,
+            "endTime": 0.165,
+            "confidence": 0.7320982
+          },
+          {
+            "startTime": 0.165,
+            "endTime": 0.265,
+            "confidence": 0.8026336,
+            "word": "以"
+          },
+          {
+            "startTime": 0.265,
+            "endTime": 0.655,
+            "confidence": 0.9842715,
+            "word": "后，"
+          },
+          {
+            "word": "再",
+            "startTime": 1.305,
+            "endTime": 1.465,
+            "confidence": 0.9436967
+          },
+          {
+            "startTime": 1.465,
+            "endTime": 1.575,
+            "confidence": 0.9564163,
+            "word": "对"
+          },
+          {
+            "word": "自",
+            "startTime": 1.575,
+            "endTime": 1.705,
+            "confidence": 0.9594137
+          },
+          {
+            "word": "己",
+            "startTime": 1.705,
+            "endTime": 1.825,
+            "confidence": 0.9598796
+          },
+          {
+            "confidence": 0.95723784,
+            "word": "好",
+            "startTime": 1.825,
+            "endTime": 2.035
+          },
+          {
+            "word": "一",
+            "startTime": 2.035,
+            "endTime": 2.105,
+            "confidence": 0.89241946
+          },
+          {
+            "word": "点。",
+            "startTime": 2.105,
+            "endTime": 2.315,
+            "confidence": 0.95263976
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

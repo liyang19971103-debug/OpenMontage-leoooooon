@@ -1,0 +1,241 @@
+{
+  "version": "1.0",
+  "project_id": "the-tag",
+  "pipeline_type": "animation",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-12-02T00:41:00.521062+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "composition_mode": "atelier",
+      "renderer_family": "animation-first",
+      "cuts": [
+        {
+          "id": "s00_now",
+          "source": "scenes:s00_now",
+          "in_seconds": 0.0,
+          "out_seconds": 2.791,
+          "reason": "Question: \u4f60\u6709\u591a\u4e45\uff0c\u6ca1\u597d\u597d\u4eab\u53d7\u5f53\u4e0b\u4e86\uff1f \u2014 four line-art vignettes, one per beat: snoozed alarm / 99+ unread / takeaway gone cold / window already dark"
+        },
+        {
+          "id": "s00_bridge",
+          "source": "scenes:s00_bridge",
+          "in_seconds": 2.791,
+          "out_seconds": 5.581,
+          "reason": "\u6211\u4eec\u603b\u8bf4\uff1a\u7b49\u4ee5\u540e\u5427\u3002\u2014 three \u4ee5\u540e tags snap onto a phone, a ticket, a new dress on beats 0/1/2, push into the last"
+        },
+        {
+          "id": "s01_hook",
+          "source": "scenes:s01_hook",
+          "in_seconds": 5.581,
+          "out_seconds": 11.163,
+          "reason": "Grandma's wardrobe opens on a new coat with the tag still on; push in to the tag \u4e8c\u3007\u3007\u4e5d \u00b7 \u00a5398"
+        },
+        {
+          "id": "s02_shoes",
+          "source": "scenes:s02_shoes",
+          "in_seconds": 11.163,
+          "out_seconds": 13.953,
+          "reason": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag \u820d\u4e0d\u5f97\u7a7f"
+        },
+        {
+          "id": "s03_bowls",
+          "source": "scenes:s03_bowls",
+          "in_seconds": 13.953,
+          "out_seconds": 16.744,
+          "reason": "Glass cabinet, a stack of good bowls with gold rims, dust motes, tag \u6765\u5ba2\u4eba\u7528"
+        },
+        {
+          "id": "s04_perfume",
+          "source": "scenes:s04_perfume",
+          "in_seconds": 16.744,
+          "out_seconds": 19.535,
+          "reason": "Perfume bottle, cap still sealed with ribbon, tag \u6ca1\u5f00\u5c01"
+        },
+        {
+          "id": "s05_note",
+          "source": "scenes:s05_note",
+          "in_seconds": 19.535,
+          "out_seconds": 22.325,
+          "reason": "Close-up of the tag, grandma's handwriting writes itself: \u7559\u7740\uff0c\u4ee5\u540e\u7528"
+        },
+        {
+          "id": "s06_empty",
+          "source": "scenes:s06_empty",
+          "in_seconds": 22.325,
+          "out_seconds": 25.116,
+          "reason": "Empty room: the tag swings slower and stops; light dims; \u4ee5\u540e fades"
+        },
+        {
+          "id": "s07_mirror",
+          "source": "scenes:s07_mirror",
+          "in_seconds": 25.116,
+          "out_seconds": 27.907,
+          "reason": "An oval mirror turns toward the viewer: \uff1f"
+        },
+        {
+          "id": "s08_dress",
+          "source": "scenes:s08_dress",
+          "in_seconds": 27.907,
+          "out_seconds": 30.697,
+          "reason": "A dress on a hanger, tag \u7b49\u7626\u4e86 (808 drop)"
+        },
+        {
+          "id": "s09_place",
+          "source": "scenes:s09_place",
+          "in_seconds": 30.697,
+          "out_seconds": 33.488,
+          "reason": "A train ticket over a map; route line draws to a pin; tag \u7b49\u6709\u7a7a"
+        },
+        {
+          "id": "s10_gift",
+          "source": "scenes:s10_gift",
+          "in_seconds": 33.488,
+          "out_seconds": 36.279,
+          "reason": "A gift box addressed \u7ed9\u81ea\u5df1, tag \u7b49\u4ee5\u540e"
+        },
+        {
+          "id": "s11_tagrain",
+          "source": "scenes:s11_tagrain",
+          "in_seconds": 36.279,
+          "out_seconds": 39.069,
+          "reason": "Tags rain down on each beat and pile up"
+        },
+        {
+          "id": "s12_eat_wear_use",
+          "source": "scenes:s12_eat_wear_use",
+          "in_seconds": 39.069,
+          "out_seconds": 44.651,
+          "reason": "\u5403 / \u7a7f / \u7528 slam in on beats, \u820d\u4e0d\u5f97 seals"
+        },
+        {
+          "id": "s13_ledger",
+          "source": "scenes:s13_ledger",
+          "in_seconds": 44.651,
+          "out_seconds": 47.441,
+          "reason": "Passbook digits roll up, then blow away"
+        },
+        {
+          "id": "s14_lifetag",
+          "source": "scenes:s14_lifetag",
+          "in_seconds": 47.441,
+          "out_seconds": 55.813,
+          "reason": "Giant tag \u4e00\u751f \u00b7 \u65e0\u4ef7 struck through, \u5ec9\u4ef7 seal; \u6700\u597d\u7684\u2192\u4ee5\u540e / \u6700\u5dee\u7684\u2192\u4eca\u5929"
+        },
+        {
+          "id": "s15_path",
+          "source": "scenes:s15_path",
+          "in_seconds": 55.813,
+          "out_seconds": 61.394,
+          "reason": "Drumless break: a thread of days toward \u8001\u4e86 snaps"
+        },
+        {
+          "id": "s16_curtain",
+          "source": "scenes:s16_curtain",
+          "in_seconds": 61.394,
+          "out_seconds": 66.976,
+          "reason": "The curtain falls (\u843d\u5e55) over the tag; black"
+        },
+        {
+          "id": "s17_everyday",
+          "source": "scenes:s17_everyday",
+          "in_seconds": 66.976,
+          "out_seconds": 72.557,
+          "reason": "808 returns: one line \u4e00\u8f88\u5b50 breaks into days \u6bcf\u4e00\u5929; dawn"
+        },
+        {
+          "id": "s18_snip",
+          "source": "scenes:s18_snip",
+          "in_seconds": 72.557,
+          "out_seconds": 75.348,
+          "reason": "Scissors snip the dress tag; dress swings free"
+        },
+        {
+          "id": "s19_go",
+          "source": "scenes:s19_go",
+          "in_seconds": 75.348,
+          "out_seconds": 78.138,
+          "reason": "Ticket stamped \u51fa\u53d1"
+        },
+        {
+          "id": "s20_use",
+          "source": "scenes:s20_use",
+          "in_seconds": 78.138,
+          "out_seconds": 80.929,
+          "reason": "Good bowls on today's table, perfume sprayed"
+        },
+        {
+          "id": "s21_calendar",
+          "source": "scenes:s21_calendar",
+          "in_seconds": 80.929,
+          "out_seconds": 83.72,
+          "reason": "Calendar pages fly off on each beat \u2192 \u4eca\u5929"
+        },
+        {
+          "id": "s22_today",
+          "source": "scenes:s22_today",
+          "in_seconds": 83.72,
+          "out_seconds": 89.301,
+          "reason": "New tag \u4eca\u5929: \u5c31\u662f\u4f60\u4e00\u76f4\u5728\u7b49\u7684\u90a3\u4e2a\u4ee5\u540e"
+        },
+        {
+          "id": "s23_end",
+          "source": "scenes:s23_end",
+          "in_seconds": 89.301,
+          "out_seconds": 93.766,
+          "reason": "End card \u522b\u7b49\u4ee5\u540e"
+        }
+      ],
+      "bespoke": {
+        "entry": "projects/the-tag/index.tsx",
+        "composition_id": "BieDengYiHou",
+        "props_path": "projects/the-tag/artifacts/props.json",
+        "public_dir": "projects/the-tag/public",
+        "art_direction": "projects/the-tag/art-direction.md",
+        "crf": 18
+      },
+      "metadata": {
+        "bpm": 86.0012,
+        "music_edit": [
+          {
+            "film_bar": 0,
+            "music_bar": 6,
+            "bars": 2
+          },
+          {
+            "film_bar": 2,
+            "music_bar": 8,
+            "bars": 8
+          },
+          {
+            "film_bar": 10,
+            "music_bar": 16,
+            "bars": 10
+          },
+          {
+            "film_bar": 20,
+            "music_bar": 48,
+            "bars": 4
+          },
+          {
+            "film_bar": 24,
+            "music_bar": 40,
+            "bars": 8
+          },
+          {
+            "film_bar": 32,
+            "music_bar": 60,
+            "bars": 2.6
+          }
+        ],
+        "duration_s": 93.766,
+        "captions": "per-line, suppressed where the hero type already says it"
+      }
+    }
+  }
+}

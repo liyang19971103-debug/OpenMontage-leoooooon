@@ -1,0 +1,53 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 7,
+    "task_id": "2bb877fd-4e7b-47c5-b048-c9311ac6200d",
+    "audio_duration_seconds": 2.86,
+    "sentences": [
+      {
+        "text": "可是，有的人，",
+        "startTime": 0,
+        "endTime": 2.475,
+        "words": [
+          {
+            "word": "可",
+            "startTime": 0,
+            "endTime": 0.205,
+            "confidence": 0.8212266
+          },
+          {
+            "word": "是，",
+            "startTime": 0.205,
+            "endTime": 0.585,
+            "confidence": 0.9361746
+          },
+          {
+            "confidence": 0.73673034,
+            "word": "有",
+            "startTime": 1.855,
+            "endTime": 2.005
+          },
+          {
+            "word": "的",
+            "startTime": 2.005,
+            "endTime": 2.125,
+            "confidence": 0.87718815
+          },
+          {
+            "word": "人，",
+            "startTime": 2.125,
+            "endTime": 2.475,
+            "confidence": 0.9241007
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
