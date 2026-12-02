@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>都行</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/ink-theater.js"></script>
+    <script src="assets/clips.js"></script>
+    <script src="assets/glyphs.gen.js"></script>
+    <script src="assets/timeline.gen.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #f4efe6; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      .paper { position: absolute; inset: 0; background: #f4efe6; }
+      #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="82.2" data-width="1920" data-height="1080">
+        <svg id="stage" class="clip" data-start="0" data-duration="82.2" data-track-index="1" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- line boil: seed stepped off the timeline at 12 fps ("on twos") -->
+            <filter id="boil" x="-10%" y="-10%" width="120%" height="120%">
+              <feTurbulence id="boilTurb" type="fractalNoise" baseFrequency="0.016" numOctaves="1" seed="1" result="n" />
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" />
+            </filter>
+            <filter id="boil2" x="-5%" y="-20%" width="110%" height="140%">
+              <feTurbulence id="boilTurb2" type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="3" result="n" />
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" />
+            </filter>
+            <!-- ink bleed for the brush title -->
+            <filter id="bleed" x="-20%" y="-30%" width="140%" height="160%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="9" result="n" />
+              <feGaussianBlur id="bleedBlur" in="SourceGraphic" stdDeviation="6" result="b" />
+              <feDisplacementMap id="bleedDisp" in="b" in2="n" scale="40" xChannelSelector="R" yChannelSelector="G" result="d" />
+              <feComponentTransfer in="d"><feFuncA type="linear" slope="1.35" intercept="-0.08" /></feComponentTransfer>
+            </filter>
+            <!-- paper grain -->
+            <filter id="grain" x="0" y="0" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="21" result="g" />
+              <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.24  0 0 0 0.55 -0.12" />
+            </filter>
+            <filter id="fibers" x="0" y="0" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.004 0.03" numOctaves="3" seed="5" result="f" />
+              <feColorMatrix in="f" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.28  0 0 0 0.35 -0.08" />
+            </filter>
+            <radialGradient id="vig" cx="50%" cy="46%" r="75%">
+              <stop offset="62%" stop-color="#6b5a3e" stop-opacity="0" />
+              <stop offset="100%" stop-color="#6b5a3e" stop-opacity="0.16" />
+            </radialGradient>
+            <!-- the title is erased by a scribble -->
+            <mask id="wipeMask" maskUnits="userSpaceOnUse" x="-960" y="-560" width="1920" height="1120">
+              <rect x="-960" y="-560" width="1920" height="1120" fill="#fff" />
+              <path id="wipePath" fill="none" stroke="#000" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"
+                stroke-dasharray="5200 5400" stroke-dashoffset="5200"
+                d="M-520 -260 L460 -300 L-480 -120 L520 -150 L-500 20 L500 -10 L-470 160 L520 140 L-420 300 L470 290" />
+            </mask>
+          </defs>
+          <rect x="0" y="0" width="1920" height="1080" fill="#f4efe6" />
+          <g id="cam"></g>
+          <g id="hud"></g>
+          <rect x="0" y="0" width="1920" height="1080" filter="url(#fibers)" opacity="0.5" style="mix-blend-mode: multiply" pointer-events="none" />
+          <rect x="0" y="0" width="1920" height="1080" filter="url(#grain)" opacity="0.55" style="mix-blend-mode: multiply" pointer-events="none" />
+          <rect x="0" y="0" width="1920" height="1080" fill="url(#vig)" pointer-events="none" />
+        </svg>
+      <audio id="score" src="assets/mix.wav" data-start="0" data-duration="82.2" data-track-index="10" data-volume="1"></audio>
+    </div>
+    <script src="assets/dx.js"></script>
+  </body>
+</html>

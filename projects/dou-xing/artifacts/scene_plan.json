@@ -1,0 +1,78 @@
+{
+  "bpm": 100,
+  "beat_s": 0.6,
+  "scenes": [
+    {
+      "id": "S1 hook",
+      "beats": [
+        0,
+        6.4
+      ],
+      "shot": "own door + crooked hero, two bumps on beats 1–2"
+    },
+    {
+      "id": "S2 rewind",
+      "beats": [
+        6.4,
+        8
+      ],
+      "shot": "whole film scrubbed backwards, stepped 12 fps, ◀◀"
+    },
+    {
+      "id": "S3 title",
+      "beats": [
+        8,
+        12
+      ],
+      "shot": "brush title ink-bleed on the downbeat; scribble wipe"
+    },
+    {
+      "id": "S4 child",
+      "beats": [
+        12,
+        20
+      ],
+      "shot": "pencil draw-in; jumping jacks; freeze on 大 with the blue ring 我"
+    },
+    {
+      "id": "S5 doors 1–5",
+      "beats": [
+        20,
+        80
+      ],
+      "shot": "arrive (downbeat) → plaque → 都行 → contort on creaks → capture click → step → fall (downbeat) → walk & grow"
+    },
+    {
+      "id": "S6 reveal",
+      "beats": [
+        80,
+        92
+      ],
+      "shot": "pull back: the road of fallen doors and waving openers"
+    },
+    {
+      "id": "S7 own door",
+      "beats": [
+        92,
+        111
+      ],
+      "shot": "walk on; 我 door arrives; strain; bumps; sits on the step"
+    },
+    {
+      "id": "S8 help door",
+      "beats": [
+        111,
+        117
+      ],
+      "shot": "帮个忙？ slides in from behind; up, one twist, fits, through; walks past his own door"
+    },
+    {
+      "id": "S9 outro + end",
+      "beats": [
+        117,
+        137
+      ],
+      "shot": "own door alone; two captions; end card + comment question"
+    }
+  ]
+}

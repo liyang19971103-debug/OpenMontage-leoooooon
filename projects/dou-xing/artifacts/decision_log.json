@@ -1,0 +1,70 @@
+{
+  "decisions": [
+    {
+      "category": "pipeline_selection",
+      "subject": "Pipeline",
+      "chosen": "character-animation (ink-theater style, atelier)",
+      "reason": "hand-drawn line-figure acting the metaphor; user pre-authorised all creative decisions"
+    },
+    {
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "chosen": "hyperframes",
+      "options_considered": [
+        {
+          "option": "hyperframes",
+          "why": "Ink Theater engine is HTML/SVG/GSAP; seek-safe pure-function render"
+        },
+        {
+          "option": "remotion",
+          "rejected_because": "remotion-composer node_modules not installed here; the ink engine and mocap puppet are HTML/SVG-native"
+        },
+        {
+          "option": "ffmpeg",
+          "rejected_because": "no motion composition"
+        }
+      ],
+      "note": "user said they would not participate in decisions"
+    },
+    {
+      "category": "composition_mode",
+      "subject": "Authoring mode",
+      "chosen": "atelier",
+      "reason": "hero piece; bespoke scenes, no stock scene types"
+    },
+    {
+      "category": "music_selection",
+      "subject": "Score",
+      "chosen": "numpy-synthesized beat-locked score + SFX from timeline.json",
+      "options_considered": [
+        {
+          "option": "music library",
+          "rejected_because": "music_library/ absent"
+        },
+        {
+          "option": "API generation",
+          "rejected_because": "no music API configured"
+        }
+      ],
+      "reason": "exact frame lock of every door arrival/fall to the beat"
+    },
+    {
+      "category": "voice_selection",
+      "subject": "Narration",
+      "chosen": "none",
+      "reason": "text on doors + plain captions; a wordless ink film keeps the plaques as the voices"
+    },
+    {
+      "category": "motion_source",
+      "subject": "Character motion",
+      "chosen": "CMU mocap via Ink Puppet (walk_side, sit_side, star_jump, wave) + story-layer pose deformation",
+      "reason": "skill rule: never hand-tune locomotion; scars are pose deformations, not motion"
+    },
+    {
+      "category": "typography",
+      "subject": "Fonts",
+      "chosen": "LXGW WenKai / Long Cang / Ma Shan Zheng baked to SVG outlines",
+      "reason": "Patrick Hand has no CJK; outlines avoid the SVG-text webfont issue and subset trap"
+    }
+  ]
+}
