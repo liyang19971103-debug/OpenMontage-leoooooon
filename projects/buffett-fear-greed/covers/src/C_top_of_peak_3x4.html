@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>C_top_of_peak</title>
+<style>
+:root { --w: 1200px; --h: 1600px; }
+
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Serif";
+  src: url("../../public/fonts/serif-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Sans";
+  src: url("../../public/fonts/sans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Sans";
+  src: url("../../public/fonts/sans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BF Mono";
+  src: url("../../public/fonts/mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: #0C0A08;
+  color: #EDE3D1;
+  font-family: "BF Serif", "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+  -webkit-font-smoothing: antialiased;
+}
+.canvas {
+  position: relative;
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: radial-gradient(ellipse 80% 65% at 50% 42%, #1A140D 0%, #0E0B09 55%, #090705 100%);
+}
+.vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 88% 85% at 50% 50%, transparent 45%, rgba(0,0,0,0.68) 100%);
+}
+.grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.serif { font-family: "BF Serif", "Noto Serif CJK SC", "Songti SC", "STSong", serif; }
+.sans  { font-family: "BF Sans", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+.mono  { font-family: "BF Mono", "Noto Sans Mono CJK SC", Menlo, monospace; }
+.gold  { color: #D2AA5F; }
+.red   { color: #E5534B; }
+.green { color: #3DB07D; }
+.dim   { color: rgba(237, 227, 209, 0.58); }
+
+
+    .eyebrow {
+      position: absolute;
+      top: 90px;
+      left: 0; right: 0;
+      text-align: center;
+      font-size: 24px;
+      letter-spacing: 0.34em;
+      color: rgba(237, 227, 209, 0.48);
+    }
+    .chart-wrap {
+      position: absolute;
+      top: 200px;
+      left: 0; width: 100%; height: 620px;
+    }
+    .hero {
+      position: absolute;
+      top: 875px;
+      left: 0; right: 0;
+      text-align: center;
+      line-height: 1.24;
+    }
+    .hero-line {
+      font-size: 140px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-shadow: 0 12px 42px rgba(0, 0, 0, 0.8);
+    }
+    .fan {
+      display: inline-block;
+      color: #E5534B;
+      font-size: 159px;
+      text-shadow: 0 0 46px rgba(229, 83, 75, 0.50), 0 10px 32px rgba(0,0,0,0.8);
+      transform: translateY(4px);
+    }
+    .sub {
+      position: absolute;
+      top: 1365px;
+      left: 0; right: 0;
+      text-align: center;
+      font-size: 32px;
+      letter-spacing: 0.14em;
+      color: rgba(237, 227, 209, 0.56);
+    }
+    .sub strong {
+      color: #D2AA5F;
+      font-weight: 700;
+    }
+    
+</style>
+</head>
+<body>
+<div class="canvas">
+
+    <div class="eyebrow mono">WARREN E. BUFFETT &nbsp;·&nbsp; 1930 — 2026</div>
+    <div class="chart-wrap">
+      <svg width="1200" height="620" viewBox="0 0 1200 620" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="peakGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#E5534B" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="#E5534B" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="lineGlow" x="-15%" y="-15%" width="130%" height="130%">
+            <feGaussianBlur stdDeviation="6" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <path d="M 72.0,564.6 L 132.0,551.4 L 180.0,559.1 L 240.0,522.6 L 288.0,531.4 L 348.0,476.1 L 396.0,489.4 L 456.0,426.2 L 504.0,438.4 L 564.0,337.7 L 612.0,293.4 L 648.0,193.8 L 696.0,121.8 L 696.0,620 L 72.0,620 Z" fill="url(#peakGrad)"/>
+        <line x1="696.0" y1="121.8" x2="696.0" y2="605" stroke="rgba(237,227,209,0.22)" stroke-width="2" stroke-dasharray="6 8"/>
+        <path d="M 72.0,564.6 L 132.0,551.4 L 180.0,559.1 L 240.0,522.6 L 288.0,531.4 L 348.0,476.1 L 396.0,489.4 L 456.0,426.2 L 504.0,438.4 L 564.0,337.7 L 612.0,293.4 L 648.0,193.8 L 696.0,121.8" fill="none" stroke="#E5534B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#lineGlow)"/>
+        <path d="M 696.0,121.8 L 744.0,188.2 L 792.0,260.2 L 840.0,238.0 L 900.0,376.4 L 948.0,359.8 L 1008.0,503.8 L 1068.0,487.1 L 1128.0,575.7" fill="none" stroke="#3DB07D" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0" opacity="0.88" filter="url(#lineGlow)"/>
+        <circle cx="696.0" cy="121.8" r="34" fill="rgba(210,170,95,0.20)"/>
+        <circle cx="696.0" cy="121.8" r="14" fill="#FFF3D1" stroke="#D2AA5F" stroke-width="3.5" filter="url(#lineGlow)"/>
+        <text x="696.0" y="77.8" text-anchor="middle" fill="#D2AA5F" font-size="44" font-weight="900" font-family='"BF Serif","Songti SC",serif'>你</text>
+        <text x="732.0" y="133.8" text-anchor="start" fill="rgba(237,227,209,0.78)" font-size="30" font-weight="700" font-family='"BF Sans","PingFang SC",sans-serif'>刚好，站在了山顶</text>
+      </svg>
+    </div>
+    <div class="hero serif">
+      <div class="hero-line">大多数人，</div>
+      <div class="hero-line">正好做<span class="fan">反</span>了</div>
+    </div>
+    <div class="sub sans"><strong>巴菲特</strong> 留下的那句话：别人恐惧时，我贪婪</div>
+    
+<div class="vignette"></div>
+<div class="grain"></div>
+</div>
+</body>
+</html>
