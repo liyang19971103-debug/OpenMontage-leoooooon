@@ -1,0 +1,61 @@
+{
+ "version": "1.0",
+ "scenes": [
+  {
+   "id": "s01_news",
+   "type": "animation",
+   "description": "Gold market line beating like an ECG on every beat → flatlines on 走了; 突发 chyron; 1930—2026; 他留下一句话 / 大多数人一辈子都做反了 (反 flips)",
+   "start_seconds": 0.0,
+   "end_seconds": 7.5789
+  },
+  {
+   "id": "s02_quote",
+   "type": "animation",
+   "description": "The quote typeset as a monument; 贪婪 red (涨) / 恐惧 green (跌); a balance beam tips on each half",
+   "start_seconds": 7.5789,
+   "end_seconds": 15.1579
+  },
+  {
+   "id": "s03_market",
+   "type": "animation",
+   "description": "One continuous chart: friends' gains pop in, red line climbs, 你 jumps in at the top (山顶), then it falls green, 你 bails at the bottom (最低), line rebounds",
+   "start_seconds": 15.1579,
+   "end_seconds": 31.5789
+  },
+  {
+   "id": "s04_mirror",
+   "type": "animation",
+   "description": "The quote again, edited live: 我恐惧 struck → 你更贪婪, 我贪婪 struck → 你更恐惧",
+   "start_seconds": 31.5789,
+   "end_seconds": 36.6316
+  },
+  {
+   "id": "s05_crowd",
+   "type": "animation",
+   "description": "A flock of dots drifting together with 你 inside (安全感); greed (red) then fear (green) ripples through it like contagion",
+   "start_seconds": 36.6316,
+   "end_seconds": 44.2105
+  },
+  {
+   "id": "s06_buffett",
+   "type": "animation",
+   "description": "One gold dot walks against the crowd; 2008 crash + headlines; newspaper column 我在买入 (Buy American. I am.); 3000亿+ cash counter, 一动不动",
+   "start_seconds": 44.2105,
+   "end_seconds": 59.3684
+  },
+  {
+   "id": "s07_life",
+   "type": "animation",
+   "description": "Chart dissolves to a road: crowd squeezes onto one lane, gold dot pauses; empty lane lights up (机会); temperature dial 热→冷静 / 冷→勇敢",
+   "start_seconds": 59.3684,
+   "end_seconds": 76.4211
+  },
+  {
+   "id": "s08_tribute",
+   "type": "animation",
+   "description": "Lights down; the flat line returns; crowd runs one way faintly; final quote card + 致敬 沃伦·巴菲特 1930—2026; one last heartbeat",
+   "start_seconds": 76.4211,
+   "end_seconds": 90.9474
+  }
+ ]
+}

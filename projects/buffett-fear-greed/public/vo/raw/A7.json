@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -5,
+    "text_length": 9,
+    "task_id": "43c13ee9-89c7-4cd1-a1ec-efd1add83733",
+    "audio_duration_seconds": 2.38,
+    "sentences": [
+      {
+        "text": "刚好，卖在了最低。",
+        "startTime": 0.055,
+        "endTime": 1.935,
+        "words": [
+          {
+            "word": "刚",
+            "startTime": 0.055,
+            "endTime": 0.205,
+            "confidence": 0.71625954
+          },
+          {
+            "endTime": 0.695,
+            "confidence": 0.91312516,
+            "word": "好，",
+            "startTime": 0.205
+          },
+          {
+            "word": "卖",
+            "startTime": 0.955,
+            "endTime": 1.215,
+            "confidence": 0.9055317
+          },
+          {
+            "endTime": 1.365,
+            "confidence": 0.9682816,
+            "word": "在",
+            "startTime": 1.215
+          },
+          {
+            "word": "了",
+            "startTime": 1.365,
+            "endTime": 1.475,
+            "confidence": 0.9236781
+          },
+          {
+            "word": "最",
+            "startTime": 1.475,
+            "endTime": 1.685,
+            "confidence": 0.86010224
+          },
+          {
+            "word": "低。",
+            "startTime": 1.685,
+            "endTime": 1.935,
+            "confidence": 0.8208281
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

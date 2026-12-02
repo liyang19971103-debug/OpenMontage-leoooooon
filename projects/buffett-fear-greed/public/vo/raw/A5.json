@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 5,
+    "text_length": 15,
+    "task_id": "7c1b950f-ee3b-4f75-bc2d-0b6a12e8ac0b",
+    "audio_duration_seconds": 2.54,
+    "sentences": [
+      {
+        "text": "身边人都在跑的时候，你最害怕。",
+        "startTime": 0,
+        "endTime": 2.315,
+        "words": [
+          {
+            "word": "身",
+            "startTime": 0,
+            "endTime": 0.315,
+            "confidence": 0.89602876
+          },
+          {
+            "word": "边",
+            "startTime": 0.315,
+            "endTime": 0.475,
+            "confidence": 0.946378
+          },
+          {
+            "word": "人",
+            "startTime": 0.475,
+            "endTime": 0.575,
+            "confidence": 0.88271433
+          },
+          {
+            "endTime": 0.705,
+            "confidence": 0.9548845,
+            "word": "都",
+            "startTime": 0.575
+          },
+          {
+            "confidence": 0.96180344,
+            "word": "在",
+            "startTime": 0.705,
+            "endTime": 0.815
+          },
+          {
+            "confidence": 0.9519827,
+            "word": "跑",
+            "startTime": 0.815,
+            "endTime": 1.025
+          },
+          {
+            "word": "的",
+            "startTime": 1.025,
+            "endTime": 1.095,
+            "confidence": 0.9379508
+          },
+          {
+            "word": "时",
+            "startTime": 1.095,
+            "endTime": 1.235,
+            "confidence": 0.96256274
+          },
+          {
+            "endTime": 1.405,
+            "confidence": 0.7781621,
+            "word": "候，",
+            "startTime": 1.235
+          },
+          {
+            "confidence": 0.97626317,
+            "word": "你",
+            "startTime": 1.565,
+            "endTime": 1.715
+          },
+          {
+            "endTime": 1.915,
+            "confidence": 0.92064303,
+            "word": "最",
+            "startTime": 1.715
+          },
+          {
+            "endTime": 2.075,
+            "confidence": 0.77679366,
+            "word": "害",
+            "startTime": 1.915
+          },
+          {
+            "confidence": 0.9401083,
+            "word": "怕。",
+            "startTime": 2.075,
+            "endTime": 2.315
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

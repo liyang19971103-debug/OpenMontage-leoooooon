@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 8,
+    "text_length": 10,
+    "task_id": "33731e44-543f-4b81-ab40-5d994f2828ed",
+    "audio_duration_seconds": 1.92,
+    "sentences": [
+      {
+        "text": "等你终于咬牙割肉——",
+        "startTime": 0.085,
+        "endTime": 1.855,
+        "words": [
+          {
+            "word": "等",
+            "startTime": 0.085,
+            "endTime": 0.255,
+            "confidence": 0.62268656
+          },
+          {
+            "word": "你",
+            "startTime": 0.255,
+            "endTime": 0.415,
+            "confidence": 0.83995086
+          },
+          {
+            "word": "终",
+            "startTime": 0.455,
+            "endTime": 0.675,
+            "confidence": 0.90304655
+          },
+          {
+            "confidence": 0.8938906,
+            "word": "于",
+            "startTime": 0.675,
+            "endTime": 0.875
+          },
+          {
+            "word": "咬",
+            "startTime": 0.875,
+            "endTime": 1.055,
+            "confidence": 0.8791876
+          },
+          {
+            "endTime": 1.175,
+            "confidence": 0.8549635,
+            "word": "牙",
+            "startTime": 1.055
+          },
+          {
+            "word": "割",
+            "startTime": 1.175,
+            "endTime": 1.375,
+            "confidence": 0.8251274
+          },
+          {
+            "endTime": 1.505,
+            "confidence": 0.7377744,
+            "word": "肉",
+            "startTime": 1.375
+          },
+          {
+            "word": "—",
+            "startTime": 1.505,
+            "endTime": 1.535,
+            "confidence": 0.3355238
+          },
+          {
+            "word": "—",
+            "startTime": 1.825,
+            "endTime": 1.855,
+            "confidence": 0.32367665
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

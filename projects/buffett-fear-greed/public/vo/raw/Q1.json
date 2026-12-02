@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -12,
+    "text_length": 10,
+    "task_id": "f86e6ec8-d388-483e-a3d2-bc2ba04d507c",
+    "audio_duration_seconds": 4.15,
+    "sentences": [
+      {
+        "text": "别人贪婪时，我恐惧；",
+        "startTime": 0.105,
+        "endTime": 3.645,
+        "words": [
+          {
+            "confidence": 0.91186965,
+            "word": "别",
+            "startTime": 0.105,
+            "endTime": 0.425
+          },
+          {
+            "word": "人",
+            "startTime": 0.425,
+            "endTime": 0.785,
+            "confidence": 0.91688097
+          },
+          {
+            "word": "贪",
+            "startTime": 0.785,
+            "endTime": 1.245,
+            "confidence": 0.88080287
+          },
+          {
+            "endTime": 1.485,
+            "confidence": 0.8528305,
+            "word": "婪",
+            "startTime": 1.245
+          },
+          {
+            "confidence": 0.93866086,
+            "word": "时，",
+            "startTime": 1.485,
+            "endTime": 2.125
+          },
+          {
+            "word": "我",
+            "startTime": 2.585,
+            "endTime": 2.925,
+            "confidence": 0.85411495
+          },
+          {
+            "word": "恐",
+            "startTime": 2.925,
+            "endTime": 3.305,
+            "confidence": 0.8658811
+          },
+          {
+            "endTime": 3.645,
+            "confidence": 0.72259307,
+            "word": "惧；",
+            "startTime": 3.305
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

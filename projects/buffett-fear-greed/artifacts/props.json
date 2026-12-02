@@ -1,0 +1,178 @@
+{
+ "vo": [
+  {
+   "id": "H1",
+   "file": "vo/H1.wav",
+   "start": 0.3158,
+   "duration": 1.791
+  },
+  {
+   "id": "H2",
+   "file": "vo/H2.wav",
+   "start": 2.5263,
+   "duration": 0.87
+  },
+  {
+   "id": "H3",
+   "file": "vo/H3.wav",
+   "start": 4.1053,
+   "duration": 2.284
+  },
+  {
+   "id": "Q1",
+   "file": "vo/Q1.wav",
+   "start": 7.5789,
+   "duration": 3.687
+  },
+  {
+   "id": "Q2",
+   "file": "vo/Q2.wav",
+   "start": 11.6842,
+   "duration": 3.175
+  },
+  {
+   "id": "A1",
+   "file": "vo/A1.wav",
+   "start": 15.4737,
+   "duration": 1.159
+  },
+  {
+   "id": "A2",
+   "file": "vo/A2.wav",
+   "start": 16.6737,
+   "duration": 2.45
+  },
+  {
+   "id": "A3",
+   "file": "vo/A3.wav",
+   "start": 19.5789,
+   "duration": 1.54
+  },
+  {
+   "id": "A4",
+   "file": "vo/A4.wav",
+   "start": 21.7895,
+   "duration": 1.95
+  },
+  {
+   "id": "A5",
+   "file": "vo/A5.wav",
+   "start": 24.0,
+   "duration": 2.29
+  },
+  {
+   "id": "A6",
+   "file": "vo/A6.wav",
+   "start": 27.1579,
+   "duration": 1.488
+  },
+  {
+   "id": "A7",
+   "file": "vo/A7.wav",
+   "start": 29.0526,
+   "duration": 2.263
+  },
+  {
+   "id": "A8",
+   "file": "vo/A8.wav",
+   "start": 31.5789,
+   "duration": 4.821
+  },
+  {
+   "id": "B1",
+   "file": "vo/B1.wav",
+   "start": 36.9474,
+   "duration": 1.033
+  },
+  {
+   "id": "B2",
+   "file": "vo/B2.wav",
+   "start": 38.2105,
+   "duration": 2.701
+  },
+  {
+   "id": "B3",
+   "file": "vo/B3.wav",
+   "start": 41.0526,
+   "duration": 2.795
+  },
+  {
+   "id": "C0",
+   "file": "vo/C0.wav",
+   "start": 44.2105,
+   "duration": 2.883
+  },
+  {
+   "id": "C1",
+   "file": "vo/C1.wav",
+   "start": 47.3684,
+   "duration": 3.077
+  },
+  {
+   "id": "C2",
+   "file": "vo/C2.wav",
+   "start": 51.1579,
+   "duration": 2.459
+  },
+  {
+   "id": "C3",
+   "file": "vo/C3.wav",
+   "start": 54.3158,
+   "duration": 4.53
+  },
+  {
+   "id": "D1",
+   "file": "vo/D1.wav",
+   "start": 59.6842,
+   "duration": 3.325
+  },
+  {
+   "id": "D2",
+   "file": "vo/D2.wav",
+   "start": 63.1579,
+   "duration": 2.823
+  },
+  {
+   "id": "D3",
+   "file": "vo/D3.wav",
+   "start": 66.3158,
+   "duration": 2.828
+  },
+  {
+   "id": "D4",
+   "file": "vo/D4.wav",
+   "start": 69.4737,
+   "duration": 3.033
+  },
+  {
+   "id": "D5",
+   "file": "vo/D5.wav",
+   "start": 72.6316,
+   "duration": 2.395
+  },
+  {
+   "id": "E1",
+   "file": "vo/E1.wav",
+   "start": 76.4211,
+   "duration": 1.218
+  },
+  {
+   "id": "E2",
+   "file": "vo/E2.wav",
+   "start": 78.3158,
+   "duration": 3.447
+  },
+  {
+   "id": "E3",
+   "file": "vo/E3.wav",
+   "start": 82.1053,
+   "duration": 1.01
+  }
+ ],
+ "musicFile": "music.wav",
+ "musicVolume": 0.62,
+ "duckTo": 0.3,
+ "sfxVolume": 0.55,
+ "voVolume": 1.0,
+ "showCaptions": true
+}

@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -5,
+    "text_length": 14,
+    "task_id": "1048ff33-3311-4719-9d2d-9ea5519a608a",
+    "audio_duration_seconds": 3.65,
+    "sentences": [
+      {
+        "text": "这句话，从来不只是关于股票。",
+        "startTime": 0.045,
+        "endTime": 3.385,
+        "words": [
+          {
+            "confidence": 0.8037855,
+            "word": "这",
+            "startTime": 0.045,
+            "endTime": 0.275
+          },
+          {
+            "word": "句",
+            "startTime": 0.275,
+            "endTime": 0.455,
+            "confidence": 0.81291693
+          },
+          {
+            "startTime": 0.455,
+            "endTime": 1.025,
+            "confidence": 0.91609836,
+            "word": "话，"
+          },
+          {
+            "word": "从",
+            "startTime": 1.385,
+            "endTime": 1.755,
+            "confidence": 0.9416593
+          },
+          {
+            "word": "来",
+            "startTime": 1.755,
+            "endTime": 2.025,
+            "confidence": 0.95439446
+          },
+          {
+            "word": "不",
+            "startTime": 2.025,
+            "endTime": 2.185,
+            "confidence": 0.9409951
+          },
+          {
+            "word": "只",
+            "startTime": 2.185,
+            "endTime": 2.365,
+            "confidence": 0.95301527
+          },
+          {
+            "word": "是",
+            "startTime": 2.365,
+            "endTime": 2.555,
+            "confidence": 0.9092942
+          },
+          {
+            "endTime": 2.735,
+            "confidence": 0.9367539,
+            "word": "关",
+            "startTime": 2.555
+          },
+          {
+            "word": "于",
+            "startTime": 2.735,
+            "endTime": 2.865,
+            "confidence": 0.9754049
+          },
+          {
+            "word": "股",
+            "startTime": 2.865,
+            "endTime": 3.035,
+            "confidence": 0.93646026
+          },
+          {
+            "word": "票。",
+            "startTime": 3.035,
+            "endTime": 3.385,
+            "confidence": 0.9086098
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

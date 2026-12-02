@@ -1,0 +1,126 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 20,
+    "task_id": "cc5ff27d-e265-4a97-b6c8-884398485a71",
+    "audio_duration_seconds": 5.06,
+    "sentences": [
+      {
+        "text": "别人贪婪，你更贪婪；",
+        "startTime": 0.085,
+        "endTime": 2.355,
+        "words": [
+          {
+            "word": "别",
+            "startTime": 0.085,
+            "endTime": 0.305,
+            "confidence": 0.90973693
+          },
+          {
+            "word": "人",
+            "startTime": 0.305,
+            "endTime": 0.505,
+            "confidence": 0.8958228
+          },
+          {
+            "word": "贪",
+            "startTime": 0.505,
+            "endTime": 0.725,
+            "confidence": 0.79394215
+          },
+          {
+            "word": "婪，",
+            "startTime": 0.725,
+            "endTime": 1.145,
+            "confidence": 0.9439614
+          },
+          {
+            "word": "你",
+            "startTime": 1.395,
+            "endTime": 1.635,
+            "confidence": 0.91652703
+          },
+          {
+            "startTime": 1.635,
+            "endTime": 1.865,
+            "confidence": 0.86211777,
+            "word": "更"
+          },
+          {
+            "word": "贪",
+            "startTime": 1.865,
+            "endTime": 2.055,
+            "confidence": 0.75451356
+          },
+          {
+            "confidence": 0.9415021,
+            "word": "婪；",
+            "startTime": 2.055,
+            "endTime": 2.355
+          }
+        ]
+      },
+      {
+        "text": "别人恐惧，你更恐惧。",
+        "startTime": 2.7000418,
+        "endTime": 4.6750417,
+        "words": [
+          {
+            "endTime": 2.8950417,
+            "confidence": 0.8873866,
+            "word": "别",
+            "startTime": 2.7000418
+          },
+          {
+            "word": "人",
+            "startTime": 2.8950417,
+            "endTime": 3.0150418,
+            "confidence": 0.9305941
+          },
+          {
+            "word": "恐",
+            "startTime": 3.0150418,
+            "endTime": 3.2750418,
+            "confidence": 0.9450729
+          },
+          {
+            "word": "惧，",
+            "startTime": 3.2750418,
+            "endTime": 3.5950418,
+            "confidence": 0.9219113
+          },
+          {
+            "endTime": 4.085042,
+            "confidence": 0.87682647,
+            "word": "你",
+            "startTime": 3.9250417
+          },
+          {
+            "word": "更",
+            "startTime": 4.085042,
+            "endTime": 4.2750416,
+            "confidence": 0.8371895
+          },
+          {
+            "word": "恐",
+            "startTime": 4.2750416,
+            "endTime": 4.495042,
+            "confidence": 0.8874915
+          },
+          {
+            "word": "惧。",
+            "startTime": 4.495042,
+            "endTime": 4.6750417,
+            "confidence": 0.94491774
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

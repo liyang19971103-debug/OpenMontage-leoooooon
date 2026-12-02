@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -8,
+    "text_length": 10,
+    "task_id": "f043d9e0-dd0c-4ee5-b836-412f8a488b39",
+    "audio_duration_seconds": 2.88,
+    "sentences": [
+      {
+        "text": "冷的时候，勇敢一点。",
+        "startTime": 0.065,
+        "endTime": 2.465,
+        "words": [
+          {
+            "word": "冷",
+            "startTime": 0.065,
+            "endTime": 0.385,
+            "confidence": 0.92777413
+          },
+          {
+            "word": "的",
+            "startTime": 0.385,
+            "endTime": 0.545,
+            "confidence": 0.872359
+          },
+          {
+            "confidence": 0.9362941,
+            "word": "时",
+            "startTime": 0.545,
+            "endTime": 0.765
+          },
+          {
+            "word": "候，",
+            "startTime": 0.765,
+            "endTime": 1.285,
+            "confidence": 0.90547436
+          },
+          {
+            "word": "勇",
+            "startTime": 1.715,
+            "endTime": 1.925,
+            "confidence": 0.80264634
+          },
+          {
+            "word": "敢",
+            "startTime": 1.925,
+            "endTime": 2.095,
+            "confidence": 0.91479504
+          },
+          {
+            "confidence": 0.8710176,
+            "word": "一",
+            "startTime": 2.095,
+            "endTime": 2.245
+          },
+          {
+            "endTime": 2.465,
+            "confidence": 0.98213327,
+            "word": "点。",
+            "startTime": 2.245
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

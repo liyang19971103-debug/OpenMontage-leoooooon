@@ -1,0 +1,167 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 3,
+    "text_length": 27,
+    "task_id": "6932b9ba-0675-4991-aec0-05ec01c1cf57",
+    "audio_duration_seconds": 4.92,
+    "sentences": [
+      {
+        "text": "而市场最热闹的时候，他攒着三千多亿美元现金，一动不动。",
+        "startTime": 0.125,
+        "endTime": 4.635,
+        "words": [
+          {
+            "confidence": 0.71699226,
+            "word": "而",
+            "startTime": 0.125,
+            "endTime": 0.175
+          },
+          {
+            "confidence": 0.82722074,
+            "word": "市",
+            "startTime": 0.175,
+            "endTime": 0.335
+          },
+          {
+            "word": "场",
+            "startTime": 0.335,
+            "endTime": 0.515,
+            "confidence": 0.8661139
+          },
+          {
+            "endTime": 0.745,
+            "confidence": 0.88771415,
+            "word": "最",
+            "startTime": 0.515
+          },
+          {
+            "word": "热",
+            "startTime": 0.745,
+            "endTime": 0.875,
+            "confidence": 0.872564
+          },
+          {
+            "word": "闹",
+            "startTime": 0.875,
+            "endTime": 0.985,
+            "confidence": 0.79948455
+          },
+          {
+            "endTime": 1.075,
+            "confidence": 0.9418975,
+            "word": "的",
+            "startTime": 0.985
+          },
+          {
+            "word": "时",
+            "startTime": 1.075,
+            "endTime": 1.225,
+            "confidence": 0.980557
+          },
+          {
+            "word": "候，",
+            "startTime": 1.225,
+            "endTime": 1.525,
+            "confidence": 0.79115
+          },
+          {
+            "confidence": 0.98209053,
+            "word": "他",
+            "startTime": 1.705,
+            "endTime": 1.865
+          },
+          {
+            "word": "攒",
+            "startTime": 1.865,
+            "endTime": 2.055,
+            "confidence": 0.7747628
+          },
+          {
+            "confidence": 0.80855244,
+            "word": "着",
+            "startTime": 2.055,
+            "endTime": 2.195
+          },
+          {
+            "word": "三",
+            "startTime": 2.195,
+            "endTime": 2.445,
+            "confidence": 0.83652925
+          },
+          {
+            "word": "千",
+            "startTime": 2.445,
+            "endTime": 2.675,
+            "confidence": 0.8620115
+          },
+          {
+            "endTime": 2.845,
+            "confidence": 0.9800644,
+            "word": "多",
+            "startTime": 2.675
+          },
+          {
+            "word": "亿",
+            "startTime": 2.845,
+            "endTime": 2.955,
+            "confidence": 0.9199724
+          },
+          {
+            "word": "美",
+            "startTime": 2.955,
+            "endTime": 3.085,
+            "confidence": 0.92222774
+          },
+          {
+            "endTime": 3.205,
+            "confidence": 0.981431,
+            "word": "元",
+            "startTime": 3.085
+          },
+          {
+            "word": "现",
+            "startTime": 3.205,
+            "endTime": 3.405,
+            "confidence": 0.97792846
+          },
+          {
+            "confidence": 0.9250187,
+            "word": "金，",
+            "startTime": 3.405,
+            "endTime": 3.685
+          },
+          {
+            "word": "一",
+            "startTime": 3.945,
+            "endTime": 4.115,
+            "confidence": 0.920991
+          },
+          {
+            "startTime": 4.115,
+            "endTime": 4.325,
+            "confidence": 0.9146455,
+            "word": "动"
+          },
+          {
+            "word": "不",
+            "startTime": 4.325,
+            "endTime": 4.445,
+            "confidence": 0.9563308
+          },
+          {
+            "word": "动。",
+            "startTime": 4.445,
+            "endTime": 4.635,
+            "confidence": 0.977372
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 15,
+    "task_id": "157fcc0b-ba1a-4cfc-97cc-7f9a15001163",
+    "audio_duration_seconds": 3.05,
+    "sentences": [
+      {
+        "text": "是因为跟着人群走，最有安全感。",
+        "startTime": 0.045,
+        "endTime": 2.785,
+        "words": [
+          {
+            "confidence": 0.9231892,
+            "word": "是",
+            "startTime": 0.045,
+            "endTime": 0.275
+          },
+          {
+            "word": "因",
+            "startTime": 0.275,
+            "endTime": 0.425,
+            "confidence": 0.946741
+          },
+          {
+            "word": "为",
+            "startTime": 0.425,
+            "endTime": 0.595,
+            "confidence": 0.974695
+          },
+          {
+            "endTime": 0.755,
+            "confidence": 0.8940888,
+            "word": "跟",
+            "startTime": 0.595
+          },
+          {
+            "word": "着",
+            "startTime": 0.755,
+            "endTime": 0.875,
+            "confidence": 0.9087822
+          },
+          {
+            "word": "人",
+            "startTime": 0.875,
+            "endTime": 1.045,
+            "confidence": 0.91063344
+          },
+          {
+            "word": "群",
+            "startTime": 1.045,
+            "endTime": 1.295,
+            "confidence": 0.9458434
+          },
+          {
+            "word": "走，",
+            "startTime": 1.295,
+            "endTime": 1.685,
+            "confidence": 0.9092621
+          },
+          {
+            "word": "最",
+            "startTime": 1.755,
+            "endTime": 1.925,
+            "confidence": 0.8679701
+          },
+          {
+            "startTime": 1.925,
+            "endTime": 2.005,
+            "confidence": 0.8872193,
+            "word": "有"
+          },
+          {
+            "endTime": 2.205,
+            "confidence": 0.92308795,
+            "word": "安",
+            "startTime": 2.005
+          },
+          {
+            "confidence": 0.9689088,
+            "word": "全",
+            "startTime": 2.205,
+            "endTime": 2.465
+          },
+          {
+            "startTime": 2.465,
+            "endTime": 2.785,
+            "confidence": 0.956604,
+            "word": "感。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

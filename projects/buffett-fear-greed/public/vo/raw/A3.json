@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 8,
+    "text_length": 12,
+    "task_id": "f96044c6-9094-41e0-9366-3dfc2faeada3",
+    "audio_duration_seconds": 1.92,
+    "sentences": [
+      {
+        "text": "等你终于忍不住冲进去——",
+        "startTime": 0,
+        "endTime": 1.755,
+        "words": [
+          {
+            "confidence": 0.9012759,
+            "word": "等",
+            "startTime": 0,
+            "endTime": 0.135
+          },
+          {
+            "word": "你",
+            "startTime": 0.135,
+            "endTime": 0.285,
+            "confidence": 0.94618994
+          },
+          {
+            "word": "终",
+            "startTime": 0.285,
+            "endTime": 0.475,
+            "confidence": 0.9260365
+          },
+          {
+            "confidence": 0.8894274,
+            "word": "于",
+            "startTime": 0.475,
+            "endTime": 0.575
+          },
+          {
+            "word": "忍",
+            "startTime": 0.575,
+            "endTime": 0.725,
+            "confidence": 0.8782169
+          },
+          {
+            "confidence": 0.92737204,
+            "word": "不",
+            "startTime": 0.725,
+            "endTime": 0.805
+          },
+          {
+            "word": "住",
+            "startTime": 0.805,
+            "endTime": 0.915,
+            "confidence": 0.9396225
+          },
+          {
+            "word": "冲",
+            "startTime": 0.915,
+            "endTime": 1.145,
+            "confidence": 0.9191382
+          },
+          {
+            "word": "进",
+            "startTime": 1.145,
+            "endTime": 1.305,
+            "confidence": 0.91374767
+          },
+          {
+            "word": "去",
+            "startTime": 1.305,
+            "endTime": 1.485,
+            "confidence": 0.88738334
+          },
+          {
+            "confidence": 0.3357766,
+            "word": "—",
+            "startTime": 1.485,
+            "endTime": 1.515
+          },
+          {
+            "word": "—",
+            "startTime": 1.725,
+            "endTime": 1.755,
+            "confidence": 0.32331136
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

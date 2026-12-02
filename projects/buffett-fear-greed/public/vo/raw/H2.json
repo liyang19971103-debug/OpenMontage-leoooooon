@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 7,
+    "task_id": "fb713f97-709d-4cc0-bc70-a0935e891acb",
+    "audio_duration_seconds": 1.27,
+    "sentences": [
+      {
+        "text": "他留下一句话，",
+        "startTime": 0,
+        "endTime": 0.835,
+        "words": [
+          {
+            "word": "他",
+            "startTime": 0,
+            "endTime": 0.145,
+            "confidence": 0.9540041
+          },
+          {
+            "word": "留",
+            "startTime": 0.145,
+            "endTime": 0.235,
+            "confidence": 0.9480563
+          },
+          {
+            "confidence": 0.9736958,
+            "word": "下",
+            "startTime": 0.235,
+            "endTime": 0.395
+          },
+          {
+            "confidence": 0.8825061,
+            "word": "一",
+            "startTime": 0.395,
+            "endTime": 0.495
+          },
+          {
+            "word": "句",
+            "startTime": 0.495,
+            "endTime": 0.635,
+            "confidence": 0.87742305
+          },
+          {
+            "word": "话，",
+            "startTime": 0.635,
+            "endTime": 0.835,
+            "confidence": 0.961722
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

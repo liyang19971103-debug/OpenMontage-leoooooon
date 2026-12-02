@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -5,
+    "text_length": 9,
+    "task_id": "fd898008-0d1b-4102-9382-768468ec8a58",
+    "audio_duration_seconds": 2.18,
+    "sentences": [
+      {
+        "text": "刚好，站在了山顶。",
+        "startTime": 0.075,
+        "endTime": 1.825,
+        "words": [
+          {
+            "word": "刚",
+            "startTime": 0.075,
+            "endTime": 0.245,
+            "confidence": 0.91023487
+          },
+          {
+            "confidence": 0.975013,
+            "word": "好，",
+            "startTime": 0.245,
+            "endTime": 0.675
+          },
+          {
+            "word": "站",
+            "startTime": 0.965,
+            "endTime": 1.145,
+            "confidence": 0.9042317
+          },
+          {
+            "word": "在",
+            "startTime": 1.145,
+            "endTime": 1.295,
+            "confidence": 0.9743581
+          },
+          {
+            "word": "了",
+            "startTime": 1.295,
+            "endTime": 1.365,
+            "confidence": 0.93726766
+          },
+          {
+            "endTime": 1.565,
+            "confidence": 0.87043744,
+            "word": "山",
+            "startTime": 1.365
+          },
+          {
+            "word": "顶。",
+            "startTime": 1.565,
+            "endTime": 1.825,
+            "confidence": 0.86813635
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

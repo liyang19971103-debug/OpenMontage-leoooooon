@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -8,
+    "text_length": 10,
+    "task_id": "7d93469b-3556-4515-bea9-1d4841bb23a5",
+    "audio_duration_seconds": 3.31,
+    "sentences": [
+      {
+        "text": "热的时候，冷静一点。",
+        "startTime": 0.175,
+        "endTime": 2.885,
+        "words": [
+          {
+            "word": "热",
+            "startTime": 0.175,
+            "endTime": 0.425,
+            "confidence": 0.85525554
+          },
+          {
+            "confidence": 0.7794633,
+            "word": "的",
+            "startTime": 0.425,
+            "endTime": 0.575
+          },
+          {
+            "confidence": 0.93017185,
+            "word": "时",
+            "startTime": 0.575,
+            "endTime": 0.795
+          },
+          {
+            "word": "候，",
+            "startTime": 0.795,
+            "endTime": 1.345,
+            "confidence": 0.9101884
+          },
+          {
+            "confidence": 0.9281313,
+            "word": "冷",
+            "startTime": 1.685,
+            "endTime": 2.035
+          },
+          {
+            "word": "静",
+            "startTime": 2.035,
+            "endTime": 2.315,
+            "confidence": 0.6820061
+          },
+          {
+            "endTime": 2.515,
+            "confidence": 0.7839147,
+            "word": "一",
+            "startTime": 2.315
+          },
+          {
+            "word": "点。",
+            "startTime": 2.515,
+            "endTime": 2.885,
+            "confidence": 0.97869015
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

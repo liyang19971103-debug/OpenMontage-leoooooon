@@ -1,0 +1,53 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 6,
+    "task_id": "20e9b790-df02-478c-8755-eaf74b2ab10c",
+    "audio_duration_seconds": 1.27,
+    "sentences": [
+      {
+        "text": "怎么个反法？",
+        "startTime": 0.065,
+        "endTime": 0.865,
+        "words": [
+          {
+            "endTime": 0.195,
+            "confidence": 0.90722144,
+            "word": "怎",
+            "startTime": 0.065
+          },
+          {
+            "word": "么",
+            "startTime": 0.195,
+            "endTime": 0.275,
+            "confidence": 0.9806114
+          },
+          {
+            "word": "个",
+            "startTime": 0.275,
+            "endTime": 0.375,
+            "confidence": 0.9351394
+          },
+          {
+            "word": "反",
+            "startTime": 0.375,
+            "endTime": 0.585,
+            "confidence": 0.86414313
+          },
+          {
+            "word": "法？",
+            "startTime": 0.585,
+            "endTime": 0.865,
+            "confidence": 0.965379
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

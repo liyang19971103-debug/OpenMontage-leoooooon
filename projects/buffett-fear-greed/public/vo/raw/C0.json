@@ -1,0 +1,107 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 16,
+    "task_id": "53893766-1090-41b3-a517-2be897215ce1",
+    "audio_duration_seconds": 3.26,
+    "sentences": [
+      {
+        "text": "而巴菲特，一辈子都在逆着人群走。",
+        "startTime": 0.175,
+        "endTime": 2.955,
+        "words": [
+          {
+            "startTime": 0.175,
+            "endTime": 0.285,
+            "confidence": 0.5072935,
+            "word": "而"
+          },
+          {
+            "word": "巴",
+            "startTime": 0.285,
+            "endTime": 0.485,
+            "confidence": 0.7527942
+          },
+          {
+            "word": "菲",
+            "startTime": 0.485,
+            "endTime": 0.645,
+            "confidence": 0.78169215
+          },
+          {
+            "endTime": 1.005,
+            "confidence": 0.9701839,
+            "word": "特，",
+            "startTime": 0.645
+          },
+          {
+            "startTime": 1.215,
+            "endTime": 1.325,
+            "confidence": 0.90558827,
+            "word": "一"
+          },
+          {
+            "endTime": 1.575,
+            "confidence": 0.9587074,
+            "word": "辈",
+            "startTime": 1.325
+          },
+          {
+            "confidence": 0.86159956,
+            "word": "子",
+            "startTime": 1.575,
+            "endTime": 1.765
+          },
+          {
+            "word": "都",
+            "startTime": 1.765,
+            "endTime": 1.915,
+            "confidence": 0.9098109
+          },
+          {
+            "word": "在",
+            "startTime": 1.915,
+            "endTime": 2.085,
+            "confidence": 0.9656819
+          },
+          {
+            "endTime": 2.275,
+            "confidence": 0.90445215,
+            "word": "逆",
+            "startTime": 2.085
+          },
+          {
+            "word": "着",
+            "startTime": 2.275,
+            "endTime": 2.385,
+            "confidence": 0.83422637
+          },
+          {
+            "endTime": 2.525,
+            "confidence": 0.8921584,
+            "word": "人",
+            "startTime": 2.385
+          },
+          {
+            "word": "群",
+            "startTime": 2.525,
+            "endTime": 2.735,
+            "confidence": 0.9014354
+          },
+          {
+            "endTime": 2.955,
+            "confidence": 0.8724925,
+            "word": "走。",
+            "startTime": 2.735
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

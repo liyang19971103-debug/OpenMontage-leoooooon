@@ -1,0 +1,131 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -3,
+    "text_length": 20,
+    "task_id": "6d988fc9-394f-4622-8688-cf0dc27f5d54",
+    "audio_duration_seconds": 3.79,
+    "sentences": [
+      {
+        "text": "但下一次，当所有人都往一个方向跑的时候，",
+        "startTime": 0.075,
+        "endTime": 3.515,
+        "words": [
+          {
+            "word": "但",
+            "startTime": 0.075,
+            "endTime": 0.185,
+            "confidence": 0.7512386
+          },
+          {
+            "word": "下",
+            "startTime": 0.185,
+            "endTime": 0.495,
+            "confidence": 0.7467956
+          },
+          {
+            "startTime": 0.495,
+            "endTime": 0.605,
+            "confidence": 0.839967,
+            "word": "一"
+          },
+          {
+            "word": "次，",
+            "startTime": 0.605,
+            "endTime": 0.965,
+            "confidence": 0.9523386
+          },
+          {
+            "startTime": 1.225,
+            "endTime": 1.385,
+            "confidence": 0.89227855,
+            "word": "当"
+          },
+          {
+            "word": "所",
+            "startTime": 1.385,
+            "endTime": 1.625,
+            "confidence": 0.9183881
+          },
+          {
+            "endTime": 1.755,
+            "confidence": 0.9745425,
+            "word": "有",
+            "startTime": 1.625
+          },
+          {
+            "startTime": 1.755,
+            "endTime": 1.905,
+            "confidence": 0.9523535,
+            "word": "人"
+          },
+          {
+            "word": "都",
+            "startTime": 1.905,
+            "endTime": 2.055,
+            "confidence": 0.8884918
+          },
+          {
+            "word": "往",
+            "startTime": 2.055,
+            "endTime": 2.175,
+            "confidence": 0.9026296
+          },
+          {
+            "word": "一",
+            "startTime": 2.175,
+            "endTime": 2.315,
+            "confidence": 0.8799858
+          },
+          {
+            "word": "个",
+            "startTime": 2.315,
+            "endTime": 2.415,
+            "confidence": 0.979375
+          },
+          {
+            "startTime": 2.415,
+            "endTime": 2.555,
+            "confidence": 0.8794025,
+            "word": "方"
+          },
+          {
+            "word": "向",
+            "startTime": 2.555,
+            "endTime": 2.745,
+            "confidence": 0.9472142
+          },
+          {
+            "word": "跑",
+            "startTime": 2.745,
+            "endTime": 2.965,
+            "confidence": 0.9469419
+          },
+          {
+            "word": "的",
+            "startTime": 2.965,
+            "endTime": 3.065,
+            "confidence": 0.8514066
+          },
+          {
+            "word": "时",
+            "startTime": 3.065,
+            "endTime": 3.215,
+            "confidence": 0.9372219
+          },
+          {
+            "endTime": 3.515,
+            "confidence": 0.74999344,
+            "word": "候，",
+            "startTime": 3.215
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

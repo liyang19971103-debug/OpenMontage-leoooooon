@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": -10,
+    "text_length": 7,
+    "task_id": "eb366f06-b38e-4940-b14d-8a60edc1353e",
+    "audio_duration_seconds": 1.39,
+    "sentences": [
+      {
+        "text": "想想他这句话。",
+        "startTime": 0.045,
+        "endTime": 1.025,
+        "words": [
+          {
+            "word": "想",
+            "startTime": 0.045,
+            "endTime": 0.205,
+            "confidence": 0.8306655
+          },
+          {
+            "word": "想",
+            "startTime": 0.205,
+            "endTime": 0.375,
+            "confidence": 0.8335083
+          },
+          {
+            "endTime": 0.505,
+            "confidence": 0.9354481,
+            "word": "他",
+            "startTime": 0.375
+          },
+          {
+            "endTime": 0.635,
+            "confidence": 0.9780031,
+            "word": "这",
+            "startTime": 0.505
+          },
+          {
+            "word": "句",
+            "startTime": 0.635,
+            "endTime": 0.755,
+            "confidence": 0.97300655
+          },
+          {
+            "confidence": 0.91548854,
+            "word": "话。",
+            "startTime": 0.755,
+            "endTime": 1.025
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

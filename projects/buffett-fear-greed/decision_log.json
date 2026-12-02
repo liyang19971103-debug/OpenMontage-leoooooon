@@ -1,0 +1,242 @@
+{
+  "version": "1.0",
+  "project_id": "buffett-fear-greed",
+  "decisions": [
+    {
+      "decision_id": "d-000",
+      "stage": "proposal",
+      "category": "approval_policy",
+      "subject": "Run approval policy",
+      "options_considered": [
+        {
+          "option_id": "full_run_preauthorized",
+          "label": "User pre-authorized the full run up to render-ready",
+          "score": 1.0,
+          "reason": "User: \u4e2d\u95f4\u6211\u4e0d\u4f1a\u505a\u4efb\u4f55\u51b3\u7b56\u53c2\u4e0e\uff0c\u6211\u76f8\u4fe1\u4f60\uff0c\u8ba1\u5212\u4e5f\u7531\u4f60\u81ea\u5df1\u51fa\uff0c\u76f4\u5230\u505a\u5230\u9700\u8981\u6e32\u67d3\u90a3\u4e00\u6b65"
+        },
+        {
+          "option_id": "gate_each_stage",
+          "label": "Stop at every gate",
+          "score": 0.0,
+          "reason": "default",
+          "rejected_because": "User explicitly waived intermediate decisions"
+        }
+      ],
+      "selected": "full_run_preauthorized",
+      "reason": "Explicit full-run delegation; the final render is done by the user locally.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    },
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Production pipeline",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation (motion-graphics first)",
+          "score": 0.95,
+          "reason": "Pure motion design + VO + music; no footage of a real person needed"
+        },
+        {
+          "option_id": "documentary-montage",
+          "label": "documentary-montage (archive footage)",
+          "score": 0.3,
+          "reason": "",
+          "rejected_because": "Real footage of Buffett would need licensing and likeness care; motion design reads more premium here"
+        },
+        {
+          "option_id": "animated-explainer",
+          "label": "animated-explainer (templated)",
+          "score": 0.4,
+          "reason": "",
+          "rejected_because": "Stock scene types look generic; brief demands very high aesthetics"
+        }
+      ],
+      "selected": "animation",
+      "reason": "Tribute + idea piece; abstract dots/lines carry the logic without imitating a real person.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion (React, frame-exact)",
+          "score": 0.9,
+          "reason": "Same stack as the previous project; per-frame canvas + word-timed type; user renders locally with render.py"
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames (HTML/GSAP)",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "Good for GSAP-style motion, but the previous project and the user's local setup are proven on Remotion"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg stills + Ken Burns",
+          "score": 0.1,
+          "reason": "",
+          "rejected_because": "Cannot do beat-locked micro-animation"
+        }
+      ],
+      "selected": "remotion",
+      "reason": "Frame-exact sync with the 95 BPM grid and Doubao word timestamps; proven local render path.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier (hand-authored scenes)",
+          "score": 0.95,
+          "reason": "Hero piece, very high aesthetic bar"
+        },
+        {
+          "option_id": "templated",
+          "label": "Templated cut.type scenes",
+          "score": 0.2,
+          "reason": "",
+          "rejected_because": "Generic look"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "Bespoke scenes adapted from the \u7d20\u6750\u5e93 references (see art-direction.md).",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narration TTS provider",
+      "options_considered": [
+        {
+          "option_id": "doubao_tts_3",
+          "label": "Doubao Seed-TTS 3.0 \u00b7 multi_female_vv_v3_uranus_bigtts",
+          "score": 0.9,
+          "reason": "Connected in this session; warm, conversational Mandarin; word timestamps"
+        },
+        {
+          "option_id": "doubao_xiaohe",
+          "label": "Doubao 3.0 \u00b7 Xiaohe (Taiwan accent)",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "Accent less neutral for a mainland audience"
+        },
+        {
+          "option_id": "male_voice",
+          "label": "A male 3.0 voice",
+          "score": 0.0,
+          "reason": "",
+          "rejected_because": "No other 3.0 voice IDs were accepted by the account (403 resource mismatch) and the voice list docs host was unreachable"
+        }
+      ],
+      "selected": "doubao_tts_3",
+      "reason": "Warm female narrator fits \u751f\u6d3b\u60c5\u611f; timestamps let words land exactly on screen.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.75
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Music",
+      "options_considered": [
+        {
+          "option_id": "synth_95",
+          "label": "Code-synthesized 95 BPM lo-fi / neo-soul score (numpy)",
+          "score": 0.8,
+          "reason": "Beat grid identical to picture; no licensing; sections follow the story"
+        },
+        {
+          "option_id": "library_track",
+          "label": "A track from music_library/",
+          "score": 0.0,
+          "reason": "",
+          "rejected_because": "music_library/ is empty in this checkout"
+        },
+        {
+          "option_id": "ai_music",
+          "label": "AI music generation",
+          "score": 0.0,
+          "reason": "",
+          "rejected_because": "No music provider configured in this session"
+        }
+      ],
+      "selected": "synth_95",
+      "reason": "Swap-ready: props.musicFile can point at any 95 BPM track if the user prefers a produced song.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.7
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Hook (0\u20134 s)",
+      "options_considered": [
+        {
+          "option_id": "news_flatline",
+          "label": "ECG/market pulse flatlines + \u7a81\u53d1 chyron \u00b7 \u4eca\u5929\uff0c\u5df4\u83f2\u7279\u8d70\u4e86\u3002\u2192 \u4ed6\u7559\u4e0b\u4e00\u53e5\u8bdd\uff0c\u5927\u591a\u6570\u4eba\uff0c\u4e00\u8f88\u5b50\u90fd\u505a\u53cd\u4e86\u3002",
+          "score": 0.9,
+          "reason": "News (user asked to open with it) + conflict (\u505a\u53cd\u4e86) + curiosity (\u54ea\u53e5\u8bdd\uff1f)"
+        },
+        {
+          "option_id": "quote_first",
+          "label": "Open on the quote",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "Quote alone has no conflict; the news is the reason to stop scrolling today"
+        }
+      ],
+      "selected": "news_flatline",
+      "reason": "Plays the news literally in the first 2 s and opens a loop that the quote closes at 7.6 s.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "scene_plan",
+      "category": "playbook_selection",
+      "subject": "Look",
+      "options_considered": [
+        {
+          "option_id": "dark_line",
+          "label": "\u7d20\u6750\u5e93 reference:firewater-dark-line-style \u2014 warm near-black, warm-white lines, old gold; \u6da8\u7ea2\u8dcc\u7eff",
+          "score": 0.9,
+          "reason": "Memorial tone + premium; colour carries the meaning (red=greed, green=fear, gold=Buffett)"
+        },
+        {
+          "option_id": "neon_hud",
+          "label": "Neon HUD/tech",
+          "score": 0.2,
+          "reason": "",
+          "rejected_because": "Wrong emotional register for a tribute"
+        }
+      ],
+      "selected": "dark_line",
+      "reason": "Calm, elegant, readable; one colour system for the whole argument.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    }
+  ]
+}

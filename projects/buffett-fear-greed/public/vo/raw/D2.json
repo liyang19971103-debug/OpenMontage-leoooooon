@@ -1,0 +1,107 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_female_vv_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 16,
+    "task_id": "02c32c94-91a9-433c-984e-129a55f1bcc4",
+    "audio_duration_seconds": 3.07,
+    "sentences": [
+      {
+        "text": "大家都挤向同一条路时，先停一停；",
+        "startTime": 0.055,
+        "endTime": 2.625,
+        "words": [
+          {
+            "word": "大",
+            "startTime": 0.055,
+            "endTime": 0.175,
+            "confidence": 0.94277877
+          },
+          {
+            "word": "家",
+            "startTime": 0.175,
+            "endTime": 0.355,
+            "confidence": 0.9860965
+          },
+          {
+            "confidence": 0.8666675,
+            "word": "都",
+            "startTime": 0.355,
+            "endTime": 0.475
+          },
+          {
+            "word": "挤",
+            "startTime": 0.475,
+            "endTime": 0.675,
+            "confidence": 0.92288333
+          },
+          {
+            "confidence": 0.7847862,
+            "word": "向",
+            "startTime": 0.675,
+            "endTime": 0.865
+          },
+          {
+            "word": "同",
+            "startTime": 0.865,
+            "endTime": 1.075,
+            "confidence": 0.97916335
+          },
+          {
+            "word": "一",
+            "startTime": 1.075,
+            "endTime": 1.155,
+            "confidence": 0.91061014
+          },
+          {
+            "word": "条",
+            "startTime": 1.155,
+            "endTime": 1.335,
+            "confidence": 0.97717875
+          },
+          {
+            "word": "路",
+            "startTime": 1.335,
+            "endTime": 1.465,
+            "confidence": 0.97116417
+          },
+          {
+            "word": "时，",
+            "startTime": 1.465,
+            "endTime": 1.815,
+            "confidence": 0.9601991
+          },
+          {
+            "word": "先",
+            "startTime": 1.905,
+            "endTime": 2.095,
+            "confidence": 0.9443822
+          },
+          {
+            "word": "停",
+            "startTime": 2.095,
+            "endTime": 2.265,
+            "confidence": 0.92562795
+          },
+          {
+            "word": "一",
+            "startTime": 2.265,
+            "endTime": 2.365,
+            "confidence": 0.8820887
+          },
+          {
+            "word": "停；",
+            "startTime": 2.365,
+            "endTime": 2.625,
+            "confidence": 0.94883823
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
