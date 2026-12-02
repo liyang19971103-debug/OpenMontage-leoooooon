@@ -1,0 +1,217 @@
+{
+  "version": "1.0",
+  "project_id": "buffett-fear-greed",
+  "pipeline_type": "animation",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-12-02T01:47:33.546100+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "music",
+          "type": "music",
+          "path": "projects/buffett-fear-greed/public/music.wav",
+          "source_tool": "music/synth_music.py",
+          "scene_id": "all"
+        },
+        {
+          "id": "sfx",
+          "type": "sfx",
+          "path": "projects/buffett-fear-greed/public/sfx.wav",
+          "source_tool": "music/synth_music.py",
+          "scene_id": "all"
+        },
+        {
+          "id": "vo_H1",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/H1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s01_news"
+        },
+        {
+          "id": "vo_H2",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/H2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s01_news"
+        },
+        {
+          "id": "vo_Q",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/Q.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s02_quote"
+        },
+        {
+          "id": "vo_A0",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A0.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s02_quote"
+        },
+        {
+          "id": "vo_A2",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_market"
+        },
+        {
+          "id": "vo_A3",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A3.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_market"
+        },
+        {
+          "id": "vo_A4",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A4.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_market"
+        },
+        {
+          "id": "vo_A5",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A5.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_market"
+        },
+        {
+          "id": "vo_A6",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A6.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_market"
+        },
+        {
+          "id": "vo_A7",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A7.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s03_market"
+        },
+        {
+          "id": "vo_A8",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/A8.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s04_mirror"
+        },
+        {
+          "id": "vo_B1",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/B1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s05_crowd"
+        },
+        {
+          "id": "vo_B2",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/B2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s05_crowd"
+        },
+        {
+          "id": "vo_B3",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/B3.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s05_crowd"
+        },
+        {
+          "id": "vo_C0",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/C0.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s06_buffett"
+        },
+        {
+          "id": "vo_C1",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/C1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s06_buffett"
+        },
+        {
+          "id": "vo_C2",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/C2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s06_buffett"
+        },
+        {
+          "id": "vo_C3",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/C3.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s06_buffett"
+        },
+        {
+          "id": "vo_D1",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/D1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s07_life"
+        },
+        {
+          "id": "vo_D2",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/D2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s07_life"
+        },
+        {
+          "id": "vo_D3",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/D3.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s07_life"
+        },
+        {
+          "id": "vo_D4",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/D4.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s07_life"
+        },
+        {
+          "id": "vo_D5",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/D5.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s07_life"
+        },
+        {
+          "id": "vo_E1",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/E1.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s08_tribute"
+        },
+        {
+          "id": "vo_E2",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/E2.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s08_tribute"
+        },
+        {
+          "id": "vo_E3",
+          "type": "narration",
+          "path": "projects/buffett-fear-greed/public/vo/E3.wav",
+          "source_tool": "doubao_tts",
+          "scene_id": "s08_tribute"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "approval_basis": "user pre-authorized full run (d-000)"
+  }
+}

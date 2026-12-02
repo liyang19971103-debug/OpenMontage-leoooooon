@@ -1,6 +1,6 @@
-# 《别人恐惧时，我贪婪》— 致敬巴菲特 · 1920×1080 · 30 fps · ≈91 s · Remotion atelier
+# 《别人恐惧时，我贪婪》— 致敬巴菲特 · 1920×1080 · 30 fps · ≈75 s · Remotion atelier
 
-Status: **render-ready**. Narration (28 Doubao 3.0 lines, voice `multi_female_vv_v3_uranus_bigtts`), score, SFX, fonts and
+Status: **render-ready**. Narration (26 Doubao 3.0 lines, voice `multi_female_vv_v3_uranus_bigtts`), score, SFX, fonts and
 props are all in the repo. Nothing has to be generated before rendering.
 
 ## Render on your machine (from the repo root)

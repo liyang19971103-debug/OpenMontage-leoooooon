@@ -198,7 +198,7 @@ export const S06Buffett: React.FC<{ at: number }> = ({ at }) => {
       {cashIn > 0 && (
         <>
           <Mono style={{ position: "absolute", left: 170, top: 250, color: C.red, opacity: pb(F, hotAt, hotAt + 0.6) }}>市 场 · 最 热 闹 的 时 候</Mono>
-          <div style={{ position: "absolute", left: 1010, width: 760, top: 250, textAlign: "center", opacity: cashIn }}>
+          <div style={{ position: "absolute", left: 1010, width: 760, top: 250, textAlign: "center", opacity: pb(F, cAt - 0.5, cAt) }}>
             <Mono style={{ color: C.gold }}>伯 克 希 尔 · 现 金 储 备</Mono>
             <div style={{ fontFamily: SERIF, fontWeight: 900, fontSize: 168, color: C.gold, letterSpacing: 4, marginTop: 10, fontVariantNumeric: "tabular-nums", textShadow: `0 0 ${20 + 30 * plus}px rgba(210,170,95,0.35)` }}>
               {count.toLocaleString("en-US")}

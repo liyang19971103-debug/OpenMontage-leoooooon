@@ -25,7 +25,7 @@ const lanePos = (lane: typeof LANE_L, s: number, u: number) => {
 };
 
 // ── part D: hot / cold dial (素材库 reference:firewater-tether — slow pull, quick snap back, slight overshoot)
-const spring = (t: number) => (t <= 0 ? 1 : Math.exp(-5 * t) * Math.cos(9 * t));
+const spring = (t: number) => (t <= 0 ? 1 : Math.exp(-7 * t) * Math.cos(7.5 * t));
 const needleAngle = (Fb: number, start: number, release: number, target: number) => {
   if (Fb < start) return 0;
   if (Fb < release) return target * ease.soft(clamp((Fb - start) / Math.max(0.5, release - start - 0.3)));
@@ -38,7 +38,7 @@ export const S07Life: React.FC<{ at: number }> = ({ at }) => {
 
   // ── A
   const aOut = pb(F, 99.5, 100.2, ease.in);
-  const stock = pb(F, 94.6, 95.3);
+  const stock = pb(F, 94, 94.6);
   // ── B/C
   const road = Math.min(pb(F, 99.8, 100.6), 1 - pb(F, 109.4, 110, ease.in));
   const freezeAt = wb("D3", "不敢动");

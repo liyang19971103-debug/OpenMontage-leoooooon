@@ -1,7 +1,7 @@
 # Art Direction — 《别人恐惧时，我贪婪》致敬巴菲特
 
 ## Design read
-Landscape 1920×1080, 30 fps, ≈91 s. A gentle, premium tribute that turns one famous sentence into something the viewer
+Landscape 1920×1080, 30 fps, ≈75 s. Opening (0–9.5 s) in real beats; everything after it is choreographed in design beats and time-warped 1.15× (timeline.warp → lib/core.tsx designF), music stays at 95 BPM. Scene times in the table below are design-time (pre-warp). A gentle, premium tribute that turns one famous sentence into something the viewer
 recognises in their own life. Not a finance lecture: **生活情感**, second person (你), warm female narrator, lo-fi groove at 95 BPM.
 Every cut, word slam, pulse and SFX lands on the beat grid or on the exact frame the word is spoken (Doubao word timestamps).
 
