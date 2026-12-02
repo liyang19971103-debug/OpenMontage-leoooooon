@@ -1,0 +1,157 @@
+{
+  "version": "1.0",
+  "project_id": "human-ai-desire",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Production pipeline",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation",
+          "score": 0.95,
+          "reason": "纯代码动效、律动优先"
+        },
+        {
+          "option_id": "cinematic",
+          "label": "cinematic",
+          "score": 0.3,
+          "reason": "依赖 AI 视频生成",
+          "rejected_because": "本环境无视频生成 API key，且用户希望复用素材库技法、本地渲染"
+        }
+      ],
+      "selected": "animation",
+      "reason": "与《温差》同一路线：Remotion Atelier 纯代码",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition render runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.95,
+          "reason": "已安装；逐帧确定性 WebGL/Canvas；用户本地已有渲染流程"
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.0,
+          "reason": "GSAP 动效强",
+          "rejected_because": "runtime not available on this machine（npm 包不可解析，与上个项目一致）"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.1,
+          "reason": "只能拼接",
+          "rejected_because": "无法渲染程序化动效"
+        }
+      ],
+      "selected": "remotion",
+      "reason": "唯一可用且满足动效要求的运行时",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Composition authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier",
+          "score": 0.95,
+          "reason": "爆款短片=hero work，需独特视觉"
+        },
+        {
+          "option_id": "templated",
+          "label": "Templated",
+          "score": 0.2,
+          "reason": "快",
+          "rejected_because": "stock scene 千篇一律，达不到炫酷要求"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "手写 12 个场景，素材库技法逐条移植为确定性代码",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Soundtrack",
+      "options_considered": [
+        {
+          "option_id": "procedural",
+          "label": "程序化原创合成（numpy）",
+          "score": 0.85,
+          "reason": "零版权风险；节拍网格=动画网格，100% 卡点；可导出逐帧包络驱动画面"
+        },
+        {
+          "option_id": "music_library",
+          "label": "music_library/",
+          "score": 0.0,
+          "reason": "",
+          "rejected_because": "目录不存在"
+        },
+        {
+          "option_id": "api",
+          "label": "ElevenLabs/Suno 等生成",
+          "score": 0.0,
+          "reason": "",
+          "rejected_because": "本环境无 API key"
+        },
+        {
+          "option_id": "pixabay",
+          "label": "Pixabay 曲库",
+          "score": 0.4,
+          "reason": "音色更成熟",
+          "rejected_because": "需要人工下载且节拍需重新对齐，用户不参与中间决策"
+        }
+      ],
+      "selected": "procedural",
+      "reason": "律动感要求“动效跟着音乐”，程序化配乐让每个冲击都落在真实鼓点上",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.75
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "script",
+      "category": "voice_selection",
+      "subject": "Voice-over",
+      "options_considered": [
+        {
+          "option_id": "none",
+          "label": "无旁白，文字快闪",
+          "score": 0.8,
+          "reason": "科技律动类爆款常见形式，信息完全由大字承载"
+        },
+        {
+          "option_id": "tts",
+          "label": "豆包 TTS 旁白",
+          "score": 0.5,
+          "reason": "上个项目用过",
+          "rejected_because": "本环境无 key；且 46s 快切节奏下旁白会与鼓点抢拍"
+        }
+      ],
+      "selected": "none",
+      "reason": "每屏 ≤10 字，3 秒内可读完，逻辑链完整",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    }
+  ]
+}

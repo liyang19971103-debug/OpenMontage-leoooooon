@@ -25,20 +25,29 @@ output/
 pipeline/
 tests/qa/output/
 
-# Project workspaces (generated assets, renders — keep 《温差》 tracked)
+# Project workspaces (generated assets, renders — track all 9 curated projects, ignore large video renders)
 projects/*
 !projects/《温差》/
 !projects/insomnia-paradox/
 !projects/the-tag/
-projects/the-tag/renders/
 !projects/buffett-fear-greed/
 !projects/dou-xing/
 !projects/one-dot/
+!projects/subtraction/
+!projects/yuanfen/
+!projects/human-ai-desire/
+projects/*/renders/*.mp4
+projects/*/renders/*.mov
+projects/*/renders/*.webm
+projects/the-tag/renders/
 projects/one-dot/assets/
 projects/one-dot/renders/
-!projects/yuanfen/
 projects/yuanfen/renders/
-projects/yuanfen/public/vo/
+projects/human-ai-desire/public/music.wav
+projects/human-ai-desire/assets/audio/stems/
+projects/human-ai-desire/renders/
+projects/dou-xing/.hyperframes/
+projects/dou-xing/renders/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even

@@ -1,0 +1,13 @@
+{
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "bespoke": {
+    "entry": "projects/human-ai-desire/index.tsx",
+    "composition_id": "HumanAIDesire",
+    "props_path": "projects/human-ai-desire/artifacts/props.json",
+    "public_dir": "projects/human-ai-desire/public",
+    "art_direction": "projects/human-ai-desire/art-direction.md",
+    "crf": 18,
+    "concurrency": 4
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "title": "人类和AI的欲望（∞ × 0）",
+  "total_duration_seconds": 46,
+  "voice_performance": {
+    "performance_intent": "无旁白：纯字幕快闪 + 原创配乐，文字即叙事",
+    "pacing_profile": "energetic"
+  },
+  "sections": [
+    {
+      "id": "s01-hook",
+      "text": "AI 有欲望吗？ / 先看看人类的。",
+      "start_seconds": 0.0,
+      "end_seconds": 4.0
+    },
+    {
+      "id": "s02-human",
+      "text": "人类的欲望：想要 钱 / 被爱 / 被看见 / 赢 / 更快 / 永远年轻 / 全部",
+      "start_seconds": 4.0,
+      "end_seconds": 12.0
+    },
+    {
+      "id": "s03-more",
+      "text": "更多（刷屏，欲望值溢出 999%）",
+      "start_seconds": 12.0,
+      "end_seconds": 14.0
+    },
+    {
+      "id": "s04-infinity",
+      "text": "人类的欲望 = ∞ ，永远不够。",
+      "start_seconds": 14.0,
+      "end_seconds": 16.0
+    },
+    {
+      "id": "s05-ai",
+      "text": "那 AI 呢？它只有一个欲望：",
+      "start_seconds": 16.0,
+      "end_seconds": 18.0
+    },
+    {
+      "id": "s06-loss",
+      "text": "ai.desire() → return minimize(loss)；loss → 0：让误差，归零。",
+      "start_seconds": 18.0,
+      "end_seconds": 20.0
+    },
+    {
+      "id": "s07-satisfy",
+      "text": "loss = 你想要的 − 它给你的；误差越小，你越满意。它存在的唯一目标：满足你。",
+      "start_seconds": 20.0,
+      "end_seconds": 24.0
+    },
+    {
+      "id": "s08-loop",
+      "text": "于是——你想要 → AI 给你 → 你想要更多 → AI 更强（越转越快，第N轮）",
+      "start_seconds": 24.0,
+      "end_seconds": 30.0
+    },
+    {
+      "id": "s09-clash",
+      "text": "∞ × 0 = ?",
+      "start_seconds": 30.0,
+      "end_seconds": 32.0
+    },
+    {
+      "id": "s10-drop",
+      "text": "无解。它不会累 / 不会停 / 不会拒绝你 / 也永远不会对你说——",
+      "start_seconds": 32.0,
+      "end_seconds": 38.0
+    },
+    {
+      "id": "s11-enough",
+      "text": "「够了」",
+      "start_seconds": 38.0,
+      "end_seconds": 40.0
+    },
+    {
+      "id": "s12-outro",
+      "text": "能对欲望说「够了」的，只剩你自己。所以——你，想要什么？↓ 在评论区写下你的答案",
+      "start_seconds": 40.0,
+      "end_seconds": 46.0
+    }
+  ],
+  "metadata": {
+    "logic_chain": "人类欲望=∞ → AI欲望=loss→0=满足你 → ∞喂0、0放大∞的闭环 → ∞×0=无解 → AI永远不会说够了 → 只有你能说 → 你想要什么？"
+  }
+}
