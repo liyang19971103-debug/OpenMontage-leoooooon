@@ -18,7 +18,11 @@ export const BAR = TL.bar_s;
 /** seconds -> frame */
 export const sec = (s: number) => Math.round(s * FPS);
 /** film time of bar/beat */
-export const tb = (bar: number, beat = 0) => bar * BAR + beat * BEAT;
+export const HOOK = (TL as any).hook_bars ?? 0;
+/** film time of an absolute bar/beat (new opening uses these) */
+export const tbAbs = (bar: number, beat = 0) => bar * BAR + beat * BEAT;
+/** film time of a story bar/beat — story bars are numbered from the old cut and shifted by HOOK */
+export const tb = (bar: number, beat = 0) => tbAbs(bar + HOOK, beat);
 /** frame of bar/beat */
 export const fb = (bar: number, beat = 0) => sec(tb(bar, beat));
 
@@ -49,7 +53,8 @@ export const mixHex = (a: string, b: string, t: number) => {
   return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], clamp(t)))).join(",")})`;
 };
 /** dawn amount at film time t: 0 until s17 + 1 bar, 1 by s18 */
-export const dawnAt = (t: number) => easeInOutSine(prog(t, tb(22, 3), tb(24) - tb(22, 3)));
+/** dawn floods in on 而是每一天 (story bar 23, beat 2) — a fast burst, not a grey crossfade */
+export const dawnAt = (t: number) => easeInOutSine(prog(t, tb(23, 2.0), 0.9));
 export const pal = (t: number) => {
   const m = dawnAt(t);
   const o: Record<string, string> = {};
@@ -72,7 +77,15 @@ const decayFrom = (list: readonly number[], t: number, tau: number) => {
   return v;
 };
 /** 0..1 kick envelope (measured from the track), 180 ms decay */
-export const kickEnv = (t: number) => decayFrom(KICKS, t, 0.18);
+/** 808 hits: measured kicks + the trap grid (beats 0 and 2.5) in the sections where drums play */
+const DRUM_SECTIONS = (TL as any).music.sections.filter((x: any) => /808|return/.test(x.name)).map((x: any) => [x.from_bar, x.to_bar]);
+const GRID_KICKS = DRUM_SECTIONS.flatMap(([a, b]: number[]) => {
+  const o: number[] = [];
+  for (let k = a; k < b; k++) o.push(tbAbs(k, 0), tbAbs(k, 2.5));
+  return o;
+});
+const ALL_KICKS = [...KICKS, ...GRID_KICKS].sort((a, b) => a - b);
+export const kickEnv = (t: number) => decayFrom(ALL_KICKS, t, 0.18);
 /** 0..1 snare/hat envelope (measured), 120 ms decay */
 export const snareEnv = (t: number) => decayFrom(SNARES, t, 0.12);
 /** grid backbeat envelope (beats 1 & 3 of every bar) */

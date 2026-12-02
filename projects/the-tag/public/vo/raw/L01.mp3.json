@@ -5,57 +5,57 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 8,
-    "task_id": "95724c17-e16a-410e-b94f-806f7de9ffd7",
-    "audio_duration_seconds": 1.85,
+    "task_id": "528508df-f47c-4a28-bbb4-1708dc67278d",
+    "audio_duration_seconds": 1.87,
     "sentences": [
       {
         "text": "舍不得穿的皮鞋，",
-        "startTime": 0.055,
-        "endTime": 1.445,
+        "startTime": 0,
+        "endTime": 1.405,
         "words": [
           {
-            "startTime": 0.055,
-            "endTime": 0.345,
-            "confidence": 0.5684546,
-            "word": "舍"
+            "word": "舍",
+            "startTime": 0,
+            "endTime": 0.355,
+            "confidence": 0.86109424
           },
           {
             "word": "不",
-            "startTime": 0.345,
-            "endTime": 0.475,
-            "confidence": 0.8083574
+            "startTime": 0.355,
+            "endTime": 0.485,
+            "confidence": 0.9284314
           },
           {
+            "confidence": 0.93131715,
             "word": "得",
-            "startTime": 0.475,
-            "endTime": 0.585,
-            "confidence": 0.92231154
+            "startTime": 0.485,
+            "endTime": 0.635
           },
           {
-            "endTime": 0.765,
-            "confidence": 0.9426655,
+            "endTime": 0.785,
+            "confidence": 0.9164346,
             "word": "穿",
-            "startTime": 0.585
+            "startTime": 0.635
           },
           {
             "word": "的",
-            "startTime": 0.765,
-            "endTime": 0.855,
-            "confidence": 0.8818089
+            "startTime": 0.785,
+            "endTime": 0.875,
+            "confidence": 0.8669976
           },
           {
-            "word": "皮",
-            "startTime": 0.855,
-            "endTime": 1.055,
-            "confidence": 0.97909915
+            "startTime": 0.875,
+            "endTime": 1.075,
+            "confidence": 0.9738986,
+            "word": "皮"
           },
           {
             "word": "鞋，",
-            "startTime": 1.055,
-            "endTime": 1.445,
-            "confidence": 0.85939974
+            "startTime": 1.075,
+            "endTime": 1.405,
+            "confidence": 0.80969286
           }
         ]
       }

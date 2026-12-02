@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { FPS, W, H, tb, pal, Room, Dust, Cam, prog, easeOutExpo, easeInOutSine, easeOutCubic, lerp, clamp, SERIF, HAND, fadeIn, fadeOut, backbeatEnv, LightLeak, gridTimes } from "../lib/core";
+import { FPS, W, H, tb, BAR, pal, Room, Dust, Cam, prog, easeOutExpo, easeInOutSine, easeOutCubic, lerp, clamp, SERIF, HAND, fadeIn, fadeOut, backbeatEnv, LightLeak, gridTimes } from "../lib/core";
 import { Draw, DrawSet, Tag, TagWide, pendulum, hanger, Stroke } from "../lib/draw";
 import { BlurReveal } from "../lib/type";
 
@@ -38,23 +38,24 @@ const COAT: Stroke[] = [
 export const S01Hook: React.FC<SceneP> = ({ s, e }) => {
   const t = useT(s);
   const P = pal(t);
-  const open = easeInOutSine(prog(t, 0.35, 1.5));
+  const lt = t - s;
+  const open = easeInOutSine(prog(lt, 0.15, 1.2));
   const ang = (open * 78 * Math.PI) / 180;
-  const crack = clamp((t - 0.05) / 0.3);
+  const crack = clamp((lt - 0.0) / 0.2);
   const glow = clamp(open * 1.2) * (0.85 + 0.15 * Math.sin(t * 2.2));
   // wardrobe doors (outer box 620..1300 x 110..1000)
   const L = 620, R = 1300, T = 110, B = 1000, M = 960, DW = 340;
   const dw = DW * Math.cos(ang), sk = 46 * Math.sin(ang);
   const leftDoor = `M ${L} ${T} L ${L + dw} ${T - sk} L ${L + dw} ${B + sk} L ${L} ${B} Z`;
   const rightDoor = `M ${R} ${T} L ${R - dw} ${T - sk} L ${R - dw} ${B + sk} L ${R} ${B} Z`;
-  const push = easeInOutSine(prog(t, 4.45, 2.3));
-  const punch = 0.035 * Math.exp(-Math.max(0, t - tb(1)) / 0.25) * (t >= tb(1) ? 1 : 0);
-  const kicks = [{ t: 1.2, a: 14 }, { t: tb(1), a: -10 }, ...tagKicks(1, 2, 5)];
+  const push = easeInOutSine(prog(t, tb(1, 0.6), BAR * 1.1));
+  const punch = 0.03 * Math.exp(-Math.max(0, t - tb(1, 0.7)) / 0.25) * (t >= tb(1, 0.7) ? 1 : 0);
+  const kicks = [{ t: s + 0.9, a: 14 }, { t: tb(1, 0.7), a: -10 }, ...tagKicks(1, 2, 5)];
   const tagAng = pendulum(t, kicks, 4.6, 0.12);
   return (
     <Room t={t} cx={50} cy={45} glow={0.5 + glow * 0.6}>
       <AbsoluteFill style={{ transform: "translateY(-34px) scale(0.96)" }}>
-      <Cam s={0} e={e - s} t={t - s} from={1} to={1.02} punch={punch}>
+      <Cam s={0} e={e - s} t={lt} from={1} to={1.02} punch={punch}>
         <AbsoluteFill style={{ transform: `scale(${lerp(1, 1.85, push)}) translate(${lerp(0, -170, push)}px, ${lerp(0, -230, push)}px)`, transformOrigin: "60% 72%" }}>
           <Svg>
             <defs>
@@ -67,9 +68,9 @@ export const S01Hook: React.FC<SceneP> = ({ s, e }) => {
             {/* interior glow */}
             <rect x={L} y={T} width={R - L} height={B - T} fill="url(#wglow)" opacity={glow} />
             {/* rod */}
-            <Draw d={`M ${L + 24} 206 L ${R - 24} 206`} t={t} a={0.9} dur={0.6} c={P.muted} w={2} />
-            <DrawSet paths={COAT} t={t} a={1.0} dur={1.1} stagger={0.07} c={P.line} />
-            <Tag x={1158} y={694} angle={tagAng} scale={1.05} t={t} drawAt={1.5} text="二〇〇九" sub="¥ 398" textSize={34} stringLen={70} />
+            <Draw d={`M ${L + 24} 206 L ${R - 24} 206`} t={lt} a={0.5} dur={0.5} c={P.muted} w={2} />
+            <DrawSet paths={COAT} t={lt} a={0.55} dur={0.9} stagger={0.05} c={P.line} />
+            <Tag x={1158} y={694} angle={tagAng} scale={1.05} t={t} drawAt={s + 1.0} text="二〇〇九" sub="¥ 398" textSize={34} stringLen={70} />
             {/* wardrobe frame */}
             <path d={`M ${L - 30} ${T - 30} L ${R + 30} ${T - 30} L ${R + 30} ${B + 26} L ${L - 30} ${B + 26} Z`} fill="none" stroke={P.muted} strokeWidth={2.4} opacity={0.9} />
             <path d={`M ${L - 30} ${B + 26} L ${L - 10} ${B + 60} M ${R + 30} ${B + 26} L ${R + 10} ${B + 60}`} stroke={P.muted} strokeWidth={2.4} />
@@ -81,10 +82,6 @@ export const S01Hook: React.FC<SceneP> = ({ s, e }) => {
             <circle cx={L + dw - 22} cy={(T + B) / 2} r={6} fill="none" stroke={P.gold} strokeWidth={2} />
             <circle cx={R - dw + 22} cy={(T + B) / 2} r={6} fill="none" stroke={P.gold} strokeWidth={2} />
           </Svg>
-        </AbsoluteFill>
-        {/* hero punch on the bar-1 downbeat */}
-        <AbsoluteFill style={{ left: 1390, top: 430, opacity: fadeOut(t, 4.35, 0.5) }}>
-          <BlurReveal text="是新的。" t={t} a={tb(1) - 0.06} stagger={0.07} dur={0.38} size={128} color={P.gold} font={SERIF} weight={900} variant="stretch" />
         </AbsoluteFill>
       </Cam>
       </AbsoluteFill>
@@ -248,7 +245,7 @@ export const S05Note: React.FC<SceneP> = ({ s, e }) => {
 export const S06Empty: React.FC<SceneP> = ({ s, e }) => {
   const t = useT(s);
   const P = pal(t);
-  const dim = lerp(1, 0.45, easeInOutSine(prog(t, s + 0.8, 2.4)));
+  const dim = lerp(1, 0.45, easeInOutSine(prog(t, s + 0.6, 1.9)));
   const ang = pendulum(t, [{ t: s, a: 16 }], 3.6, 0.22);
   return (
     <Room t={t} cx={72} cy={40} glow={dim}>
@@ -272,7 +269,7 @@ export const S06Empty: React.FC<SceneP> = ({ s, e }) => {
           </Svg>
         </AbsoluteFill>
         <AbsoluteFill style={{ left: 0, top: 120, alignItems: "center" }}>
-          <BlurReveal text="以后" t={t} a={s + 0.35} stagger={0.12} dur={0.7} size={96} color={P.gold} font={SERIF} weight={600} spacing={0.5} out={s + 2.35} outDur={0.9} style={{ marginLeft: 0 }} />
+          <BlurReveal text="以后" t={t} a={s + 0.35} stagger={0.12} dur={0.7} size={96} color={P.gold} font={SERIF} weight={600} spacing={0.5} out={s + 1.75} outDur={0.7} style={{ marginLeft: 0 }} />
         </AbsoluteFill>
       </Cam>
       <Dust t={t} n={20} x0={1150} x1={1700} seed="m" />

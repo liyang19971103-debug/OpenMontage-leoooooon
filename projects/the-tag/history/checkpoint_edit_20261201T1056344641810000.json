@@ -1,0 +1,196 @@
+{
+  "version": "1.0",
+  "project_id": "the-tag",
+  "pipeline_type": "animation",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-12-01T10:56:34.464181+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "composition_mode": "atelier",
+      "renderer_family": "animation-first",
+      "cuts": [
+        {
+          "id": "s01_hook",
+          "source": "scenes:s01_hook",
+          "in_seconds": 0.0,
+          "out_seconds": 6.857,
+          "reason": "Dark wardrobe doors swing open, warm light spills, a new coat hangs inside with a gold tag swinging; \u662f\u65b0\u7684 punches on the bar-1 downbeat; push in to the tag: \u540a\u724c\u90fd\u8fd8\u6ca1\u526a"
+        },
+        {
+          "id": "s02_shoes",
+          "source": "scenes:s02_shoes",
+          "in_seconds": 6.857,
+          "out_seconds": 10.286,
+          "reason": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag \u820d\u4e0d\u5f97\u7a7f"
+        },
+        {
+          "id": "s03_bowls",
+          "source": "scenes:s03_bowls",
+          "in_seconds": 10.286,
+          "out_seconds": 13.714,
+          "reason": "Glass cabinet, a stack of good bowls with blue rims, dust motes, tag \u6765\u5ba2\u4eba\u518d\u7528"
+        },
+        {
+          "id": "s04_perfume",
+          "source": "scenes:s04_perfume",
+          "in_seconds": 13.714,
+          "out_seconds": 17.143,
+          "reason": "Perfume bottle, cap still sealed with ribbon, tag \u6ca1\u5f00\u5c01"
+        },
+        {
+          "id": "s05_note",
+          "source": "scenes:s05_note",
+          "in_seconds": 17.143,
+          "out_seconds": 20.571,
+          "reason": "Close-up of the tag, grandma's handwriting writes itself: \u7559\u7740\uff0c\u4ee5\u540e\u7528"
+        },
+        {
+          "id": "s06_empty",
+          "source": "scenes:s06_empty",
+          "in_seconds": 20.571,
+          "out_seconds": 24.0,
+          "reason": "Wide empty room: wardrobe, chair, window; the tag swings slower and stops; light dims; \u4ee5\u540e fades"
+        },
+        {
+          "id": "s07_mirror",
+          "source": "scenes:s07_mirror",
+          "in_seconds": 24.0,
+          "out_seconds": 27.429,
+          "reason": "An oval mirror turns toward the viewer: \u53ef\u6211\u4eec\u81ea\u5df1\u5462\uff1f"
+        },
+        {
+          "id": "s08_dress",
+          "source": "scenes:s08_dress",
+          "in_seconds": 27.429,
+          "out_seconds": 30.857,
+          "reason": "A dress on a hanger, tag \u7b49\u7626\u4e86"
+        },
+        {
+          "id": "s09_place",
+          "source": "scenes:s09_place",
+          "in_seconds": 30.857,
+          "out_seconds": 34.286,
+          "reason": "A train ticket over a map; route line draws to a pin; tag \u7b49\u6709\u7a7a"
+        },
+        {
+          "id": "s10_gift",
+          "source": "scenes:s10_gift",
+          "in_seconds": 34.286,
+          "out_seconds": 37.714,
+          "reason": "A gift box addressed \u7ed9\u81ea\u5df1, tag \u7b49\u4ee5\u540e"
+        },
+        {
+          "id": "s11_tagrain",
+          "source": "scenes:s11_tagrain",
+          "in_seconds": 37.714,
+          "out_seconds": 41.143,
+          "reason": "Tags rain down on each beat and pile up: \u7b49\u53d1\u5de5\u8d44 / \u7b49\u5fd9\u5b8c\u8fd9\u9635 / \u7b49\u5b69\u5b50\u5927\u4e86 / \u7b49\u9000\u4f11 ..."
+        },
+        {
+          "id": "s12_eat_wear_use",
+          "source": "scenes:s12_eat_wear_use",
+          "in_seconds": 41.143,
+          "out_seconds": 48.0,
+          "reason": "Three huge serif characters \u5403 / \u7a7f / \u7528 slam in on beats, each with a line icon and a \u820d\u4e0d\u5f97 seal"
+        },
+        {
+          "id": "s13_ledger",
+          "source": "scenes:s13_ledger",
+          "in_seconds": 48.0,
+          "out_seconds": 51.429,
+          "reason": "A savings passbook; digits roll up; \u7701\u4e0b\u7684 \u2260 \u94b1 \u2014 digits dissolve"
+        },
+        {
+          "id": "s14_lifetag",
+          "source": "scenes:s14_lifetag",
+          "in_seconds": 51.429,
+          "out_seconds": 61.714,
+          "reason": "Giant tag \u4e00\u751f: price \u65e0\u4ef7 struck through in gold, red seal \u5ec9\u4ef7 slams; then \u6700\u597d\u7684\u2192\u4ee5\u540e / \u6700\u5dee\u7684\u2192\u4eca\u5929"
+        },
+        {
+          "id": "s15_path",
+          "source": "scenes:s15_path",
+          "in_seconds": 61.714,
+          "out_seconds": 68.571,
+          "reason": "A gold thread runs from \u4eca\u5929 into depth toward a far rocking chair \u8001\u4e86; it snaps halfway; the far end fades"
+        },
+        {
+          "id": "s16_curtain",
+          "source": "scenes:s16_curtain",
+          "in_seconds": 68.571,
+          "out_seconds": 75.429,
+          "reason": "Stage curtain falls from the top (\u843d\u5e55) and closes to black; near silence"
+        },
+        {
+          "id": "s17_everyday",
+          "source": "scenes:s17_everyday",
+          "in_seconds": 75.429,
+          "out_seconds": 82.286,
+          "reason": "From black a single line \u4e00\u8f88\u5b50 draws across; on \u6bcf\u4e00\u5929 it breaks into day ticks; dawn warmth begins; repeated \u6bcf\u4e00\u5929 typography"
+        },
+        {
+          "id": "s18_snip",
+          "source": "scenes:s18_snip",
+          "in_seconds": 82.286,
+          "out_seconds": 85.714,
+          "reason": "Scissors snip the dress tag; the tag falls; dress swings; \u4eca\u5929\u5c31\u7a7f"
+        },
+        {
+          "id": "s19_go",
+          "source": "scenes:s19_go",
+          "in_seconds": 85.714,
+          "out_seconds": 89.143,
+          "reason": "The ticket gets a stamp \u4eca\u5929\u51fa\u53d1; route line runs"
+        },
+        {
+          "id": "s20_use",
+          "source": "scenes:s20_use",
+          "in_seconds": 89.143,
+          "out_seconds": 92.571,
+          "reason": "Table set with the good bowls, steam rises; the perfume is sprayed (mist): \u597d\u4e1c\u897f\u4eca\u5929\u5c31\u7528"
+        },
+        {
+          "id": "s21_calendar",
+          "source": "scenes:s21_calendar",
+          "in_seconds": 92.571,
+          "out_seconds": 96.0,
+          "reason": "Tear-off calendar pages fly off on every beat: \u522b\u518d\u7b49\u4ee5\u540e\u4e86"
+        },
+        {
+          "id": "s22_today",
+          "source": "scenes:s22_today",
+          "in_seconds": 96.0,
+          "out_seconds": 102.857,
+          "reason": "On cream paper a new tag writes \u4eca\u5929 in handwriting: \u5c31\u662f\u4f60\u4e00\u76f4\u5728\u7b49\u7684\u90a3\u4e2a\u4ee5\u540e"
+        },
+        {
+          "id": "s23_end",
+          "source": "scenes:s23_end",
+          "in_seconds": 102.857,
+          "out_seconds": 108.343,
+          "reason": "End card \u522b\u7b49\u4ee5\u540e / \u8fc7\u597d\u7684\u4e0d\u662f\u4e00\u8f88\u5b50\uff0c\u800c\u662f\u6bcf\u4e00\u5929"
+        }
+      ],
+      "bespoke": {
+        "entry": "projects/the-tag/index.tsx",
+        "composition_id": "BieDengYiHou",
+        "props_path": "projects/the-tag/artifacts/props.json",
+        "public_dir": "projects/the-tag/public",
+        "art_direction": "projects/the-tag/art-direction.md",
+        "crf": 18
+      },
+      "metadata": {
+        "bpm": 70.0,
+        "music_offset_s": 6.86,
+        "duration_s": 108.343,
+        "captions": "per-line, suppressed where the hero type already says it"
+      }
+    }
+  }
+}

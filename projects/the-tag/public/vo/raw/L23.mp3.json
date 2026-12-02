@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 11,
-    "task_id": "f348b17c-6a32-417e-91a2-d7cd62e7054a",
-    "audio_duration_seconds": 2.26,
+    "task_id": "5b1b42b7-33fa-419f-ba9a-0674ca062fb9",
+    "audio_duration_seconds": 2.23,
     "sentences": [
       {
         "text": "喜欢的裙子，今天就穿。",
         "startTime": 0,
-        "endTime": 1.805,
+        "endTime": 1.845,
         "words": [
           {
             "word": "喜",
             "startTime": 0,
-            "endTime": 0.245,
-            "confidence": 0.8958236
+            "endTime": 0.305,
+            "confidence": 0.91633034
           },
           {
-            "word": "欢",
-            "startTime": 0.245,
-            "endTime": 0.355,
-            "confidence": 0.6535682
+            "startTime": 0.305,
+            "endTime": 0.455,
+            "confidence": 0.76438516,
+            "word": "欢"
           },
           {
             "word": "的",
-            "startTime": 0.355,
-            "endTime": 0.445,
-            "confidence": 0.95105726
+            "startTime": 0.455,
+            "endTime": 0.545,
+            "confidence": 0.91838735
           },
           {
             "word": "裙",
-            "startTime": 0.445,
-            "endTime": 0.655,
-            "confidence": 0.9440036
+            "startTime": 0.545,
+            "endTime": 0.725,
+            "confidence": 0.8683706
           },
           {
             "word": "子，",
-            "startTime": 0.655,
-            "endTime": 0.895,
-            "confidence": 0.8013856
+            "startTime": 0.725,
+            "endTime": 0.915,
+            "confidence": 0.80335784
           },
           {
-            "endTime": 1.335,
-            "confidence": 0.6700987,
             "word": "今",
-            "startTime": 1.135
+            "startTime": 1.135,
+            "endTime": 1.365,
+            "confidence": 0.8642978
           },
           {
-            "confidence": 0.8024137,
             "word": "天",
-            "startTime": 1.335,
-            "endTime": 1.455
+            "startTime": 1.365,
+            "endTime": 1.515,
+            "confidence": 0.9468828
           },
           {
-            "endTime": 1.555,
-            "confidence": 0.92413485,
             "word": "就",
-            "startTime": 1.455
+            "startTime": 1.515,
+            "endTime": 1.635,
+            "confidence": 0.81200844
           },
           {
             "word": "穿。",
-            "startTime": 1.555,
-            "endTime": 1.805,
-            "confidence": 0.94205076
+            "startTime": 1.635,
+            "endTime": 1.845,
+            "confidence": 0.9013521
           }
         ]
       }

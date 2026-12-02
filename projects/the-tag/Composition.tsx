@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, staticFile, useCurrentFrame, interpolate } from "remotion";
 import { FPS, W, H, TL, sec, tb, Grain, Vignette, LightLeak, kickEnv, snareEnv, inBreakdown, dawnAt, pal, ensureFonts } from "./lib/core";
 import { Captions, VoClip } from "./lib/type";
+import { S00Now, S00Bridge } from "./scenes/act0";
 import { S01Hook, S02Shoes, S03Bowls, S04Perfume, S05Note, S06Empty, S07Mirror, SceneP } from "./scenes/act1";
 import { S08Dress, S09Place, S10Gift, S11TagRain } from "./scenes/act2";
 import { S12EatWearUse, S13Ledger, S14LifeTag } from "./scenes/act3";
@@ -9,9 +10,9 @@ import { S15Path, S16Curtain } from "./scenes/act4";
 import { S17Everyday, S18Snip, S19Go, S20Use, S21Calendar, S22Today, S23End } from "./scenes/act5";
 
 // ----------------------------------------------------------------------------
-// 《别等以后》 — atelier composition, 1920×1080 @ 30 fps, ~108 s.
+// 《别等以后》 — atelier composition, 1920×1080 @ 30 fps, ~94 s (v2: 86 BPM, new opening).
 // Scene cuts, entrances, tag swings and text hits sit on the 70 BPM grid of
-// timeline.json (music/prepare_music.py fitted it to the track's backbeat), so
+// timeline.json (music/prepare_music.py splices the track on those bar lines), so
 // picture and music cannot drift. Micro-motion reads measured kick/snare hits.
 // ----------------------------------------------------------------------------
 
@@ -24,9 +25,10 @@ export type SceneProps = {
   showCaptions: boolean;
 };
 
-export const defaultSceneProps: SceneProps = { vo: [], musicVolume: 0.62, duckTo: 0.38, sfxVolume: 0.7, voVolume: 0.95, showCaptions: true };
+export const defaultSceneProps: SceneProps = { vo: [], musicVolume: 0.56, duckTo: 0.42, sfxVolume: 0.7, voVolume: 0.88, showCaptions: true };
 
 const SCENES: Record<string, React.FC<SceneP>> = {
+  s00_now: S00Now, s00_bridge: S00Bridge,
   s01_hook: S01Hook, s02_shoes: S02Shoes, s03_bowls: S03Bowls, s04_perfume: S04Perfume, s05_note: S05Note, s06_empty: S06Empty, s07_mirror: S07Mirror,
   s08_dress: S08Dress, s09_place: S09Place, s10_gift: S10Gift, s11_tagrain: S11TagRain,
   s12_eat_wear_use: S12EatWearUse, s13_ledger: S13Ledger, s14_lifetag: S14LifeTag,
@@ -54,7 +56,7 @@ const Overlays: React.FC = () => {
     <>
       <Vignette strength={0.62 - 0.4 * d} />
       <Grain opacity={(0.1 - 0.035 * d) * (1 + 0.6 * k)} />
-      <LightLeak t={t} at={tb(22, 2.8)} dur={2.2} color="255,205,140" />
+      <LightLeak t={t} at={tb(23, 2.2)} dur={1.4} color="255,215,150" />
       <LightLeak t={t} at={tb(28)} dur={1.1} />
       {/* end fade */}
       <AbsoluteFill style={{ background: pal(t).bg, opacity: interpolate(t, [TL.duration_s - 1.2, TL.duration_s], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />

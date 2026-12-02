@@ -152,10 +152,10 @@ def main():
 
     props = {
         "vo": vo,
-        "musicVolume": 0.62,
-        "duckTo": 0.38,
+        "musicVolume": 0.56,
+        "duckTo": 0.42,
         "sfxVolume": 0.7,
-        "voVolume": 0.92,
+        "voVolume": 0.88,
         "showCaptions": True,
     }
     PROPS.parent.mkdir(parents=True, exist_ok=True)

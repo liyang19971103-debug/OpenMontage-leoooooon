@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 10,
-    "task_id": "51a676b2-23a5-43e4-85a7-3c1655108e46",
-    "audio_duration_seconds": 1.85,
+    "task_id": "9aa0e004-8768-453b-8f00-8694bb016be6",
+    "audio_duration_seconds": 1.7,
     "sentences": [
       {
         "text": "等来客人才用的好碗，",
-        "startTime": 0.055,
-        "endTime": 1.405,
+        "startTime": 0,
+        "endTime": 1.245,
         "words": [
           {
-            "endTime": 0.215,
-            "confidence": 0.70062476,
-            "word": "等",
-            "startTime": 0.055
+            "startTime": 0,
+            "endTime": 0.195,
+            "confidence": 0.86866695,
+            "word": "等"
           },
           {
+            "endTime": 0.345,
+            "confidence": 0.9291987,
             "word": "来",
-            "startTime": 0.215,
-            "endTime": 0.365,
-            "confidence": 0.66720897
+            "startTime": 0.195
           },
           {
             "word": "客",
-            "startTime": 0.365,
-            "endTime": 0.515,
-            "confidence": 0.8899505
+            "startTime": 0.345,
+            "endTime": 0.485,
+            "confidence": 0.96007043
           },
           {
             "word": "人",
-            "startTime": 0.515,
-            "endTime": 0.655,
-            "confidence": 0.93942577
+            "startTime": 0.485,
+            "endTime": 0.605,
+            "confidence": 0.9597163
           },
           {
-            "startTime": 0.655,
-            "endTime": 0.815,
-            "confidence": 0.90416527,
-            "word": "才"
+            "word": "才",
+            "startTime": 0.605,
+            "endTime": 0.755,
+            "confidence": 0.92455035
           },
           {
+            "endTime": 0.845,
+            "confidence": 0.9816065,
             "word": "用",
-            "startTime": 0.815,
-            "endTime": 0.935,
-            "confidence": 0.9487276
+            "startTime": 0.755
           },
           {
+            "confidence": 0.96484816,
             "word": "的",
-            "startTime": 0.935,
-            "endTime": 0.995,
-            "confidence": 0.8574664
+            "startTime": 0.845,
+            "endTime": 0.925
           },
           {
-            "confidence": 0.8806677,
+            "endTime": 1.135,
+            "confidence": 0.8106759,
             "word": "好",
-            "startTime": 0.995,
-            "endTime": 1.225
+            "startTime": 0.925
           },
           {
-            "endTime": 1.405,
-            "confidence": 0.79508203,
             "word": "碗，",
-            "startTime": 1.225
+            "startTime": 1.135,
+            "endTime": 1.245,
+            "confidence": 0.6773266
           }
         ]
       }

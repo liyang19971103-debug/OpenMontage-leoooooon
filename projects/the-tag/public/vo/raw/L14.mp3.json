@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": -12,
+    "speech_rate": 0,
     "text_length": 10,
-    "task_id": "41afa6a5-2707-4758-a70c-4db0eebdd9ed",
-    "audio_duration_seconds": 3.94,
+    "task_id": "885a5072-058c-4db8-9456-82a9115d2bf3",
+    "audio_duration_seconds": 2.64,
     "sentences": [
       {
         "text": "而是自己廉价的一生。",
-        "startTime": 0.095,
-        "endTime": 3.475,
+        "startTime": 0.085,
+        "endTime": 2.295,
         "words": [
           {
-            "word": "而",
-            "startTime": 0.095,
-            "endTime": 0.215,
-            "confidence": 0.71592826
+            "startTime": 0.085,
+            "endTime": 0.235,
+            "confidence": 0.7305232,
+            "word": "而"
           },
           {
             "word": "是",
-            "startTime": 0.215,
-            "endTime": 0.445,
-            "confidence": 0.8647109
+            "startTime": 0.235,
+            "endTime": 0.555,
+            "confidence": 0.9010371
           },
           {
-            "endTime": 0.685,
-            "confidence": 0.9094597,
-            "word": "自",
-            "startTime": 0.445
+            "startTime": 0.605,
+            "endTime": 0.755,
+            "confidence": 0.9194797,
+            "word": "自"
           },
           {
             "word": "己",
-            "startTime": 0.685,
-            "endTime": 1.165,
-            "confidence": 0.9733306
+            "startTime": 0.755,
+            "endTime": 0.985,
+            "confidence": 0.9495401
           },
           {
-            "word": "廉",
-            "startTime": 1.885,
-            "endTime": 2.315,
-            "confidence": 0.63513374
+            "startTime": 0.985,
+            "endTime": 1.285,
+            "confidence": 0.82613456,
+            "word": "廉"
           },
           {
-            "startTime": 2.315,
-            "endTime": 2.645,
-            "confidence": 0.82352585,
-            "word": "价"
+            "word": "价",
+            "startTime": 1.285,
+            "endTime": 1.565,
+            "confidence": 0.8669852
           },
           {
             "word": "的",
-            "startTime": 2.715,
-            "endTime": 2.845,
-            "confidence": 0.8221303
+            "startTime": 1.565,
+            "endTime": 1.715,
+            "confidence": 0.9202301
           },
           {
-            "confidence": 0.758318,
+            "endTime": 1.845,
+            "confidence": 0.85766673,
             "word": "一",
-            "startTime": 2.845,
-            "endTime": 3.025
+            "startTime": 1.715
           },
           {
             "word": "生。",
-            "startTime": 3.025,
-            "endTime": 3.475,
-            "confidence": 0.96405244
+            "startTime": 1.845,
+            "endTime": 2.295,
+            "confidence": 0.9631395
           }
         ]
       }

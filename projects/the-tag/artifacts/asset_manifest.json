@@ -2,36 +2,47 @@
  "version": "1.0",
  "assets": [
   {
-   "id": "H1",
+   "id": "Q1",
    "type": "narration",
-   "path": "projects/the-tag/public/vo/H1.wav",
+   "path": "projects/the-tag/public/vo/Q1.wav",
    "source_tool": "doubao_tts",
-   "scene_id": "s01_hook",
+   "scene_id": "s00_now",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.833,
+   "duration_seconds": 2.783,
    "format": "wav"
   },
   {
-   "id": "H2",
+   "id": "B1",
    "type": "narration",
-   "path": "projects/the-tag/public/vo/H2.wav",
+   "path": "projects/the-tag/public/vo/B1.wav",
    "source_tool": "doubao_tts",
-   "scene_id": "s01_hook",
+   "scene_id": "s00_bridge",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 0.903,
+   "duration_seconds": 2.5,
    "format": "wav"
   },
   {
-   "id": "H3",
+   "id": "G1",
    "type": "narration",
-   "path": "projects/the-tag/public/vo/H3.wav",
+   "path": "projects/the-tag/public/vo/G1.wav",
    "source_tool": "doubao_tts",
    "scene_id": "s01_hook",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.044,
+   "duration_seconds": 2.29,
+   "format": "wav"
+  },
+  {
+   "id": "G2",
+   "type": "narration",
+   "path": "projects/the-tag/public/vo/G2.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s01_hook",
+   "provider": "doubao",
+   "model": "doubao-seed-tts-3.0",
+   "duration_seconds": 2.131,
    "format": "wav"
   },
   {
@@ -42,7 +53,7 @@
    "scene_id": "s02_shoes",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.487,
+   "duration_seconds": 1.534,
    "format": "wav"
   },
   {
@@ -53,7 +64,7 @@
    "scene_id": "s03_bowls",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.736,
+   "duration_seconds": 1.23,
    "format": "wav"
   },
   {
@@ -64,7 +75,7 @@
    "scene_id": "s04_perfume",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.179,
+   "duration_seconds": 2.571,
    "format": "wav"
   },
   {
@@ -75,7 +86,7 @@
    "scene_id": "s05_note",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.057,
+   "duration_seconds": 2.233,
    "format": "wav"
   },
   {
@@ -86,7 +97,7 @@
    "scene_id": "s06_empty",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.05,
+   "duration_seconds": 2.466,
    "format": "wav"
   },
   {
@@ -97,7 +108,7 @@
    "scene_id": "s07_mirror",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.174,
+   "duration_seconds": 2.567,
    "format": "wav"
   },
   {
@@ -108,7 +119,7 @@
    "scene_id": "s08_dress",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.445,
+   "duration_seconds": 1.207,
    "format": "wav"
   },
   {
@@ -119,7 +130,7 @@
    "scene_id": "s09_place",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.318,
+   "duration_seconds": 1.297,
    "format": "wav"
   },
   {
@@ -130,7 +141,7 @@
    "scene_id": "s10_gift",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.664,
+   "duration_seconds": 2.344,
    "format": "wav"
   },
   {
@@ -141,7 +152,7 @@
    "scene_id": "s12_eat_wear_use",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.18,
+   "duration_seconds": 1.082,
    "format": "wav"
   },
   {
@@ -152,7 +163,7 @@
    "scene_id": "s12_eat_wear_use",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.241,
+   "duration_seconds": 1.059,
    "format": "wav"
   },
   {
@@ -163,7 +174,7 @@
    "scene_id": "s12_eat_wear_use",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.225,
+   "duration_seconds": 1.234,
    "format": "wav"
   },
   {
@@ -174,7 +185,7 @@
    "scene_id": "s13_ledger",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.589,
+   "duration_seconds": 2.513,
    "format": "wav"
   },
   {
@@ -185,7 +196,7 @@
    "scene_id": "s14_lifetag",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.174,
+   "duration_seconds": 2.282,
    "format": "wav"
   },
   {
@@ -196,7 +207,7 @@
    "scene_id": "s14_lifetag",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.969,
+   "duration_seconds": 2.573,
    "format": "wav"
   },
   {
@@ -207,7 +218,7 @@
    "scene_id": "s14_lifetag",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.706,
+   "duration_seconds": 2.572,
    "format": "wav"
   },
   {
@@ -218,7 +229,7 @@
    "scene_id": "s15_path",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.504,
+   "duration_seconds": 2.224,
    "format": "wav"
   },
   {
@@ -229,7 +240,7 @@
    "scene_id": "s15_path",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.054,
+   "duration_seconds": 2.009,
    "format": "wav"
   },
   {
@@ -240,7 +251,7 @@
    "scene_id": "s16_curtain",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 3.349,
+   "duration_seconds": 3.548,
    "format": "wav"
   },
   {
@@ -251,7 +262,7 @@
    "scene_id": "s17_everyday",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.364,
+   "duration_seconds": 1.936,
    "format": "wav"
   },
   {
@@ -262,7 +273,7 @@
    "scene_id": "s17_everyday",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.003,
+   "duration_seconds": 0.881,
    "format": "wav"
   },
   {
@@ -273,7 +284,7 @@
    "scene_id": "s17_everyday",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.156,
+   "duration_seconds": 1.044,
    "format": "wav"
   },
   {
@@ -284,7 +295,7 @@
    "scene_id": "s18_snip",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 2.064,
+   "duration_seconds": 1.861,
    "format": "wav"
   },
   {
@@ -295,7 +306,7 @@
    "scene_id": "s19_go",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.884,
+   "duration_seconds": 1.692,
    "format": "wav"
   },
   {
@@ -306,7 +317,7 @@
    "scene_id": "s20_use",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.995,
+   "duration_seconds": 1.485,
    "format": "wav"
   },
   {
@@ -317,7 +328,7 @@
    "scene_id": "s21_calendar",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 1.15,
+   "duration_seconds": 1.021,
    "format": "wav"
   },
   {
@@ -328,7 +339,7 @@
    "scene_id": "s22_today",
    "provider": "doubao",
    "model": "doubao-seed-tts-3.0",
-   "duration_seconds": 4.835,
+   "duration_seconds": 4.154,
    "format": "wav"
   },
   {
@@ -340,9 +351,9 @@
    "provider": "pixabay",
    "license": "Pixabay Content License",
    "original_url": "https://pixabay.com/music/",
-   "duration_seconds": 108.343,
+   "duration_seconds": 93.766,
    "format": "mp3",
-   "generation_summary": "Sad Soul Hip Hop (AlexGrohl), cut from 6.860 s to the 70 BPM film grid"
+   "generation_summary": "Trap Instrumental Chill Sad, spliced on bar lines per timeline.music.edit (86 BPM), VO carve-out baked in"
   },
   {
    "id": "sfx",
@@ -352,7 +363,7 @@
    "scene_id": "all",
    "provider": "local",
    "format": "mp3",
-   "generation_summary": "44 procedural cues on the beat grid"
+   "generation_summary": "56 procedural cues on the beat grid"
   },
   {
    "id": "font_serif-900",
@@ -393,6 +404,22 @@
    "provider": "google_fonts",
    "license": "SIL OFL 1.1",
    "format": "woff2"
+  },
+  {
+   "id": "scene_s00_now",
+   "type": "animation",
+   "path": "projects/the-tag/snapshots/s00_now.jpg",
+   "source_tool": "remotion atelier (scenes/*.tsx)",
+   "scene_id": "s00_now",
+   "format": "tsx"
+  },
+  {
+   "id": "scene_s00_bridge",
+   "type": "animation",
+   "path": "projects/the-tag/snapshots/s00_bridge.jpg",
+   "source_tool": "remotion atelier (scenes/*.tsx)",
+   "scene_id": "s00_bridge",
+   "format": "tsx"
   },
   {
    "id": "scene_s01_hook",

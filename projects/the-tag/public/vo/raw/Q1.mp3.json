@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 14,
+    "task_id": "9581f66b-bc58-4fa4-b621-2aa95d7c8fbe",
+    "audio_duration_seconds": 2.98,
+    "sentences": [
+      {
+        "text": "你有多久，没好好享受当下了？",
+        "startTime": 0.075,
+        "endTime": 2.715,
+        "words": [
+          {
+            "word": "你",
+            "startTime": 0.075,
+            "endTime": 0.175,
+            "confidence": 0.8757206
+          },
+          {
+            "word": "有",
+            "startTime": 0.175,
+            "endTime": 0.235,
+            "confidence": 0.79540044
+          },
+          {
+            "confidence": 0.8877122,
+            "word": "多",
+            "startTime": 0.235,
+            "endTime": 0.415
+          },
+          {
+            "endTime": 0.785,
+            "confidence": 0.8708732,
+            "word": "久，",
+            "startTime": 0.415
+          },
+          {
+            "endTime": 1.615,
+            "confidence": 0.90107965,
+            "word": "没",
+            "startTime": 1.515
+          },
+          {
+            "word": "好",
+            "startTime": 1.615,
+            "endTime": 1.795,
+            "confidence": 0.87600815
+          },
+          {
+            "endTime": 1.905,
+            "confidence": 0.8003845,
+            "word": "好",
+            "startTime": 1.795
+          },
+          {
+            "word": "享",
+            "startTime": 1.905,
+            "endTime": 2.065,
+            "confidence": 0.95771
+          },
+          {
+            "word": "受",
+            "startTime": 2.065,
+            "endTime": 2.215,
+            "confidence": 0.9396142
+          },
+          {
+            "endTime": 2.335,
+            "confidence": 0.9345634,
+            "word": "当",
+            "startTime": 2.215
+          },
+          {
+            "startTime": 2.335,
+            "endTime": 2.555,
+            "confidence": 0.8220663,
+            "word": "下"
+          },
+          {
+            "startTime": 2.555,
+            "endTime": 2.715,
+            "confidence": 0.9361501,
+            "word": "了？"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": -15,
+    "speech_rate": -10,
     "text_length": 10,
-    "task_id": "182edbfd-643a-4734-8203-b627d528ea3f",
-    "audio_duration_seconds": 3.6,
+    "task_id": "d46e266a-4e2d-498f-a93e-ccb89b4296d8",
+    "audio_duration_seconds": 2.06,
     "sentences": [
       {
         "text": "连老了的机会都没有。",
-        "startTime": 1.565,
-        "endTime": 2.955,
+        "startTime": 0.225,
+        "endTime": 1.675,
         "words": [
           {
             "word": "连",
-            "startTime": 1.565,
-            "endTime": 1.625,
-            "confidence": 0.28085276
+            "startTime": 0.225,
+            "endTime": 0.285,
+            "confidence": 0.36946437
           },
           {
-            "endTime": 1.775,
-            "confidence": 0.74086267,
             "word": "老",
-            "startTime": 1.625
+            "startTime": 0.285,
+            "endTime": 0.525,
+            "confidence": 0.95058364
           },
           {
+            "confidence": 0.80946267,
             "word": "了",
-            "startTime": 1.775,
-            "endTime": 1.905,
-            "confidence": 0.8542123
+            "startTime": 0.525,
+            "endTime": 0.645
           },
           {
             "word": "的",
-            "startTime": 1.905,
-            "endTime": 2.015,
-            "confidence": 0.87028146
+            "startTime": 0.645,
+            "endTime": 0.735,
+            "confidence": 0.73624843
           },
           {
             "word": "机",
-            "startTime": 2.015,
-            "endTime": 2.215,
-            "confidence": 0.65665317
+            "startTime": 0.735,
+            "endTime": 0.925,
+            "confidence": 0.6980109
           },
           {
+            "endTime": 1.125,
+            "confidence": 0.9316471,
             "word": "会",
-            "startTime": 2.215,
-            "endTime": 2.405,
-            "confidence": 0.9042343
+            "startTime": 0.925
           },
           {
+            "confidence": 0.7386685,
             "word": "都",
-            "startTime": 2.405,
-            "endTime": 2.545,
-            "confidence": 0.8340594
+            "startTime": 1.125,
+            "endTime": 1.265
           },
           {
-            "startTime": 2.545,
-            "endTime": 2.915,
-            "confidence": 0.9510665,
-            "word": "没"
+            "word": "没",
+            "startTime": 1.265,
+            "endTime": 1.565,
+            "confidence": 0.9410867
           },
           {
-            "word": "有。",
-            "startTime": 2.915,
-            "endTime": 2.955,
-            "confidence": 0.79989517
+            "startTime": 1.565,
+            "endTime": 1.675,
+            "confidence": 0.89765257,
+            "word": "有。"
           }
         ]
       }

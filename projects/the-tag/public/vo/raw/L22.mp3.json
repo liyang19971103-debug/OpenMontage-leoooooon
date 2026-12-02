@@ -5,45 +5,45 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 6,
-    "task_id": "a38c8cb5-5944-4ae3-8cd2-afda11367d3c",
-    "audio_duration_seconds": 1.46,
+    "task_id": "fb7befa3-824a-47b2-90ec-2fa9d1ade596",
+    "audio_duration_seconds": 1.32,
     "sentences": [
       {
         "text": "而是每一天。",
-        "startTime": 0.045,
+        "startTime": 0.085,
         "endTime": 1.015,
         "words": [
           {
+            "endTime": 0.175,
+            "confidence": 0.73006064,
             "word": "而",
-            "startTime": 0.045,
-            "endTime": 0.115,
-            "confidence": 0.87699765
+            "startTime": 0.085
           },
           {
-            "confidence": 0.9588303,
             "word": "是",
-            "startTime": 0.115,
-            "endTime": 0.335
+            "startTime": 0.175,
+            "endTime": 0.365,
+            "confidence": 0.78086823
           },
           {
             "word": "每",
-            "startTime": 0.335,
-            "endTime": 0.565,
-            "confidence": 0.9465543
+            "startTime": 0.365,
+            "endTime": 0.555,
+            "confidence": 0.801113
           },
           {
             "word": "一",
-            "startTime": 0.595,
-            "endTime": 0.705,
-            "confidence": 0.96152806
+            "startTime": 0.555,
+            "endTime": 0.735,
+            "confidence": 0.8845883
           },
           {
             "word": "天。",
-            "startTime": 0.705,
+            "startTime": 0.735,
             "endTime": 1.015,
-            "confidence": 0.96344066
+            "confidence": 0.97151816
           }
         ]
       }

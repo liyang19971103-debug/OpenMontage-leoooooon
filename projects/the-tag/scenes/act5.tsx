@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { W, H, tb, pal, Room, Dust, Cam, prog, easeOutExpo, easeOutBack, easeOutCubic, easeInCubic, easeInOutSine, lerp, clamp, SERIF, HAND, fadeIn, seeded, alpha, gridTimes } from "../lib/core";
+import { W, H, tb, BEAT, pal, Room, Dust, Cam, prog, easeOutExpo, easeOutBack, easeOutCubic, easeInCubic, easeInOutSine, lerp, clamp, SERIF, HAND, fadeIn, seeded, alpha, gridTimes } from "../lib/core";
 import { Draw, DrawSet, Tag, pendulum } from "../lib/draw";
 import { BlurReveal } from "../lib/type";
 import { Svg, useT, tagKicks, SceneP } from "./act1";
@@ -24,7 +24,7 @@ export const S17Everyday: React.FC<SceneP> = ({ s, e }) => {
   const copies = Array.from({ length: 5 }).map((_, i) => ({ i, at: breakAt + 0.08 + i * (BEAT_HALF) }));
   return (
     <Room t={t} cx={50} cy={55} glow={0.6}>
-      <Sun t={t} k={clamp((t - tb(23)) / 2)} />
+      <Sun t={t} k={clamp((t - tb(23, 2)) / 1.2)} />
       <Svg>
         {br <= 0 ? (
           <path d={`M ${x0} ${y} L ${x1} ${y}`} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - draw} stroke={P.gold} strokeWidth={3} fill="none" strokeLinecap="round" />
@@ -61,7 +61,7 @@ export const S17Everyday: React.FC<SceneP> = ({ s, e }) => {
     </Room>
   );
 };
-const BEAT_HALF = 0.2143;
+const BEAT_HALF = BEAT / 2;
 
 // ---------------------------------------------------------------------------
 // s18 — snip: the dress tag is cut; the dress swings free. (今天就穿)

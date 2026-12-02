@@ -52,6 +52,23 @@ dec("d-007", "script", "concept_selection", "Hook copy (0–4 s)",
 dec("d-008", "assets", "capability_extension", "Fonts bundled offline",
     [{"option_id": "local_subset", "label": "Google Fonts subsets saved to public/fonts", "score": 0.9, "reason": "Render must not depend on fonts.googleapis.com (may be unreachable locally)"}],
     "local_subset", "Noto Serif SC, Noto Sans SC, LXGW WenKai TC subsets for exactly the glyphs used.")
+# ---- v2 revisions (user feedback 2026-12-02): re-logged with the same (category, subject) ----
+dec("d-009", "script", "concept_selection", "Hook copy (0–4 s)",
+    [{"option_id": "now", "label": "你有多久，没好好享受当下了？ → 我们总说：等以后吧。 → 奶奶的衣柜里，挂着一件新大衣，吊牌，到现在都没剪。", "score": 1.0, "reason": "User choice; question → reason (等以后) → evidence; no 遗物"},
+     {"option_id": "new", "label": "最扎心的遗物，不是旧东西，是新的。", "score": 0.3, "reason": "v1 hook", "rejected_because": "user: 遗物 is an inauspicious first word"},
+     {"option_id": "clothes", "label": "你是不是也有一件，舍不得穿的衣服？", "score": 0.7, "reason": "agent recommendation", "rejected_because": "user preferred 享受当下"}],
+    "now", "User-selected question hook + agent-designed bridge A (我们总说：等以后吧), user-approved.", 1.0)
+dec("d-010", "proposal", "music_source", "Score",
+    [{"option_id": "d67", "label": "Pixabay · Trap Instrumental Chill Sad (u_yh83vu7h05), 86.00 BPM", "score": 0.93, "reason": "Heaviest 808 low end of 68 analysed tracks; quiet→half→full structure + drumless break; 19% faster grid"},
+     {"option_id": "c09", "label": "Pixabay · Sad Soul Hip Hop (AlexGrohl), 70 BPM", "score": 0.5, "reason": "v1 score", "rejected_because": "user: not gripping enough; low end thin, no real drop"},
+     {"option_id": "d27", "label": "Pixabay · Emotional Inspiring (Orvien), 91 BPM", "score": 0.75, "reason": "cinematic swell", "rejected_because": "few drums, weaker groove"},
+     {"option_id": "d59", "label": "Pixabay · Emotional (leberch), 87 BPM", "score": 0.6, "reason": "", "rejected_because": "flat energy"},
+     {"option_id": "d35", "label": "Pixabay · Drill (BLESKSOUND), 96 BPM", "score": 0.5, "reason": "", "rejected_because": "too cold for the story"}],
+    "d67", "User approved option A. Spliced on bar lines to the story (keys → half-808 → full-808 → break → full-808 → outro); VO carve-out (−10 dB above 200 Hz while narration plays) + impact SFX at 4 turning points.", 0.9)
+dec("d-011", "edit", "budget_tradeoff", "Pacing",
+    [{"option_id": "faster_track", "label": "Faster score (86 BPM), keep all content, VO +10%", "score": 0.9, "reason": "User choice: 换更快的配乐，内容不删"},
+     {"option_id": "cut", "label": "Delete perfume/gift/ledger scenes", "score": 0.6, "reason": "", "rejected_because": "user wants to keep content"}],
+    "faster_track", "108 s → 94 s including the new 5.6 s opening.", 1.0)
 dl = dump("decision_log", {"version": "1.0", "project_id": "the-tag", "decisions": D})
 (P / "decision_log.json").write_text(json.dumps(dl, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -76,7 +93,7 @@ rb = dump("research_brief", {"version": "1.0", "topic": "别等以后：舍不�
   {"url": "https://github.com/codrops/TypeShuffleAnimation", "title": "Codrops Type Shuffle Animation", "used_for": "passbook digit shuffle", "reliability": "primary"},
   {"url": "https://github.com/codrops/RepetitiveTypography", "title": "Codrops Repetitive Typography", "used_for": "每一天 stacked repetition", "reliability": "primary"},
   {"url": "https://atlas.letz.ai/effect/film-grain", "title": "LetzAI Atlas film grain / halation / light leaks (素材库 atlas cards)", "used_for": "texture + lens look", "reliability": "secondary"},
-  {"url": "https://pixabay.com/music/", "title": "Pixabay · Sad Soul Hip Hop (AlexGrohl)", "used_for": "score", "reliability": "primary"}]})
+  {"url": "https://pixabay.com/music/", "title": "Pixabay · Trap Instrumental Chill Sad (v2 score; v1 was Sad Soul Hip Hop by AlexGrohl)", "used_for": "score", "reliability": "primary"}]})
 write_checkpoint(REPO / "projects", "the-tag", "research", "completed", {"research_brief": rb}, pipeline_type="animation")
 
 pp = dump("proposal_packet", {"version": "1.0",
@@ -111,7 +128,7 @@ assets = [{"id": v["id"], "type": "narration", "path": f"projects/the-tag/public
            "provider": "doubao", "model": "doubao-seed-tts-3.0", "duration_seconds": v["duration"], "format": "wav"} for v in props["vo"]]
 assets += [
  {"id": "music", "type": "music", "path": "projects/the-tag/public/music.mp3", "source_tool": "pixabay_music", "scene_id": "all", "provider": "pixabay", "license": "Pixabay Content License", "original_url": "https://pixabay.com/music/", "duration_seconds": TL["duration_s"], "format": "mp3",
-  "generation_summary": "Sad Soul Hip Hop (AlexGrohl), cut from 6.860 s to the 70 BPM film grid"},
+  "generation_summary": "Trap Instrumental Chill Sad, spliced on bar lines per timeline.music.edit (86 BPM), VO carve-out baked in"},
  {"id": "sfx", "type": "sfx", "path": "projects/the-tag/public/sfx.mp3", "source_tool": "music/prepare_music.py", "scene_id": "all", "provider": "local", "format": "mp3", "generation_summary": f"{len(TL['sfx'])} procedural cues on the beat grid"},
  *[{"id": f"font_{n}", "type": "font", "path": f"projects/the-tag/public/fonts/{n}.woff2", "source_tool": "lib/fetch_fonts.py", "scene_id": "all", "provider": "google_fonts", "license": "SIL OFL 1.1", "format": "woff2"} for n in ["serif-900", "serif-600", "hand-400", "sans-400"]],
  *[{"id": f"scene_{s['id']}", "type": "animation", "path": f"projects/the-tag/snapshots/{s['id']}.jpg", "source_tool": "remotion atelier (scenes/*.tsx)", "scene_id": s["id"], "format": "tsx"} for s in TL["scenes"]],
@@ -122,6 +139,6 @@ write_checkpoint(REPO / "projects", "the-tag", "assets", "completed", {"asset_ma
 ed = dump("edit_decisions", {"version": "1.0", "render_runtime": "remotion", "composition_mode": "atelier", "renderer_family": "animation-first",
  "cuts": [{"id": s["id"], "source": f"scenes:{s['id']}", "in_seconds": s["start"], "out_seconds": s["end"], "reason": s["subject"]} for s in TL["scenes"]],
  "bespoke": {"entry": "projects/the-tag/index.tsx", "composition_id": "BieDengYiHou", "props_path": "projects/the-tag/artifacts/props.json", "public_dir": "projects/the-tag/public", "art_direction": "projects/the-tag/art-direction.md", "crf": 18},
- "metadata": {"bpm": TL["bpm"], "music_offset_s": TL["music"]["offset_s"], "duration_s": TL["duration_s"], "captions": "per-line, suppressed where the hero type already says it"}})
+ "metadata": {"bpm": TL["bpm"], "music_edit": TL["music"]["edit"], "duration_s": TL["duration_s"], "captions": "per-line, suppressed where the hero type already says it"}})
 write_checkpoint(REPO / "projects", "the-tag", "edit", "completed", {"edit_decisions": ed}, pipeline_type="animation")
 print("assets + edit checkpoints written")

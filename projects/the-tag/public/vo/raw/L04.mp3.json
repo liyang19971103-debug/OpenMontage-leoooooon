@@ -5,63 +5,63 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 11,
-    "task_id": "0d63dc6f-9e0f-4a3f-91ba-04b0f0571795",
-    "audio_duration_seconds": 3.24,
+    "task_id": "48c03a58-0153-4d1d-bd87-3a47d57509c1",
+    "audio_duration_seconds": 2.62,
     "sentences": [
       {
         "text": "她总说：留着，以后用。",
         "startTime": 0,
-        "endTime": 2.715,
+        "endTime": 2.225,
         "words": [
           {
-            "endTime": 0.195,
-            "confidence": 0.93346715,
-            "word": "她",
-            "startTime": 0
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.8866765,
+            "word": "她"
           },
           {
-            "confidence": 0.8658499,
             "word": "总",
-            "startTime": 0.195,
-            "endTime": 0.395
+            "startTime": 0.155,
+            "endTime": 0.285,
+            "confidence": 0.8784116
           },
           {
-            "word": "说：",
-            "startTime": 0.395,
-            "endTime": 0.425,
-            "confidence": 0.15119413
+            "startTime": 0.285,
+            "endTime": 0.315,
+            "confidence": 0.17929761,
+            "word": "说："
           },
           {
             "word": "留",
-            "startTime": 1.225,
-            "endTime": 1.515,
-            "confidence": 0.87766606
+            "startTime": 1.015,
+            "endTime": 1.255,
+            "confidence": 0.923726
           },
           {
-            "startTime": 1.515,
-            "endTime": 1.655,
-            "confidence": 0.7992141,
+            "startTime": 1.255,
+            "endTime": 1.425,
+            "confidence": 0.7909014,
             "word": "着，"
           },
           {
             "word": "以",
-            "startTime": 2.065,
-            "endTime": 2.285,
-            "confidence": 0.8371201
+            "startTime": 1.755,
+            "endTime": 1.835,
+            "confidence": 0.75290257
           },
           {
+            "endTime": 2.105,
+            "confidence": 0.9384185,
             "word": "后",
-            "startTime": 2.285,
-            "endTime": 2.605,
-            "confidence": 0.9546124
+            "startTime": 1.835
           },
           {
-            "confidence": 0.65142274,
             "word": "用。",
-            "startTime": 2.605,
-            "endTime": 2.715
+            "startTime": 2.105,
+            "endTime": 2.225,
+            "confidence": 0.70541686
           }
         ]
       }

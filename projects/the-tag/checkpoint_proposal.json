@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "proposal",
   "status": "completed",
-  "timestamp": "2026-12-01T10:56:34.085964+00:00",
+  "timestamp": "2026-12-02T00:40:59.937738+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -390,6 +390,112 @@
           "user_visible": true,
           "user_approved": true,
           "confidence": 0.85
+        },
+        {
+          "decision_id": "d-009",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Hook copy (0\u20134 s)",
+          "options_considered": [
+            {
+              "option_id": "now",
+              "label": "\u4f60\u6709\u591a\u4e45\uff0c\u6ca1\u597d\u597d\u4eab\u53d7\u5f53\u4e0b\u4e86\uff1f \u2192 \u6211\u4eec\u603b\u8bf4\uff1a\u7b49\u4ee5\u540e\u5427\u3002 \u2192 \u5976\u5976\u7684\u8863\u67dc\u91cc\uff0c\u6302\u7740\u4e00\u4ef6\u65b0\u5927\u8863\uff0c\u540a\u724c\uff0c\u5230\u73b0\u5728\u90fd\u6ca1\u526a\u3002",
+              "score": 1.0,
+              "reason": "User choice; question \u2192 reason (\u7b49\u4ee5\u540e) \u2192 evidence; no \u9057\u7269"
+            },
+            {
+              "option_id": "new",
+              "label": "\u6700\u624e\u5fc3\u7684\u9057\u7269\uff0c\u4e0d\u662f\u65e7\u4e1c\u897f\uff0c\u662f\u65b0\u7684\u3002",
+              "score": 0.3,
+              "reason": "v1 hook",
+              "rejected_because": "user: \u9057\u7269 is an inauspicious first word"
+            },
+            {
+              "option_id": "clothes",
+              "label": "\u4f60\u662f\u4e0d\u662f\u4e5f\u6709\u4e00\u4ef6\uff0c\u820d\u4e0d\u5f97\u7a7f\u7684\u8863\u670d\uff1f",
+              "score": 0.7,
+              "reason": "agent recommendation",
+              "rejected_because": "user preferred \u4eab\u53d7\u5f53\u4e0b"
+            }
+          ],
+          "selected": "now",
+          "reason": "User-selected question hook + agent-designed bridge A (\u6211\u4eec\u603b\u8bf4\uff1a\u7b49\u4ee5\u540e\u5427), user-approved.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 1.0
+        },
+        {
+          "decision_id": "d-010",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Score",
+          "options_considered": [
+            {
+              "option_id": "d67",
+              "label": "Pixabay \u00b7 Trap Instrumental Chill Sad (u_yh83vu7h05), 86.00 BPM",
+              "score": 0.93,
+              "reason": "Heaviest 808 low end of 68 analysed tracks; quiet\u2192half\u2192full structure + drumless break; 19% faster grid"
+            },
+            {
+              "option_id": "c09",
+              "label": "Pixabay \u00b7 Sad Soul Hip Hop (AlexGrohl), 70 BPM",
+              "score": 0.5,
+              "reason": "v1 score",
+              "rejected_because": "user: not gripping enough; low end thin, no real drop"
+            },
+            {
+              "option_id": "d27",
+              "label": "Pixabay \u00b7 Emotional Inspiring (Orvien), 91 BPM",
+              "score": 0.75,
+              "reason": "cinematic swell",
+              "rejected_because": "few drums, weaker groove"
+            },
+            {
+              "option_id": "d59",
+              "label": "Pixabay \u00b7 Emotional (leberch), 87 BPM",
+              "score": 0.6,
+              "reason": "",
+              "rejected_because": "flat energy"
+            },
+            {
+              "option_id": "d35",
+              "label": "Pixabay \u00b7 Drill (BLESKSOUND), 96 BPM",
+              "score": 0.5,
+              "reason": "",
+              "rejected_because": "too cold for the story"
+            }
+          ],
+          "selected": "d67",
+          "reason": "User approved option A. Spliced on bar lines to the story (keys \u2192 half-808 \u2192 full-808 \u2192 break \u2192 full-808 \u2192 outro); VO carve-out (\u221210 dB above 200 Hz while narration plays) + impact SFX at 4 turning points.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-011",
+          "stage": "edit",
+          "category": "budget_tradeoff",
+          "subject": "Pacing",
+          "options_considered": [
+            {
+              "option_id": "faster_track",
+              "label": "Faster score (86 BPM), keep all content, VO +10%",
+              "score": 0.9,
+              "reason": "User choice: \u6362\u66f4\u5feb\u7684\u914d\u4e50\uff0c\u5185\u5bb9\u4e0d\u5220"
+            },
+            {
+              "option_id": "cut",
+              "label": "Delete perfume/gift/ledger scenes",
+              "score": 0.6,
+              "reason": "",
+              "rejected_because": "user wants to keep content"
+            }
+          ],
+          "selected": "faster_track",
+          "reason": "108 s \u2192 94 s including the new 5.6 s opening.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 1.0
         }
       ]
     }

@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 10,
+    "task_id": "a5185afa-9459-4fd7-8cae-56f8aa7c67ee",
+    "audio_duration_seconds": 2.95,
+    "sentences": [
+      {
+        "text": "我们总说：等以后吧。",
+        "startTime": 0.115,
+        "endTime": 2.545,
+        "words": [
+          {
+            "word": "我",
+            "startTime": 0.115,
+            "endTime": 0.165,
+            "confidence": 0.8938128
+          },
+          {
+            "endTime": 0.275,
+            "confidence": 0.94013005,
+            "word": "们",
+            "startTime": 0.165
+          },
+          {
+            "confidence": 0.7807812,
+            "word": "总",
+            "startTime": 0.275,
+            "endTime": 0.425
+          },
+          {
+            "word": "说：",
+            "startTime": 0.785,
+            "endTime": 0.815,
+            "confidence": 0.23790394
+          },
+          {
+            "word": "等",
+            "startTime": 1.795,
+            "endTime": 1.945,
+            "confidence": 0.8102414
+          },
+          {
+            "word": "以",
+            "startTime": 1.945,
+            "endTime": 2.105,
+            "confidence": 0.7196829
+          },
+          {
+            "word": "后",
+            "startTime": 2.105,
+            "endTime": 2.325,
+            "confidence": 0.9597732
+          },
+          {
+            "startTime": 2.325,
+            "endTime": 2.545,
+            "confidence": 0.90313214,
+            "word": "吧。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

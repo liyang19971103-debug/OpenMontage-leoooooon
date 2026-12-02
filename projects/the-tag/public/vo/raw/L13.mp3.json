@@ -5,63 +5,63 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 10,
-    "task_id": "dbf83f3e-279c-460a-9682-65fd689216b5",
-    "audio_duration_seconds": 2.86,
+    "task_id": "fd9e1d38-cddf-4b53-8527-1e454271216b",
+    "audio_duration_seconds": 2.59,
     "sentences": [
       {
         "text": "省下的，其实不是钱，",
         "startTime": 0,
-        "endTime": 2.505,
+        "endTime": 2.105,
         "words": [
           {
+            "word": "省",
             "startTime": 0,
-            "endTime": 0.355,
-            "confidence": 0.81433934,
-            "word": "省"
+            "endTime": 0.385,
+            "confidence": 0.78341794
           },
           {
-            "word": "下",
-            "startTime": 0.355,
-            "endTime": 0.615,
-            "confidence": 0.903756
+            "startTime": 0.385,
+            "endTime": 0.655,
+            "confidence": 0.88026536,
+            "word": "下"
           },
           {
+            "confidence": 0.9411796,
             "word": "的，",
-            "startTime": 0.615,
-            "endTime": 0.965,
-            "confidence": 0.9500121
+            "startTime": 0.655,
+            "endTime": 0.885
           },
           {
+            "endTime": 1.395,
+            "confidence": 0.86479837,
             "word": "其",
-            "startTime": 1.385,
-            "endTime": 1.645,
-            "confidence": 0.83542037
+            "startTime": 1.235
           },
           {
             "word": "实",
-            "startTime": 1.645,
-            "endTime": 1.825,
-            "confidence": 0.9862093
+            "startTime": 1.395,
+            "endTime": 1.515,
+            "confidence": 0.97422963
           },
           {
-            "startTime": 1.825,
-            "endTime": 2.035,
-            "confidence": 0.8783565,
-            "word": "不"
+            "word": "不",
+            "startTime": 1.515,
+            "endTime": 1.665,
+            "confidence": 0.879402
           },
           {
-            "confidence": 0.9623786,
             "word": "是",
-            "startTime": 2.035,
-            "endTime": 2.205
+            "startTime": 1.665,
+            "endTime": 1.835,
+            "confidence": 0.8926694
           },
           {
             "word": "钱，",
-            "startTime": 2.205,
-            "endTime": 2.505,
-            "confidence": 0.9587571
+            "startTime": 1.835,
+            "endTime": 2.105,
+            "confidence": 0.92800313
           }
         ]
       }

@@ -2,7 +2,8 @@
 
     python projects/the-tag/music/prepare_music.py
 
-Inputs : music/music_src.mp3 (Pixabay "Sad Soul Hip Hop" by AlexGrohl, Pixabay Content License), ../timeline.json
+Inputs : music/music_src_v2.mp3 (Pixabay "Trap Instrumental Chill Sad", Pixabay Content License), ../timeline.json
+         timeline.music.edit = [{film_bar, music_bar, bars}] — the track is re-assembled on bar lines.
 Outputs: public/music.mp3, public/sfx.mp3, lib/data.gen.ts (timeline + beat/kick/snare grids for the scenes)
 """
 import json, subprocess, sys, wave
@@ -13,7 +14,8 @@ PROJ = Path(__file__).resolve().parents[1]
 TL = json.loads((PROJ / "timeline.json").read_text(encoding="utf-8"))
 SR = 48000
 DUR = TL["duration_s"]
-OFF = TL["music"]["offset_s"]
+BAR = TL["bar_s"]
+BEAT0 = TL["music"]["beat0_s"]
 
 
 def sh(cmd):
@@ -24,12 +26,70 @@ def sh(cmd):
 
 
 def cut_music():
-    fade_at = DUR - 4.0
-    af = f"afade=t=in:st=0:d=0.25,afade=t=out:st={fade_at:.2f}:d=4,loudnorm=I=-16:TP=-1.5:LRA=11,aresample={SR}"
-    sh(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", f"{OFF:.3f}", "-t", f"{DUR + 0.2:.3f}",
-        "-i", str(PROJ / "music/music_src.mp3"), "-af", af, "-ac", "2", "-b:a", "256k", str(PROJ / "public/music.mp3")])
+    """Re-assemble the track on bar lines per timeline.music.edit (12 ms crossfades), fade the tail,
+    loudness-normalise, write public/music.mp3; return a mono 22.05 kHz copy for onset analysis."""
+    src = PROJ / "music" / TL["music"]["file"]
+    raw = sh(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(src), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"])
+    x = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2)
+    out = np.zeros((int((DUR + 0.5) * SR), 2), dtype=np.float32)
+    xf = int(0.012 * SR)
+    for seg in TL["music"]["edit"]:
+        fs = int(round(seg["film_bar"] * BAR * SR))
+        ms = int(round((BEAT0 + seg["music_bar"] * BAR) * SR))
+        n = int(round(seg["bars"] * BAR * SR))
+        a0 = max(0, ms - xf)
+        chunk = x[a0: ms + n].copy()
+        pre = ms - a0
+        ramp = np.linspace(0, 1, max(1, pre))[:, None]
+        chunk[:pre] *= ramp                                   # fade-in over the pre-roll
+        tail = min(xf, len(chunk))
+        chunk[-tail:] *= np.linspace(1, 0, tail)[:, None]    # fade-out over the last 12 ms
+        d0 = fs - pre
+        if d0 < 0:
+            chunk, d0 = chunk[-d0:], 0
+        end = min(len(out), d0 + len(chunk))
+        out[d0:end] += chunk[: end - d0]
+    t = np.arange(len(out)) / SR
+    out = carve_for_vo(out, t)
+    fade = np.clip((DUR - t) / 4.0, 0, 1)[:, None]
+    out *= fade
+    tmp = PROJ / "public/.music.tmp.wav"
+    with wave.open(str(tmp), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(out, -1, 1) * 32767).astype("<i2").tobytes())
+    # two-pass LINEAR loudnorm: one static gain, so the VO carve-outs survive
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp), "-af", "loudnorm=I=-15:TP=-1.5:LRA=20:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    m = json.loads(r.stderr[r.stderr.rindex("{"): r.stderr.rindex("}") + 1])
+    ln = (f"loudnorm=I=-15:TP=-1.5:LRA=20:linear=true:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}")
+    sh(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(tmp), "-af", ln + ",aresample=48000",
+        "-b:a", "256k", str(PROJ / "public/music.mp3")])
+    tmp.unlink()
     raw = sh(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(PROJ / "public/music.mp3"), "-ac", "1", "-ar", "22050", "-f", "f32le", "-"])
     return np.frombuffer(raw, dtype=np.float32)
+
+
+def carve_for_vo(x, t):
+    """Make room for the narration: while a VO clip plays, the music above 200 Hz (where the voice
+    lives) dips ~10 dB with 120 ms / 350 ms ramps; the 808 sub below 200 Hz only dips ~2 dB, so the
+    groove keeps its weight. VO timings come from artifacts/props.json (run prepare_audio.py first)."""
+    props = PROJ / "artifacts/props.json"
+    if not props.exists():
+        return x
+    from scipy.signal import butter, sosfiltfilt
+    vo = json.loads(props.read_text(encoding="utf-8")).get("vo", [])
+    if not vo:
+        return x
+    sos = butter(4, 200, "low", fs=SR, output="sos")
+    low = sosfiltfilt(sos, x, axis=0)
+    high = x - low
+    duck = np.zeros(len(t))
+    for v in vo:
+        a, b = v["start"], v["start"] + v["duration"]
+        duck = np.maximum(duck, np.interp(t, [a - 0.12, a, b, b + 0.35], [0, 1, 1, 0], left=0, right=0))
+    g_hi = 1 - (1 - 10 ** (-10 / 20)) * duck
+    g_lo = 1 - (1 - 10 ** (-2 / 20)) * duck
+    return (low * g_lo[:, None] + high * g_hi[:, None]).astype(np.float32)
 
 
 def band_onsets(y, sr, lo, hi, thr):
@@ -90,7 +150,7 @@ def make(kind):
     if kind == "whoosh":     t=np.arange(int(.8*SR))/SR; return .3*lp(noise(.8),.08)*np.sin(np.pi*t/.8)**3
     if kind == "mirror":     return 0.15 * (tone(1046,1.5,.9,.05)+tone(1568,1.5,.7,.05))
     if kind == "tag_drop":   return 0.3 * tone(1900,.2,.04) + .2*sweep(300,120,.2,.06)
-    if kind == "slam":       return 0.7 * sweep(90,40,.7,.25) + .25*hp(noise(.7),.4)*env(int(.7*SR),.001,.05)
+    if kind == "slam":       return 0.45 * sweep(90,40,.7,.25) + .25*hp(noise(.7),.4)*env(int(.7*SR),.001,.05)
     if kind == "type_roll":  x=np.zeros(int(1.6*SR)); [x.__setitem__(slice(i,i+800), x[i:i+800]+tone(3000,800/SR,.004)) for i in range(0,len(x)-800,int(SR*.045))]; return .25*x*np.linspace(1,.3,len(x))
     if kind == "tag_flip":   return .25*lp(noise(.3),.2)*env(int(.3*SR),.005,.08)
     if kind == "stamp":      return .8*sweep(110,50,.5,.12) + .3*lp(noise(.5),.1)*env(int(.5*SR),.001,.04)
@@ -101,6 +161,11 @@ def make(kind):
     if kind == "chime":      return 0.18 * (tone(1318,2.5,1.2)+.7*tone(1975,2.5,.9)+.4*tone(2637,2.5,.6))
     if kind == "snip":       return .35*(hp(noise(.12),.7)*env(int(.12*SR),.0005,.02)) + .25*tone(4200,.12,.02)
     if kind == "spray":      t=np.arange(int(.9*SR))/SR; return .18*hp(noise(.9),.5)*np.exp(-t*3)*np.minimum(1,t/.03)
+    if kind == "buzz":       t=np.arange(int(.5*SR))/SR; return .22*np.sin(2*np.pi*150*t)*(np.sin(2*np.pi*22*t)>0)*np.minimum(1,t/.01)*np.exp(-t*3)
+    if kind == "ping":       return 0.2 * (tone(1568,.7,.25)+.6*tone(2349,.7,.18))
+    if kind == "tick_soft":  return 0.18 * tone(2600,.12,.02) + .06*hp(noise(.12),.5)*env(int(.12*SR),.001,.01)
+    if kind == "sub_boom":   return 0.7 * sweep(70,32,1.6,.55) + .12*lp(noise(1.6),.03)*env(int(1.6*SR),.002,.08)
+    if kind == "rev_swell":  t=np.arange(int(2.2*SR))/SR; x=lp(noise(2.2),.06)*(t/2.2)**3; return .5*x/np.abs(x).max()*np.minimum(1,(2.2-t)/.02)
     raise KeyError(kind)
 
 
@@ -109,7 +174,7 @@ def write_sfx():
     for c in TL["sfx"]:
         x = make(c["kind"]); i = int(c["t"] * SR)
         out[i:i + len(x)] += x[: len(out) - i]
-    out = np.tanh(out * 1.2) * 0.8
+    out = np.tanh(out * 1.1) * 0.5
     st = (np.stack([out, out], 1) * 32767).astype("<i2")
     tmp = PROJ / "public/.sfx.tmp.wav"
     with wave.open(str(tmp), "wb") as w:

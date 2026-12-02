@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 11,
-    "task_id": "121f77c1-8f69-4d1a-a53a-acc09f13c98f",
-    "audio_duration_seconds": 3.86,
+    "task_id": "f4062012-2c26-41ea-9dc6-e1076317600c",
+    "audio_duration_seconds": 2.95,
     "sentences": [
       {
         "text": "可那个以后，她没等到。",
         "startTime": 0,
-        "endTime": 3.405,
+        "endTime": 2.555,
         "words": [
           {
             "word": "可",
             "startTime": 0,
-            "endTime": 0.225,
-            "confidence": 0.7827181
+            "endTime": 0.175,
+            "confidence": 0.8337903
           },
           {
             "word": "那",
-            "startTime": 0.225,
-            "endTime": 0.425,
-            "confidence": 0.896845
+            "startTime": 0.175,
+            "endTime": 0.305,
+            "confidence": 0.8451618
           },
           {
+            "confidence": 0.6280636,
             "word": "个",
-            "startTime": 0.425,
-            "endTime": 0.545,
-            "confidence": 0.52518016
+            "startTime": 0.305,
+            "endTime": 0.435
           },
           {
+            "endTime": 0.545,
+            "confidence": 0.661075,
             "word": "以",
-            "startTime": 0.545,
-            "endTime": 0.685,
-            "confidence": 0.74857897
+            "startTime": 0.435
           },
           {
             "word": "后，",
-            "startTime": 0.685,
-            "endTime": 1.085,
-            "confidence": 0.94856817
+            "startTime": 0.545,
+            "endTime": 0.935,
+            "confidence": 0.96583474
           },
           {
-            "endTime": 2.785,
-            "confidence": 0.9418737,
+            "endTime": 2.015,
+            "confidence": 0.9240235,
             "word": "她",
-            "startTime": 2.595
+            "startTime": 1.865
           },
           {
-            "word": "没",
-            "startTime": 2.785,
-            "endTime": 2.935,
-            "confidence": 0.91267306
+            "startTime": 2.015,
+            "endTime": 2.155,
+            "confidence": 0.7639821,
+            "word": "没"
           },
           {
             "word": "等",
-            "startTime": 2.935,
-            "endTime": 3.105,
-            "confidence": 0.9261757
+            "startTime": 2.155,
+            "endTime": 2.315,
+            "confidence": 0.92350656
           },
           {
             "word": "到。",
-            "startTime": 3.105,
-            "endTime": 3.405,
-            "confidence": 0.9307808
+            "startTime": 2.315,
+            "endTime": 2.555,
+            "confidence": 0.95823014
           }
         ]
       }

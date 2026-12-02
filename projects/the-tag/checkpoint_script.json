@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "script",
   "status": "completed",
-  "timestamp": "2026-12-01T10:56:34.184624+00:00",
+  "timestamp": "2026-12-02T00:41:00.115695+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": true,
@@ -12,216 +12,223 @@
     "script": {
       "version": "1.0",
       "title": "\u522b\u7b49\u4ee5\u540e",
-      "total_duration_seconds": 108.343,
+      "total_duration_seconds": 93.766,
       "sections": [
         {
-          "id": "H1",
-          "text": "\u6700\u624e\u5fc3\u7684\u9057\u7269\uff0c\u4e0d\u662f\u65e7\u4e1c\u897f\uff0c",
-          "start_seconds": 0.3,
-          "end_seconds": 3.214,
-          "speaker_directions": "\u4f4e\u6c89\u3001\u8f7b\u58f0\u3001\u514b\u5236\uff0c\u50cf\u5728\u8bb2\u4e00\u4e2a\u79d8\u5bc6"
+          "id": "Q1",
+          "text": "\u4f60\u6709\u591a\u4e45\uff0c\u6ca1\u597d\u597d\u4eab\u53d7\u5f53\u4e0b\u4e86\uff1f",
+          "start_seconds": 0.07,
+          "end_seconds": 2.965,
+          "speaker_directions": "\u8f7b\u58f0\u3001\u771f\u8bda\u5730\u53d1\u95ee\uff0c\u50cf\u5728\u95ee\u4e00\u4e2a\u670b\u53cb"
         },
         {
-          "id": "H2",
-          "text": "\u662f\u65b0\u7684\u3002",
-          "start_seconds": 3.429,
-          "end_seconds": 4.414,
-          "speaker_directions": "\u505c\u987f\u540e\u4e00\u5b57\u4e00\u987f\uff0c\u8f7b\u8f7b\u843d\u4e0b"
+          "id": "B1",
+          "text": "\u6211\u4eec\u603b\u8bf4\uff1a\u7b49\u4ee5\u540e\u5427\u3002",
+          "start_seconds": 3.0,
+          "end_seconds": 5.581,
+          "speaker_directions": "\u81ea\u7136\u3001\u5e26\u4e00\u70b9\u81ea\u5632"
         },
         {
-          "id": "H3",
-          "text": "\u540a\u724c\uff0c\u90fd\u8fd8\u6ca1\u526a\u3002",
-          "start_seconds": 4.629,
-          "end_seconds": 6.857,
-          "speaker_directions": "\u5e73\u9759\uff0c\u5e26\u4e00\u70b9\u54fd\u54bd"
+          "id": "G1",
+          "text": "\u5976\u5976\u7684\u8863\u67dc\u91cc\uff0c\u6302\u7740\u4e00\u4ef6\u65b0\u5927\u8863\uff0c",
+          "start_seconds": 5.756,
+          "end_seconds": 8.791,
+          "speaker_directions": "\u6e29\u67d4\uff0c\u56de\u5fc6\u7684\u8bed\u6c14"
+        },
+        {
+          "id": "G2",
+          "text": "\u540a\u724c\uff0c\u5230\u73b0\u5728\u90fd\u6ca1\u526a\u3002",
+          "start_seconds": 8.86,
+          "end_seconds": 11.163,
+          "speaker_directions": "\u5e73\u9759\uff0c\u5e26\u4e00\u70b9\u5fc3\u75bc"
         },
         {
           "id": "L01",
           "text": "\u820d\u4e0d\u5f97\u7a7f\u7684\u76ae\u978b\uff0c",
-          "start_seconds": 7.071,
-          "end_seconds": 10.286,
+          "start_seconds": 11.337,
+          "end_seconds": 13.953,
           "speaker_directions": "\u6e29\u67d4\uff0c\u56de\u5fc6\u7684\u8bed\u6c14"
         },
         {
           "id": "L02",
           "text": "\u7b49\u6765\u5ba2\u4eba\u624d\u7528\u7684\u597d\u7897\uff0c",
-          "start_seconds": 10.457,
-          "end_seconds": 13.714,
+          "start_seconds": 14.093,
+          "end_seconds": 16.744,
           "speaker_directions": "\u6e29\u67d4\uff0c\u56de\u5fc6\u7684\u8bed\u6c14"
         },
         {
           "id": "L03",
-          "text": "\u8fd8\u6709\u4e00\u74f6\uff0c\u4ece\u6765\u6ca1\u5f00\u8fc7\u7684\u9999\u6c34\u3002",
-          "start_seconds": 13.886,
-          "end_seconds": 17.143,
+          "text": "\u8fd8\u6709\u4e00\u74f6\uff0c\u4ece\u6ca1\u5f00\u8fc7\u7684\u9999\u6c34\u3002",
+          "start_seconds": 16.883,
+          "end_seconds": 19.535,
           "speaker_directions": "\u6e29\u67d4\uff0c\u7565\u653e\u6162"
         },
         {
           "id": "L04",
           "text": "\u5979\u603b\u8bf4\uff1a\u7559\u7740\uff0c\u4ee5\u540e\u7528\u3002",
-          "start_seconds": 17.357,
-          "end_seconds": 20.571,
+          "start_seconds": 19.709,
+          "end_seconds": 22.325,
           "speaker_directions": "\u6a21\u4eff\u8001\u4eba\u7684\u53e3\u543b\uff0c\u6e29\u548c\u6148\u7965"
         },
         {
           "id": "L05",
           "text": "\u53ef\u90a3\u4e2a\u4ee5\u540e\uff0c\u5979\u6ca1\u7b49\u5230\u3002",
-          "start_seconds": 20.871,
-          "end_seconds": 24.0,
+          "start_seconds": 22.569,
+          "end_seconds": 25.116,
           "speaker_directions": "\u4f4e\u6c89\uff0c\u505c\u987f\uff0c\u60cb\u60dc"
         },
         {
           "id": "L06",
-          "text": "\u6211\u4eec\u603b\u7b11\u5979\u592a\u7701\u3002\u53ef\u6211\u4eec\u81ea\u5df1\u5462\uff1f",
-          "start_seconds": 24.171,
-          "end_seconds": 27.429,
+          "text": "\u6211\u4eec\u7b11\u5979\u592a\u7701\u3002\u53ef\u6211\u4eec\u81ea\u5df1\u5462\uff1f",
+          "start_seconds": 25.255,
+          "end_seconds": 27.907,
           "speaker_directions": "\u5148\u8f7b\u7b11\u822c\uff0c\u518d\u8f6c\u4e3a\u8ba4\u771f\u7684\u53cd\u95ee"
         },
         {
           "id": "L07",
           "text": "\u7b49\u7626\u4e86\u518d\u7a7f\u7684\u88d9\u5b50\uff0c",
-          "start_seconds": 27.6,
-          "end_seconds": 30.857,
+          "start_seconds": 28.046,
+          "end_seconds": 30.697,
           "speaker_directions": "\u81ea\u7136\uff0c\u50cf\u8ddf\u670b\u53cb\u804a\u5929"
         },
         {
           "id": "L08",
           "text": "\u7b49\u6709\u7a7a\u518d\u53bb\u7684\u5730\u65b9\uff0c",
-          "start_seconds": 31.029,
-          "end_seconds": 34.286,
+          "start_seconds": 30.837,
+          "end_seconds": 33.488,
           "speaker_directions": "\u81ea\u7136\uff0c\u50cf\u8ddf\u670b\u53cb\u804a\u5929"
         },
         {
           "id": "L09",
           "text": "\u7b49\u4ee5\u540e\uff0c\u518d\u5bf9\u81ea\u5df1\u597d\u4e00\u70b9\u3002",
-          "start_seconds": 34.457,
-          "end_seconds": 37.714,
+          "start_seconds": 33.627,
+          "end_seconds": 36.279,
           "speaker_directions": "\u81ea\u7136\uff0c\u7565\u5e26\u81ea\u5632"
         },
         {
           "id": "L10",
           "text": "\u5403\u4e5f\u820d\u4e0d\u5f97\u5403\uff0c",
-          "start_seconds": 41.229,
-          "end_seconds": 42.857,
+          "start_seconds": 39.139,
+          "end_seconds": 40.465,
           "speaker_directions": "\u6709\u8282\u594f\u611f\uff0c\u575a\u5b9a"
         },
         {
           "id": "L11",
           "text": "\u7a7f\u4e5f\u820d\u4e0d\u5f97\u7a7f\uff0c",
-          "start_seconds": 42.943,
-          "end_seconds": 44.571,
+          "start_seconds": 40.534,
+          "end_seconds": 41.86,
           "speaker_directions": "\u6709\u8282\u594f\u611f\uff0c\u575a\u5b9a"
         },
         {
           "id": "L12",
           "text": "\u7528\u4e5f\u820d\u4e0d\u5f97\u7528\u3002",
-          "start_seconds": 44.657,
-          "end_seconds": 48.0,
+          "start_seconds": 41.93,
+          "end_seconds": 44.651,
           "speaker_directions": "\u6709\u8282\u594f\u611f\uff0c\u575a\u5b9a\uff0c\u6536\u4f4f"
         },
         {
           "id": "L13",
           "text": "\u7701\u4e0b\u7684\uff0c\u5176\u5b9e\u4e0d\u662f\u94b1\uff0c",
-          "start_seconds": 48.171,
-          "end_seconds": 51.429,
+          "start_seconds": 44.79,
+          "end_seconds": 47.441,
           "speaker_directions": "\u653e\u6162\uff0c\u8ba4\u771f"
         },
         {
           "id": "L14",
           "text": "\u800c\u662f\u81ea\u5df1\u5ec9\u4ef7\u7684\u4e00\u751f\u3002",
-          "start_seconds": 51.6,
-          "end_seconds": 54.857,
+          "start_seconds": 47.581,
+          "end_seconds": 50.232,
           "speaker_directions": "\u4e00\u5b57\u4e00\u987f\uff0c\u6c89\u91cd\u6709\u529b"
         },
         {
           "id": "L15",
           "text": "\u6700\u597d\u7684\uff0c\u90fd\u7559\u7ed9\u4e86\u4ee5\u540e\uff1b",
-          "start_seconds": 55.029,
-          "end_seconds": 58.286,
+          "start_seconds": 50.371,
+          "end_seconds": 53.023,
           "speaker_directions": "\u5e73\u9759\u5730\u9648\u8ff0"
         },
         {
           "id": "L16",
           "text": "\u6700\u5dee\u7684\uff0c\u7ed9\u4e86\u6bcf\u4e00\u4e2a\u4eca\u5929\u3002",
-          "start_seconds": 58.457,
-          "end_seconds": 61.714,
+          "start_seconds": 53.162,
+          "end_seconds": 55.813,
           "speaker_directions": "\u5e73\u9759\u5730\u9648\u8ff0\uff0c\u5e26\u4e00\u70b9\u5fc3\u75bc"
         },
         {
           "id": "L17",
           "text": "\u53ef\u662f\uff0c\u6709\u7684\u4eba\uff0c",
-          "start_seconds": 61.886,
-          "end_seconds": 64.457,
+          "start_seconds": 55.953,
+          "end_seconds": 58.255,
           "speaker_directions": "\u5f88\u8f7b\uff0c\u653e\u6162"
         },
         {
           "id": "L18",
           "text": "\u8fde\u8001\u4e86\u7684\u673a\u4f1a\u90fd\u6ca1\u6709\u3002",
-          "start_seconds": 64.543,
-          "end_seconds": 68.571,
+          "start_seconds": 58.325,
+          "end_seconds": 61.394,
           "speaker_directions": "\u5f88\u8f7b\uff0c\u653e\u6162\uff0c\u6c89\u9ed8\u611f"
         },
         {
           "id": "L19",
           "text": "\u751f\u547d\uff0c\u968f\u65f6\u90fd\u53ef\u80fd\u843d\u5e55\u3002",
-          "start_seconds": 68.829,
-          "end_seconds": 73.286,
+          "start_seconds": 61.604,
+          "end_seconds": 65.232,
           "speaker_directions": "\u6781\u8f7b\uff0c\u8fd1\u4e4e\u8033\u8bed"
         },
         {
           "id": "L20",
           "text": "\u6240\u4ee5\uff0c\u6211\u4eec\u8981\u8fc7\u597d\u7684\uff0c",
-          "start_seconds": 75.6,
-          "end_seconds": 78.857,
+          "start_seconds": 67.115,
+          "end_seconds": 69.766,
           "speaker_directions": "\u91cd\u65b0\u62ac\u8d77\u6765\uff0c\u6e29\u6696\u6709\u529b"
         },
         {
           "id": "L21",
           "text": "\u4e0d\u662f\u4e00\u8f88\u5b50\uff0c",
-          "start_seconds": 78.943,
-          "end_seconds": 80.571,
+          "start_seconds": 69.836,
+          "end_seconds": 71.162,
           "speaker_directions": "\u6e29\u6696\u6709\u529b"
         },
         {
           "id": "L22",
           "text": "\u800c\u662f\u6bcf\u4e00\u5929\u3002",
-          "start_seconds": 80.657,
-          "end_seconds": 82.286,
+          "start_seconds": 71.232,
+          "end_seconds": 72.557,
           "speaker_directions": "\u6e29\u6696\uff0c\u575a\u5b9a\uff0c\u5fae\u7b11\u611f"
         },
         {
           "id": "L23",
           "text": "\u559c\u6b22\u7684\u88d9\u5b50\uff0c\u4eca\u5929\u5c31\u7a7f\u3002",
-          "start_seconds": 82.5,
-          "end_seconds": 85.714,
+          "start_seconds": 72.732,
+          "end_seconds": 75.348,
           "speaker_directions": "\u8f7b\u5feb\uff0c\u660e\u4eae"
         },
         {
           "id": "L24",
           "text": "\u60f3\u53bb\u7684\u5730\u65b9\uff0c\u8fd9\u5468\u5c31\u53bb\u3002",
-          "start_seconds": 85.886,
-          "end_seconds": 89.143,
+          "start_seconds": 75.487,
+          "end_seconds": 78.138,
           "speaker_directions": "\u8f7b\u5feb\uff0c\u660e\u4eae"
         },
         {
           "id": "L25",
           "text": "\u597d\u4e1c\u897f\uff0c\u4eca\u5929\u5c31\u7528\u3002",
-          "start_seconds": 89.314,
-          "end_seconds": 92.571,
+          "start_seconds": 78.278,
+          "end_seconds": 80.929,
           "speaker_directions": "\u8f7b\u5feb\uff0c\u660e\u4eae"
         },
         {
           "id": "L26",
           "text": "\u522b\u518d\u7b49\u4ee5\u540e\u4e86\u3002",
-          "start_seconds": 92.829,
-          "end_seconds": 96.0,
+          "start_seconds": 81.138,
+          "end_seconds": 83.72,
           "speaker_directions": "\u6e29\u67d4\u800c\u80af\u5b9a"
         },
         {
           "id": "L27",
           "text": "\u56e0\u4e3a\u4eca\u5929\uff0c\u5c31\u662f\u4f60\u4e00\u76f4\u5728\u7b49\u7684\u90a3\u4e2a\u4ee5\u540e\u3002",
-          "start_seconds": 96.257,
-          "end_seconds": 102.171,
+          "start_seconds": 83.929,
+          "end_seconds": 88.743,
           "speaker_directions": "\u6e29\u67d4\uff0c\u771f\u8bda\uff0c\u7ed3\u5c3e\u653e\u6162"
         }
       ]

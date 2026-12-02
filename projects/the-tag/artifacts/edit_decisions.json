@@ -5,165 +5,179 @@
  "renderer_family": "animation-first",
  "cuts": [
   {
+   "id": "s00_now",
+   "source": "scenes:s00_now",
+   "in_seconds": 0.0,
+   "out_seconds": 2.791,
+   "reason": "Question: 你有多久，没好好享受当下了？ — four line-art vignettes, one per beat: snoozed alarm / 99+ unread / takeaway gone cold / window already dark"
+  },
+  {
+   "id": "s00_bridge",
+   "source": "scenes:s00_bridge",
+   "in_seconds": 2.791,
+   "out_seconds": 5.581,
+   "reason": "我们总说：等以后吧。— three 以后 tags snap onto a phone, a ticket, a new dress on beats 0/1/2, push into the last"
+  },
+  {
    "id": "s01_hook",
    "source": "scenes:s01_hook",
-   "in_seconds": 0.0,
-   "out_seconds": 6.857,
-   "reason": "Dark wardrobe doors swing open, warm light spills, a new coat hangs inside with a gold tag swinging; 是新的 punches on the bar-1 downbeat; push in to the tag: 吊牌都还没剪"
+   "in_seconds": 5.581,
+   "out_seconds": 11.163,
+   "reason": "Grandma's wardrobe opens on a new coat with the tag still on; push in to the tag 二〇〇九 · ¥398"
   },
   {
    "id": "s02_shoes",
    "source": "scenes:s02_shoes",
-   "in_seconds": 6.857,
-   "out_seconds": 10.286,
+   "in_seconds": 11.163,
+   "out_seconds": 13.953,
    "reason": "Shoebox lid lifts off, tissue paper, a pair of leather shoes, tag 舍不得穿"
   },
   {
    "id": "s03_bowls",
    "source": "scenes:s03_bowls",
-   "in_seconds": 10.286,
-   "out_seconds": 13.714,
-   "reason": "Glass cabinet, a stack of good bowls with blue rims, dust motes, tag 来客人再用"
+   "in_seconds": 13.953,
+   "out_seconds": 16.744,
+   "reason": "Glass cabinet, a stack of good bowls with gold rims, dust motes, tag 来客人用"
   },
   {
    "id": "s04_perfume",
    "source": "scenes:s04_perfume",
-   "in_seconds": 13.714,
-   "out_seconds": 17.143,
+   "in_seconds": 16.744,
+   "out_seconds": 19.535,
    "reason": "Perfume bottle, cap still sealed with ribbon, tag 没开封"
   },
   {
    "id": "s05_note",
    "source": "scenes:s05_note",
-   "in_seconds": 17.143,
-   "out_seconds": 20.571,
+   "in_seconds": 19.535,
+   "out_seconds": 22.325,
    "reason": "Close-up of the tag, grandma's handwriting writes itself: 留着，以后用"
   },
   {
    "id": "s06_empty",
    "source": "scenes:s06_empty",
-   "in_seconds": 20.571,
-   "out_seconds": 24.0,
-   "reason": "Wide empty room: wardrobe, chair, window; the tag swings slower and stops; light dims; 以后 fades"
+   "in_seconds": 22.325,
+   "out_seconds": 25.116,
+   "reason": "Empty room: the tag swings slower and stops; light dims; 以后 fades"
   },
   {
    "id": "s07_mirror",
    "source": "scenes:s07_mirror",
-   "in_seconds": 24.0,
-   "out_seconds": 27.429,
-   "reason": "An oval mirror turns toward the viewer: 可我们自己呢？"
+   "in_seconds": 25.116,
+   "out_seconds": 27.907,
+   "reason": "An oval mirror turns toward the viewer: ？"
   },
   {
    "id": "s08_dress",
    "source": "scenes:s08_dress",
-   "in_seconds": 27.429,
-   "out_seconds": 30.857,
-   "reason": "A dress on a hanger, tag 等瘦了"
+   "in_seconds": 27.907,
+   "out_seconds": 30.697,
+   "reason": "A dress on a hanger, tag 等瘦了 (808 drop)"
   },
   {
    "id": "s09_place",
    "source": "scenes:s09_place",
-   "in_seconds": 30.857,
-   "out_seconds": 34.286,
+   "in_seconds": 30.697,
+   "out_seconds": 33.488,
    "reason": "A train ticket over a map; route line draws to a pin; tag 等有空"
   },
   {
    "id": "s10_gift",
    "source": "scenes:s10_gift",
-   "in_seconds": 34.286,
-   "out_seconds": 37.714,
+   "in_seconds": 33.488,
+   "out_seconds": 36.279,
    "reason": "A gift box addressed 给自己, tag 等以后"
   },
   {
    "id": "s11_tagrain",
    "source": "scenes:s11_tagrain",
-   "in_seconds": 37.714,
-   "out_seconds": 41.143,
-   "reason": "Tags rain down on each beat and pile up: 等发工资 / 等忙完这阵 / 等孩子大了 / 等退休 ..."
+   "in_seconds": 36.279,
+   "out_seconds": 39.069,
+   "reason": "Tags rain down on each beat and pile up"
   },
   {
    "id": "s12_eat_wear_use",
    "source": "scenes:s12_eat_wear_use",
-   "in_seconds": 41.143,
-   "out_seconds": 48.0,
-   "reason": "Three huge serif characters 吃 / 穿 / 用 slam in on beats, each with a line icon and a 舍不得 seal"
+   "in_seconds": 39.069,
+   "out_seconds": 44.651,
+   "reason": "吃 / 穿 / 用 slam in on beats, 舍不得 seals"
   },
   {
    "id": "s13_ledger",
    "source": "scenes:s13_ledger",
-   "in_seconds": 48.0,
-   "out_seconds": 51.429,
-   "reason": "A savings passbook; digits roll up; 省下的 ≠ 钱 — digits dissolve"
+   "in_seconds": 44.651,
+   "out_seconds": 47.441,
+   "reason": "Passbook digits roll up, then blow away"
   },
   {
    "id": "s14_lifetag",
    "source": "scenes:s14_lifetag",
-   "in_seconds": 51.429,
-   "out_seconds": 61.714,
-   "reason": "Giant tag 一生: price 无价 struck through in gold, red seal 廉价 slams; then 最好的→以后 / 最差的→今天"
+   "in_seconds": 47.441,
+   "out_seconds": 55.813,
+   "reason": "Giant tag 一生 · 无价 struck through, 廉价 seal; 最好的→以后 / 最差的→今天"
   },
   {
    "id": "s15_path",
    "source": "scenes:s15_path",
-   "in_seconds": 61.714,
-   "out_seconds": 68.571,
-   "reason": "A gold thread runs from 今天 into depth toward a far rocking chair 老了; it snaps halfway; the far end fades"
+   "in_seconds": 55.813,
+   "out_seconds": 61.394,
+   "reason": "Drumless break: a thread of days toward 老了 snaps"
   },
   {
    "id": "s16_curtain",
    "source": "scenes:s16_curtain",
-   "in_seconds": 68.571,
-   "out_seconds": 75.429,
-   "reason": "Stage curtain falls from the top (落幕) and closes to black; near silence"
+   "in_seconds": 61.394,
+   "out_seconds": 66.976,
+   "reason": "The curtain falls (落幕) over the tag; black"
   },
   {
    "id": "s17_everyday",
    "source": "scenes:s17_everyday",
-   "in_seconds": 75.429,
-   "out_seconds": 82.286,
-   "reason": "From black a single line 一辈子 draws across; on 每一天 it breaks into day ticks; dawn warmth begins; repeated 每一天 typography"
+   "in_seconds": 66.976,
+   "out_seconds": 72.557,
+   "reason": "808 returns: one line 一辈子 breaks into days 每一天; dawn"
   },
   {
    "id": "s18_snip",
    "source": "scenes:s18_snip",
-   "in_seconds": 82.286,
-   "out_seconds": 85.714,
-   "reason": "Scissors snip the dress tag; the tag falls; dress swings; 今天就穿"
+   "in_seconds": 72.557,
+   "out_seconds": 75.348,
+   "reason": "Scissors snip the dress tag; dress swings free"
   },
   {
    "id": "s19_go",
    "source": "scenes:s19_go",
-   "in_seconds": 85.714,
-   "out_seconds": 89.143,
-   "reason": "The ticket gets a stamp 今天出发; route line runs"
+   "in_seconds": 75.348,
+   "out_seconds": 78.138,
+   "reason": "Ticket stamped 出发"
   },
   {
    "id": "s20_use",
    "source": "scenes:s20_use",
-   "in_seconds": 89.143,
-   "out_seconds": 92.571,
-   "reason": "Table set with the good bowls, steam rises; the perfume is sprayed (mist): 好东西今天就用"
+   "in_seconds": 78.138,
+   "out_seconds": 80.929,
+   "reason": "Good bowls on today's table, perfume sprayed"
   },
   {
    "id": "s21_calendar",
    "source": "scenes:s21_calendar",
-   "in_seconds": 92.571,
-   "out_seconds": 96.0,
-   "reason": "Tear-off calendar pages fly off on every beat: 别再等以后了"
+   "in_seconds": 80.929,
+   "out_seconds": 83.72,
+   "reason": "Calendar pages fly off on each beat → 今天"
   },
   {
    "id": "s22_today",
    "source": "scenes:s22_today",
-   "in_seconds": 96.0,
-   "out_seconds": 102.857,
-   "reason": "On cream paper a new tag writes 今天 in handwriting: 就是你一直在等的那个以后"
+   "in_seconds": 83.72,
+   "out_seconds": 89.301,
+   "reason": "New tag 今天: 就是你一直在等的那个以后"
   },
   {
    "id": "s23_end",
    "source": "scenes:s23_end",
-   "in_seconds": 102.857,
-   "out_seconds": 108.343,
-   "reason": "End card 别等以后 / 过好的不是一辈子，而是每一天"
+   "in_seconds": 89.301,
+   "out_seconds": 93.766,
+   "reason": "End card 别等以后"
   }
  ],
  "bespoke": {
@@ -175,9 +189,40 @@
   "crf": 18
  },
  "metadata": {
-  "bpm": 70.0,
-  "music_offset_s": 6.86,
-  "duration_s": 108.343,
+  "bpm": 86.0012,
+  "music_edit": [
+   {
+    "film_bar": 0,
+    "music_bar": 6,
+    "bars": 2
+   },
+   {
+    "film_bar": 2,
+    "music_bar": 8,
+    "bars": 8
+   },
+   {
+    "film_bar": 10,
+    "music_bar": 16,
+    "bars": 10
+   },
+   {
+    "film_bar": 20,
+    "music_bar": 48,
+    "bars": 4
+   },
+   {
+    "film_bar": 24,
+    "music_bar": 40,
+    "bars": 8
+   },
+   {
+    "film_bar": 32,
+    "music_bar": 60,
+    "bars": 2.6
+   }
+  ],
+  "duration_s": 93.766,
   "captions": "per-line, suppressed where the hero type already says it"
  }
 }

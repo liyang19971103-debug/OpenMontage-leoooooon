@@ -110,10 +110,10 @@ export const S13Ledger: React.FC<SceneP> = ({ s, e }) => {
             </div>
           );
         })}
-        <div style={{ position: "absolute", left: 1010, top: 700, fontFamily: SERIF, fontWeight: 600, fontSize: 26, letterSpacing: "0.3em", color: P.muted, opacity: fadeIn(t, s + 1.2) * (1 - prog(t, blowAt, 0.6)) }}>余额</div>
+        <div style={{ position: "absolute", left: 1010, top: 700, fontFamily: SERIF, fontWeight: 600, fontSize: 26, letterSpacing: "0.3em", color: P.muted, opacity: fadeIn(t, s + 0.8) * (1 - prog(t, blowAt, 0.6)) }}>余额</div>
         <div style={{ position: "absolute", left: 1010, top: 740, display: "flex" }}>
           {bal.map((ch, i) => {
-            const at = s + 1.25;
+            const at = s + 0.85;
             const blow = prog(t, blowAt + 0.1 + i * 0.06, 0.9);
             const r = (k: string) => seeded(`bl${i}${k}`);
             return (

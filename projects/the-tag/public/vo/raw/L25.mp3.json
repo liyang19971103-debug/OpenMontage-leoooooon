@@ -5,57 +5,57 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 9,
-    "task_id": "2834c05d-bfce-49e9-9849-c3cb2675603a",
-    "audio_duration_seconds": 2.26,
+    "task_id": "44ce24e3-475e-49a5-864e-99d0d3839012",
+    "audio_duration_seconds": 1.87,
     "sentences": [
       {
         "text": "好东西，今天就用。",
-        "startTime": 0.065,
-        "endTime": 1.775,
+        "startTime": 0,
+        "endTime": 1.385,
         "words": [
           {
-            "confidence": 0.887554,
-            "word": "好",
-            "startTime": 0.065,
-            "endTime": 0.345
+            "startTime": 0,
+            "endTime": 0.195,
+            "confidence": 0.8466819,
+            "word": "好"
           },
           {
-            "startTime": 0.345,
-            "endTime": 0.495,
-            "confidence": 0.9092408,
-            "word": "东"
+            "word": "东",
+            "startTime": 0.195,
+            "endTime": 0.315,
+            "confidence": 0.93820274
           },
           {
             "word": "西，",
-            "startTime": 0.495,
-            "endTime": 0.735,
-            "confidence": 0.74029386
+            "startTime": 0.315,
+            "endTime": 0.455,
+            "confidence": 0.7388428
           },
           {
             "word": "今",
-            "startTime": 1.105,
-            "endTime": 1.315,
-            "confidence": 0.8722862
+            "startTime": 0.785,
+            "endTime": 0.985,
+            "confidence": 0.9340148
           },
           {
-            "word": "天",
-            "startTime": 1.315,
-            "endTime": 1.455,
-            "confidence": 0.9671646
+            "startTime": 0.985,
+            "endTime": 1.115,
+            "confidence": 0.9736625,
+            "word": "天"
           },
           {
             "word": "就",
-            "startTime": 1.455,
-            "endTime": 1.615,
-            "confidence": 0.8168292
+            "startTime": 1.115,
+            "endTime": 1.245,
+            "confidence": 0.971767
           },
           {
-            "endTime": 1.775,
-            "confidence": 0.75141597,
+            "confidence": 0.86468256,
             "word": "用。",
-            "startTime": 1.615
+            "startTime": 1.245,
+            "endTime": 1.385
           }
         ]
       }

@@ -1,7 +1,7 @@
 {
  "version": "1.0",
  "topic": "别等以后：舍不得吃穿用，省下的是廉价的一生",
- "research_date": "2026-12-01",
+ "research_date": "2026-12-02",
  "landscape": {
   "existing_content": [
    {
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://pixabay.com/music/",
-   "title": "Pixabay · Sad Soul Hip Hop (AlexGrohl)",
+   "title": "Pixabay · Trap Instrumental Chill Sad (v2 score; v1 was Sad Soul Hip Hop by AlexGrohl)",
    "used_for": "score",
    "reliability": "primary"
   }

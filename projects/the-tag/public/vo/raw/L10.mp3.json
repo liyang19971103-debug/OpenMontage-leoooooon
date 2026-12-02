@@ -5,51 +5,51 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 0,
+    "speech_rate": 10,
     "text_length": 7,
-    "task_id": "ea3a11d5-cce7-4635-a720-a234719de817",
-    "audio_duration_seconds": 1.66,
+    "task_id": "5e4ce698-aaf4-4c76-aacb-68394fe45847",
+    "audio_duration_seconds": 1.51,
     "sentences": [
       {
         "text": "吃也舍不得吃，",
-        "startTime": 0.045,
-        "endTime": 1.215,
+        "startTime": 0.055,
+        "endTime": 1.105,
         "words": [
           {
-            "endTime": 0.365,
-            "confidence": 0.882058,
             "word": "吃",
-            "startTime": 0.045
+            "startTime": 0.055,
+            "endTime": 0.335,
+            "confidence": 0.788883
           },
           {
-            "confidence": 0.82995737,
             "word": "也",
-            "startTime": 0.365,
-            "endTime": 0.435
+            "startTime": 0.335,
+            "endTime": 0.425,
+            "confidence": 0.7374759
           },
           {
+            "startTime": 0.425,
             "endTime": 0.645,
-            "confidence": 0.73638976,
-            "word": "舍",
-            "startTime": 0.435
+            "confidence": 0.71626025,
+            "word": "舍"
           },
           {
-            "confidence": 0.9398387,
             "word": "不",
             "startTime": 0.645,
-            "endTime": 0.775
+            "endTime": 0.755,
+            "confidence": 0.9638206
           },
           {
             "word": "得",
-            "startTime": 0.775,
-            "endTime": 0.885,
-            "confidence": 0.8331796
+            "startTime": 0.755,
+            "endTime": 0.865,
+            "confidence": 0.8983575
           },
           {
             "word": "吃，",
-            "startTime": 0.885,
-            "endTime": 1.215,
-            "confidence": 0.93583643
+            "startTime": 0.865,
+            "endTime": 1.105,
+            "confidence": 0.9422317
           }
         ]
       }

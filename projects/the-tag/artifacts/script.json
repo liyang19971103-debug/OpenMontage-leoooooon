@@ -1,216 +1,223 @@
 {
  "version": "1.0",
  "title": "别等以后",
- "total_duration_seconds": 108.343,
+ "total_duration_seconds": 93.766,
  "sections": [
   {
-   "id": "H1",
-   "text": "最扎心的遗物，不是旧东西，",
-   "start_seconds": 0.3,
-   "end_seconds": 3.214,
-   "speaker_directions": "低沉、轻声、克制，像在讲一个秘密"
+   "id": "Q1",
+   "text": "你有多久，没好好享受当下了？",
+   "start_seconds": 0.07,
+   "end_seconds": 2.965,
+   "speaker_directions": "轻声、真诚地发问，像在问一个朋友"
   },
   {
-   "id": "H2",
-   "text": "是新的。",
-   "start_seconds": 3.429,
-   "end_seconds": 4.414,
-   "speaker_directions": "停顿后一字一顿，轻轻落下"
+   "id": "B1",
+   "text": "我们总说：等以后吧。",
+   "start_seconds": 3.0,
+   "end_seconds": 5.581,
+   "speaker_directions": "自然、带一点自嘲"
   },
   {
-   "id": "H3",
-   "text": "吊牌，都还没剪。",
-   "start_seconds": 4.629,
-   "end_seconds": 6.857,
-   "speaker_directions": "平静，带一点哽咽"
+   "id": "G1",
+   "text": "奶奶的衣柜里，挂着一件新大衣，",
+   "start_seconds": 5.756,
+   "end_seconds": 8.791,
+   "speaker_directions": "温柔，回忆的语气"
+  },
+  {
+   "id": "G2",
+   "text": "吊牌，到现在都没剪。",
+   "start_seconds": 8.86,
+   "end_seconds": 11.163,
+   "speaker_directions": "平静，带一点心疼"
   },
   {
    "id": "L01",
    "text": "舍不得穿的皮鞋，",
-   "start_seconds": 7.071,
-   "end_seconds": 10.286,
+   "start_seconds": 11.337,
+   "end_seconds": 13.953,
    "speaker_directions": "温柔，回忆的语气"
   },
   {
    "id": "L02",
    "text": "等来客人才用的好碗，",
-   "start_seconds": 10.457,
-   "end_seconds": 13.714,
+   "start_seconds": 14.093,
+   "end_seconds": 16.744,
    "speaker_directions": "温柔，回忆的语气"
   },
   {
    "id": "L03",
-   "text": "还有一瓶，从来没开过的香水。",
-   "start_seconds": 13.886,
-   "end_seconds": 17.143,
+   "text": "还有一瓶，从没开过的香水。",
+   "start_seconds": 16.883,
+   "end_seconds": 19.535,
    "speaker_directions": "温柔，略放慢"
   },
   {
    "id": "L04",
    "text": "她总说：留着，以后用。",
-   "start_seconds": 17.357,
-   "end_seconds": 20.571,
+   "start_seconds": 19.709,
+   "end_seconds": 22.325,
    "speaker_directions": "模仿老人的口吻，温和慈祥"
   },
   {
    "id": "L05",
    "text": "可那个以后，她没等到。",
-   "start_seconds": 20.871,
-   "end_seconds": 24.0,
+   "start_seconds": 22.569,
+   "end_seconds": 25.116,
    "speaker_directions": "低沉，停顿，惋惜"
   },
   {
    "id": "L06",
-   "text": "我们总笑她太省。可我们自己呢？",
-   "start_seconds": 24.171,
-   "end_seconds": 27.429,
+   "text": "我们笑她太省。可我们自己呢？",
+   "start_seconds": 25.255,
+   "end_seconds": 27.907,
    "speaker_directions": "先轻笑般，再转为认真的反问"
   },
   {
    "id": "L07",
    "text": "等瘦了再穿的裙子，",
-   "start_seconds": 27.6,
-   "end_seconds": 30.857,
+   "start_seconds": 28.046,
+   "end_seconds": 30.697,
    "speaker_directions": "自然，像跟朋友聊天"
   },
   {
    "id": "L08",
    "text": "等有空再去的地方，",
-   "start_seconds": 31.029,
-   "end_seconds": 34.286,
+   "start_seconds": 30.837,
+   "end_seconds": 33.488,
    "speaker_directions": "自然，像跟朋友聊天"
   },
   {
    "id": "L09",
    "text": "等以后，再对自己好一点。",
-   "start_seconds": 34.457,
-   "end_seconds": 37.714,
+   "start_seconds": 33.627,
+   "end_seconds": 36.279,
    "speaker_directions": "自然，略带自嘲"
   },
   {
    "id": "L10",
    "text": "吃也舍不得吃，",
-   "start_seconds": 41.229,
-   "end_seconds": 42.857,
+   "start_seconds": 39.139,
+   "end_seconds": 40.465,
    "speaker_directions": "有节奏感，坚定"
   },
   {
    "id": "L11",
    "text": "穿也舍不得穿，",
-   "start_seconds": 42.943,
-   "end_seconds": 44.571,
+   "start_seconds": 40.534,
+   "end_seconds": 41.86,
    "speaker_directions": "有节奏感，坚定"
   },
   {
    "id": "L12",
    "text": "用也舍不得用。",
-   "start_seconds": 44.657,
-   "end_seconds": 48.0,
+   "start_seconds": 41.93,
+   "end_seconds": 44.651,
    "speaker_directions": "有节奏感，坚定，收住"
   },
   {
    "id": "L13",
    "text": "省下的，其实不是钱，",
-   "start_seconds": 48.171,
-   "end_seconds": 51.429,
+   "start_seconds": 44.79,
+   "end_seconds": 47.441,
    "speaker_directions": "放慢，认真"
   },
   {
    "id": "L14",
    "text": "而是自己廉价的一生。",
-   "start_seconds": 51.6,
-   "end_seconds": 54.857,
+   "start_seconds": 47.581,
+   "end_seconds": 50.232,
    "speaker_directions": "一字一顿，沉重有力"
   },
   {
    "id": "L15",
    "text": "最好的，都留给了以后；",
-   "start_seconds": 55.029,
-   "end_seconds": 58.286,
+   "start_seconds": 50.371,
+   "end_seconds": 53.023,
    "speaker_directions": "平静地陈述"
   },
   {
    "id": "L16",
    "text": "最差的，给了每一个今天。",
-   "start_seconds": 58.457,
-   "end_seconds": 61.714,
+   "start_seconds": 53.162,
+   "end_seconds": 55.813,
    "speaker_directions": "平静地陈述，带一点心疼"
   },
   {
    "id": "L17",
    "text": "可是，有的人，",
-   "start_seconds": 61.886,
-   "end_seconds": 64.457,
+   "start_seconds": 55.953,
+   "end_seconds": 58.255,
    "speaker_directions": "很轻，放慢"
   },
   {
    "id": "L18",
    "text": "连老了的机会都没有。",
-   "start_seconds": 64.543,
-   "end_seconds": 68.571,
+   "start_seconds": 58.325,
+   "end_seconds": 61.394,
    "speaker_directions": "很轻，放慢，沉默感"
   },
   {
    "id": "L19",
    "text": "生命，随时都可能落幕。",
-   "start_seconds": 68.829,
-   "end_seconds": 73.286,
+   "start_seconds": 61.604,
+   "end_seconds": 65.232,
    "speaker_directions": "极轻，近乎耳语"
   },
   {
    "id": "L20",
    "text": "所以，我们要过好的，",
-   "start_seconds": 75.6,
-   "end_seconds": 78.857,
+   "start_seconds": 67.115,
+   "end_seconds": 69.766,
    "speaker_directions": "重新抬起来，温暖有力"
   },
   {
    "id": "L21",
    "text": "不是一辈子，",
-   "start_seconds": 78.943,
-   "end_seconds": 80.571,
+   "start_seconds": 69.836,
+   "end_seconds": 71.162,
    "speaker_directions": "温暖有力"
   },
   {
    "id": "L22",
    "text": "而是每一天。",
-   "start_seconds": 80.657,
-   "end_seconds": 82.286,
+   "start_seconds": 71.232,
+   "end_seconds": 72.557,
    "speaker_directions": "温暖，坚定，微笑感"
   },
   {
    "id": "L23",
    "text": "喜欢的裙子，今天就穿。",
-   "start_seconds": 82.5,
-   "end_seconds": 85.714,
+   "start_seconds": 72.732,
+   "end_seconds": 75.348,
    "speaker_directions": "轻快，明亮"
   },
   {
    "id": "L24",
    "text": "想去的地方，这周就去。",
-   "start_seconds": 85.886,
-   "end_seconds": 89.143,
+   "start_seconds": 75.487,
+   "end_seconds": 78.138,
    "speaker_directions": "轻快，明亮"
   },
   {
    "id": "L25",
    "text": "好东西，今天就用。",
-   "start_seconds": 89.314,
-   "end_seconds": 92.571,
+   "start_seconds": 78.278,
+   "end_seconds": 80.929,
    "speaker_directions": "轻快，明亮"
   },
   {
    "id": "L26",
    "text": "别再等以后了。",
-   "start_seconds": 92.829,
-   "end_seconds": 96.0,
+   "start_seconds": 81.138,
+   "end_seconds": 83.72,
    "speaker_directions": "温柔而肯定"
   },
   {
    "id": "L27",
    "text": "因为今天，就是你一直在等的那个以后。",
-   "start_seconds": 96.257,
-   "end_seconds": 102.171,
+   "start_seconds": 83.929,
+   "end_seconds": 88.743,
    "speaker_directions": "温柔，真诚，结尾放慢"
   }
  ]
