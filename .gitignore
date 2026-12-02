@@ -33,6 +33,9 @@ projects/*
 projects/the-tag/renders/
 !projects/buffett-fear-greed/
 !projects/dou-xing/
+!projects/one-dot/
+projects/one-dot/assets/
+projects/one-dot/renders/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even
