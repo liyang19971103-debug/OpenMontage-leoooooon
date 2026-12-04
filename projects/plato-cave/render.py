@@ -40,6 +40,8 @@ inputs = {
             "scale": 0.5 if a.draft else 1.0,
             "crf": 24 if a.draft else 18,
             "concurrency": a.concurrency,
+            "gl": "swangle",  # default GL backend produced ~100 garbage frames (seen as flicker)
+            "timeout_s": 5400,
         },
     },
 }

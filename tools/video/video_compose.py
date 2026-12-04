@@ -1093,6 +1093,10 @@ class VideoCompose(BaseTool):
             cmd.append(f"--crf={bespoke['crf']}")
         if bespoke.get("concurrency"):
             cmd.append(f"--concurrency={bespoke['concurrency']}")
+        # Chromium GL backend (e.g. "swangle"): heavy canvas/blend pieces can
+        # produce corrupted frames on the default backend in headless containers.
+        if bespoke.get("gl"):
+            cmd.append(f"--gl={bespoke['gl']}")
         # Per-frame delayRender timeout (ms) — heavy canvas frames on slow machines.
         if bespoke.get("delay_timeout_ms"):
             cmd.append(f"--timeout={int(bespoke['delay_timeout_ms'])}")
