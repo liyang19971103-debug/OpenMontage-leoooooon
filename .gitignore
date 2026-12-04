@@ -148,3 +148,6 @@ projects/subtraction/public/*.wav
 projects/subtraction/assets/
 projects/subtraction/renders/
 projects/subtraction/snapshots/
+!projects/zhongcan-shenyi/
+projects/zhongcan-shenyi/assets/
+projects/zhongcan-shenyi/renders/

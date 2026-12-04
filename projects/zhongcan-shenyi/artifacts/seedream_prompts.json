@@ -1,0 +1,102 @@
+{
+ "dish_duck": {
+  "size": "portrait_16_9",
+  "prompt": "A glossy whole Peking roast duck with crackling mahogany skin on a dark plate, centered, hero shot. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "dish_xlb": {
+  "size": "portrait_16_9",
+  "prompt": "Bamboo steamer filled with delicate xiaolongbao soup dumplings, lid lifting, thick steam swirling upward, centered hero shot. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "dish_hotpot": {
+  "size": "portrait_16_9",
+  "prompt": "Bubbling Chongqing red-oil hot pot with dried chilies and Sichuan peppercorns, seen from slightly above, steam rising, centered. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "dish_mapo": {
+  "size": "portrait_16_9",
+  "prompt": "A bowl of Mapo tofu glistening with red chili oil and green scallions, centered hero shot. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "chopsticks": {
+  "size": "portrait_16_9",
+  "prompt": "Macro shot: a pair of red lacquered chopsticks gently lifting one plump dumpling, droplet falling, centered, lots of negative black space above. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "reunion": {
+  "size": "square_hd",
+  "prompt": "Top-down overhead view of a round wooden table at a Chinese family reunion dinner, a dozen dishes arranged in a circle on a lazy susan, many hands with chopsticks reaching in from all sides, red tablecloth, warm glow. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "queue": {
+  "size": "portrait_16_9",
+  "prompt": "Night street in a European city with old brick buildings and wet cobblestones, a long line of diverse international young people queuing outside a busy Chinese restaurant with glowing red lanterns, warm light spilling from windows, people smiling and checking phones, vertical composition with the queue receding into depth. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "foreigner": {
+  "size": "portrait_16_9",
+  "prompt": "A smiling young European woman with blond hair eating hand-pulled noodles with chopsticks in a cozy Chinese restaurant, candid joyful moment, steam from the bowl, red lantern bokeh behind. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "friends": {
+  "size": "portrait_16_9",
+  "prompt": "A diverse group of international friends laughing around a round table sharing dim sum baskets and Peking duck in a Chinese restaurant abroad, raising tea cups, warm red and gold interior bokeh. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_grandma": {
+  "size": "square_hd",
+  "prompt": "Portrait of a smiling Chinese grandmother wrapping dumplings at a kitchen table, flour on her hands. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_father": {
+  "size": "square_hd",
+  "prompt": "A Chinese father tossing a flaming wok in a small home kitchen, flames leaping, focused expression. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_kid": {
+  "size": "square_hd",
+  "prompt": "A little Chinese child carefully learning to hold chopsticks to pick up a peanut, concentrated cute expression, family dinner table. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_noodle": {
+  "size": "square_hd",
+  "prompt": "A Chinese street-food master pulling long hand-pulled Lanzhou noodles between his arms, flour dust in the light. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_young": {
+  "size": "square_hd",
+  "prompt": "A young Chinese woman in a modern apartment kitchen tasting soup from a ladle, gentle smile, steam. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_chef": {
+  "size": "square_hd",
+  "prompt": "An elderly Chinese master chef in white uniform plating a dish with tweezers in a restaurant kitchen, proud calm face. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_farmer": {
+  "size": "square_hd",
+  "prompt": "A Chinese farmer holding a bundle of golden rice stalks in terraced paddy fields at sunrise, warm backlight. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_fisher": {
+  "size": "square_hd",
+  "prompt": "Winter ice fishing on a frozen lake in northeast China, fishermen hauling a huge net full of silver fish, breath vapor, golden low sun. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_toast": {
+  "size": "square_hd",
+  "prompt": "A multi-generation Chinese family raising glasses together at a New Year's Eve dinner table full of dishes, laughter, red decorations. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "h_zongzi": {
+  "size": "square_hd",
+  "prompt": "Close-up of a Chinese mother's hands wrapping zongzi rice dumplings in bamboo leaves, tied with string. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ },
+ "feast": {
+  "size": "portrait_16_9",
+  "prompt": "A grand long Chinese banquet table seen from a low angle stretching into darkness, countless dishes glowing, steam rising like clouds, red lanterns above, golden dust in the air, majestic and celebratory. Cinematic dark moody chiaroscuro photograph, deep near-black background, single warm tungsten key light with golden rim light, rising steam catching the light, rich cinnabar red and antique gold accents, shallow depth of field, 35mm film grain, high-end editorial food and documentary photography, realistic, no text, no watermark",
+  "model": "fal-ai/bytedance/seedream/v5/pro"
+ }
+}
