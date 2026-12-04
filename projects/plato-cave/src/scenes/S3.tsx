@@ -118,8 +118,8 @@ export const Meta: React.FC<{ f: number }> = ({ f }) => {
 
 // ------------------------------------------------------------------ CTA (89–98 s)
 const ITEMS: [number, ShapeId, string, string][] = [
-  [CUE.like, "heart", "点赞", "给愿意转头的自己"],
-  [CUE.follow, "plus", "关注", "下一期：走出洞口之后"],
+  [CUE.like, "heart", "点赞", "觉得有收获"],
+  [CUE.like + 8, "plus", "关注", "带你读懂更多思想实验"],
   [CUE.comment, "bubble", "评论", "你墙上最大的影子是什么？"],
 ];
 

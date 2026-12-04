@@ -23,7 +23,7 @@ export const Grain: React.FC<{ f: number; opacity: number }> = ({ f, opacity }) 
     if (!c) return;
     const ctx = c.getContext("2d")!;
     const img = ctx.createImageData(w, h);
-    let s = (f * 9301 + 49297) % 233280;
+    let s = (Math.floor(f / 2) * 9301 + 49297) % 233280;
     for (let i = 0; i < w * h; i++) {
       s = (s * 9301 + 49297) % 233280;
       const v = (s / 233280) * 255;

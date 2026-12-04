@@ -26,7 +26,7 @@ export const Puppet: React.FC<{ f: number; x: number; y: number; size?: number; 
           <g fill="#E8DBC2" stroke="#6b5640" strokeWidth={2.5} fillRule="evenodd">
             {SHAPES[shape]}
           </g>
-          <g fill={rim} opacity={0.18 + 0.2 * fl * lit} fillRule="evenodd" style={{ mixBlendMode: "multiply" }}>
+          <g fill={rim} opacity={0.22 + 0.08 * fl * lit} fillRule="evenodd" style={{ mixBlendMode: "multiply" }}>
             {SHAPES[shape]}
           </g>
         </svg>

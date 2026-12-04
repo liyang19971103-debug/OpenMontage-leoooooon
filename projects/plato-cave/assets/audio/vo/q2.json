@@ -5,75 +5,75 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 12,
-    "task_id": "04dd04c3-1c30-44c1-a3c8-c72d361d38c3",
-    "audio_duration_seconds": 3.26,
+    "task_id": "5f27dc2c-0109-449a-9fd6-e1cf6f82c7cc",
+    "audio_duration_seconds": 2.33,
     "sentences": [
       {
         "text": "你羡慕的生活，是谁剪的？",
-        "startTime": 0.115,
-        "endTime": 2.855,
+        "startTime": 0,
+        "endTime": 1.985,
         "words": [
           {
-            "endTime": 0.205,
-            "confidence": 0.6370624,
             "word": "你",
-            "startTime": 0.115
+            "startTime": 0,
+            "endTime": 0.105,
+            "confidence": 0.89566654
           },
           {
-            "word": "羡",
-            "startTime": 0.205,
-            "endTime": 0.425,
-            "confidence": 0.754889
+            "startTime": 0.105,
+            "endTime": 0.275,
+            "confidence": 0.91293633,
+            "word": "羡"
           },
           {
             "word": "慕",
-            "startTime": 0.425,
-            "endTime": 0.525,
-            "confidence": 0.9509073
+            "startTime": 0.275,
+            "endTime": 0.345,
+            "confidence": 0.7527991
           },
           {
             "word": "的",
-            "startTime": 0.525,
-            "endTime": 0.605,
-            "confidence": 0.91845745
+            "startTime": 0.345,
+            "endTime": 0.405,
+            "confidence": 0.8090254
           },
           {
-            "startTime": 0.605,
-            "endTime": 0.805,
-            "confidence": 0.9520794,
-            "word": "生"
+            "word": "生",
+            "startTime": 0.405,
+            "endTime": 0.535,
+            "confidence": 0.90083784
           },
           {
-            "confidence": 0.912442,
             "word": "活，",
-            "startTime": 0.805,
-            "endTime": 1.195
+            "startTime": 0.535,
+            "endTime": 0.835,
+            "confidence": 0.9310848
           },
           {
-            "startTime": 2.125,
-            "endTime": 2.315,
-            "confidence": 0.827329,
-            "word": "是"
+            "word": "是",
+            "startTime": 1.355,
+            "endTime": 1.525,
+            "confidence": 0.95158404
           },
           {
-            "startTime": 2.315,
-            "endTime": 2.485,
-            "confidence": 0.961897,
-            "word": "谁"
+            "endTime": 1.695,
+            "confidence": 0.9645908,
+            "word": "谁",
+            "startTime": 1.525
           },
           {
+            "endTime": 1.835,
+            "confidence": 0.9065602,
             "word": "剪",
-            "startTime": 2.485,
-            "endTime": 2.665,
-            "confidence": 0.9409256
+            "startTime": 1.695
           },
           {
-            "startTime": 2.665,
-            "endTime": 2.855,
-            "confidence": 0.9466956,
-            "word": "的？"
+            "word": "的？",
+            "startTime": 1.835,
+            "endTime": 1.985,
+            "confidence": 0.9098067
           }
         ]
       }

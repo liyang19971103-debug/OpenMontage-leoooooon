@@ -5,80 +5,80 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 13,
-    "task_id": "4833702f-1516-40bd-aefc-9efe722cfd14",
-    "audio_duration_seconds": 3.1,
+    "task_id": "f81a1e31-5f30-4a23-84db-381f193cfcf7",
+    "audio_duration_seconds": 2.3,
     "sentences": [
       {
         "text": "你怕的，可能只是一张纸片。",
-        "startTime": 0.095,
-        "endTime": 2.595,
+        "startTime": 0,
+        "endTime": 2.015,
         "words": [
           {
+            "endTime": 0.115,
+            "confidence": 0.89929426,
             "word": "你",
-            "startTime": 0.095,
-            "endTime": 0.215,
-            "confidence": 0.83650136
+            "startTime": 0
           },
           {
+            "endTime": 0.265,
+            "confidence": 0.8777252,
             "word": "怕",
-            "startTime": 0.215,
-            "endTime": 0.425,
-            "confidence": 0.8383325
+            "startTime": 0.115
           },
           {
+            "endTime": 0.605,
+            "confidence": 0.92664665,
             "word": "的，",
-            "startTime": 0.425,
-            "endTime": 0.705,
-            "confidence": 0.9223624
+            "startTime": 0.265
           },
           {
             "word": "可",
-            "startTime": 1.385,
-            "endTime": 1.545,
-            "confidence": 0.9107752
+            "startTime": 1.125,
+            "endTime": 1.235,
+            "confidence": 0.8735981
           },
           {
             "word": "能",
-            "startTime": 1.545,
-            "endTime": 1.675,
-            "confidence": 0.9351707
+            "startTime": 1.235,
+            "endTime": 1.325,
+            "confidence": 0.92136335
           },
           {
-            "confidence": 0.89755535,
             "word": "只",
+            "startTime": 1.325,
+            "endTime": 1.435,
+            "confidence": 0.7123101
+          },
+          {
+            "word": "是",
+            "startTime": 1.435,
+            "endTime": 1.525,
+            "confidence": 0.61313134
+          },
+          {
+            "word": "一",
+            "startTime": 1.525,
+            "endTime": 1.575,
+            "confidence": 0.5058757
+          },
+          {
+            "startTime": 1.575,
+            "endTime": 1.675,
+            "confidence": 0.636943,
+            "word": "张"
+          },
+          {
+            "confidence": 0.7766578,
+            "word": "纸",
             "startTime": 1.675,
             "endTime": 1.805
           },
           {
-            "word": "是",
             "startTime": 1.805,
-            "endTime": 1.965,
-            "confidence": 0.900357
-          },
-          {
-            "word": "一",
-            "startTime": 1.965,
-            "endTime": 2.025,
-            "confidence": 0.83676845
-          },
-          {
-            "endTime": 2.165,
-            "confidence": 0.88848627,
-            "word": "张",
-            "startTime": 2.025
-          },
-          {
-            "word": "纸",
-            "startTime": 2.165,
-            "endTime": 2.345,
-            "confidence": 0.91696995
-          },
-          {
-            "startTime": 2.345,
-            "endTime": 2.595,
-            "confidence": 0.92577773,
+            "endTime": 2.015,
+            "confidence": 0.7929642,
             "word": "片。"
           }
         ]

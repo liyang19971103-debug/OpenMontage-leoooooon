@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 11,
-    "task_id": "9f2ac158-83e8-4eff-aad6-449b0fa55da9",
-    "audio_duration_seconds": 3.46,
+    "task_id": "1dbbe75a-890a-4be4-97f9-7ea82d3b5f72",
+    "audio_duration_seconds": 2.06,
     "sentences": [
       {
         "text": "所以，觉醒到底是什么？",
-        "startTime": 0.075,
-        "endTime": 3.035,
+        "startTime": 0.045,
+        "endTime": 1.825,
         "words": [
           {
+            "confidence": 0.84928924,
             "word": "所",
-            "startTime": 0.075,
-            "endTime": 0.255,
-            "confidence": 0.78012097
+            "startTime": 0.045,
+            "endTime": 0.175
           },
           {
             "word": "以，",
-            "startTime": 0.255,
-            "endTime": 0.435,
-            "confidence": 0.83601165
+            "startTime": 0.175,
+            "endTime": 0.425,
+            "confidence": 0.907645
           },
           {
-            "endTime": 1.885,
-            "confidence": 0.5916375,
             "word": "觉",
-            "startTime": 1.755
+            "startTime": 0.995,
+            "endTime": 1.135,
+            "confidence": 0.7150693
           },
           {
             "word": "醒",
-            "startTime": 1.885,
-            "endTime": 2.125,
-            "confidence": 0.95855796
+            "startTime": 1.135,
+            "endTime": 1.265,
+            "confidence": 0.9318179
           },
           {
+            "endTime": 1.375,
+            "confidence": 0.88821876,
             "word": "到",
-            "startTime": 2.185,
-            "endTime": 2.395,
-            "confidence": 0.8013574
+            "startTime": 1.265
           },
           {
-            "confidence": 0.90100795,
             "word": "底",
-            "startTime": 2.395,
-            "endTime": 2.515
+            "startTime": 1.375,
+            "endTime": 1.455,
+            "confidence": 0.797076
           },
           {
             "word": "是",
-            "startTime": 2.515,
-            "endTime": 2.675,
-            "confidence": 0.9485863
+            "startTime": 1.455,
+            "endTime": 1.575,
+            "confidence": 0.9422052
           },
           {
-            "endTime": 2.825,
-            "confidence": 0.9506268,
+            "confidence": 0.9711322,
             "word": "什",
-            "startTime": 2.675
+            "startTime": 1.575,
+            "endTime": 1.685
           },
           {
-            "confidence": 0.953211,
             "word": "么？",
-            "startTime": 2.825,
-            "endTime": 3.035
+            "startTime": 1.685,
+            "endTime": 1.825,
+            "confidence": 0.9691971
           }
         ]
       }

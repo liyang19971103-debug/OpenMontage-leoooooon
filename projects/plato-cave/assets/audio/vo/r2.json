@@ -5,57 +5,57 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 9,
-    "task_id": "9dd325d7-d9fd-4161-bb8e-dce563849a46",
-    "audio_duration_seconds": 1.85,
+    "task_id": "fc17f43e-af7b-4941-ab48-fc7589349887",
+    "audio_duration_seconds": 1.8,
     "sentences": [
       {
         "text": "墙，就是你的屏幕。",
         "startTime": 0,
-        "endTime": 1.455,
+        "endTime": 1.485,
         "words": [
           {
+            "word": "墙，",
             "startTime": 0,
-            "endTime": 0.295,
-            "confidence": 0.88173217,
-            "word": "墙，"
+            "endTime": 0.325,
+            "confidence": 0.7941249
           },
           {
-            "confidence": 0.8563221,
+            "endTime": 0.915,
+            "confidence": 0.9248075,
             "word": "就",
-            "startTime": 0.625,
-            "endTime": 0.795
+            "startTime": 0.785
           },
           {
             "word": "是",
-            "startTime": 0.795,
-            "endTime": 0.935,
-            "confidence": 0.9530355
+            "startTime": 0.915,
+            "endTime": 1.025,
+            "confidence": 0.93935543
           },
           {
             "word": "你",
-            "startTime": 0.935,
-            "endTime": 1.025,
-            "confidence": 0.97520345
+            "startTime": 1.025,
+            "endTime": 1.105,
+            "confidence": 0.96179706
           },
           {
             "word": "的",
-            "startTime": 1.025,
-            "endTime": 1.125,
-            "confidence": 0.92115587
+            "startTime": 1.105,
+            "endTime": 1.175,
+            "confidence": 0.89681536
           },
           {
             "word": "屏",
-            "startTime": 1.125,
-            "endTime": 1.295,
-            "confidence": 0.965092
+            "startTime": 1.175,
+            "endTime": 1.325,
+            "confidence": 0.9233785
           },
           {
-            "endTime": 1.455,
-            "confidence": 0.9446732,
             "word": "幕。",
-            "startTime": 1.295
+            "startTime": 1.325,
+            "endTime": 1.485,
+            "confidence": 0.89958966
           }
         ]
       }

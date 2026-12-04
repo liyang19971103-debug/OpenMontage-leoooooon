@@ -5,75 +5,75 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 12,
-    "task_id": "b5358d5a-0c77-49b5-909a-b745b4fa4009",
-    "audio_duration_seconds": 3.1,
+    "task_id": "07bb0437-2c1f-46a6-98a5-c08aec65af82",
+    "audio_duration_seconds": 2.33,
     "sentences": [
       {
         "text": "此刻，你也正盯着一面墙。",
-        "startTime": 0,
-        "endTime": 2.625,
+        "startTime": 0.145,
+        "endTime": 2.005,
         "words": [
           {
-            "confidence": 0.74299926,
+            "endTime": 0.245,
+            "confidence": 0.5685411,
             "word": "此",
-            "startTime": 0,
-            "endTime": 0.195
+            "startTime": 0.145
           },
           {
-            "confidence": 0.9445648,
             "word": "刻，",
-            "startTime": 0.195,
-            "endTime": 0.525
+            "startTime": 0.245,
+            "endTime": 0.585,
+            "confidence": 0.84646547
           },
           {
-            "word": "你",
-            "startTime": 1.375,
-            "endTime": 1.535,
-            "confidence": 0.8475839
+            "startTime": 1.025,
+            "endTime": 1.205,
+            "confidence": 0.8676988,
+            "word": "你"
           },
           {
             "word": "也",
-            "startTime": 1.535,
-            "endTime": 1.635,
-            "confidence": 0.938031
+            "startTime": 1.205,
+            "endTime": 1.235,
+            "confidence": 0.5520502
           },
           {
             "word": "正",
-            "startTime": 1.635,
-            "endTime": 1.835,
-            "confidence": 0.90970504
+            "startTime": 1.235,
+            "endTime": 1.375,
+            "confidence": 0.8221382
           },
           {
             "word": "盯",
-            "startTime": 1.835,
-            "endTime": 2.005,
-            "confidence": 0.8719597
+            "startTime": 1.375,
+            "endTime": 1.505,
+            "confidence": 0.9030223
           },
           {
-            "word": "着",
-            "startTime": 2.005,
-            "endTime": 2.125,
-            "confidence": 0.8460198
+            "startTime": 1.505,
+            "endTime": 1.605,
+            "confidence": 0.7997533,
+            "word": "着"
           },
           {
             "word": "一",
-            "startTime": 2.125,
-            "endTime": 2.185,
-            "confidence": 0.8304259
+            "startTime": 1.605,
+            "endTime": 1.645,
+            "confidence": 0.69330543
           },
           {
             "word": "面",
-            "startTime": 2.185,
-            "endTime": 2.305,
-            "confidence": 0.97701526
+            "startTime": 1.645,
+            "endTime": 1.755,
+            "confidence": 0.9223688
           },
           {
-            "endTime": 2.625,
-            "confidence": 0.90559965,
             "word": "墙。",
-            "startTime": 2.305
+            "startTime": 1.755,
+            "endTime": 2.005,
+            "confidence": 0.8194703
           }
         ]
       }

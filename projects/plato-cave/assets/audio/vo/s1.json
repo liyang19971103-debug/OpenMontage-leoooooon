@@ -5,38 +5,38 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 5,
-    "task_id": "cabb10bf-c892-496e-aa17-f474ea6e3fae",
-    "audio_duration_seconds": 1.32,
+    "task_id": "f1cb45cb-7ae5-44b8-8fe2-0df993ab7457",
+    "audio_duration_seconds": 0.86,
     "sentences": [
       {
         "text": "苏格拉底。",
-        "startTime": 0.045,
-        "endTime": 0.915,
+        "startTime": 0.055,
+        "endTime": 0.635,
         "words": [
           {
             "word": "苏",
-            "startTime": 0.045,
-            "endTime": 0.325,
-            "confidence": 0.6995861
+            "startTime": 0.055,
+            "endTime": 0.235,
+            "confidence": 0.6605543
           },
           {
+            "confidence": 0.61944896,
+            "word": "格",
+            "startTime": 0.235,
+            "endTime": 0.325
+          },
+          {
+            "word": "拉",
             "startTime": 0.325,
-            "endTime": 0.495,
-            "confidence": 0.81546456,
-            "word": "格"
+            "endTime": 0.445,
+            "confidence": 0.8341968
           },
           {
-            "startTime": 0.495,
-            "endTime": 0.685,
-            "confidence": 0.7723739,
-            "word": "拉"
-          },
-          {
-            "startTime": 0.685,
-            "endTime": 0.915,
-            "confidence": 0.85581666,
+            "startTime": 0.445,
+            "endTime": 0.635,
+            "confidence": 0.73223656,
             "word": "底。"
           }
         ]

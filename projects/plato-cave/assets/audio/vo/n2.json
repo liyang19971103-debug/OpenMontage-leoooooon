@@ -5,57 +5,57 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 9,
-    "task_id": "0aae1bf5-0c06-4642-95ef-a1d4a1311743",
-    "audio_duration_seconds": 2.18,
+    "task_id": "10f4041c-1c54-4496-a0e5-e2897dafede0",
+    "audio_duration_seconds": 2.06,
     "sentences": [
       {
         "text": "只需要，先转过头。",
         "startTime": 0,
-        "endTime": 1.795,
+        "endTime": 1.835,
         "words": [
           {
-            "confidence": 0.9208835,
             "word": "只",
             "startTime": 0,
-            "endTime": 0.155
+            "endTime": 0.115,
+            "confidence": 0.6895682
           },
           {
-            "confidence": 0.9525151,
             "word": "需",
-            "startTime": 0.155,
-            "endTime": 0.325
+            "startTime": 0.115,
+            "endTime": 0.285,
+            "confidence": 0.59494495
           },
           {
-            "endTime": 0.655,
-            "confidence": 0.9202629,
+            "confidence": 0.73501605,
             "word": "要，",
-            "startTime": 0.325
+            "startTime": 0.285,
+            "endTime": 0.445
           },
           {
+            "endTime": 1.345,
+            "confidence": 0.8471025,
             "word": "先",
-            "startTime": 1.045,
-            "endTime": 1.255,
-            "confidence": 0.8406042
+            "startTime": 1.185
           },
           {
-            "startTime": 1.255,
-            "endTime": 1.415,
-            "confidence": 0.82929564,
-            "word": "转"
+            "word": "转",
+            "startTime": 1.345,
+            "endTime": 1.475,
+            "confidence": 0.7775438
           },
           {
             "word": "过",
-            "startTime": 1.415,
-            "endTime": 1.535,
-            "confidence": 0.9205066
+            "startTime": 1.475,
+            "endTime": 1.585,
+            "confidence": 0.7965732
           },
           {
-            "endTime": 1.795,
-            "confidence": 0.92956376,
+            "endTime": 1.835,
+            "confidence": 0.86519235,
             "word": "头。",
-            "startTime": 1.535
+            "startTime": 1.585
           }
         ]
       }

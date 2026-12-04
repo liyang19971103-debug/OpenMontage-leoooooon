@@ -23,14 +23,14 @@ os.environ.setdefault("DOUBAO_SPEECH_3_API_KEY", "proxy-injected")  # the networ
 from tools.audio.doubao_tts import DoubaoTTS  # noqa: E402
 
 VOICE = "multi_male_ruyayichen_v3_uranus_bigtts"
-SPEED = 1.12
+SPEED = 1.5
 STYLE = "低沉、平静、有磁性，像深夜纪录片旁白，娓娓道来，句尾略带悬念，不要播音腔"
 
 # id, anchor cue, +beats, spoken text, subtitle ("" = the big text on screen already says it), keyword, tone
 LINES = [
     ("h0", "hook", 0, "你看到的世界，是真的吗？", "", "", "plain"),
     ("h1", "reveal", 0, "你怕的，可能只是一张纸片。", "你怕的，可能只是一张纸片——", "纸片", "fire"),
-    ("h2", "plato", 0, "两千四百年前，柏拉图讲过一个洞穴。", "2400 年前，柏拉图讲过一个洞穴——", "柏拉图", "fire"),
+    ("h2", "plato", 0, "两千四百年前，柏拉图讲过一个故事。", "2400 年前，柏拉图讲过一个故事——", "柏拉图", "fire"),
     ("c1", "cave", 2, "一群人，生来就被锁在洞里。", "一群人，生来就被锁在洞里，", "锁", "fire"),
     ("c2", "chain", 1, "头不能转，只能看着面前的墙。", "头不能转，只能看着面前的墙。", "墙", "fire"),
     ("c3", "turn", 0, "他们身后有火，有人举着东西走过。", "身后有火，有人举着东西走过——", "火", "fire"),
@@ -66,9 +66,8 @@ LINES = [
     ("n2", "turn2", 0, "只需要，先转过头。", "", "", "gold"),
     ("m1", "meta", 1, "此刻，你也正盯着一面墙。", "此刻，你也正盯着一面墙。", "一面墙", "cold"),
     ("m2", "behind", 0, "要不要，转过头看看？", "要不要，转过头看看？", "转过头", "gold"),
-    ("t1", "like", 0, "点个赞，给愿意转头的自己。", "", "", "fire"),
-    ("t2", "follow", 0, "关注我，下一期，我们走出洞口。", "", "", "fire"),
-    ("t3", "comment", 0, "评论区告诉我，你墙上最大的影子，是什么？", "评论区，说出你墙上的影子。", "影子", "fire"),
+    ("t1", "like", 0, "点赞关注，带你读懂更多思想实验。", "", "", "fire"),
+    ("t2", "comment", 0, "评论区说说，你墙上最大的影子是什么？", "评论区：你墙上最大的影子是什么？", "影子", "fire"),
 ]
 
 out = P / "assets" / "audio" / "vo"

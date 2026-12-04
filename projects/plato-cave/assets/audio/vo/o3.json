@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 10,
-    "task_id": "d9829b25-89c6-4bf5-ac56-0f1c73193c8c",
-    "audio_duration_seconds": 2.04,
+    "task_id": "daad6b8b-0388-4570-90fd-a2f19013bc01",
+    "audio_duration_seconds": 1.54,
     "sentences": [
       {
         "text": "都只是真东西的影子。",
         "startTime": 0,
-        "endTime": 1.615,
+        "endTime": 1.155,
         "words": [
           {
+            "word": "都",
             "startTime": 0,
             "endTime": 0.175,
-            "confidence": 0.7149787,
-            "word": "都"
+            "confidence": 0.827575
           },
           {
             "word": "只",
             "startTime": 0.175,
-            "endTime": 0.375,
-            "confidence": 0.90757143
+            "endTime": 0.265,
+            "confidence": 0.92967504
           },
           {
-            "word": "是",
-            "startTime": 0.375,
-            "endTime": 0.545,
-            "confidence": 0.9470185
+            "startTime": 0.265,
+            "endTime": 0.375,
+            "confidence": 0.88924825,
+            "word": "是"
           },
           {
             "word": "真",
-            "startTime": 0.545,
-            "endTime": 0.795,
-            "confidence": 0.9111767
+            "startTime": 0.375,
+            "endTime": 0.555,
+            "confidence": 0.9476741
           },
           {
             "word": "东",
-            "startTime": 0.795,
-            "endTime": 0.935,
-            "confidence": 0.9249269
+            "startTime": 0.555,
+            "endTime": 0.675,
+            "confidence": 0.88999933
           },
           {
             "word": "西",
-            "startTime": 0.935,
-            "endTime": 1.075,
-            "confidence": 0.7682373
+            "startTime": 0.675,
+            "endTime": 0.795,
+            "confidence": 0.7585595
           },
           {
             "word": "的",
-            "startTime": 1.075,
-            "endTime": 1.225,
-            "confidence": 0.8751874
+            "startTime": 0.795,
+            "endTime": 0.875,
+            "confidence": 0.8055505
           },
           {
             "word": "影",
-            "startTime": 1.225,
-            "endTime": 1.335,
-            "confidence": 0.8791592
+            "startTime": 0.875,
+            "endTime": 0.905,
+            "confidence": 0.5544771
           },
           {
             "word": "子。",
-            "startTime": 1.415,
-            "endTime": 1.615,
-            "confidence": 0.778883
+            "startTime": 1.025,
+            "endTime": 1.155,
+            "confidence": 0.79018366
           }
         ]
       }

@@ -5,63 +5,63 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 10,
-    "task_id": "1a93fe45-b15b-4a05-a188-0e57c394b8dc",
-    "audio_duration_seconds": 2.9,
+    "task_id": "d29e7bb4-51ad-4b8f-b1f1-0ac7c375a9db",
+    "audio_duration_seconds": 1.94,
     "sentences": [
       {
         "text": "光，刺得他眼睛生疼。",
         "startTime": 0,
-        "endTime": 2.475,
+        "endTime": 1.625,
         "words": [
           {
-            "endTime": 0.245,
-            "confidence": 0.91240233,
             "word": "光，",
-            "startTime": 0
+            "startTime": 0,
+            "endTime": 0.205,
+            "confidence": 0.81497586
           },
           {
-            "startTime": 1.245,
-            "endTime": 1.375,
-            "confidence": 0.65466255,
-            "word": "刺"
+            "word": "刺",
+            "startTime": 0.745,
+            "endTime": 0.865,
+            "confidence": 0.72878593
           },
           {
-            "startTime": 1.375,
-            "endTime": 1.475,
-            "confidence": 0.8512828,
+            "startTime": 0.865,
+            "endTime": 0.935,
+            "confidence": 0.8224602,
             "word": "得"
           },
           {
             "word": "他",
-            "startTime": 1.475,
-            "endTime": 1.645,
-            "confidence": 0.8005897
+            "startTime": 0.935,
+            "endTime": 1.065,
+            "confidence": 0.8753665
           },
           {
             "word": "眼",
-            "startTime": 1.645,
-            "endTime": 1.805,
-            "confidence": 0.9278593
+            "startTime": 1.065,
+            "endTime": 1.145,
+            "confidence": 0.8547583
           },
           {
-            "endTime": 1.945,
-            "confidence": 0.9335512,
-            "word": "睛",
-            "startTime": 1.805
+            "startTime": 1.145,
+            "endTime": 1.265,
+            "confidence": 0.86976045,
+            "word": "睛"
           },
           {
-            "endTime": 2.195,
-            "confidence": 0.9173085,
             "word": "生",
-            "startTime": 1.945
+            "startTime": 1.265,
+            "endTime": 1.415,
+            "confidence": 0.91716915
           },
           {
-            "confidence": 0.9159551,
             "word": "疼。",
-            "startTime": 2.195,
-            "endTime": 2.475
+            "startTime": 1.415,
+            "endTime": 1.625,
+            "confidence": 0.9425277
           }
         ]
       }

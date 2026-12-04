@@ -5,100 +5,100 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 17,
-    "task_id": "aaf0aca8-fd3b-4ae5-ba39-a289b055d536",
-    "audio_duration_seconds": 5.78,
+    "task_id": "d0c11998-97c0-4df8-be95-4fb67739535c",
+    "audio_duration_seconds": 4.06,
     "sentences": [
       {
         "text": "火，是算法。",
-        "startTime": 0.235,
-        "endTime": 1.675,
+        "startTime": 0.075,
+        "endTime": 1.335,
         "words": [
           {
-            "word": "火，",
-            "startTime": 0.235,
-            "endTime": 0.385,
-            "confidence": 0.5699349
+            "startTime": 0.075,
+            "endTime": 0.425,
+            "confidence": 0.7293648,
+            "word": "火，"
           },
           {
-            "confidence": 0.81667334,
             "word": "是",
-            "startTime": 1.035,
-            "endTime": 1.225
+            "startTime": 0.815,
+            "endTime": 0.975,
+            "confidence": 0.9071907
           },
           {
-            "word": "算",
-            "startTime": 1.225,
-            "endTime": 1.425,
-            "confidence": 0.8314586
+            "startTime": 0.975,
+            "endTime": 1.135,
+            "confidence": 0.8679472,
+            "word": "算"
           },
           {
             "word": "法。",
-            "startTime": 1.425,
-            "endTime": 1.675,
-            "confidence": 0.9309118
+            "startTime": 1.135,
+            "endTime": 1.335,
+            "confidence": 0.86769897
           }
         ]
       },
       {
         "text": "它只给你看，你想看的。",
-        "startTime": 3.1350417,
-        "endTime": 5.305042,
+        "startTime": 2.1550417,
+        "endTime": 3.8050418,
         "words": [
           {
-            "startTime": 3.1350417,
-            "endTime": 3.2850418,
-            "confidence": 0.9344171,
-            "word": "它"
+            "word": "它",
+            "startTime": 2.1550417,
+            "endTime": 2.2950418,
+            "confidence": 0.8733682
           },
           {
             "word": "只",
-            "startTime": 3.2850418,
-            "endTime": 3.4150417,
-            "confidence": 0.84043694
+            "startTime": 2.2950418,
+            "endTime": 2.3850417,
+            "confidence": 0.7046349
           },
           {
-            "startTime": 3.4150417,
-            "endTime": 3.5250416,
-            "confidence": 0.8811768,
-            "word": "给"
+            "word": "给",
+            "startTime": 2.3850417,
+            "endTime": 2.4750416,
+            "confidence": 0.8534636
           },
           {
             "word": "你",
-            "startTime": 3.5250416,
-            "endTime": 3.6750417,
-            "confidence": 0.9193469
+            "startTime": 2.4750416,
+            "endTime": 2.5750418,
+            "confidence": 0.949207
           },
           {
+            "confidence": 0.9436675,
             "word": "看，",
-            "startTime": 3.6750417,
-            "endTime": 4.1050415,
-            "confidence": 0.9125173
+            "startTime": 2.5750418,
+            "endTime": 2.8750417
           },
           {
-            "startTime": 4.6250415,
-            "endTime": 4.725042,
-            "confidence": 0.7768259,
-            "word": "你"
+            "confidence": 0.9599727,
+            "word": "你",
+            "startTime": 3.2350416,
+            "endTime": 3.3250418
           },
           {
             "word": "想",
-            "startTime": 4.725042,
-            "endTime": 4.9250417,
-            "confidence": 0.93463117
+            "startTime": 3.3250418,
+            "endTime": 3.455042,
+            "confidence": 0.94978184
           },
           {
             "word": "看",
-            "startTime": 4.9250417,
-            "endTime": 5.1450415,
-            "confidence": 0.9082155
+            "startTime": 3.455042,
+            "endTime": 3.6450417,
+            "confidence": 0.94574815
           },
           {
             "word": "的。",
-            "startTime": 5.1450415,
-            "endTime": 5.305042,
-            "confidence": 0.94259965
+            "startTime": 3.6450417,
+            "endTime": 3.8050418,
+            "confidence": 0.9300689
           }
         ]
       }

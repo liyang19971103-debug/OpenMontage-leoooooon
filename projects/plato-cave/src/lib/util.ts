@@ -76,6 +76,6 @@ export const noise1 = (x: number, seed = 0) => {
   return a + (b - a) * smooth(t);
 };
 /** Fire flicker 0..1: two octaves of noise + the kick envelope. */
-export const flicker = (f: number, seed = 0) => clamp(0.62 + 0.22 * noise1(f * 0.21, seed) + 0.12 * noise1(f * 0.63, seed + 3) + 0.14 * kickAt(f));
+export const flicker = (f: number, seed = 0) => clamp(0.78 + 0.07 * noise1(f * 0.045, seed) + 0.03 * noise1(f * 0.11, seed + 3) + 0.03 * kickAt(f));
 /** frames-local window: 0 before a, 1 after a+d. */
 export const win = (f: number, a: number, b: number, fi = 8, fo = 8) => clamp(inv(a, a + fi, f)) * (1 - clamp(inv(b - fo, b, f)));

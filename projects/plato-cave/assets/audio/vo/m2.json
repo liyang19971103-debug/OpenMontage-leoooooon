@@ -5,63 +5,63 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 10,
-    "task_id": "4ccaa215-c2a3-445c-9086-22c13a464630",
-    "audio_duration_seconds": 2.38,
+    "task_id": "1b7e467e-5b71-4683-ac78-5cead220bc79",
+    "audio_duration_seconds": 1.8,
     "sentences": [
       {
         "text": "要不要，转过头看看？",
-        "startTime": 0.145,
-        "endTime": 1.875,
+        "startTime": 0.095,
+        "endTime": 1.515,
         "words": [
           {
             "word": "要",
-            "startTime": 0.145,
-            "endTime": 0.195,
-            "confidence": 0.6702091
+            "startTime": 0.095,
+            "endTime": 0.155,
+            "confidence": 0.806714
           },
           {
-            "confidence": 0.5289225,
             "word": "不",
-            "startTime": 0.195,
-            "endTime": 0.295
+            "startTime": 0.155,
+            "endTime": 0.225,
+            "confidence": 0.7316801
           },
           {
-            "endTime": 0.385,
-            "confidence": 0.48723155,
             "word": "要，",
-            "startTime": 0.295
+            "startTime": 0.225,
+            "endTime": 0.495,
+            "confidence": 0.8667583
           },
           {
-            "endTime": 1.295,
-            "confidence": 0.8433013,
+            "endTime": 1.105,
+            "confidence": 0.8105722,
             "word": "转",
-            "startTime": 1.135
+            "startTime": 0.965
           },
           {
-            "endTime": 1.425,
-            "confidence": 0.8955116,
+            "endTime": 1.185,
+            "confidence": 0.8480573,
             "word": "过",
-            "startTime": 1.295
+            "startTime": 1.105
           },
           {
             "word": "头",
-            "startTime": 1.425,
-            "endTime": 1.545,
-            "confidence": 0.85143596
+            "startTime": 1.185,
+            "endTime": 1.265,
+            "confidence": 0.703072
           },
           {
-            "endTime": 1.725,
-            "confidence": 0.9123969,
             "word": "看",
-            "startTime": 1.545
+            "startTime": 1.265,
+            "endTime": 1.375,
+            "confidence": 0.92945874
           },
           {
             "word": "看？",
-            "startTime": 1.725,
-            "endTime": 1.875,
-            "confidence": 0.7995071
+            "startTime": 1.375,
+            "endTime": 1.515,
+            "confidence": 0.90758723
           }
         ]
       }

@@ -25,16 +25,16 @@ export const Wall: React.FC<{ f: number; light?: number; cold?: number; lx?: num
   children,
   drift = 0,
 }) => {
-  const fl = cold > 0.5 ? 0.85 + 0.1 * noise1(f * 0.5, 9) : flicker(f);
+  const fl = cold > 0.5 ? 0.82 + 0.04 * noise1(f * 0.04, 9) : flicker(f);
   const a = mix(C.core, C.ice, cold);
   const m = mix(C.fire, "#8FD3FF", cold);
   const b = mix(C.ember, "#1E6FB8", cold);
-  const k = light * (0.55 + 0.6 * fl);
+  const k = light * (0.45 + 0.65 * fl);
   return (
     <AbsoluteFill style={{ background: C.black, overflow: "hidden" }}>
       <AbsoluteFill
         style={{
-          background: `radial-gradient(ellipse ${rx}px ${ry}px at ${lx + noise1(f * 0.3, 2) * 14}px ${ly}px, ${a} 0%, ${m} 30%, ${b} 55%, ${mix("#3C1406", "#06182C", cold)} 78%, rgba(0,0,0,0) 100%)`,
+          background: `radial-gradient(ellipse ${rx}px ${ry}px at ${lx + noise1(f * 0.04, 2) * 10}px ${ly}px, ${a} 0%, ${m} 30%, ${b} 55%, ${mix("#3C1406", "#06182C", cold)} 78%, rgba(0,0,0,0) 100%)`,
           opacity: clamp(k),
         }}
       />
@@ -49,8 +49,8 @@ export const Wall: React.FC<{ f: number; light?: number; cold?: number; lx?: num
 
 /** A shadow cast on the wall: blurred, flickering with the fire (projection of a puppet). */
 export const OnWall: React.FC<{ f: number; children: React.ReactNode; blur?: number; opacity?: number; seed?: number }> = ({ f, children, blur = 7, opacity = 0.88, seed = 0 }) => {
-  const s = 1 + 0.025 * noise1(f * 0.2, seed + 4);
-  const sk = 1.6 * noise1(f * 0.15, seed + 8);
+  const s = 1 + 0.012 * noise1(f * 0.05, seed + 4);
+  const sk = 0.8 * noise1(f * 0.04, seed + 8);
   return (
     <AbsoluteFill style={{ mixBlendMode: "multiply", opacity, filter: `blur(${blur}px)`, transform: `scale(${s}) skewX(${sk}deg)`, transformOrigin: "50% 100%" }}>
       {children}
@@ -107,7 +107,7 @@ export const Fire: React.FC<{ f: number; x: number; y: number; scale?: number; i
           height: 1040 * scale,
           borderRadius: "50%",
           background: `radial-gradient(circle, ${cold > 0.5 ? "rgba(79,184,255,.5)" : "rgba(255,140,50,.5)"} 0%, rgba(255,90,20,0) 65%)`,
-          opacity: intensity * (0.6 + 0.4 * flicker(f, 2)),
+          opacity: intensity * (0.75 + 0.25 * flicker(f, 2)),
           mixBlendMode: "screen",
         }}
       />
@@ -140,7 +140,7 @@ export const Embers: React.FC<{ f: number; n?: number; color?: string; x0?: numb
       const age = ((f + hash(i * 9.1) * per) % per) / per;
       const x = x0 + hash(i * 1.7) * (x1 - x0) + noise1(f * 0.03 + i * 3, i) * 60;
       const y = y1 - age * (y1 - y0);
-      const tw = 0.5 + 0.5 * Math.sin(f * 0.4 + i);
+      const tw = 0.7 + 0.3 * Math.sin(f * 0.12 + i);
       const s = size * (0.4 + hash(i * 2.2)) * (1 - age * 0.5);
       return (
         <div
@@ -239,7 +239,7 @@ export const PrisonerRow: React.FC<{ f: number; y?: number; s?: number; rimAmt?:
 }) => (
   <>
     {xs.map((x, i) => (
-      <Prisoner key={i} x={x} y={y + (i % 2) * 40 * s} s={s * (i % 2 ? 0.92 : 1.05)} rim={rim} rimAmt={rimAmt * (0.75 + 0.25 * flicker(f, i))} turn={turns[i] ?? 0} bow={bow} />
+      <Prisoner key={i} x={x} y={y + (i % 2) * 40 * s} s={s * (i % 2 ? 0.92 : 1.05)} rim={rim} rimAmt={rimAmt * (0.85 + 0.15 * flicker(f, i))} turn={turns[i] ?? 0} bow={bow} />
     ))}
     {chain > 0 && <ChainLine x1={xs[0]} x2={xs[xs.length - 1]} y={y - 165 * s} sag={40} links={26} progress={chain} rim={rim} />}
   </>

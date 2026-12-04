@@ -5,81 +5,81 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 13,
-    "task_id": "e9031443-242d-4ce4-a795-b3b348ec3c12",
-    "audio_duration_seconds": 2.93,
+    "task_id": "530fc082-359b-4304-9d18-1021ba177f62",
+    "audio_duration_seconds": 2.59,
     "sentences": [
       {
         "text": "他再坚持，他们就要杀了他。",
         "startTime": 0,
-        "endTime": 2.535,
+        "endTime": 2.295,
         "words": [
           {
-            "endTime": 0.155,
-            "confidence": 0.94698244,
             "word": "他",
-            "startTime": 0
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.75422585
           },
           {
-            "endTime": 0.315,
-            "confidence": 0.9110303,
+            "confidence": 0.89544207,
             "word": "再",
-            "startTime": 0.155
+            "startTime": 0.175,
+            "endTime": 0.325
           },
           {
+            "confidence": 0.8312896,
             "word": "坚",
-            "startTime": 0.315,
-            "endTime": 0.505,
-            "confidence": 0.8710969
+            "startTime": 0.325,
+            "endTime": 0.475
           },
           {
             "word": "持，",
-            "startTime": 0.505,
-            "endTime": 0.895,
-            "confidence": 0.9463731
+            "startTime": 0.475,
+            "endTime": 0.765,
+            "confidence": 0.92435455
           },
           {
             "word": "他",
             "startTime": 1.515,
-            "endTime": 1.685,
-            "confidence": 0.8772357
+            "endTime": 1.625,
+            "confidence": 0.7235667
           },
           {
-            "endTime": 1.765,
-            "confidence": 0.95980424,
+            "confidence": 0.8578602,
             "word": "们",
-            "startTime": 1.685
+            "startTime": 1.625,
+            "endTime": 1.695
           },
           {
-            "startTime": 1.765,
-            "endTime": 1.925,
-            "confidence": 0.7713367,
-            "word": "就"
+            "endTime": 1.815,
+            "confidence": 0.9038662,
+            "word": "就",
+            "startTime": 1.695
           },
           {
             "word": "要",
-            "startTime": 1.925,
-            "endTime": 1.955,
-            "confidence": 0.5547123
+            "startTime": 1.815,
+            "endTime": 1.845,
+            "confidence": 0.6408967
           },
           {
             "word": "杀",
-            "startTime": 1.955,
-            "endTime": 2.255,
-            "confidence": 0.8769828
+            "startTime": 1.845,
+            "endTime": 2.095,
+            "confidence": 0.81345075
           },
           {
-            "endTime": 2.345,
-            "confidence": 0.7260528,
             "word": "了",
-            "startTime": 2.255
+            "startTime": 2.095,
+            "endTime": 2.155,
+            "confidence": 0.72235394
           },
           {
             "word": "他。",
-            "startTime": 2.345,
-            "endTime": 2.535,
-            "confidence": 0.7105927
+            "startTime": 2.155,
+            "endTime": 2.295,
+            "confidence": 0.6498266
           }
         ]
       }

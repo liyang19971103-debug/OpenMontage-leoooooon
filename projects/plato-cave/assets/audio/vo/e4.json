@@ -5,69 +5,69 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 11,
-    "task_id": "0d156083-a8e6-4819-8cd8-962b97013886",
-    "audio_duration_seconds": 2.93,
+    "task_id": "1e709d01-b24a-4a0b-8bba-78d9c9d469fe",
+    "audio_duration_seconds": 1.92,
     "sentences": [
       {
         "text": "可他还是，爬向了洞口。",
         "startTime": 0,
-        "endTime": 2.495,
+        "endTime": 1.675,
         "words": [
           {
+            "confidence": 0.73985744,
             "word": "可",
             "startTime": 0,
-            "endTime": 0.265,
-            "confidence": 0.84788555
+            "endTime": 0.125
           },
           {
             "word": "他",
-            "startTime": 0.265,
-            "endTime": 0.405,
-            "confidence": 0.84221727
+            "startTime": 0.125,
+            "endTime": 0.225,
+            "confidence": 0.7271643
           },
           {
             "word": "还",
+            "startTime": 0.225,
+            "endTime": 0.405,
+            "confidence": 0.89539087
+          },
+          {
+            "word": "是，",
             "startTime": 0.405,
-            "endTime": 0.625,
-            "confidence": 0.8459598
+            "endTime": 0.715,
+            "confidence": 0.8777717
           },
           {
-            "startTime": 0.625,
-            "endTime": 1.095,
-            "confidence": 0.921998,
-            "word": "是，"
-          },
-          {
+            "endTime": 1.165,
+            "confidence": 0.831676,
             "word": "爬",
-            "startTime": 1.305,
-            "endTime": 1.635,
-            "confidence": 0.9283062
+            "startTime": 1.015
           },
           {
+            "endTime": 1.305,
+            "confidence": 0.9279871,
             "word": "向",
-            "startTime": 1.635,
-            "endTime": 1.875,
-            "confidence": 0.84656
+            "startTime": 1.165
           },
           {
-            "startTime": 1.875,
-            "endTime": 1.975,
-            "confidence": 0.8065636,
-            "word": "了"
+            "endTime": 1.365,
+            "confidence": 0.85222185,
+            "word": "了",
+            "startTime": 1.305
           },
           {
-            "startTime": 1.975,
-            "endTime": 2.165,
-            "confidence": 0.76697826,
-            "word": "洞"
+            "word": "洞",
+            "startTime": 1.365,
+            "endTime": 1.465,
+            "confidence": 0.82559216
           },
           {
-            "word": "口。",
-            "startTime": 2.165,
-            "endTime": 2.495,
-            "confidence": 0.94944215
+            "startTime": 1.465,
+            "endTime": 1.675,
+            "confidence": 0.9385542,
+            "word": "口。"
           }
         ]
       }

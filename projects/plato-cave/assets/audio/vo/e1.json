@@ -5,81 +5,81 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 13,
-    "task_id": "8b23c1c0-95bc-45c7-8045-bc17b39dfbf3",
-    "audio_duration_seconds": 2.9,
+    "task_id": "73cfb037-a013-4625-9bd1-05c3ebd61cbd",
+    "audio_duration_seconds": 2.33,
     "sentences": [
       {
         "text": "直到有一天，有个人挣脱了。",
         "startTime": 0,
-        "endTime": 2.575,
+        "endTime": 2.015,
         "words": [
           {
             "word": "直",
             "startTime": 0,
-            "endTime": 0.155,
-            "confidence": 0.65481037
+            "endTime": 0.145,
+            "confidence": 0.6523125
           },
           {
-            "confidence": 0.8620313,
+            "confidence": 0.7989326,
             "word": "到",
-            "startTime": 0.155,
-            "endTime": 0.295
+            "startTime": 0.145,
+            "endTime": 0.245
           },
           {
-            "confidence": 0.94572574,
             "word": "有",
-            "startTime": 0.295,
-            "endTime": 0.415
+            "startTime": 0.245,
+            "endTime": 0.315,
+            "confidence": 0.93814504
           },
           {
             "word": "一",
-            "startTime": 0.415,
-            "endTime": 0.475,
-            "confidence": 0.96466565
+            "startTime": 0.315,
+            "endTime": 0.375,
+            "confidence": 0.9510575
           },
           {
             "word": "天，",
-            "startTime": 0.475,
-            "endTime": 0.765,
-            "confidence": 0.9687566
+            "startTime": 0.375,
+            "endTime": 0.645,
+            "confidence": 0.96733004
           },
           {
+            "confidence": 0.8096501,
             "word": "有",
-            "startTime": 1.635,
-            "endTime": 1.775,
-            "confidence": 0.7770701
+            "startTime": 1.335,
+            "endTime": 1.435
           },
           {
             "word": "个",
-            "startTime": 1.775,
-            "endTime": 1.895,
-            "confidence": 0.82301766
+            "startTime": 1.435,
+            "endTime": 1.525,
+            "confidence": 0.917024
           },
           {
+            "endTime": 1.595,
+            "confidence": 0.9480214,
             "word": "人",
-            "startTime": 1.895,
-            "endTime": 2.015,
-            "confidence": 0.9549311
+            "startTime": 1.525
           },
           {
-            "confidence": 0.8445633,
-            "word": "挣",
-            "startTime": 2.015,
-            "endTime": 2.185
+            "startTime": 1.595,
+            "endTime": 1.735,
+            "confidence": 0.9278999,
+            "word": "挣"
           },
           {
-            "endTime": 2.425,
-            "confidence": 0.83954203,
             "word": "脱",
-            "startTime": 2.185
+            "startTime": 1.735,
+            "endTime": 1.895,
+            "confidence": 0.9061152
           },
           {
+            "endTime": 2.015,
+            "confidence": 0.87922215,
             "word": "了。",
-            "startTime": 2.425,
-            "endTime": 2.575,
-            "confidence": 0.84064364
+            "startTime": 1.895
           }
         ]
       }

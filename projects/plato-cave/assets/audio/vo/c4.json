@@ -5,93 +5,93 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 15,
-    "task_id": "be0330b2-6273-4142-97f5-ba666a228196",
-    "audio_duration_seconds": 3.46,
+    "task_id": "e38f7c0b-88fd-4af6-8671-80b50318d6fd",
+    "audio_duration_seconds": 2.47,
     "sentences": [
       {
         "text": "他们能看到的，只有墙上的影子。",
         "startTime": 0,
-        "endTime": 3.115,
+        "endTime": 2.195,
         "words": [
           {
+            "endTime": 0.135,
+            "confidence": 0.9127365,
             "word": "他",
-            "startTime": 0,
-            "endTime": 0.165,
-            "confidence": 0.7856903
+            "startTime": 0
           },
           {
-            "endTime": 0.255,
-            "confidence": 0.8357342,
+            "endTime": 0.205,
+            "confidence": 0.96145475,
             "word": "们",
-            "startTime": 0.165
+            "startTime": 0.135
           },
           {
             "word": "能",
-            "startTime": 0.255,
-            "endTime": 0.365,
-            "confidence": 0.8959804
+            "startTime": 0.205,
+            "endTime": 0.275,
+            "confidence": 0.83083045
           },
           {
-            "startTime": 0.365,
-            "endTime": 0.565,
-            "confidence": 0.9381705,
-            "word": "看"
+            "word": "看",
+            "startTime": 0.275,
+            "endTime": 0.435,
+            "confidence": 0.92028236
           },
           {
-            "startTime": 0.565,
-            "endTime": 0.735,
-            "confidence": 0.91394764,
-            "word": "到"
+            "word": "到",
+            "startTime": 0.435,
+            "endTime": 0.545,
+            "confidence": 0.91157985
           },
           {
-            "confidence": 0.92117554,
             "word": "的，",
-            "startTime": 0.735,
-            "endTime": 0.945
+            "startTime": 0.545,
+            "endTime": 0.715,
+            "confidence": 0.9499795
           },
           {
-            "endTime": 2.045,
-            "confidence": 0.47593617,
             "word": "只",
-            "startTime": 1.985
+            "startTime": 1.335,
+            "endTime": 1.455,
+            "confidence": 0.72040194
           },
           {
             "word": "有",
-            "startTime": 2.045,
-            "endTime": 2.155,
-            "confidence": 0.77531666
+            "startTime": 1.455,
+            "endTime": 1.515,
+            "confidence": 0.8250064
           },
           {
-            "startTime": 2.155,
-            "endTime": 2.445,
-            "confidence": 0.9263822,
+            "startTime": 1.515,
+            "endTime": 1.705,
+            "confidence": 0.94846,
             "word": "墙"
           },
           {
-            "confidence": 0.789696,
             "word": "上",
-            "startTime": 2.445,
-            "endTime": 2.635
+            "startTime": 1.705,
+            "endTime": 1.845,
+            "confidence": 0.933073
           },
           {
-            "startTime": 2.635,
-            "endTime": 2.765,
-            "confidence": 0.91275,
-            "word": "的"
+            "word": "的",
+            "startTime": 1.845,
+            "endTime": 1.955,
+            "confidence": 0.6797956
           },
           {
             "word": "影",
-            "startTime": 2.765,
-            "endTime": 2.935,
-            "confidence": 0.79043657
+            "startTime": 1.955,
+            "endTime": 2.035,
+            "confidence": 0.7405575
           },
           {
             "word": "子。",
-            "startTime": 2.935,
-            "endTime": 3.115,
-            "confidence": 0.7767061
+            "startTime": 2.035,
+            "endTime": 2.195,
+            "confidence": 0.7986547
           }
         ]
       }

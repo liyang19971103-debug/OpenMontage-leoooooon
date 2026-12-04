@@ -23,7 +23,7 @@ export const NarratorLine: React.FC<{ f: number; at: number; end: number; text: 
   const base = light ? C.ink : C.text;
   const keyStyle: React.CSSProperties = light
     ? { color: C.ink, background: `linear-gradient(transparent 55%, ${kc}aa 55%)` }
-    : { color: kc, textShadow: `0 0 24px ${kc}66` };
+    : { color: kc, textShadow: "0 0 3px #000, 0 0 3px #000, 0 2px 14px rgba(0,0,0,.95)" };
   return (
     <div
       style={{
@@ -40,7 +40,7 @@ export const NarratorLine: React.FC<{ f: number; at: number; end: number; text: 
         opacity: i * o,
         transform: `translateY(${(1 - i) * 18}px)`,
         filter: `blur(${(1 - i) * 6}px)`,
-        textShadow: light ? "none" : "0 2px 18px rgba(0,0,0,.85), 0 0 2px rgba(0,0,0,.9)",
+        textShadow: light ? "none" : "0 0 3px rgba(0,0,0,.9), 0 2px 18px rgba(0,0,0,.9)",
         whiteSpace: "pre",
       }}
     >

@@ -27,8 +27,8 @@ export const Escape: React.FC<{ f: number }> = ({ f }) => {
   }
   if (f < CUE.climb) {
     // he turns: the fire, overexposed
-    const hurt = f >= CUE.hurt ? 0.25 + 0.25 * kickAt(f) : 0;
-    const exp = 0.35 + 0.25 * flicker(f) + hurt;
+    const hurt = f >= CUE.hurt ? 0.3 + 0.08 * kickAt(f) : 0;
+    const exp = 0.4 + 0.1 * flicker(f) + hurt;
     return (
       <Whip f={f} at={CUE.glare} dir={-1}>
         <AbsoluteFill style={{ background: C.black }}>

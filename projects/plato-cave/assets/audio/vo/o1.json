@@ -5,75 +5,75 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 12,
-    "task_id": "37b74024-cc9b-43cb-9919-14bf0e578d0b",
-    "audio_duration_seconds": 3.07,
+    "task_id": "2698e6c5-5fcb-412c-9b67-f5808babbf9a",
+    "audio_duration_seconds": 2.18,
     "sentences": [
       {
         "text": "真相，第一眼总是刺眼的。",
         "startTime": 0,
-        "endTime": 2.735,
+        "endTime": 1.965,
         "words": [
           {
             "word": "真",
             "startTime": 0,
-            "endTime": 0.195,
-            "confidence": 0.9050759
+            "endTime": 0.115,
+            "confidence": 0.925089
           },
           {
+            "endTime": 0.345,
+            "confidence": 0.8006227,
             "word": "相，",
-            "startTime": 0.195,
-            "endTime": 0.445,
-            "confidence": 0.8007094
+            "startTime": 0.115
           },
           {
+            "confidence": 0.91661084,
             "word": "第",
-            "startTime": 1.575,
-            "endTime": 1.785,
-            "confidence": 0.88018674
+            "startTime": 1.005,
+            "endTime": 1.215
           },
           {
-            "confidence": 0.6500534,
             "word": "一",
-            "startTime": 1.785,
-            "endTime": 1.815
+            "startTime": 1.215,
+            "endTime": 1.275,
+            "confidence": 0.7821658
           },
           {
             "word": "眼",
-            "startTime": 1.815,
-            "endTime": 1.915,
-            "confidence": 0.541094
+            "startTime": 1.275,
+            "endTime": 1.305,
+            "confidence": 0.4503025
           },
           {
-            "confidence": 0.59841293,
+            "endTime": 1.435,
+            "confidence": 0.7071506,
             "word": "总",
-            "startTime": 1.915,
-            "endTime": 2.065
+            "startTime": 1.305
           },
           {
+            "endTime": 1.545,
+            "confidence": 0.9373167,
             "word": "是",
-            "startTime": 2.065,
-            "endTime": 2.225,
-            "confidence": 0.9568121
+            "startTime": 1.435
           },
           {
             "word": "刺",
-            "startTime": 2.225,
-            "endTime": 2.475,
-            "confidence": 0.86807734
+            "startTime": 1.545,
+            "endTime": 1.725,
+            "confidence": 0.8492036
           },
           {
-            "word": "眼",
-            "startTime": 2.475,
-            "endTime": 2.565,
-            "confidence": 0.8265333
+            "startTime": 1.725,
+            "endTime": 1.795,
+            "confidence": 0.78110784,
+            "word": "眼"
           },
           {
             "word": "的。",
-            "startTime": 2.565,
-            "endTime": 2.735,
-            "confidence": 0.9309961
+            "startTime": 1.795,
+            "endTime": 1.965,
+            "confidence": 0.9206694
           }
         ]
       }

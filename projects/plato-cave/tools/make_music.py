@@ -69,6 +69,7 @@ OFF = 0
 import json as _json
 VO_PLAN = ROOT / "tools" / "vo_plan.json"
 VO = []
+PACE = 1.35                     # visual pace vs the v1 score (user: 1.3–1.4x faster)
 SCORE_CUE = dict(CUE)
 
 
@@ -93,9 +94,9 @@ if VO_PLAN.exists():
     pts = [(0, 0)]
     for i, ln in enumerate(plan):
         nxt_old = plan[i + 1]["old"] if i + 1 < len(plan) else TOTAL_FRAMES
-        need = ln["speech"] * FPS + (14 if i + 1 < len(plan) else 75)
+        need = ln["speech"] * FPS + (10 if i + 1 < len(plan) else 60)
         old_len = nxt_old - ln["old"]
-        new_len = max(old_len, int(np.ceil(need / BEAT_F)) * BEAT_F)
+        new_len = int(np.ceil(max(need, old_len / PACE) / BEAT_F)) * BEAT_F
         if pts[-1][0] != ln["old"]:
             prev_old, prev_new = pts[-1]
             pts.append((ln["old"], prev_new + (ln["old"] - prev_old)))
@@ -738,10 +739,10 @@ IMPACT(c["cta"], 0.7, 0.3)
 HIT(c["cta"])
 FX.add(crackle(sec(TOTAL_FRAMES - c["cta"]), 14), sec(c["cta"]), 0.35)
 MUS.add(air_pad(["D3", "A3", "D4", "F#4", "A4"], sec(TOTAL_FRAMES - c["cta"]), 0.6), sec(c["cta"]), 0.5)
-for k, key in enumerate(("like", "follow", "comment")):
-    IMPACT(c[key], 0.45, 0.0)
-    FX.add(piano(hz(["D5", "F#5", "A5"][k]), 2.4), sec(c[key]), 0.35)
-    HIT(c[key])
+for k, fr_ in enumerate((c["like"], c["like"] + 8, c["comment"])):   # icons: like, follow (8 f later), comment
+    IMPACT(fr_, 0.45, 0.0)
+    FX.add(piano(hz(["D5", "F#5", "A5"][k]), 2.4), sec(fr_), 0.35)
+    HIT(fr_)
 for bar in bars("cta", "end"):
     K(bar * 4, 0.6, 0.95)
     BASS.add(sub(hz("D2") * 2, 1.8, 1.0), bt(bar * 4), 0.3)

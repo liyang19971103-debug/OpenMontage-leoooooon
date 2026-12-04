@@ -5,51 +5,51 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 7,
-    "task_id": "4953c081-9068-4b93-b5f7-34534c60e39e",
-    "audio_duration_seconds": 1.3,
+    "task_id": "b61426e3-2674-4946-b903-f418cec82f9a",
+    "audio_duration_seconds": 1.13,
     "sentences": [
       {
         "text": "不是看到更多，",
-        "startTime": 0.045,
-        "endTime": 0.975,
+        "startTime": 0.075,
+        "endTime": 0.815,
         "words": [
           {
-            "startTime": 0.045,
-            "endTime": 0.175,
-            "confidence": 0.8723434,
-            "word": "不"
+            "word": "不",
+            "startTime": 0.075,
+            "endTime": 0.155,
+            "confidence": 0.77575564
           },
           {
+            "confidence": 0.85080683,
             "word": "是",
-            "startTime": 0.175,
-            "endTime": 0.295,
-            "confidence": 0.9463895
+            "startTime": 0.155,
+            "endTime": 0.245
           },
           {
-            "confidence": 0.9541761,
+            "endTime": 0.335,
+            "confidence": 0.80378795,
             "word": "看",
-            "startTime": 0.295,
-            "endTime": 0.415
+            "startTime": 0.245
           },
           {
+            "endTime": 0.425,
+            "confidence": 0.8332797,
             "word": "到",
-            "startTime": 0.415,
-            "endTime": 0.535,
-            "confidence": 0.9674712
+            "startTime": 0.335
           },
           {
             "word": "更",
-            "startTime": 0.535,
-            "endTime": 0.695,
-            "confidence": 0.91634786
+            "startTime": 0.425,
+            "endTime": 0.575,
+            "confidence": 0.8187314
           },
           {
             "word": "多，",
-            "startTime": 0.695,
-            "endTime": 0.975,
-            "confidence": 0.9807358
+            "startTime": 0.575,
+            "endTime": 0.815,
+            "confidence": 0.91185975
           }
         ]
       }

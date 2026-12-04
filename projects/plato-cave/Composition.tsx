@@ -76,8 +76,8 @@ export const Film: React.FC<Props> = ({ audioFile = "music.mp3" }) => {
       </Camera>
       <Vignette opacity={light ? 0.15 : 0.75} />
       {line && <NarratorLine f={f} at={line.sub.at} end={line.end} text={line.sub.text} keyword={line.sub.key} tone={line.sub.tone} light={light} />}
-      <Grain f={f} opacity={light ? 0.08 : 0.16} />
-      <Flash f={f} color={light ? "#ffffff" : "#FFE2B0"} strength={0.35} />
+      <Grain f={f} opacity={light ? 0.04 : 0.07} />
+      <Flash f={f} color={light ? "#ffffff" : "#FFE2B0"} strength={0.14} />
     </AbsoluteFill>
   );
 };

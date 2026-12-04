@@ -5,87 +5,87 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 15,
-    "task_id": "0f554e44-770d-4849-b9ee-a0add382bf04",
-    "audio_duration_seconds": 4.15,
+    "task_id": "1f55fd33-f358-4715-9877-77786a6bb5d5",
+    "audio_duration_seconds": 3.0,
     "sentences": [
       {
         "text": "可如果，把这面墙，换成屏幕呢？",
         "startTime": 0,
-        "endTime": 3.715,
+        "endTime": 2.695,
         "words": [
           {
+            "confidence": 0.78943896,
             "word": "可",
             "startTime": 0,
-            "endTime": 0.135,
-            "confidence": 0.8346263
+            "endTime": 0.135
           },
           {
-            "confidence": 0.9037904,
             "word": "如",
             "startTime": 0.135,
-            "endTime": 0.265
+            "endTime": 0.245,
+            "confidence": 0.8854397
           },
           {
             "word": "果，",
-            "startTime": 0.265,
-            "endTime": 0.675,
-            "confidence": 0.9655311
+            "startTime": 0.245,
+            "endTime": 0.605,
+            "confidence": 0.9382242
           },
           {
             "word": "把",
-            "startTime": 1.265,
-            "endTime": 1.405,
-            "confidence": 0.87896127
+            "startTime": 0.905,
+            "endTime": 1.005,
+            "confidence": 0.87276286
           },
           {
+            "endTime": 1.135,
+            "confidence": 0.8558693,
             "word": "这",
-            "startTime": 1.405,
-            "endTime": 1.545,
-            "confidence": 0.7421246
+            "startTime": 1.005
           },
           {
             "word": "面",
-            "startTime": 1.545,
-            "endTime": 1.675,
-            "confidence": 0.66704226
+            "startTime": 1.135,
+            "endTime": 1.215,
+            "confidence": 0.82647026
           },
           {
+            "confidence": 0.8737649,
             "word": "墙，",
-            "startTime": 1.675,
-            "endTime": 2.115,
-            "confidence": 0.8932908
+            "startTime": 1.215,
+            "endTime": 1.495
           },
           {
+            "confidence": 0.8665384,
             "word": "换",
-            "startTime": 2.765,
-            "endTime": 2.965,
-            "confidence": 0.86672556
+            "startTime": 1.985,
+            "endTime": 2.135
           },
           {
             "word": "成",
-            "startTime": 2.965,
-            "endTime": 3.115,
-            "confidence": 0.8137547
+            "startTime": 2.135,
+            "endTime": 2.265,
+            "confidence": 0.86031026
           },
           {
             "word": "屏",
-            "startTime": 3.115,
-            "endTime": 3.375,
-            "confidence": 0.93093246
+            "startTime": 2.265,
+            "endTime": 2.425,
+            "confidence": 0.90880775
           },
           {
+            "endTime": 2.555,
+            "confidence": 0.7742926,
             "word": "幕",
-            "startTime": 3.375,
-            "endTime": 3.555,
-            "confidence": 0.9246999
+            "startTime": 2.425
           },
           {
+            "endTime": 2.695,
+            "confidence": 0.7384976,
             "word": "呢？",
-            "startTime": 3.555,
-            "endTime": 3.715,
-            "confidence": 0.8029543
+            "startTime": 2.555
           }
         ]
       }

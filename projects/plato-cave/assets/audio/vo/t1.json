@@ -5,81 +5,99 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
-    "text_length": 13,
-    "task_id": "75cf4311-432c-40b3-b34b-94868b7d168e",
-    "audio_duration_seconds": 3.1,
+    "speech_rate": 50,
+    "text_length": 16,
+    "task_id": "1de91679-d3de-49ea-aac1-02a78dc7978d",
+    "audio_duration_seconds": 2.59,
     "sentences": [
       {
-        "text": "点个赞，给愿意转头的自己。",
-        "startTime": 0.045,
-        "endTime": 2.735,
+        "text": "点赞关注，带你读懂更多思想实验。",
+        "startTime": 0,
+        "endTime": 2.275,
         "words": [
           {
             "word": "点",
-            "startTime": 0.045,
-            "endTime": 0.165,
-            "confidence": 0.797355
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.59822977
           },
           {
-            "word": "个",
-            "startTime": 0.165,
-            "endTime": 0.255,
-            "confidence": 0.9507307
+            "confidence": 0.5963881,
+            "word": "赞",
+            "startTime": 0.135,
+            "endTime": 0.245
           },
           {
-            "word": "赞，",
-            "startTime": 0.255,
-            "endTime": 0.505,
-            "confidence": 0.9615884
+            "word": "关",
+            "startTime": 0.245,
+            "endTime": 0.345,
+            "confidence": 0.8617219
           },
           {
-            "word": "给",
+            "startTime": 0.345,
+            "endTime": 0.555,
+            "confidence": 0.94836724,
+            "word": "注，"
+          },
+          {
+            "startTime": 1.105,
+            "endTime": 1.205,
+            "confidence": 0.81006885,
+            "word": "带"
+          },
+          {
+            "word": "你",
+            "startTime": 1.205,
+            "endTime": 1.285,
+            "confidence": 0.8685643
+          },
+          {
+            "word": "读",
+            "startTime": 1.285,
+            "endTime": 1.385,
+            "confidence": 0.7801278
+          },
+          {
+            "word": "懂",
+            "startTime": 1.385,
+            "endTime": 1.485,
+            "confidence": 0.8386583
+          },
+          {
+            "confidence": 0.88634753,
+            "word": "更",
             "startTime": 1.485,
-            "endTime": 1.605,
-            "confidence": 0.64371246
+            "endTime": 1.635
           },
           {
-            "endTime": 1.755,
-            "confidence": 0.7304746,
-            "word": "愿",
-            "startTime": 1.695
+            "word": "多",
+            "startTime": 1.635,
+            "endTime": 1.745,
+            "confidence": 0.93867123
           },
           {
-            "endTime": 1.895,
-            "confidence": 0.8873411,
-            "word": "意",
-            "startTime": 1.755
+            "word": "思",
+            "startTime": 1.745,
+            "endTime": 1.905,
+            "confidence": 0.9442798
           },
           {
-            "word": "转",
-            "startTime": 1.895,
-            "endTime": 2.085,
-            "confidence": 0.93386436
+            "word": "想",
+            "startTime": 1.905,
+            "endTime": 1.995,
+            "confidence": 0.81063014
           },
           {
-            "startTime": 2.085,
-            "endTime": 2.295,
-            "confidence": 0.8339267,
-            "word": "头"
+            "startTime": 1.995,
+            "endTime": 2.145,
+            "confidence": 0.8526148,
+            "word": "实"
           },
           {
-            "word": "的",
-            "startTime": 2.295,
-            "endTime": 2.385,
-            "confidence": 0.86292136
-          },
-          {
-            "endTime": 2.505,
-            "confidence": 0.9509396,
-            "word": "自",
-            "startTime": 2.385
-          },
-          {
-            "word": "己。",
-            "startTime": 2.505,
-            "endTime": 2.735,
-            "confidence": 0.9678877
+            "word": "验。",
+            "startTime": 2.145,
+            "endTime": 2.275,
+            "confidence": 0.8401379
           }
         ]
       }

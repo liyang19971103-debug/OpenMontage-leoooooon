@@ -5,87 +5,87 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 14,
-    "task_id": "b064fe5a-7898-4868-90c3-8affeaa84c8f",
-    "audio_duration_seconds": 2.9,
+    "task_id": "63cf5404-6a85-4605-9a51-73e0039b199d",
+    "audio_duration_seconds": 2.33,
     "sentences": [
       {
         "text": "头不能转，只能看着面前的墙。",
-        "startTime": 0.045,
-        "endTime": 2.425,
+        "startTime": 0,
+        "endTime": 1.995,
         "words": [
           {
-            "word": "头",
-            "startTime": 0.045,
-            "endTime": 0.245,
-            "confidence": 0.8765383
+            "startTime": 0,
+            "endTime": 0.165,
+            "confidence": 0.92129505,
+            "word": "头"
           },
           {
-            "startTime": 0.245,
-            "endTime": 0.335,
-            "confidence": 0.83867943,
-            "word": "不"
+            "word": "不",
+            "startTime": 0.165,
+            "endTime": 0.245,
+            "confidence": 0.63344646
           },
           {
             "word": "能",
-            "startTime": 0.335,
-            "endTime": 0.465,
-            "confidence": 0.9621715
+            "startTime": 0.245,
+            "endTime": 0.355,
+            "confidence": 0.82251674
           },
           {
             "word": "转，",
-            "startTime": 0.465,
-            "endTime": 0.705,
-            "confidence": 0.8982011
+            "startTime": 0.355,
+            "endTime": 0.495,
+            "confidence": 0.8716858
           },
           {
-            "endTime": 1.445,
-            "confidence": 0.83184534,
             "word": "只",
-            "startTime": 1.305
+            "startTime": 0.895,
+            "endTime": 1.035,
+            "confidence": 0.87918645
           },
           {
-            "word": "能",
-            "startTime": 1.445,
-            "endTime": 1.555,
-            "confidence": 0.9565107
+            "startTime": 1.035,
+            "endTime": 1.145,
+            "confidence": 0.97707933,
+            "word": "能"
           },
           {
             "word": "看",
-            "startTime": 1.555,
-            "endTime": 1.755,
-            "confidence": 0.9602435
+            "startTime": 1.145,
+            "endTime": 1.345,
+            "confidence": 0.9711004
           },
           {
-            "confidence": 0.88406277,
             "word": "着",
-            "startTime": 1.755,
-            "endTime": 1.835
+            "startTime": 1.345,
+            "endTime": 1.455,
+            "confidence": 0.89543587
           },
           {
             "word": "面",
-            "startTime": 1.835,
-            "endTime": 1.955,
-            "confidence": 0.8691832
+            "startTime": 1.455,
+            "endTime": 1.585,
+            "confidence": 0.87066114
           },
           {
-            "endTime": 2.085,
-            "confidence": 0.9649101,
             "word": "前",
-            "startTime": 1.955
+            "startTime": 1.585,
+            "endTime": 1.735,
+            "confidence": 0.9582883
           },
           {
+            "confidence": 0.9159425,
             "word": "的",
-            "startTime": 2.085,
-            "endTime": 2.165,
-            "confidence": 0.93884575
+            "startTime": 1.735,
+            "endTime": 1.805
           },
           {
-            "confidence": 0.94361216,
+            "endTime": 1.995,
+            "confidence": 0.87793213,
             "word": "墙。",
-            "startTime": 2.165,
-            "endTime": 2.425
+            "startTime": 1.805
           }
         ]
       }

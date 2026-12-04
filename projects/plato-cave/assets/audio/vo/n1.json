@@ -5,57 +5,57 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 8,
-    "task_id": "956660ba-147c-4f40-a6d5-776b2118e3dd",
-    "audio_duration_seconds": 1.49,
+    "task_id": "a7aaadbc-65e3-4851-9555-ccae0ff8b064",
+    "audio_duration_seconds": 1.25,
     "sentences": [
       {
         "text": "你不必走出洞穴，",
         "startTime": 0,
-        "endTime": 1.115,
+        "endTime": 0.905,
         "words": [
           {
-            "confidence": 0.86682737,
+            "confidence": 0.84208846,
             "word": "你",
             "startTime": 0,
-            "endTime": 0.165
+            "endTime": 0.125
           },
           {
-            "endTime": 0.325,
-            "confidence": 0.85536677,
+            "endTime": 0.235,
+            "confidence": 0.8922703,
             "word": "不",
-            "startTime": 0.165
+            "startTime": 0.125
           },
           {
             "word": "必",
+            "startTime": 0.235,
+            "endTime": 0.325,
+            "confidence": 0.65648514
+          },
+          {
             "startTime": 0.325,
-            "endTime": 0.445,
-            "confidence": 0.6560464
+            "endTime": 0.425,
+            "confidence": 0.7032903,
+            "word": "走"
           },
           {
-            "word": "走",
-            "startTime": 0.445,
-            "endTime": 0.585,
-            "confidence": 0.6598627
-          },
-          {
-            "endTime": 0.705,
-            "confidence": 0.9101306,
             "word": "出",
-            "startTime": 0.585
+            "startTime": 0.425,
+            "endTime": 0.525,
+            "confidence": 0.9020101
           },
           {
-            "confidence": 0.95917124,
             "word": "洞",
-            "startTime": 0.705,
-            "endTime": 0.845
+            "startTime": 0.525,
+            "endTime": 0.625,
+            "confidence": 0.951925
           },
           {
-            "startTime": 0.845,
-            "endTime": 1.115,
-            "confidence": 0.9499608,
-            "word": "穴，"
+            "confidence": 0.9283222,
+            "word": "穴，",
+            "startTime": 0.625,
+            "endTime": 0.905
           }
         ]
       }

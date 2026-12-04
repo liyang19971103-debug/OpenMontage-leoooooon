@@ -22,7 +22,7 @@ export const Hook: React.FC<{ f: number }> = ({ f }) => {
   // camera: tight on the shadow, then a spring pull-back reveals the rig on the contrast beat
   const r = spr(f, CUE.reveal, { damping: 16, stiffness: 120, mass: 1 });
   const sc = 1.32 - 0.32 * r + 0.02 * (f / 45) * (1 - r);
-  const toDark = prog(f, CUE.plato + 10, 35, easeIn);
+  const toDark = prog(f, CUE.plato + 10, Math.max(12, Math.min(35, CUE.cave - CUE.plato - 12)), easeIn);
   const fx = 540;
   const fy = 1800;
   const grow = 1 + 0.06 * (f / 150);
@@ -98,7 +98,7 @@ export const Cave: React.FC<{ f: number }> = ({ f }) => {
 const Walkway: React.FC<{ f: number }> = ({ f }) => (
   <Whip f={f} at={CUE.turn} dir={1}>
     <AbsoluteFill style={{ background: C.black }}>
-      <AbsoluteFill style={{ background: `radial-gradient(ellipse 900px 900px at 540px 1180px, rgba(255,150,60,${0.55 + 0.3 * flicker(f)}) 0%, rgba(120,40,10,.35) 45%, rgba(0,0,0,0) 80%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse 900px 900px at 540px 1180px, rgba(255,150,60,${0.7 + 0.15 * flicker(f)}) 0%, rgba(120,40,10,.35) 45%, rgba(0,0,0,0) 80%)` }} />
       <Fire f={f} x={540} y={1250} scale={1.6} />
       {PARADE.slice(0, 5).map((s, i) => {
         const x = paradeX(f, i, CUE.turn) - 100;
@@ -116,7 +116,7 @@ const Walkway: React.FC<{ f: number }> = ({ f }) => (
       })}
       {/* parapet */}
       <div style={{ position: "absolute", left: 0, top: 1400, width: 1080, height: 520, background: "linear-gradient(#0c0806, #030202)" }} />
-      <div style={{ position: "absolute", left: 0, top: 1396, width: 1080, height: 6, background: C.ember, opacity: 0.5 + 0.3 * flicker(f), filter: "blur(3px)" }} />
+      <div style={{ position: "absolute", left: 0, top: 1396, width: 1080, height: 6, background: C.ember, opacity: 0.65 + 0.15 * flicker(f), filter: "blur(3px)" }} />
       <Embers f={f} n={50} y0={300} y1={1400} x0={250} x1={830} size={5} speed={1.6} />
     </AbsoluteFill>
   </Whip>
@@ -134,7 +134,7 @@ const MAP: [number, string, string][] = [
 export const Mirror: React.FC<{ f: number }> = ({ f }) => {
   const morph = prog(f, CUE.morph, 18);
   const cold = morph;
-  const glitch = f >= CUE.absurd + 27 && f < CUE.absurd + 33 ? (hash(f) - 0.5) * 30 : 0;
+  const glitch = 0;
   // screen frame: from full-bleed wall to a rounded phone screen
   const sx = 0 + 150 * morph;
   const sy = 0 + 130 * morph;

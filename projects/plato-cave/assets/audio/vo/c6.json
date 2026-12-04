@@ -5,51 +5,51 @@
     "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
     "format": "mp3",
     "sample_rate": 24000,
-    "speech_rate": 12,
+    "speech_rate": 50,
     "text_length": 8,
-    "task_id": "6f72141b-95e9-49aa-aea2-ee6dc205eebb",
-    "audio_duration_seconds": 2.4,
+    "task_id": "2adf1b7d-3ef3-465a-bfe4-5aa879317876",
+    "audio_duration_seconds": 2.04,
     "sentences": [
       {
         "text": "影子，就是世界。",
-        "startTime": 0.225,
-        "endTime": 2.065,
+        "startTime": 0.075,
+        "endTime": 1.765,
         "words": [
           {
-            "confidence": 0.49212384,
             "word": "影",
-            "startTime": 0.225,
-            "endTime": 0.255
+            "startTime": 0.075,
+            "endTime": 0.165,
+            "confidence": 0.64672506
           },
           {
             "word": "子，",
-            "startTime": 0.255,
-            "endTime": 0.525,
-            "confidence": 0.76586354
+            "startTime": 0.165,
+            "endTime": 0.395,
+            "confidence": 0.82758766
           },
           {
-            "endTime": 1.465,
-            "confidence": 0.73316795,
             "word": "就",
-            "startTime": 1.295
+            "startTime": 1.105,
+            "endTime": 1.245,
+            "confidence": 0.8406311
           },
           {
-            "startTime": 1.465,
-            "endTime": 1.615,
-            "confidence": 0.96178937,
-            "word": "是"
+            "word": "是",
+            "startTime": 1.245,
+            "endTime": 1.365,
+            "confidence": 0.95602673
           },
           {
-            "endTime": 1.795,
-            "confidence": 0.9552405,
             "word": "世",
-            "startTime": 1.615
+            "startTime": 1.365,
+            "endTime": 1.535,
+            "confidence": 0.9404868
           },
           {
-            "endTime": 2.065,
-            "confidence": 0.9181658,
             "word": "界。",
-            "startTime": 1.795
+            "startTime": 1.535,
+            "endTime": 1.765,
+            "confidence": 0.8977088
           }
         ]
       }
