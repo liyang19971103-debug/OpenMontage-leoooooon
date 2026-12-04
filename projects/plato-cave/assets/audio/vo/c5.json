@@ -6,86 +6,62 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 13,
-    "task_id": "ca30f302-db24-44f1-abdf-a0847a06c367",
-    "audio_duration_seconds": 1.27,
+    "text_length": 9,
+    "task_id": "3573d2e6-4ef1-43de-8f53-a42c38e14ef5",
+    "audio_duration_seconds": 0.98,
     "sentences": [
       {
-        "text": "于是，他们一辈子都相信——",
-        "startTime": 0.095,
-        "endTime": 1.155,
+        "text": "于是，他们以为——",
+        "startTime": 0.065,
+        "endTime": 0.915,
         "words": [
           {
             "word": "于",
-            "startTime": 0.095,
-            "endTime": 0.125,
-            "confidence": 0.43719748
+            "startTime": 0.065,
+            "endTime": 0.095,
+            "confidence": 0.32763207
           },
           {
-            "endTime": 0.225,
-            "confidence": 0.5518356,
-            "word": "是，",
-            "startTime": 0.125
+            "startTime": 0.095,
+            "endTime": 0.215,
+            "confidence": 0.5539857,
+            "word": "是，"
           },
           {
             "word": "他",
-            "startTime": 0.225,
+            "startTime": 0.215,
             "endTime": 0.305,
-            "confidence": 0.57185036
+            "confidence": 0.82459295
           },
           {
             "word": "们",
             "startTime": 0.305,
-            "endTime": 0.375,
-            "confidence": 0.6774536
+            "endTime": 0.405,
+            "confidence": 0.8634007
           },
           {
-            "word": "一",
-            "startTime": 0.375,
-            "endTime": 0.435,
-            "confidence": 0.71320206
+            "endTime": 0.475,
+            "confidence": 0.7404496,
+            "word": "以",
+            "startTime": 0.405
           },
           {
-            "word": "辈",
-            "startTime": 0.435,
-            "endTime": 0.545,
-            "confidence": 0.8359439
-          },
-          {
-            "confidence": 0.7119412,
-            "word": "子",
-            "startTime": 0.545,
-            "endTime": 0.625
-          },
-          {
-            "word": "都",
-            "startTime": 0.625,
-            "endTime": 0.695,
-            "confidence": 0.82924956
-          },
-          {
-            "startTime": 0.695,
-            "endTime": 0.815,
-            "confidence": 0.9330685,
-            "word": "相"
-          },
-          {
-            "word": "信",
-            "startTime": 0.815,
-            "endTime": 0.965,
-            "confidence": 0.89618605
+            "word": "为",
+            "startTime": 0.475,
+            "endTime": 0.715,
+            "confidence": 0.8898288
           },
           {
             "word": "—",
-            "startTime": 0.965,
-            "endTime": 0.995,
-            "confidence": 0.3616183
+            "startTime": 0.805,
+            "endTime": 0.835,
+            "confidence": 0.3423913
           },
           {
-            "confidence": 0.36461967,
-            "word": "—",
-            "startTime": 1.125,
-            "endTime": 1.155
+            "startTime": 0.885,
+            "endTime": 0.915,
+            "confidence": 0.42177662,
+            "word": "—"
           }
         ]
       }

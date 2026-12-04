@@ -6,111 +6,117 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 19,
-    "task_id": "06025948-3105-4b2b-8611-ac42c35dd468",
-    "audio_duration_seconds": 5.11,
+    "text_length": 20,
+    "task_id": "e2f1978c-4464-4a36-b0c7-ad5b3a433e41",
+    "audio_duration_seconds": 4.46,
     "sentences": [
       {
-        "text": "锁链，是舒适。",
-        "startTime": 0.075,
-        "endTime": 1.595,
+        "text": "锁链，是舒适圈。",
+        "startTime": 0.045,
+        "endTime": 1.445,
         "words": [
           {
+            "confidence": 0.811357,
             "word": "锁",
-            "startTime": 0.075,
-            "endTime": 0.235,
-            "confidence": 0.74289197
+            "startTime": 0.045,
+            "endTime": 0.245
           },
           {
             "word": "链，",
-            "startTime": 0.235,
-            "endTime": 0.465,
-            "confidence": 0.837024
+            "startTime": 0.245,
+            "endTime": 0.455,
+            "confidence": 0.8438564
           },
           {
             "word": "是",
-            "startTime": 1.005,
-            "endTime": 1.165,
-            "confidence": 0.8537268
+            "startTime": 0.875,
+            "endTime": 1.025,
+            "confidence": 0.8773095
           },
           {
-            "endTime": 1.335,
-            "confidence": 0.90933084,
             "word": "舒",
-            "startTime": 1.165
+            "startTime": 1.025,
+            "endTime": 1.165,
+            "confidence": 0.8788957
           },
           {
-            "confidence": 0.91901726,
-            "word": "适。",
-            "startTime": 1.335,
-            "endTime": 1.595
+            "word": "适",
+            "startTime": 1.165,
+            "endTime": 1.295,
+            "confidence": 0.9121768
+          },
+          {
+            "endTime": 1.445,
+            "confidence": 0.8719302,
+            "word": "圈。",
+            "startTime": 1.295
           }
         ]
       },
       {
         "text": "你不是被锁住，是不想动。",
-        "startTime": 2.6350417,
-        "endTime": 4.8450418,
+        "startTime": 2.2850416,
+        "endTime": 4.1950417,
         "words": [
           {
             "word": "你",
-            "startTime": 2.6350417,
-            "endTime": 2.7150416,
-            "confidence": 0.67214197
+            "startTime": 2.2850416,
+            "endTime": 2.3950417,
+            "confidence": 0.854263
           },
           {
+            "confidence": 0.9051929,
             "word": "不",
-            "startTime": 2.7150416,
-            "endTime": 2.8350418,
-            "confidence": 0.8822327
+            "startTime": 2.3950417,
+            "endTime": 2.5050416
           },
           {
-            "word": "是",
-            "startTime": 2.8350418,
-            "endTime": 2.9550416,
-            "confidence": 0.94635993
+            "startTime": 2.5050416,
+            "endTime": 2.6150417,
+            "confidence": 0.9359123,
+            "word": "是"
           },
           {
             "word": "被",
-            "startTime": 2.9550416,
-            "endTime": 3.0650415,
-            "confidence": 0.936957
+            "startTime": 2.6150417,
+            "endTime": 2.6950417,
+            "confidence": 0.8728383
           },
           {
             "word": "锁",
-            "startTime": 3.0650415,
-            "endTime": 3.2650418,
-            "confidence": 0.9129772
+            "startTime": 2.6950417,
+            "endTime": 2.8750415,
+            "confidence": 0.90083367
           },
           {
             "word": "住，",
-            "startTime": 3.2650418,
-            "endTime": 3.4850416,
-            "confidence": 0.89658946
+            "startTime": 2.8750415,
+            "endTime": 3.0550416,
+            "confidence": 0.8776108
           },
           {
-            "word": "是",
-            "startTime": 4.2750416,
-            "endTime": 4.4150414,
-            "confidence": 0.8700814
+            "startTime": 3.6450415,
+            "endTime": 3.7850416,
+            "confidence": 0.9121946,
+            "word": "是"
           },
           {
-            "endTime": 4.515042,
-            "confidence": 0.92448944,
+            "endTime": 3.8850417,
+            "confidence": 0.9223825,
             "word": "不",
-            "startTime": 4.4150414
+            "startTime": 3.7850416
           },
           {
-            "endTime": 4.6650414,
-            "confidence": 0.93251,
             "word": "想",
-            "startTime": 4.515042
+            "startTime": 3.8850417,
+            "endTime": 4.0250416,
+            "confidence": 0.942242
           },
           {
             "word": "动。",
-            "startTime": 4.6650414,
-            "endTime": 4.8450418,
-            "confidence": 0.90550745
+            "startTime": 4.0250416,
+            "endTime": 4.1950417,
+            "confidence": 0.8963376
           }
         ]
       }

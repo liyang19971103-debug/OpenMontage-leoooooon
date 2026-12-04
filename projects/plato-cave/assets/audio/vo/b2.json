@@ -7,67 +7,67 @@
     "sample_rate": 24000,
     "speech_rate": 50,
     "text_length": 11,
-    "task_id": "0b29e6ed-1f8e-4ddd-baf7-eca66ac69153",
-    "audio_duration_seconds": 1.8,
+    "task_id": "00cf14be-ed10-4ed4-bbd8-32d5bfa3af12",
+    "audio_duration_seconds": 1.94,
     "sentences": [
       {
-        "text": "可他们笑他：你疯了吧。",
-        "startTime": 0,
-        "endTime": 1.465,
+        "text": "大家却笑他：你疯了吧。",
+        "startTime": 0.145,
+        "endTime": 1.625,
         "words": [
           {
-            "word": "可",
-            "startTime": 0,
-            "endTime": 0.105,
-            "confidence": 0.7003489
+            "word": "大",
+            "startTime": 0.145,
+            "endTime": 0.255,
+            "confidence": 0.7567869
           },
           {
-            "word": "他",
-            "startTime": 0.105,
-            "endTime": 0.215,
-            "confidence": 0.8601484
+            "word": "家",
+            "startTime": 0.255,
+            "endTime": 0.365,
+            "confidence": 0.9667391
           },
           {
-            "word": "们",
-            "startTime": 0.215,
-            "endTime": 0.275,
-            "confidence": 0.92556375
+            "word": "却",
+            "startTime": 0.365,
+            "endTime": 0.455,
+            "confidence": 0.6749282
           },
           {
+            "endTime": 0.615,
+            "confidence": 0.88188815,
             "word": "笑",
-            "startTime": 0.275,
-            "endTime": 0.415,
-            "confidence": 0.80812955
+            "startTime": 0.455
           },
           {
             "word": "他：",
-            "startTime": 0.415,
-            "endTime": 0.565,
-            "confidence": 0.54889387
+            "startTime": 0.615,
+            "endTime": 0.645,
+            "confidence": 0.37588933
           },
           {
             "word": "你",
-            "startTime": 0.915,
-            "endTime": 1.005,
-            "confidence": 0.78573555
+            "startTime": 1.175,
+            "endTime": 1.245,
+            "confidence": 0.6421207
           },
           {
-            "endTime": 1.235,
-            "confidence": 0.8592148,
             "word": "疯",
-            "startTime": 1.005
+            "startTime": 1.245,
+            "endTime": 1.445,
+            "confidence": 0.84588486
           },
           {
+            "confidence": 0.7058282,
             "word": "了",
-            "startTime": 1.235,
-            "endTime": 1.305,
-            "confidence": 0.8056911
+            "startTime": 1.445,
+            "endTime": 1.505
           },
           {
             "word": "吧。",
-            "startTime": 1.305,
-            "endTime": 1.465,
-            "confidence": 0.71829593
+            "startTime": 1.545,
+            "endTime": 1.625,
+            "confidence": 0.59361106
           }
         ]
       }

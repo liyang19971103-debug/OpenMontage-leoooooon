@@ -42,7 +42,7 @@ export const Hook: React.FC<{ f: number }> = ({ f }) => {
       {/* frame 0: the complete question */}
       <Center top={230} style={{ opacity: 1 - prog(f, CUE.reveal - 2, 6), transform: `scale(${1 / sc})`, transformOrigin: "50% 0%" }}>
         <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 104, color: C.text, letterSpacing: "0.04em", textShadow: "0 6px 40px rgba(0,0,0,.9)" }}>你看到的世界，</div>
-        <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 132, color: C.fire, letterSpacing: "0.04em", textShadow: `0 0 40px ${C.ember}aa, 0 6px 40px rgba(0,0,0,.9)` }}>是真的吗？</div>
+        <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 132, color: C.fire, letterSpacing: "0.04em", textShadow: `0 0 40px ${C.ember}aa, 0 6px 40px rgba(0,0,0,.9)` }}>是真实的吗？</div>
       </Center>
     </AbsoluteFill>
   );
@@ -88,7 +88,8 @@ export const Cave: React.FC<{ f: number }> = ({ f }) => {
       )}
       <Center top={500}>
         <Slam f={f} at={CUE.world} size={116} color={C.text}>影子，</Slam>
-        <Slam f={f} at={CUE.world + BEAT} size={150} color={C.fire} glow={`${C.ember}99`}>就是世界。</Slam>
+        <Slam f={f} at={CUE.world + BEAT} size={96} color={C.text}>就是世界的</Slam>
+        <Slam f={f} at={CUE.world + 2 * BEAT} size={150} color={C.fire} glow={`${C.ember}99`}>全部真实。</Slam>
       </Center>
     </Whip>
   );
@@ -125,10 +126,10 @@ const Walkway: React.FC<{ f: number }> = ({ f }) => (
 // ------------------------------------------------------------------ MIRROR (20–34 s)
 const FEED = ["年入百万", "完美身材", "说走就走的旅行", "30岁前必须买房", "别人家的孩子", "人生赢家", "精致生活", "标准答案"];
 const MAP: [number, string, string][] = [
-  [CUE.m1, "墙", "屏幕"],
+  [CUE.m1, "屏幕", "你的墙"],
   [CUE.m2, "火", "算法"],
   [CUE.m3, "影子", "别人剪辑过的人生"],
-  [CUE.m4, "锁链", "舒适"],
+  [CUE.m4, "锁链", "舒适圈"],
 ];
 
 export const Mirror: React.FC<{ f: number }> = ({ f }) => {
@@ -193,12 +194,12 @@ export const Mirror: React.FC<{ f: number }> = ({ f }) => {
         return (
           <Center key={i} top={sy + 120} style={{ flexDirection: "row", justifyContent: "center", gap: 28, alignItems: "baseline", height: 200 }}>
             <Rise f={f} at={at} dur={6}>
-              <span style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 84, color: C.fire, opacity: 0.85, textDecoration: f >= at + 9 ? "line-through" : "none", textDecorationColor: C.screen }}>{a}</span>
+              <span style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 84, color: C.fire, opacity: 0.85, textDecoration: i > 0 && f >= at + 9 ? "line-through" : "none", textDecorationColor: C.screen }}>{a}</span>
             </Rise>
             <Rise f={f} at={at + 4} dur={6}>
               <span style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 60, color: C.dim }}>＝</span>
             </Rise>
-            <Slam f={f} at={at + 6} size={b.length > 4 ? 58 : 104} color={C.ice} glow={`${C.screen}aa`} style={{ transform: `scale(${1 + 0.04 * k})` }}>
+            <Slam f={f} at={at + 6} size={b.length > 4 ? 58 : b.length > 2 ? 96 : 104} color={C.ice} glow={`${C.screen}aa`} style={{ transform: `scale(${1 + 0.04 * k})` }}>
               {b}
             </Slam>
           </Center>

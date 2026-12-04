@@ -6,50 +6,80 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 8,
-    "task_id": "2adf1b7d-3ef3-465a-bfe4-5aa879317876",
-    "audio_duration_seconds": 2.04,
+    "text_length": 13,
+    "task_id": "a94937ec-8105-443b-9ae4-179c595b86bf",
+    "audio_duration_seconds": 2.59,
     "sentences": [
       {
-        "text": "影子，就是世界。",
-        "startTime": 0.075,
-        "endTime": 1.765,
+        "text": "影子，就是世界的全部真实。",
+        "startTime": 0.105,
+        "endTime": 2.275,
         "words": [
           {
+            "endTime": 0.175,
+            "confidence": 0.66322803,
             "word": "影",
-            "startTime": 0.075,
-            "endTime": 0.165,
-            "confidence": 0.64672506
+            "startTime": 0.105
           },
           {
             "word": "子，",
-            "startTime": 0.165,
-            "endTime": 0.395,
-            "confidence": 0.82758766
+            "startTime": 0.175,
+            "endTime": 0.455,
+            "confidence": 0.7999769
           },
           {
+            "endTime": 1.155,
+            "confidence": 0.90494376,
             "word": "就",
-            "startTime": 1.105,
-            "endTime": 1.245,
-            "confidence": 0.8406311
+            "startTime": 1.015
           },
           {
             "word": "是",
-            "startTime": 1.245,
-            "endTime": 1.365,
-            "confidence": 0.95602673
+            "startTime": 1.155,
+            "endTime": 1.265,
+            "confidence": 0.96712846
           },
           {
             "word": "世",
-            "startTime": 1.365,
-            "endTime": 1.535,
-            "confidence": 0.9404868
+            "startTime": 1.265,
+            "endTime": 1.435,
+            "confidence": 0.9278758
           },
           {
-            "word": "界。",
+            "endTime": 1.535,
+            "confidence": 0.9497583,
+            "word": "界",
+            "startTime": 1.435
+          },
+          {
+            "word": "的",
             "startTime": 1.535,
-            "endTime": 1.765,
-            "confidence": 0.8977088
+            "endTime": 1.595,
+            "confidence": 0.79017395
+          },
+          {
+            "word": "全",
+            "startTime": 1.595,
+            "endTime": 1.775,
+            "confidence": 0.9504086
+          },
+          {
+            "word": "部",
+            "startTime": 1.775,
+            "endTime": 1.905,
+            "confidence": 0.96201515
+          },
+          {
+            "word": "真",
+            "startTime": 1.905,
+            "endTime": 2.005,
+            "confidence": 0.92608505
+          },
+          {
+            "confidence": 0.9249941,
+            "word": "实。",
+            "startTime": 2.005,
+            "endTime": 2.275
           }
         ]
       }

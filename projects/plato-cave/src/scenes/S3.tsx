@@ -116,37 +116,23 @@ export const Meta: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-// ------------------------------------------------------------------ CTA (89–98 s)
-const ITEMS: [number, ShapeId, string, string][] = [
-  [CUE.like, "heart", "点赞", "觉得有收获"],
-  [CUE.like + 8, "plus", "关注", "带你读懂更多思想实验"],
-  [CUE.comment, "bubble", "评论", "你墙上最大的影子是什么？"],
-];
-
+// ------------------------------------------------------------------ CTA (one line)
 export const Cta: React.FC<{ f: number }> = ({ f }) => {
   const up = prog(f, CUE.cta, 30);
+  const k = kickAt(f);
   return (
     <AbsoluteFill>
-      <Wall f={f} light={0.6 + 0.6 * up} rx={1000} ry={1500}>
-        <OnWall f={f} blur={3} opacity={0.9}>
-          {ITEMS.map(([at, id], i) => {
-            if (f < at) return null;
-            const s = spr(f, at, { damping: 15, stiffness: 150 });
-            return <Silhouette key={i} id={id} x={110} y={250 + i * 320} size={230} fill="#000" style={{ transform: `scale(${2.2 - 1.2 * s})`, filter: `blur(${(1 - s) * 18}px)` }} />;
-          })}
-        </OnWall>
-      </Wall>
-      {ITEMS.map(([at, , a, b], i) => (
-        <Rise key={i} f={f} at={at + 4} style={{ position: "absolute", left: 400, top: 290 + i * 320 }}>
-          <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 78, color: C.text, textShadow: "0 3px 24px rgba(0,0,0,.85)" }}>{a}</div>
-          <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: i === 2 ? 34 : 36, color: C.fire, marginTop: 4, textShadow: "0 2px 16px rgba(0,0,0,.9)" }}>{b}</div>
-        </Rise>
-      ))}
-      <PrisonerRow f={f} rim={C.sunGold} turns={[0, 0, 0.6, 0, 0].map((v) => v * prog(f, CUE.comment, 20))} />
+      <Wall f={f} light={0.6 + 0.6 * up} rx={1000} ry={1500} />
+      <Center top={700} style={{ flexDirection: "row", justifyContent: "center", alignItems: "baseline", height: 200 }}>
+        <Slam f={f} at={CUE.like} size={84} color={C.fire} glow={`${C.ember}99`} style={{ transform: `scale(${1 + 0.03 * k})` }}>
+          点赞关注，
+        </Slam>
+        <Slam f={f} at={CUE.follow} size={64} color={C.text}>
+          带你看点不一样的
+        </Slam>
+      </Center>
+      <PrisonerRow f={f} rim={C.sunGold} turns={[0, 0, 0.6, 0, 0].map((v) => v * prog(f, CUE.follow + 10, 20))} />
       <Embers f={f} n={30} color={C.sunGold} />
-      <Rise f={f} at={CUE.end - 30} style={{ position: "absolute", left: 0, width: 1080, top: 1420, textAlign: "center", fontFamily: F.serif, fontSize: 30, letterSpacing: "0.3em", color: C.dim }}>
-        —— 柏拉图《理想国》卷七
-      </Rise>
     </AbsoluteFill>
   );
 };

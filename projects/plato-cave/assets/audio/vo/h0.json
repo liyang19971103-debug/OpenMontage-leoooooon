@@ -6,74 +6,80 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 12,
-    "task_id": "ca73e68e-9213-4c6f-868e-c6f6a62b5946",
-    "audio_duration_seconds": 2.04,
+    "text_length": 13,
+    "task_id": "fad9cd40-dc63-460b-9daa-283aa220de21",
+    "audio_duration_seconds": 2.33,
     "sentences": [
       {
-        "text": "你看到的世界，是真的吗？",
-        "startTime": 0.065,
-        "endTime": 1.825,
+        "text": "你看到的世界，是真实的吗？",
+        "startTime": 0,
+        "endTime": 2.105,
         "words": [
           {
-            "word": "你",
-            "startTime": 0.065,
-            "endTime": 0.145,
-            "confidence": 0.7290181
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.75059766,
+            "word": "你"
           },
           {
-            "startTime": 0.145,
-            "endTime": 0.255,
-            "confidence": 0.95113033,
-            "word": "看"
+            "word": "看",
+            "startTime": 0.135,
+            "endTime": 0.265,
+            "confidence": 0.9674194
           },
           {
-            "word": "到",
-            "startTime": 0.255,
-            "endTime": 0.335,
-            "confidence": 0.9658568
+            "startTime": 0.265,
+            "endTime": 0.345,
+            "confidence": 0.9668573,
+            "word": "到"
           },
           {
-            "word": "的",
-            "startTime": 0.335,
-            "endTime": 0.395,
-            "confidence": 0.57512474
+            "startTime": 0.345,
+            "endTime": 0.415,
+            "confidence": 0.9411205,
+            "word": "的"
           },
           {
-            "confidence": 0.8498011,
+            "endTime": 0.555,
+            "confidence": 0.95502096,
             "word": "世",
-            "startTime": 0.395,
-            "endTime": 0.515
+            "startTime": 0.415
           },
           {
             "word": "界，",
-            "startTime": 0.515,
-            "endTime": 0.715,
-            "confidence": 0.86704147
+            "startTime": 0.555,
+            "endTime": 0.775,
+            "confidence": 0.8165871
           },
           {
             "word": "是",
-            "startTime": 1.345,
-            "endTime": 1.485,
-            "confidence": 0.88605857
+            "startTime": 1.505,
+            "endTime": 1.655,
+            "confidence": 0.90010446
           },
           {
-            "word": "真",
-            "startTime": 1.485,
-            "endTime": 1.585,
-            "confidence": 0.8479484
+            "startTime": 1.655,
+            "endTime": 1.765,
+            "confidence": 0.9305579,
+            "word": "真"
           },
           {
-            "confidence": 0.85086703,
+            "word": "实",
+            "startTime": 1.765,
+            "endTime": 1.905,
+            "confidence": 0.85720575
+          },
+          {
             "word": "的",
-            "startTime": 1.585,
-            "endTime": 1.665
+            "startTime": 1.905,
+            "endTime": 1.965,
+            "confidence": 0.7796521
           },
           {
             "word": "吗？",
-            "startTime": 1.665,
-            "endTime": 1.825,
-            "confidence": 0.91819435
+            "startTime": 1.965,
+            "endTime": 2.105,
+            "confidence": 0.8701862
           }
         ]
       }

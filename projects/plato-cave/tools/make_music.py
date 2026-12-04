@@ -36,7 +36,7 @@ BPM = 120
 FPS = 30
 BEAT_F = 15
 BAR_F = 60
-TOTAL_FRAMES = 2940             # 98 s
+TOTAL_FRAMES = 2820             # 94 s (score time; warped below)
 N = int(TOTAL_FRAMES / FPS * SR)
 rng = np.random.default_rng(399)
 
@@ -50,13 +50,13 @@ CUE = {
     # escape (~35% re-hook)
     "brk": 1020, "glare": 1110, "hurt": 1170, "climb": 1230, "white": 1320, "outside": 1410, "proj": 1470,
     # return
-    "back": 1560, "laugh": 1650, "kill": 1740, "socr": 1830, "socr2": 1890,
+    "back": 1560, "laugh": 1650, "insist": 1695, "kill": 1740, "socr": 1830, "socr2": 1890,
     # awakening (~65% re-hook)
     "what": 1950, "notMore": 2010, "doubt": 2070, "q1": 2160, "q2": 2220, "q3": 2280, "noNeed": 2370, "turn2": 2430,
     # meta
     "meta": 2520, "behind": 2610,
     # cta
-    "cta": 2670, "like": 2700, "follow": 2760, "comment": 2820, "end": 2910,
+    "cta": 2670, "like": 2700, "follow": 2730, "comment": 2760, "end": 2790,
 }
 HOOK_KEYS = set(CUE)
 BODY_SHIFT = 0
@@ -689,6 +689,8 @@ for bar in bars("back", "socr"):
 HIT(c["laugh"])
 for k in range(6):
     FX.add(laugh_stab(300 + 40 * (k % 3), 0.35), sec(c["laugh"]) + 0.12 + k * 0.25, 0.25, pan=(-0.5 if k % 2 else 0.5))
+HIT(c["insist"])
+FX.add(piano(hz("A4"), 2.4), sec(c["insist"]), 0.3)          # he holds his ground: one clear note
 IMPACT(c["kill"], 0.8, 0.0, root="C#1")
 FX.add(braam("C#1", 2.6, 1600), sec(c["kill"]), 0.45)
 HIT(c["kill"])
@@ -739,7 +741,7 @@ IMPACT(c["cta"], 0.7, 0.3)
 HIT(c["cta"])
 FX.add(crackle(sec(TOTAL_FRAMES - c["cta"]), 14), sec(c["cta"]), 0.35)
 MUS.add(air_pad(["D3", "A3", "D4", "F#4", "A4"], sec(TOTAL_FRAMES - c["cta"]), 0.6), sec(c["cta"]), 0.5)
-for k, fr_ in enumerate((c["like"], c["like"] + 8, c["comment"])):   # icons: like, follow (8 f later), comment
+for k, fr_ in enumerate((c["like"], c["like"] + 8)):   # one-line CTA: two soft hits (点赞 / 关注)
     IMPACT(fr_, 0.45, 0.0)
     FX.add(piano(hz(["D5", "F#5", "A5"][k]), 2.4), sec(fr_), 0.35)
     HIT(fr_)

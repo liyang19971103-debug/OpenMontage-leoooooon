@@ -4,7 +4,7 @@ import { AbsoluteFill } from "remotion";
 import { CUE } from "../beatmap";
 import { BEAT, C, F } from "../timeline";
 import { ChainLine, Embers, Fire, OnWall, Prisoner, PrisonerRow, Rays, Wall } from "../lib/Cave";
-import { Silhouette } from "../lib/shapes";
+import { ShapeId, Silhouette } from "../lib/shapes";
 import { Center, Rise, Slam } from "../lib/Type";
 import { clamp, easeIn, easeOut, flicker, hash, inv, kickAt, noise1, prog, spr } from "../lib/util";
 import { Whip } from "./S1";
@@ -75,45 +75,74 @@ export const Outside: React.FC<{ f: number }> = ({ f }) => {
   }
   const t = clamp((f - CUE.outside) / (CUE.back - CUE.outside));
   const r = spr(f, CUE.outside, { damping: 18, stiffness: 90 });
-  const sunY = 420 - 40 * t;
+  const df = f - CUE.outside;
+  const sunX = 840;
+  const sunY = 300 - 30 * t;
+  // shadows deepen on "都只是真东西的影子"
+  const sh = 0.5 + 0.3 * prog(f, CUE.proj, 14) + 0.04 * kickAt(f);
+  const dogX = -240 + 8 * df;
+  const birdX = 1180 - 7 * df;
   return (
     <Whip f={f} at={CUE.outside} dir={1}>
-      <AbsoluteFill style={{ background: "linear-gradient(#EAD9BE 0%, #F6EEDD 55%, #E9DCC6 60%, #D8C6A6 100%)" }}>
-        {/* sun + halation (atlas:halation) */}
-        <div style={{ position: "absolute", left: 760 - 400, top: sunY - 400, width: 800, height: 800, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,214,130,.8) 0%, rgba(255,214,130,0) 65%)" }} />
-        <div style={{ position: "absolute", left: 760 - 70, top: sunY - 70, width: 140, height: 140, borderRadius: "50%", background: "#FFF8E8", boxShadow: "0 0 80px 30px rgba(255,236,190,.9)" }} />
-        <Rays f={f} x={760} y={sunY} angle={200} spread={160} n={9} len={1800} width={60} opacity={0.35} color="255,236,190" />
-        {/* horizon */}
-        <div style={{ position: "absolute", left: 0, top: 1150, width: 1080, height: 2, background: "#8C7656", opacity: 0.6 }} />
-        {/* the real tree */}
-        <div style={{ position: "absolute", left: 0, top: 0, transform: `scale(${0.9 + 0.1 * r})`, transformOrigin: "300px 1150px" }}>
-          <Silhouette id="tree" x={118} y={522} size={620} fill="#E9B866" blur={2} />
-          <Silhouette id="tree" x={110} y={530} size={620} fill="#263A27" />
+      <AbsoluteFill style={{ background: "linear-gradient(#EAD9BE 0%, #F6EEDD 44%, #EBDDC4 47%, #D9C6A4 100%)", transform: `scale(${1.06 - 0.06 * r})`, transformOrigin: "60% 55%" }}>
+        {/* sun + halation (atlas:halation), behind the scene: shadows fall toward us */}
+        <div style={{ position: "absolute", left: sunX - 420, top: sunY - 420, width: 840, height: 840, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,214,130,.8) 0%, rgba(255,214,130,0) 65%)" }} />
+        <div style={{ position: "absolute", left: sunX - 70, top: sunY - 70, width: 140, height: 140, borderRadius: "50%", background: "#FFF8E8", boxShadow: "0 0 80px 30px rgba(255,236,190,.9)" }} />
+        <Rays f={f} x={sunX} y={sunY} angle={200} spread={160} n={9} len={1800} width={60} opacity={0.3} color="255,236,190" />
+        {/* far hills + horizon */}
+        <div style={{ position: "absolute", left: -100, top: 860, width: 1300, height: 140, borderRadius: "50% 50% 0 0", background: "#CDB58E", opacity: 0.55 }} />
+        <div style={{ position: "absolute", left: 0, top: 900, width: 1080, height: 2, background: "#8C7656", opacity: 0.5 }} />
+        {/* ground shadows first (under the objects): the same shapes, flipped and cast toward us */}
+        <CastShadow id="tree" x={520} base={1010} size={600} op={sh} k={1.0} skew={-12} />
+        <CastShadow id="deer" x={860} base={985} size={230} op={sh} k={1.1} skew={-12} />
+        <CastShadow id="vase" x={400} base={1050} size={120} op={sh} k={1.1} skew={-12} />
+        <CastShadow id="man" x={170 + 1.4 * df} base={1040} size={300} op={sh} k={1.1} skew={-12} />
+        <CastShadow id="dog" x={dogX} base={1080} size={190} op={sh} k={1.1} skew={-12} bob={Math.abs(Math.sin(df * 0.45)) * 8} />
+        {/* bird's shadow glides over the ground */}
+        <div style={{ position: "absolute", left: 0, top: 0, opacity: sh * 0.8, transform: `translate(${birdX - 260}px, 1480px) scaleY(0.5)` }}>
+          <Silhouette id="bird" x={0} y={0} size={150} fill="#3a2c1c" blur={3} />
         </div>
-        {/* its shadow on the ground — same shape, flattened */}
-        <div style={{ position: "absolute", left: 0, top: 0, transform: "translate(420px, 1150px) scaleY(-0.32) skewX(55deg)", transformOrigin: "0 0", opacity: 0.55 * r }}>
-          <Silhouette id="tree" x={-310} y={-620} size={620} fill="#3a2e20" blur={3} />
+        {/* the real things, lit by the sun */}
+        <div style={{ position: "absolute", left: 0, top: 0, transform: `rotate(${0.6 * Math.sin(f * 0.05)}deg)`, transformOrigin: "800px 1010px" }}>
+          <Silhouette id="tree" x={520} y={410} size={600} fill="#263A27" />
         </div>
-        <Silhouette id="bird" x={-200 + 1500 * t} y={300 + 40 * Math.sin(f * 0.2)} size={120} fill="#2B241C" />
-        <Rise f={f} at={CUE.outside + 10} style={{ position: "absolute", left: 700, top: 820, fontFamily: F.serif, fontWeight: 900, fontSize: 44, letterSpacing: "0.2em", color: "#3A2E20" }}>
-          ← 真实
+        <Silhouette id="deer" x={860} y={985 - 230} size={230} fill="#3B2F22" />
+        <Silhouette id="vase" x={400} y={1050 - 120} size={120} fill="#7A4A2A" />
+        <Silhouette id="man" x={170 + 1.4 * df} y={1040 - 300 - Math.abs(Math.sin(df * 0.3)) * 6} size={300} fill="#2B241C" />
+        <Silhouette id="dog" x={dogX} y={1080 - 190 - Math.abs(Math.sin(df * 0.45)) * 8} size={190} fill="#4A3520" />
+        <Silhouette id="bird" x={birdX} y={240 + 30 * Math.sin(f * 0.2)} size={130} fill="#2B241C" />
+        <Rise f={f} at={CUE.outside + 10} style={{ position: "absolute", left: 70, top: 640, fontFamily: F.serif, fontWeight: 900, fontSize: 46, letterSpacing: "0.2em", color: "#3A2E20" }}>
+          真实 →
         </Rise>
-        <Rise f={f} at={CUE.proj} style={{ position: "absolute", left: 120, top: 1420, fontFamily: F.serif, fontWeight: 900, fontSize: 44, letterSpacing: "0.2em", color: "#3A2E20" }}>
-          影子 →
+        <Rise f={f} at={CUE.proj} style={{ position: "absolute", left: 760, top: 1560, fontFamily: F.serif, fontWeight: 900, fontSize: 46, letterSpacing: "0.2em", color: "#3A2E20" }}>
+          ← 影子
         </Rise>
       </AbsoluteFill>
     </Whip>
   );
 };
 
+/** A sun-cast ground shadow: the silhouette flipped at its base, stretched toward the viewer and sheared. */
+const CastShadow: React.FC<{ id: ShapeId; x: number; base: number; size: number; op: number; k?: number; skew?: number; bob?: number }> = ({ id, x, base, size, op, k = 1, skew = -25, bob = 0 }) => (
+  <div style={{ position: "absolute", left: x, top: base, width: size, height: 0, opacity: op, transform: `skewX(${skew}deg) scaleY(${-k})`, transformOrigin: "0 0" }}>
+    <Silhouette id={id} x={0} y={-size - bob} size={size} fill="#3a2c1c" blur={1.5} />
+  </div>
+);
+
 // ------------------------------------------------------------------ RETURN (52–61 s)
 const JEERS = ["哈哈哈", "疯了吧", "影子才是真的", "别听他的", "哈哈哈", "疯了吧"];
+const SHUN = ["异类", "闭嘴", "滚出去", "别听他的", "骗子"];
 
 export const Return: React.FC<{ f: number }> = ({ f }) => {
   const laugh = f >= CUE.laugh;
-  const kill = prog(f, CUE.kill, 30);
+  // he holds his ground → the crowd shuns him → (second sentence) they kill him
+  const insist = prog(f, CUE.insist, 12) * (1 - prog(f, CUE.kill, 12));
+  const shun = f >= CUE.kill;
+  const killAt = CUE.kill + Math.round(0.55 * (CUE.socr - CUE.kill));
+  const kill = prog(f, killAt, 30);
+  const jeerOut = prog(f, CUE.insist, 10);
   const turns = laugh ? [1, -1, 1, -1, -1].map((v, i) => v * prog(f, CUE.laugh + i * 3, 8)) : [];
-  const manGlow = 1 - 0.7 * kill;
+  const manGlow = (1 + 0.8 * insist) * (1 - 0.8 * kill);
   return (
     <AbsoluteFill style={{ transform: `scale(${1 + 0.05 * kill})` }}>
       <Wall f={f} light={1}>
@@ -144,7 +173,7 @@ export const Return: React.FC<{ f: number }> = ({ f }) => {
                   fontWeight: 900,
                   fontSize: [80, 64, 58, 60, 70, 56][i],
                   color: "#FF5A3C",
-                  opacity: 0.9 * (1 - 0.6 * kill),
+                  opacity: 0.9 * (1 - 0.75 * jeerOut),
                   transform: `scale(${s}) rotate(${(hash(i) - 0.5) * 16}deg)`,
                   textShadow: "0 0 30px rgba(255,60,30,.6)",
                 }}
@@ -153,14 +182,41 @@ export const Return: React.FC<{ f: number }> = ({ f }) => {
               </div>
             );
           })}
+        {shun &&
+          SHUN.map((j, i) => {
+            const at = CUE.kill + 6 + i * 7;
+            if (f < at) return null;
+            const s = spr(f, at, { damping: 12, stiffness: 280 });
+            return (
+              <div
+                key={i}
+                style={{
+                  position: "absolute",
+                  left: [80, 640, 140, 600, 380][i],
+                  top: [300, 380, 760, 820, 200][i],
+                  fontFamily: F.serif,
+                  fontWeight: 900,
+                  fontSize: [96, 84, 76, 64, 72][i],
+                  color: C.blood,
+                  opacity: 0.95 * (1 - 0.5 * kill),
+                  transform: `scale(${s}) rotate(${(hash(i + 9) - 0.5) * 14}deg)`,
+                  textShadow: "0 0 30px rgba(200,40,20,.7)",
+                }}
+              >
+                {j}
+              </div>
+            );
+          })}
       </Wall>
+      {/* his conviction: a gold aura while he insists */}
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse 520px 760px at 540px 1180px, rgba(255,210,120,${0.45 * insist}) 0%, rgba(0,0,0,0) 70%)`, mixBlendMode: "screen" }} />
       {/* red light on the kill beat */}
       <AbsoluteFill style={{ background: "rgba(200,40,20,.35)", mixBlendMode: "multiply", opacity: kill }} />
       {/* the returned man: standing, lit gold (he carries the sun) */}
       <div style={{ position: "absolute", left: 0, top: 0, filter: `drop-shadow(0 0 ${30 * manGlow}px rgba(255,210,120,${0.9 * manGlow}))` }}>
         <Silhouette id="man" x={360} y={960} size={360} fill="#0b0806" />
       </div>
-      <PrisonerRow f={f} turns={turns} rim={kill > 0.3 ? C.blood : C.ember} xs={[40, 280, 800, 1040, 540]} y={2000} />
+      <PrisonerRow f={f} turns={turns} rim={shun ? C.blood : C.ember} xs={[40, 280, 800, 1040, 540]} y={2000} />
       <Embers f={f} n={24} />
     </AbsoluteFill>
   );

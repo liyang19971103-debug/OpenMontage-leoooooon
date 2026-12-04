@@ -6,92 +6,98 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 15,
-    "task_id": "e38f7c0b-88fd-4af6-8671-80b50318d6fd",
+    "text_length": 16,
+    "task_id": "b10f8bab-497c-4071-9278-79ffd3c652a6",
     "audio_duration_seconds": 2.47,
     "sentences": [
       {
-        "text": "他们能看到的，只有墙上的影子。",
+        "text": "火光把影子，投在他们面前的墙上。",
         "startTime": 0,
-        "endTime": 2.195,
+        "endTime": 2.055,
         "words": [
           {
-            "endTime": 0.135,
-            "confidence": 0.9127365,
-            "word": "他",
-            "startTime": 0
+            "word": "火",
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.76829994
           },
           {
-            "endTime": 0.205,
-            "confidence": 0.96145475,
-            "word": "们",
-            "startTime": 0.135
-          },
-          {
-            "word": "能",
-            "startTime": 0.205,
+            "word": "光",
+            "startTime": 0.155,
             "endTime": 0.275,
-            "confidence": 0.83083045
+            "confidence": 0.8541979
           },
           {
-            "word": "看",
+            "word": "把",
             "startTime": 0.275,
-            "endTime": 0.435,
-            "confidence": 0.92028236
+            "endTime": 0.415,
+            "confidence": 0.74816203
           },
           {
-            "word": "到",
-            "startTime": 0.435,
-            "endTime": 0.545,
-            "confidence": 0.91157985
+            "confidence": 0.69474155,
+            "word": "影",
+            "startTime": 0.415,
+            "endTime": 0.515
           },
           {
-            "word": "的，",
-            "startTime": 0.545,
-            "endTime": 0.715,
-            "confidence": 0.9499795
+            "endTime": 0.725,
+            "confidence": 0.78802896,
+            "word": "子，",
+            "startTime": 0.565
           },
           {
-            "word": "只",
-            "startTime": 1.335,
-            "endTime": 1.455,
-            "confidence": 0.72040194
+            "startTime": 0.985,
+            "endTime": 1.185,
+            "confidence": 0.943237,
+            "word": "投"
           },
           {
-            "word": "有",
-            "startTime": 1.455,
-            "endTime": 1.515,
-            "confidence": 0.8250064
+            "startTime": 1.185,
+            "endTime": 1.265,
+            "confidence": 0.80970156,
+            "word": "在"
           },
           {
-            "startTime": 1.515,
-            "endTime": 1.705,
-            "confidence": 0.94846,
+            "word": "他",
+            "startTime": 1.265,
+            "endTime": 1.365,
+            "confidence": 0.7427416
+          },
+          {
+            "word": "们",
+            "startTime": 1.365,
+            "endTime": 1.425,
+            "confidence": 0.9072277
+          },
+          {
+            "endTime": 1.545,
+            "confidence": 0.8566931,
+            "word": "面",
+            "startTime": 1.425
+          },
+          {
+            "startTime": 1.545,
+            "endTime": 1.675,
+            "confidence": 0.7424105,
+            "word": "前"
+          },
+          {
+            "startTime": 1.675,
+            "endTime": 1.735,
+            "confidence": 0.8083402,
+            "word": "的"
+          },
+          {
+            "startTime": 1.735,
+            "endTime": 1.905,
+            "confidence": 0.9386152,
             "word": "墙"
           },
           {
-            "word": "上",
-            "startTime": 1.705,
-            "endTime": 1.845,
-            "confidence": 0.933073
-          },
-          {
-            "word": "的",
-            "startTime": 1.845,
-            "endTime": 1.955,
-            "confidence": 0.6797956
-          },
-          {
-            "word": "影",
-            "startTime": 1.955,
-            "endTime": 2.035,
-            "confidence": 0.7405575
-          },
-          {
-            "word": "子。",
-            "startTime": 2.035,
-            "endTime": 2.195,
-            "confidence": 0.7986547
+            "confidence": 0.90275925,
+            "word": "上。",
+            "startTime": 1.905,
+            "endTime": 2.055
           }
         ]
       }

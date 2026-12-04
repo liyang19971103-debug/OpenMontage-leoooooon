@@ -6,98 +6,86 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 16,
-    "task_id": "1de91679-d3de-49ea-aac1-02a78dc7978d",
-    "audio_duration_seconds": 2.59,
+    "text_length": 14,
+    "task_id": "6ccfe483-4d90-4c4c-9ae4-d5e88ca623b4",
+    "audio_duration_seconds": 2.06,
     "sentences": [
       {
-        "text": "点赞关注，带你读懂更多思想实验。",
+        "text": "点赞关注，带你看点不一样的。",
         "startTime": 0,
-        "endTime": 2.275,
+        "endTime": 1.765,
         "words": [
           {
             "word": "点",
             "startTime": 0,
             "endTime": 0.135,
-            "confidence": 0.59822977
+            "confidence": 0.5661862
           },
           {
-            "confidence": 0.5963881,
+            "confidence": 0.7819098,
             "word": "赞",
             "startTime": 0.135,
-            "endTime": 0.245
+            "endTime": 0.235
           },
           {
             "word": "关",
-            "startTime": 0.245,
+            "startTime": 0.235,
             "endTime": 0.345,
-            "confidence": 0.8617219
+            "confidence": 0.90737087
           },
           {
+            "word": "注，",
             "startTime": 0.345,
-            "endTime": 0.555,
-            "confidence": 0.94836724,
-            "word": "注，"
+            "endTime": 0.625,
+            "confidence": 0.9874454
           },
           {
-            "startTime": 1.105,
-            "endTime": 1.205,
-            "confidence": 0.81006885,
-            "word": "带"
+            "word": "带",
+            "startTime": 0.975,
+            "endTime": 1.075,
+            "confidence": 0.82567126
           },
           {
             "word": "你",
-            "startTime": 1.205,
-            "endTime": 1.285,
-            "confidence": 0.8685643
+            "startTime": 1.075,
+            "endTime": 1.155,
+            "confidence": 0.9353208
           },
           {
-            "word": "读",
-            "startTime": 1.285,
-            "endTime": 1.385,
-            "confidence": 0.7801278
+            "word": "看",
+            "startTime": 1.155,
+            "endTime": 1.255,
+            "confidence": 0.9553001
           },
           {
-            "word": "懂",
-            "startTime": 1.385,
-            "endTime": 1.485,
-            "confidence": 0.8386583
+            "startTime": 1.255,
+            "endTime": 1.335,
+            "confidence": 0.728254,
+            "word": "点"
           },
           {
-            "confidence": 0.88634753,
-            "word": "更",
-            "startTime": 1.485,
-            "endTime": 1.635
+            "word": "不",
+            "startTime": 1.335,
+            "endTime": 1.455,
+            "confidence": 0.889644
           },
           {
-            "word": "多",
-            "startTime": 1.635,
-            "endTime": 1.745,
-            "confidence": 0.93867123
+            "word": "一",
+            "startTime": 1.455,
+            "endTime": 1.505,
+            "confidence": 0.8322146
           },
           {
-            "word": "思",
-            "startTime": 1.745,
-            "endTime": 1.905,
-            "confidence": 0.9442798
+            "word": "样",
+            "startTime": 1.505,
+            "endTime": 1.615,
+            "confidence": 0.97478694
           },
           {
-            "word": "想",
-            "startTime": 1.905,
-            "endTime": 1.995,
-            "confidence": 0.81063014
-          },
-          {
-            "startTime": 1.995,
-            "endTime": 2.145,
-            "confidence": 0.8526148,
-            "word": "实"
-          },
-          {
-            "word": "验。",
-            "startTime": 2.145,
-            "endTime": 2.275,
-            "confidence": 0.8401379
+            "word": "的。",
+            "startTime": 1.615,
+            "endTime": 1.765,
+            "confidence": 0.92235845
           }
         ]
       }

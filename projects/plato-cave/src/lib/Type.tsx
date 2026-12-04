@@ -40,7 +40,7 @@ export const NarratorLine: React.FC<{ f: number; at: number; end: number; text: 
         opacity: i * o,
         transform: `translateY(${(1 - i) * 18}px)`,
         filter: `blur(${(1 - i) * 6}px)`,
-        textShadow: light ? "none" : "0 0 3px rgba(0,0,0,.9), 0 2px 18px rgba(0,0,0,.9)",
+        textShadow: light ? "0 0 3px #F6EEDD, 0 0 3px #F6EEDD, 0 0 16px rgba(246,238,221,.95)" : "0 0 3px rgba(0,0,0,.9), 0 2px 18px rgba(0,0,0,.9)",
         whiteSpace: "pre",
       }}
     >

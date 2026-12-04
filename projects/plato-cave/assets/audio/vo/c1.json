@@ -6,80 +6,128 @@
     "format": "mp3",
     "sample_rate": 24000,
     "speech_rate": 50,
-    "text_length": 13,
-    "task_id": "a8781784-53b2-40b7-9b7e-9dff14568798",
-    "audio_duration_seconds": 2.45,
+    "text_length": 21,
+    "task_id": "1a55501d-6292-4cbd-aec2-638381355913",
+    "audio_duration_seconds": 2.86,
     "sentences": [
       {
-        "text": "一群人，生来就被锁在洞里。",
+        "text": "一批从未见过真实世界的囚犯，被关在洞穴里。",
         "startTime": 0,
-        "endTime": 2.165,
+        "endTime": 2.625,
         "words": [
           {
-            "confidence": 0.6404671,
             "word": "一",
             "startTime": 0,
-            "endTime": 0.105
+            "endTime": 0.135,
+            "confidence": 0.58828574
           },
           {
-            "word": "群",
-            "startTime": 0.105,
-            "endTime": 0.255,
-            "confidence": 0.62261146
+            "word": "批",
+            "startTime": 0.135,
+            "endTime": 0.265,
+            "confidence": 0.54528034
           },
           {
-            "word": "人，",
-            "startTime": 0.255,
-            "endTime": 0.685,
-            "confidence": 0.9372093
+            "word": "从",
+            "startTime": 0.265,
+            "endTime": 0.435,
+            "confidence": 0.8473334
           },
           {
-            "word": "生",
-            "startTime": 1.135,
-            "endTime": 1.375,
-            "confidence": 0.8544797
+            "word": "未",
+            "startTime": 0.435,
+            "endTime": 0.525,
+            "confidence": 0.8384397
           },
           {
-            "word": "来",
-            "startTime": 1.375,
-            "endTime": 1.475,
-            "confidence": 0.8901294
+            "confidence": 0.7724892,
+            "word": "见",
+            "startTime": 0.525,
+            "endTime": 0.635
           },
           {
-            "word": "就",
-            "startTime": 1.475,
-            "endTime": 1.565,
-            "confidence": 0.96244216
+            "word": "过",
+            "startTime": 0.635,
+            "endTime": 0.745,
+            "confidence": 0.8327206
+          },
+          {
+            "word": "真",
+            "startTime": 0.745,
+            "endTime": 0.875,
+            "confidence": 0.94772893
+          },
+          {
+            "startTime": 0.875,
+            "endTime": 1.005,
+            "confidence": 0.9641352,
+            "word": "实"
+          },
+          {
+            "word": "世",
+            "startTime": 1.005,
+            "endTime": 1.125,
+            "confidence": 0.8824032
+          },
+          {
+            "startTime": 1.125,
+            "endTime": 1.205,
+            "confidence": 0.83796835,
+            "word": "界"
+          },
+          {
+            "endTime": 1.265,
+            "confidence": 0.8550219,
+            "word": "的",
+            "startTime": 1.205
+          },
+          {
+            "word": "囚",
+            "startTime": 1.265,
+            "endTime": 1.415,
+            "confidence": 0.94872195
+          },
+          {
+            "word": "犯，",
+            "startTime": 1.415,
+            "endTime": 1.605,
+            "confidence": 0.9037697
           },
           {
             "word": "被",
-            "startTime": 1.565,
-            "endTime": 1.645,
-            "confidence": 0.8149995
-          },
-          {
-            "word": "锁",
-            "startTime": 1.645,
-            "endTime": 1.775,
-            "confidence": 0.84943867
-          },
-          {
-            "word": "在",
-            "startTime": 1.775,
-            "endTime": 1.865,
-            "confidence": 0.70289606
-          },
-          {
-            "word": "洞",
-            "startTime": 1.865,
+            "startTime": 1.965,
             "endTime": 2.025,
-            "confidence": 0.9023257
+            "confidence": 0.63113576
           },
           {
             "startTime": 2.025,
-            "endTime": 2.165,
-            "confidence": 0.86254275,
-            "word": "里。"
+            "endTime": 2.145,
+            "confidence": 0.8076704,
+            "word": "关"
+          },
+          {
+            "word": "在",
+            "startTime": 2.145,
+            "endTime": 2.225,
+            "confidence": 0.70586824
+          },
+          {
+            "word": "洞",
+            "startTime": 2.225,
+            "endTime": 2.315,
+            "confidence": 0.9097714
+          },
+          {
+            "startTime": 2.315,
+            "endTime": 2.505,
+            "confidence": 0.9247955,
+            "word": "穴"
+          },
+          {
+            "endTime": 2.625,
+            "confidence": 0.92704767,
+            "word": "里。",
+            "startTime": 2.505
           }
         ]
       }
