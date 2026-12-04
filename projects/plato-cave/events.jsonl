@@ -1,1 +1,2 @@
 {"ts": "2026-12-04T08:04:45.571899+00:00", "call_id": "efbacd64217a48e18298f30fedf09012", "tool": "video_compose", "event": "start", "output_path": "/home/user/OpenMontage-leoooooon/projects/plato-cave/renders/final.mp4"}
+{"ts": "2026-12-04T08:17:12.142877+00:00", "call_id": "efbacd64217a48e18298f30fedf09012", "tool": "video_compose", "event": "finish", "output_path": "/home/user/OpenMontage-leoooooon/projects/plato-cave/renders/final.mp4", "success": true, "cost_usd": 0.0, "duration_s": 746.57}
