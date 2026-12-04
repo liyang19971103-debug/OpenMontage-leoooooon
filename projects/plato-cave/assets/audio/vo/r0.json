@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 7,
+    "task_id": "87956e99-5aba-4cfb-882a-2751e70919cf",
+    "audio_duration_seconds": 1.66,
+    "sentences": [
+      {
+        "text": "听起来很荒谬？",
+        "startTime": 0.225,
+        "endTime": 1.165,
+        "words": [
+          {
+            "word": "听",
+            "startTime": 0.225,
+            "endTime": 0.445,
+            "confidence": 0.9255652
+          },
+          {
+            "endTime": 0.595,
+            "confidence": 0.75811285,
+            "word": "起",
+            "startTime": 0.445
+          },
+          {
+            "endTime": 0.685,
+            "confidence": 0.9123541,
+            "word": "来",
+            "startTime": 0.595
+          },
+          {
+            "endTime": 0.825,
+            "confidence": 0.8207544,
+            "word": "很",
+            "startTime": 0.685
+          },
+          {
+            "word": "荒",
+            "startTime": 0.825,
+            "endTime": 1.055,
+            "confidence": 0.7734675
+          },
+          {
+            "startTime": 1.055,
+            "endTime": 1.165,
+            "confidence": 0.43991083,
+            "word": "谬？"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

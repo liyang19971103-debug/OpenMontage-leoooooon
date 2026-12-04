@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 13,
+    "task_id": "52a4f991-a32d-4cb8-a76b-977e85a146e2",
+    "audio_duration_seconds": 2.9,
+    "sentences": [
+      {
+        "text": "一群人，生来就被锁在洞里。",
+        "startTime": 0.085,
+        "endTime": 2.555,
+        "words": [
+          {
+            "word": "一",
+            "startTime": 0.085,
+            "endTime": 0.165,
+            "confidence": 0.46799558
+          },
+          {
+            "word": "群",
+            "startTime": 0.165,
+            "endTime": 0.355,
+            "confidence": 0.7369303
+          },
+          {
+            "word": "人，",
+            "startTime": 0.355,
+            "endTime": 0.605,
+            "confidence": 0.895446
+          },
+          {
+            "word": "生",
+            "startTime": 1.185,
+            "endTime": 1.495,
+            "confidence": 0.8625643
+          },
+          {
+            "word": "来",
+            "startTime": 1.495,
+            "endTime": 1.635,
+            "confidence": 0.9694878
+          },
+          {
+            "word": "就",
+            "startTime": 1.635,
+            "endTime": 1.765,
+            "confidence": 0.96862996
+          },
+          {
+            "word": "被",
+            "startTime": 1.765,
+            "endTime": 1.875,
+            "confidence": 0.86293507
+          },
+          {
+            "word": "锁",
+            "startTime": 1.875,
+            "endTime": 2.065,
+            "confidence": 0.9264639
+          },
+          {
+            "word": "在",
+            "startTime": 2.065,
+            "endTime": 2.165,
+            "confidence": 0.8718851
+          },
+          {
+            "word": "洞",
+            "startTime": 2.165,
+            "endTime": 2.385,
+            "confidence": 0.8917889
+          },
+          {
+            "endTime": 2.555,
+            "confidence": 0.8506663,
+            "word": "里。",
+            "startTime": 2.385
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 17,
+    "task_id": "b546026e-493b-4563-9c59-55ae516c4ca9",
+    "audio_duration_seconds": 3.26,
+    "sentences": [
+      {
+        "text": "两千四百年前，柏拉图讲过一个洞穴。",
+        "startTime": 0.065,
+        "endTime": 2.875,
+        "words": [
+          {
+            "confidence": 0.8270618,
+            "word": "两",
+            "startTime": 0.065,
+            "endTime": 0.195
+          },
+          {
+            "confidence": 0.8578637,
+            "word": "千",
+            "startTime": 0.195,
+            "endTime": 0.375
+          },
+          {
+            "endTime": 0.535,
+            "confidence": 0.8794132,
+            "word": "四",
+            "startTime": 0.375
+          },
+          {
+            "word": "百",
+            "startTime": 0.535,
+            "endTime": 0.635,
+            "confidence": 0.8934769
+          },
+          {
+            "word": "年",
+            "startTime": 0.635,
+            "endTime": 0.775,
+            "confidence": 0.94399214
+          },
+          {
+            "endTime": 1.105,
+            "confidence": 0.94231313,
+            "word": "前，",
+            "startTime": 0.775
+          },
+          {
+            "word": "柏",
+            "startTime": 1.615,
+            "endTime": 1.765,
+            "confidence": 0.8406946
+          },
+          {
+            "confidence": 0.8448314,
+            "word": "拉",
+            "startTime": 1.765,
+            "endTime": 1.875
+          },
+          {
+            "word": "图",
+            "startTime": 1.875,
+            "endTime": 2.025,
+            "confidence": 0.9717839
+          },
+          {
+            "word": "讲",
+            "startTime": 2.025,
+            "endTime": 2.175,
+            "confidence": 0.72970635
+          },
+          {
+            "word": "过",
+            "startTime": 2.175,
+            "endTime": 2.315,
+            "confidence": 0.9422447
+          },
+          {
+            "endTime": 2.365,
+            "confidence": 0.8405242,
+            "word": "一",
+            "startTime": 2.315
+          },
+          {
+            "startTime": 2.365,
+            "endTime": 2.445,
+            "confidence": 0.9105063,
+            "word": "个"
+          },
+          {
+            "confidence": 0.8885179,
+            "word": "洞",
+            "startTime": 2.445,
+            "endTime": 2.575
+          },
+          {
+            "word": "穴。",
+            "startTime": 2.575,
+            "endTime": 2.875,
+            "confidence": 0.86435586
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

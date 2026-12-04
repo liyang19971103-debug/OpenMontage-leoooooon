@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 10,
+    "task_id": "ca693839-c4c2-417d-9de5-e7db46bfdfe5",
+    "audio_duration_seconds": 2.54,
+    "sentences": [
+      {
+        "text": "我们，就是洞里的人。",
+        "startTime": 0,
+        "endTime": 2.235,
+        "words": [
+          {
+            "word": "我",
+            "startTime": 0,
+            "endTime": 0.245,
+            "confidence": 0.73698074
+          },
+          {
+            "word": "们，",
+            "startTime": 0.245,
+            "endTime": 0.545,
+            "confidence": 0.95471543
+          },
+          {
+            "word": "就",
+            "startTime": 1.325,
+            "endTime": 1.485,
+            "confidence": 0.8170702
+          },
+          {
+            "word": "是",
+            "startTime": 1.485,
+            "endTime": 1.655,
+            "confidence": 0.8875203
+          },
+          {
+            "word": "洞",
+            "startTime": 1.655,
+            "endTime": 1.845,
+            "confidence": 0.9218099
+          },
+          {
+            "word": "里",
+            "startTime": 1.845,
+            "endTime": 1.925,
+            "confidence": 0.8580581
+          },
+          {
+            "word": "的",
+            "startTime": 1.925,
+            "endTime": 2.045,
+            "confidence": 0.8932406
+          },
+          {
+            "confidence": 0.92705685,
+            "word": "人。",
+            "startTime": 2.045,
+            "endTime": 2.235
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

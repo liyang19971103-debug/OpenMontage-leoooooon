@@ -1,0 +1,120 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 19,
+    "task_id": "ba34cfd8-cc80-4649-b805-96746ffc618f",
+    "audio_duration_seconds": 6.65,
+    "sentences": [
+      {
+        "text": "锁链，是舒适。",
+        "startTime": 0.075,
+        "endTime": 2.045,
+        "words": [
+          {
+            "word": "锁",
+            "startTime": 0.075,
+            "endTime": 0.315,
+            "confidence": 0.8035138
+          },
+          {
+            "confidence": 0.8918624,
+            "word": "链，",
+            "startTime": 0.315,
+            "endTime": 0.625
+          },
+          {
+            "word": "是",
+            "startTime": 1.365,
+            "endTime": 1.565,
+            "confidence": 0.7758827
+          },
+          {
+            "word": "舒",
+            "startTime": 1.565,
+            "endTime": 1.785,
+            "confidence": 0.92533
+          },
+          {
+            "word": "适。",
+            "startTime": 1.785,
+            "endTime": 2.045,
+            "confidence": 0.90579087
+          }
+        ]
+      },
+      {
+        "text": "你不是被锁住，是不想动。",
+        "startTime": 2.6850417,
+        "endTime": 6.3350415,
+        "words": [
+          {
+            "word": "你",
+            "startTime": 2.6850417,
+            "endTime": 2.7450416,
+            "confidence": 0.4420918
+          },
+          {
+            "word": "不",
+            "startTime": 3.6450415,
+            "endTime": 3.7250416,
+            "confidence": 0.5958557
+          },
+          {
+            "confidence": 0.8837721,
+            "word": "是",
+            "startTime": 3.7250416,
+            "endTime": 3.8750415
+          },
+          {
+            "word": "被",
+            "startTime": 3.8750415,
+            "endTime": 3.9750416,
+            "confidence": 0.9126748
+          },
+          {
+            "word": "锁",
+            "startTime": 3.9750416,
+            "endTime": 4.245042,
+            "confidence": 0.90211946
+          },
+          {
+            "endTime": 4.535042,
+            "confidence": 0.84169006,
+            "word": "住，",
+            "startTime": 4.245042
+          },
+          {
+            "startTime": 5.5150414,
+            "endTime": 5.7150416,
+            "confidence": 0.67929906,
+            "word": "是"
+          },
+          {
+            "startTime": 5.7150416,
+            "endTime": 5.8550415,
+            "confidence": 0.88894916,
+            "word": "不"
+          },
+          {
+            "word": "想",
+            "startTime": 5.8550415,
+            "endTime": 6.0550413,
+            "confidence": 0.9320141
+          },
+          {
+            "word": "动。",
+            "startTime": 6.0550413,
+            "endTime": 6.3350415,
+            "confidence": 0.94757813
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 10,
+    "task_id": "4ccaa215-c2a3-445c-9086-22c13a464630",
+    "audio_duration_seconds": 2.38,
+    "sentences": [
+      {
+        "text": "要不要，转过头看看？",
+        "startTime": 0.145,
+        "endTime": 1.875,
+        "words": [
+          {
+            "word": "要",
+            "startTime": 0.145,
+            "endTime": 0.195,
+            "confidence": 0.6702091
+          },
+          {
+            "confidence": 0.5289225,
+            "word": "不",
+            "startTime": 0.195,
+            "endTime": 0.295
+          },
+          {
+            "endTime": 0.385,
+            "confidence": 0.48723155,
+            "word": "要，",
+            "startTime": 0.295
+          },
+          {
+            "endTime": 1.295,
+            "confidence": 0.8433013,
+            "word": "转",
+            "startTime": 1.135
+          },
+          {
+            "endTime": 1.425,
+            "confidence": 0.8955116,
+            "word": "过",
+            "startTime": 1.295
+          },
+          {
+            "word": "头",
+            "startTime": 1.425,
+            "endTime": 1.545,
+            "confidence": 0.85143596
+          },
+          {
+            "endTime": 1.725,
+            "confidence": 0.9123969,
+            "word": "看",
+            "startTime": 1.545
+          },
+          {
+            "word": "看？",
+            "startTime": 1.725,
+            "endTime": 1.875,
+            "confidence": 0.7995071
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

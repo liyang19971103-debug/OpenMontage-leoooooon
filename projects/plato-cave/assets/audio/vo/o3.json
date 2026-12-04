@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 10,
+    "task_id": "d9829b25-89c6-4bf5-ac56-0f1c73193c8c",
+    "audio_duration_seconds": 2.04,
+    "sentences": [
+      {
+        "text": "都只是真东西的影子。",
+        "startTime": 0,
+        "endTime": 1.615,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.7149787,
+            "word": "都"
+          },
+          {
+            "word": "只",
+            "startTime": 0.175,
+            "endTime": 0.375,
+            "confidence": 0.90757143
+          },
+          {
+            "word": "是",
+            "startTime": 0.375,
+            "endTime": 0.545,
+            "confidence": 0.9470185
+          },
+          {
+            "word": "真",
+            "startTime": 0.545,
+            "endTime": 0.795,
+            "confidence": 0.9111767
+          },
+          {
+            "word": "东",
+            "startTime": 0.795,
+            "endTime": 0.935,
+            "confidence": 0.9249269
+          },
+          {
+            "word": "西",
+            "startTime": 0.935,
+            "endTime": 1.075,
+            "confidence": 0.7682373
+          },
+          {
+            "word": "的",
+            "startTime": 1.075,
+            "endTime": 1.225,
+            "confidence": 0.8751874
+          },
+          {
+            "word": "影",
+            "startTime": 1.225,
+            "endTime": 1.335,
+            "confidence": 0.8791592
+          },
+          {
+            "word": "子。",
+            "startTime": 1.415,
+            "endTime": 1.615,
+            "confidence": 0.778883
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

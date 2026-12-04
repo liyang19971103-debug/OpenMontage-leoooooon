@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 15,
+    "task_id": "a8bd832a-2334-4628-9c9a-80f4feb9c36c",
+    "audio_duration_seconds": 3.62,
+    "sentences": [
+      {
+        "text": "关注我，下一期，我们走出洞口。",
+        "startTime": 0,
+        "endTime": 3.225,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.8892642,
+            "word": "关"
+          },
+          {
+            "word": "注",
+            "startTime": 0.175,
+            "endTime": 0.335,
+            "confidence": 0.92183137
+          },
+          {
+            "startTime": 0.335,
+            "endTime": 0.565,
+            "confidence": 0.9431998,
+            "word": "我，"
+          },
+          {
+            "word": "下",
+            "startTime": 1.245,
+            "endTime": 1.495,
+            "confidence": 0.87975776
+          },
+          {
+            "word": "一",
+            "startTime": 1.495,
+            "endTime": 1.545,
+            "confidence": 0.7441046
+          },
+          {
+            "word": "期，",
+            "startTime": 1.545,
+            "endTime": 1.915,
+            "confidence": 0.7892175
+          },
+          {
+            "startTime": 2.395,
+            "endTime": 2.455,
+            "confidence": 0.91155875,
+            "word": "我"
+          },
+          {
+            "word": "们",
+            "startTime": 2.455,
+            "endTime": 2.565,
+            "confidence": 0.9730839
+          },
+          {
+            "confidence": 0.9334976,
+            "word": "走",
+            "startTime": 2.565,
+            "endTime": 2.715
+          },
+          {
+            "endTime": 2.845,
+            "confidence": 0.96547675,
+            "word": "出",
+            "startTime": 2.715
+          },
+          {
+            "word": "洞",
+            "startTime": 2.845,
+            "endTime": 2.965,
+            "confidence": 0.9546302
+          },
+          {
+            "word": "口。",
+            "startTime": 2.965,
+            "endTime": 3.225,
+            "confidence": 0.9602949
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 20,
+    "task_id": "82aadacf-7aae-4251-8e4f-f9a44107c41f",
+    "audio_duration_seconds": 5.78,
+    "sentences": [
+      {
+        "text": "评论区告诉我，你墙上最大的影子，是什么？",
+        "startTime": 0.065,
+        "endTime": 5.425,
+        "words": [
+          {
+            "startTime": 0.065,
+            "endTime": 0.175,
+            "confidence": 0.7333343,
+            "word": "评"
+          },
+          {
+            "word": "论",
+            "startTime": 0.175,
+            "endTime": 0.305,
+            "confidence": 0.84728384
+          },
+          {
+            "word": "区",
+            "startTime": 0.305,
+            "endTime": 0.475,
+            "confidence": 0.8088404
+          },
+          {
+            "word": "告",
+            "startTime": 0.475,
+            "endTime": 0.655,
+            "confidence": 0.9281417
+          },
+          {
+            "endTime": 0.825,
+            "confidence": 0.98316544,
+            "word": "诉",
+            "startTime": 0.655
+          },
+          {
+            "startTime": 0.825,
+            "endTime": 1.125,
+            "confidence": 0.9667664,
+            "word": "我，"
+          },
+          {
+            "startTime": 2.255,
+            "endTime": 2.335,
+            "confidence": 0.78680724,
+            "word": "你"
+          },
+          {
+            "word": "墙",
+            "startTime": 2.335,
+            "endTime": 2.595,
+            "confidence": 0.88106215
+          },
+          {
+            "word": "上",
+            "startTime": 2.595,
+            "endTime": 2.805,
+            "confidence": 0.8974059
+          },
+          {
+            "confidence": 0.9579229,
+            "word": "最",
+            "startTime": 2.805,
+            "endTime": 3.025
+          },
+          {
+            "endTime": 3.175,
+            "confidence": 0.9444467,
+            "word": "大",
+            "startTime": 3.025
+          },
+          {
+            "word": "的",
+            "startTime": 3.175,
+            "endTime": 3.315,
+            "confidence": 0.8671306
+          },
+          {
+            "endTime": 3.495,
+            "confidence": 0.81890875,
+            "word": "影",
+            "startTime": 3.315
+          },
+          {
+            "word": "子，",
+            "startTime": 3.495,
+            "endTime": 3.745,
+            "confidence": 0.79549325
+          },
+          {
+            "word": "是",
+            "startTime": 4.905,
+            "endTime": 5.105,
+            "confidence": 0.83202153
+          },
+          {
+            "word": "什",
+            "startTime": 5.105,
+            "endTime": 5.245,
+            "confidence": 0.9784606
+          },
+          {
+            "confidence": 0.9689156,
+            "word": "么？",
+            "startTime": 5.245,
+            "endTime": 5.425
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

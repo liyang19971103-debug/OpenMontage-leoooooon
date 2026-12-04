@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 13,
+    "task_id": "8b23c1c0-95bc-45c7-8045-bc17b39dfbf3",
+    "audio_duration_seconds": 2.9,
+    "sentences": [
+      {
+        "text": "直到有一天，有个人挣脱了。",
+        "startTime": 0,
+        "endTime": 2.575,
+        "words": [
+          {
+            "word": "直",
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.65481037
+          },
+          {
+            "confidence": 0.8620313,
+            "word": "到",
+            "startTime": 0.155,
+            "endTime": 0.295
+          },
+          {
+            "confidence": 0.94572574,
+            "word": "有",
+            "startTime": 0.295,
+            "endTime": 0.415
+          },
+          {
+            "word": "一",
+            "startTime": 0.415,
+            "endTime": 0.475,
+            "confidence": 0.96466565
+          },
+          {
+            "word": "天，",
+            "startTime": 0.475,
+            "endTime": 0.765,
+            "confidence": 0.9687566
+          },
+          {
+            "word": "有",
+            "startTime": 1.635,
+            "endTime": 1.775,
+            "confidence": 0.7770701
+          },
+          {
+            "word": "个",
+            "startTime": 1.775,
+            "endTime": 1.895,
+            "confidence": 0.82301766
+          },
+          {
+            "word": "人",
+            "startTime": 1.895,
+            "endTime": 2.015,
+            "confidence": 0.9549311
+          },
+          {
+            "confidence": 0.8445633,
+            "word": "挣",
+            "startTime": 2.015,
+            "endTime": 2.185
+          },
+          {
+            "endTime": 2.425,
+            "confidence": 0.83954203,
+            "word": "脱",
+            "startTime": 2.185
+          },
+          {
+            "word": "了。",
+            "startTime": 2.425,
+            "endTime": 2.575,
+            "confidence": 0.84064364
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

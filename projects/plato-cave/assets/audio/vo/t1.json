@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 13,
+    "task_id": "75cf4311-432c-40b3-b34b-94868b7d168e",
+    "audio_duration_seconds": 3.1,
+    "sentences": [
+      {
+        "text": "点个赞，给愿意转头的自己。",
+        "startTime": 0.045,
+        "endTime": 2.735,
+        "words": [
+          {
+            "word": "点",
+            "startTime": 0.045,
+            "endTime": 0.165,
+            "confidence": 0.797355
+          },
+          {
+            "word": "个",
+            "startTime": 0.165,
+            "endTime": 0.255,
+            "confidence": 0.9507307
+          },
+          {
+            "word": "赞，",
+            "startTime": 0.255,
+            "endTime": 0.505,
+            "confidence": 0.9615884
+          },
+          {
+            "word": "给",
+            "startTime": 1.485,
+            "endTime": 1.605,
+            "confidence": 0.64371246
+          },
+          {
+            "endTime": 1.755,
+            "confidence": 0.7304746,
+            "word": "愿",
+            "startTime": 1.695
+          },
+          {
+            "endTime": 1.895,
+            "confidence": 0.8873411,
+            "word": "意",
+            "startTime": 1.755
+          },
+          {
+            "word": "转",
+            "startTime": 1.895,
+            "endTime": 2.085,
+            "confidence": 0.93386436
+          },
+          {
+            "startTime": 2.085,
+            "endTime": 2.295,
+            "confidence": 0.8339267,
+            "word": "头"
+          },
+          {
+            "word": "的",
+            "startTime": 2.295,
+            "endTime": 2.385,
+            "confidence": 0.86292136
+          },
+          {
+            "endTime": 2.505,
+            "confidence": 0.9509396,
+            "word": "自",
+            "startTime": 2.385
+          },
+          {
+            "word": "己。",
+            "startTime": 2.505,
+            "endTime": 2.735,
+            "confidence": 0.9678877
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

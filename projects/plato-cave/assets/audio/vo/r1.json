@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 15,
+    "task_id": "0f554e44-770d-4849-b9ee-a0add382bf04",
+    "audio_duration_seconds": 4.15,
+    "sentences": [
+      {
+        "text": "可如果，把这面墙，换成屏幕呢？",
+        "startTime": 0,
+        "endTime": 3.715,
+        "words": [
+          {
+            "word": "可",
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.8346263
+          },
+          {
+            "confidence": 0.9037904,
+            "word": "如",
+            "startTime": 0.135,
+            "endTime": 0.265
+          },
+          {
+            "word": "果，",
+            "startTime": 0.265,
+            "endTime": 0.675,
+            "confidence": 0.9655311
+          },
+          {
+            "word": "把",
+            "startTime": 1.265,
+            "endTime": 1.405,
+            "confidence": 0.87896127
+          },
+          {
+            "word": "这",
+            "startTime": 1.405,
+            "endTime": 1.545,
+            "confidence": 0.7421246
+          },
+          {
+            "word": "面",
+            "startTime": 1.545,
+            "endTime": 1.675,
+            "confidence": 0.66704226
+          },
+          {
+            "word": "墙，",
+            "startTime": 1.675,
+            "endTime": 2.115,
+            "confidence": 0.8932908
+          },
+          {
+            "word": "换",
+            "startTime": 2.765,
+            "endTime": 2.965,
+            "confidence": 0.86672556
+          },
+          {
+            "word": "成",
+            "startTime": 2.965,
+            "endTime": 3.115,
+            "confidence": 0.8137547
+          },
+          {
+            "word": "屏",
+            "startTime": 3.115,
+            "endTime": 3.375,
+            "confidence": 0.93093246
+          },
+          {
+            "word": "幕",
+            "startTime": 3.375,
+            "endTime": 3.555,
+            "confidence": 0.9246999
+          },
+          {
+            "word": "呢？",
+            "startTime": 3.555,
+            "endTime": 3.715,
+            "confidence": 0.8029543
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

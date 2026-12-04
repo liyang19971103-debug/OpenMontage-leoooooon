@@ -183,6 +183,63 @@
       ],
       "selected": "wall-screen",
       "reason": "把思想实验接到观众的手上：最后一句'此刻，你也正盯着一面墙'是全片的回收点。"
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "assets",
+      "category": "voice_selection",
+      "subject": "旁白",
+      "options_considered": [
+        {
+          "option_id": "ruyayichen",
+          "label": "豆包 Seed-TTS 3.0 · 儒雅逸辰 multi_male_ruyayichen_v3_uranus_bigtts",
+          "score": 0.95,
+          "reason": "六个可用男声中最低沉（中位基频 110 Hz，低至 84 Hz）、语速最沉稳（4.1 字/秒），儒雅质感契合哲学叙事"
+        },
+        {
+          "option_id": "wennuanahu",
+          "label": "温暖阿虎 multi_male_wennuanahu_v3_uranus_bigtts",
+          "score": 0.6,
+          "reason": "温暖",
+          "rejected_because": "偏快（5.5 字/秒）、偏亲切，不够厚重"
+        },
+        {
+          "option_id": "taocheng",
+          "label": "multi_male_taocheng_v3_uranus_bigtts",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "最快（5.6 字/秒），偏轻"
+        },
+        {
+          "option_id": "dayi",
+          "label": "multi_male_dayi_v3_uranus_bigtts",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "音高最高（146 Hz），不够沉"
+        },
+        {
+          "option_id": "m191",
+          "label": "multi_male_m191_v3_uranus_bigtts",
+          "score": 0.6,
+          "reason": "中性"
+        },
+        {
+          "option_id": "shaonianzixin",
+          "label": "multi_male_shaonianzixin_v3_uranus_bigtts",
+          "score": 0.45,
+          "reason": "",
+          "rejected_because": "少年感，不符合主题"
+        },
+        {
+          "option_id": "none",
+          "label": "无旁白（v1）",
+          "score": 0.3,
+          "reason": "",
+          "rejected_because": "用户要求加入男声旁白"
+        }
+      ],
+      "selected": "ruyayichen",
+      "reason": "用户要求配男声旁白并授权自选音色。语速 1.12、风格指令为'低沉平静的纪录片旁白'；时间线按旁白拉伸（98s→140s），配乐在旁白下自动压低，字幕改由旁白文本生成。"
     }
   ]
 }

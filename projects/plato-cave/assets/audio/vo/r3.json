@@ -1,0 +1,108 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 17,
+    "task_id": "aaf0aca8-fd3b-4ae5-ba39-a289b055d536",
+    "audio_duration_seconds": 5.78,
+    "sentences": [
+      {
+        "text": "火，是算法。",
+        "startTime": 0.235,
+        "endTime": 1.675,
+        "words": [
+          {
+            "word": "火，",
+            "startTime": 0.235,
+            "endTime": 0.385,
+            "confidence": 0.5699349
+          },
+          {
+            "confidence": 0.81667334,
+            "word": "是",
+            "startTime": 1.035,
+            "endTime": 1.225
+          },
+          {
+            "word": "算",
+            "startTime": 1.225,
+            "endTime": 1.425,
+            "confidence": 0.8314586
+          },
+          {
+            "word": "法。",
+            "startTime": 1.425,
+            "endTime": 1.675,
+            "confidence": 0.9309118
+          }
+        ]
+      },
+      {
+        "text": "它只给你看，你想看的。",
+        "startTime": 3.1350417,
+        "endTime": 5.305042,
+        "words": [
+          {
+            "startTime": 3.1350417,
+            "endTime": 3.2850418,
+            "confidence": 0.9344171,
+            "word": "它"
+          },
+          {
+            "word": "只",
+            "startTime": 3.2850418,
+            "endTime": 3.4150417,
+            "confidence": 0.84043694
+          },
+          {
+            "startTime": 3.4150417,
+            "endTime": 3.5250416,
+            "confidence": 0.8811768,
+            "word": "给"
+          },
+          {
+            "word": "你",
+            "startTime": 3.5250416,
+            "endTime": 3.6750417,
+            "confidence": 0.9193469
+          },
+          {
+            "word": "看，",
+            "startTime": 3.6750417,
+            "endTime": 4.1050415,
+            "confidence": 0.9125173
+          },
+          {
+            "startTime": 4.6250415,
+            "endTime": 4.725042,
+            "confidence": 0.7768259,
+            "word": "你"
+          },
+          {
+            "word": "想",
+            "startTime": 4.725042,
+            "endTime": 4.9250417,
+            "confidence": 0.93463117
+          },
+          {
+            "word": "看",
+            "startTime": 4.9250417,
+            "endTime": 5.1450415,
+            "confidence": 0.9082155
+          },
+          {
+            "word": "的。",
+            "startTime": 5.1450415,
+            "endTime": 5.305042,
+            "confidence": 0.94259965
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

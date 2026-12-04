@@ -22,6 +22,7 @@ Arc:
 """
 from __future__ import annotations
 
+import json
 import subprocess
 import wave
 from pathlib import Path
@@ -60,6 +61,61 @@ CUE = {
 HOOK_KEYS = set(CUE)
 BODY_SHIFT = 0
 OFF = 0
+
+# --------------------------------------------------------------------- narration time-warp
+# tools/vo_plan.json (from tools/make_vo.py) anchors each spoken line to a cue in SCORE
+# time. Every gap between anchors is stretched (never shrunk) so the line fits, rounded
+# up to whole beats; all other cues are interpolated and snapped to the beat grid.
+import json as _json
+VO_PLAN = ROOT / "tools" / "vo_plan.json"
+VO = []
+SCORE_CUE = dict(CUE)
+
+
+def _speech_bounds(path):
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(pcm, np.int16).astype(float) / 32768
+    hop = SR // 100
+    e = np.array([np.sqrt((x[i:i + hop] ** 2).mean()) for i in range(0, len(x) - hop, hop)])
+    on = np.where(e > 0.02)[0]
+    return x, (on[0] * hop if len(on) else 0), ((on[-1] + 1) * hop if len(on) else len(x))
+
+
+if VO_PLAN.exists():
+    plan = _json.loads(VO_PLAN.read_text(encoding="utf-8"))["lines"]
+    for ln in plan:
+        x, a, b = _speech_bounds(ROOT / "assets" / "audio" / "vo" / f"{ln['id']}.mp3")
+        ln["pcm"] = x[a:b]
+        ln["speech"] = (b - a) / SR
+        ln["old"] = SCORE_CUE[ln["cue"]] + ln["beats"] * BEAT_F
+    plan.sort(key=lambda l: l["old"])
+    pts = [(0, 0)]
+    for i, ln in enumerate(plan):
+        nxt_old = plan[i + 1]["old"] if i + 1 < len(plan) else TOTAL_FRAMES
+        need = ln["speech"] * FPS + (14 if i + 1 < len(plan) else 75)
+        old_len = nxt_old - ln["old"]
+        new_len = max(old_len, int(np.ceil(need / BEAT_F)) * BEAT_F)
+        if pts[-1][0] != ln["old"]:
+            prev_old, prev_new = pts[-1]
+            pts.append((ln["old"], prev_new + (ln["old"] - prev_old)))
+        ln["at"] = pts[-1][1]
+        pts.append((nxt_old, pts[-1][1] + new_len))
+    po, pn = np.array([p[0] for p in pts], float), np.array([p[1] for p in pts], float)
+    warp = lambda f: float(np.interp(f, po, pn))
+    CUE = {k: int(round(warp(v) / BEAT_F) * BEAT_F) for k, v in SCORE_CUE.items()}
+    for ln in plan:                      # anchored cues land exactly on their line
+        if ln["beats"] == 0:
+            CUE[ln["cue"]] = ln["at"]
+    TOTAL_FRAMES = int(round(pn[-1] / BAR_F + 0.49)) * BAR_F
+    N = int(TOTAL_FRAMES / FPS * SR)
+    VO = plan
+    print("narration warp:", SCORE_CUE["end"], "->", CUE["end"], "frames; total", TOTAL_FRAMES / FPS, "s")
+
+
+def bars(a, b):
+    """Whole bars from cue a (rounded up) to cue b (exclusive)."""
+    return range(int(np.ceil(CUE[a] / BAR_F)), int(CUE[b] // BAR_F))
 
 
 def sec(frame: float) -> float:
@@ -514,16 +570,17 @@ IMPACT(c["cave"], 0.8, 0.25)
 HIT(c["cave"])
 FX.add(crackle(sec(c["absurd"] - c["cave"]) + 1.0, 22), sec(c["cave"]), 0.55)
 MUS.add(drone(hz("D2"), sec(c["absurd"] - c["cave"])), sec(c["cave"]), 0.55)
-for bar in range(3, 10):
-    root, chord = DM[(bar - 3) % 4]
+_b0 = bars("cave", "absurd")[0]
+for bar in bars("cave", "absurd"):
+    root, chord = DM[(bar - _b0) % 4]
     K(bar * 4, 1.0, 0.9)
     K(bar * 4 + 2.5, 0.6, 0.9)
-    if bar >= 5:
+    if bar >= _b0 + 2:
         K(bar * 4 + 3, 0.5, 0.95)
         RIM(bar * 4 + 1.5, 0.22)
     BASS.add(sub(hz(root) * 2, 1.7), bt(bar * 4), 0.4)
     MUS.add(string_pad(chord, 2.1, 1200, 0.5), bt(bar * 4), 0.42)
-    if bar >= 6:
+    if bar >= _b0 + 3:
         ostinato(bar, {"D2": "D2", "Bb1": "Bb1", "G1": "F1", "A1": "C2"}[root], 0.06, every=0.5)
 IMPACT(c["chain"], 0.85, 0.0, root="D#1")                 # chains clamp
 for k in range(3):
@@ -551,12 +608,13 @@ IMPACT(c["morph"], 0.95, 0.3, root="D1")
 FX.add(glitch(0.6), sec(c["morph"]), 0.4)
 FX.add(delete_zap(0.6), sec(c["morph"]), 0.35)
 HIT(c["morph"])
-for bar in range(11, 16):
-    root, chord = PROG[(bar - 11) % 4]
-    groove(bar, 1, clap_on=bar >= 12, hats="16" if bar >= 13 else "8")
-    bassline(bar, root, 0.55, pattern=(0.5, 1.0, 1.5, 2.5, 3.0, 3.5) if bar >= 13 else (0.5, 1.5, 2.5, 3.5))
+_b0 = bars("morph", "us")[0]
+for bar in bars("morph", "us"):
+    root, chord = PROG[(bar - _b0) % 4]
+    groove(bar, 1, clap_on=bar >= _b0 + 1, hats="16" if bar >= _b0 + 2 else "8")
+    bassline(bar, root, 0.55, pattern=(0.5, 1.0, 1.5, 2.5, 3.0, 3.5) if bar >= _b0 + 2 else (0.5, 1.5, 2.5, 3.5))
     ostinato(bar, root, 0.09, every=0.25)
-    if bar >= 14:
+    if bar >= _b0 + 3:
         MUS.add(string_pad(chord, 2.0, 1800, 0.3), bt(bar * 4), 0.45)
 for key in ("m1", "m2", "m3", "m4"):
     FX.add(blip(1800, 3200, 0.08), sec(c[key]), 0.3)
@@ -576,15 +634,16 @@ IMPACT(c["brk"], 1.0, 0.3)
 FX.add(shatter(), sec(c["brk"]), 0.8)
 HIT(c["brk"])
 FX.add(crackle(sec(c["climb"] - c["brk"]), 34), sec(c["brk"]), 0.6)
-for bar in range(17, 22):
-    root, chord = DM[(bar - 17) % 4]
+_b0 = bars("brk", "white")[0]
+for bar in bars("brk", "white"):
+    root, chord = DM[(bar - _b0) % 4]
     for q in range(4):
-        K(bar * 4 + q, 0.9 + 0.04 * (bar - 17), 0.9)
-    if bar >= 19:
+        K(bar * 4 + q, 0.9 + 0.04 * min(6, bar - _b0), 0.9)
+    if bar >= _b0 + 2:
         for q in range(4):
             H(bar * 4 + q + 0.5, 0.2)
     BASS.add(sub(hz(root) * 2, 1.8), bt(bar * 4), 0.45)
-    MUS.add(string_pad(chord, 2.0, 1300 + 200 * (bar - 17), 0.4), bt(bar * 4), 0.45)
+    MUS.add(string_pad(chord, 2.0, 1300 + 150 * min(8, bar - _b0), 0.4), bt(bar * 4), 0.45)
 IMPACT(c["glare"], 0.7, 0.35)
 FX.add(cymbal_swell(2.5), sec(c["glare"]), 0.35)
 HIT(c["glare"])
@@ -619,7 +678,7 @@ FX.add(reverse_swell(0.8), sec(c["back"]) - 0.8, 0.4)
 HIT(c["back"])
 FX.add(crackle(sec(c["socr"] - c["back"]), 22), sec(c["back"]), 0.5)
 MUS.add(drone(hz("D2"), sec(c["what"] - c["back"])), sec(c["back"]), 0.6)
-for bar in range(26, 30):
+for bar in bars("back", "socr"):
     root = "D2" if bar % 2 == 0 else "Bb1"
     K(bar * 4, 1.1, 0.85)
     K(bar * 4 + 2.5, 0.8, 0.85)
@@ -647,7 +706,7 @@ IMPACT(c["notMore"], 0.7, 0.15)
 HIT(c["notMore"])
 IMPACT(c["doubt"], 0.9, 0.3)
 HIT(c["doubt"])
-for i, bar in enumerate(range(34, 42)):
+for i, bar in enumerate(bars("notMore", "meta")):
     root, chord = PROG[i % 4]
     groove(bar, 1, clap_on=i >= 2, hats="16" if i >= 4 else "8", rimshot=i >= 5)
     bassline(bar, root, 0.55)
@@ -683,7 +742,7 @@ for k, key in enumerate(("like", "follow", "comment")):
     IMPACT(c[key], 0.45, 0.0)
     FX.add(piano(hz(["D5", "F#5", "A5"][k]), 2.4), sec(c[key]), 0.35)
     HIT(c[key])
-for bar in range(45, 48):
+for bar in bars("cta", "end"):
     K(bar * 4, 0.6, 0.95)
     BASS.add(sub(hz("D2") * 2, 1.8, 1.0), bt(bar * 4), 0.3)
 FX.add(piano(hz("D4"), 3.0), sec(c["end"]) - 1.0, 0.25)
@@ -733,6 +792,21 @@ def silence_window(f0, f1, keep):
 
 # near-silence before the CTA (heartbeat + one tone + click only)
 silence_window(CUE["meta"], CUE["cta"], stems["fx"])
+# ---- narration bus: place lines, duck the music under the voice
+vo = np.zeros(N)
+for ln in VO:
+    i = smp(sec(ln["at"]) + 0.06)
+    m = min(len(ln["pcm"]), N - i)
+    vo[i:i + m] += ln["pcm"][:m]
+if VO:
+    vo = vo / (np.max(np.abs(vo)) + 1e-9)
+    gate = np.convolve((np.abs(vo) > 0.01).astype(float), np.ones(smp(0.25)) / smp(0.25), "same")
+    gate = np.clip(gate * 3, 0, 1)
+    k = smp(0.12)
+    gate = np.convolve(gate, np.ones(k) / k, "same")
+    mix = mix / (np.max(np.abs(mix)) + 1e-9) * (1 - 0.55 * gate)
+    rev = fftconvolve(vo, IR[0][: smp(0.9)])[:N] * 0.06
+    mix = mix * 0.7 + np.stack([vo + rev, vo + rev]) * 0.95
 e0 = smp(sec(TOTAL_FRAMES) - 1.2)
 mix[:, e0:] *= np.linspace(1, 0, N - e0) ** 2
 mix = np.tanh(mix * 0.95) / np.tanh(0.95)
@@ -790,3 +864,15 @@ lines.append("export const IMPACT_WEIGHT: Record<number, number> = {" + ", ".joi
 (ROOT / "src").mkdir(exist_ok=True)
 (ROOT / "src" / "beatmap.ts").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print("ok", TOTAL_FRAMES / FPS, "s;", {k: len(v) for k, v in EV.items()})
+
+# ===================================================================== NARRATION TRACK (subtitles)
+vl = []
+for i, ln in enumerate(VO):
+    nxt = VO[i + 1]["at"] if i + 1 < len(VO) else TOTAL_FRAMES
+    end = min(nxt, ln["at"] + int(ln["speech"] * FPS) + 22)
+    vl.append({"id": ln["id"], "at": ln["at"], "end": end, "say": ln["say"], "text": ln["sub"], "key": ln["key"], "tone": ln["tone"]})
+(ROOT / "src" / "vo.ts").write_text(
+    "// AUTO-GENERATED by tools/make_music.py from tools/vo_plan.json — narration lines in film frames.\n"
+    "export interface VoLine { id: string; at: number; end: number; say: string; text: string; key: string; tone: string }\n"
+    "export const VO_LINES: VoLine[] = " + json.dumps(vl, ensure_ascii=False) + ";\n", encoding="utf-8")
+print("narration lines:", len(vl))

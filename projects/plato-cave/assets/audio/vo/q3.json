@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 15,
+    "task_id": "8f60cca2-6234-41f3-8b2e-5176e61d9b56",
+    "audio_duration_seconds": 3.07,
+    "sentences": [
+      {
+        "text": "你信的答案，又是谁投在墙上的？",
+        "startTime": 0,
+        "endTime": 2.685,
+        "words": [
+          {
+            "confidence": 0.8473669,
+            "word": "你",
+            "startTime": 0,
+            "endTime": 0.155
+          },
+          {
+            "word": "信",
+            "startTime": 0.155,
+            "endTime": 0.325,
+            "confidence": 0.89115673
+          },
+          {
+            "word": "的",
+            "startTime": 0.325,
+            "endTime": 0.415,
+            "confidence": 0.8938372
+          },
+          {
+            "word": "答",
+            "startTime": 0.415,
+            "endTime": 0.615,
+            "confidence": 0.7831604
+          },
+          {
+            "word": "案，",
+            "startTime": 0.615,
+            "endTime": 0.875,
+            "confidence": 0.93426853
+          },
+          {
+            "word": "又",
+            "startTime": 1.525,
+            "endTime": 1.595,
+            "confidence": 0.7386733
+          },
+          {
+            "endTime": 1.735,
+            "confidence": 0.9531354,
+            "word": "是",
+            "startTime": 1.595
+          },
+          {
+            "confidence": 0.9269157,
+            "word": "谁",
+            "startTime": 1.735,
+            "endTime": 1.925
+          },
+          {
+            "startTime": 1.925,
+            "endTime": 2.085,
+            "confidence": 0.8866974,
+            "word": "投"
+          },
+          {
+            "word": "在",
+            "startTime": 2.085,
+            "endTime": 2.175,
+            "confidence": 0.9540333
+          },
+          {
+            "word": "墙",
+            "startTime": 2.175,
+            "endTime": 2.345,
+            "confidence": 0.9420178
+          },
+          {
+            "confidence": 0.8475378,
+            "word": "上",
+            "startTime": 2.345,
+            "endTime": 2.525
+          },
+          {
+            "word": "的？",
+            "startTime": 2.525,
+            "endTime": 2.685,
+            "confidence": 0.91001636
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

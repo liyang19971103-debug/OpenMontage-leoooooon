@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 13,
+    "task_id": "e9031443-242d-4ce4-a795-b3b348ec3c12",
+    "audio_duration_seconds": 2.93,
+    "sentences": [
+      {
+        "text": "他再坚持，他们就要杀了他。",
+        "startTime": 0,
+        "endTime": 2.535,
+        "words": [
+          {
+            "endTime": 0.155,
+            "confidence": 0.94698244,
+            "word": "他",
+            "startTime": 0
+          },
+          {
+            "endTime": 0.315,
+            "confidence": 0.9110303,
+            "word": "再",
+            "startTime": 0.155
+          },
+          {
+            "word": "坚",
+            "startTime": 0.315,
+            "endTime": 0.505,
+            "confidence": 0.8710969
+          },
+          {
+            "word": "持，",
+            "startTime": 0.505,
+            "endTime": 0.895,
+            "confidence": 0.9463731
+          },
+          {
+            "word": "他",
+            "startTime": 1.515,
+            "endTime": 1.685,
+            "confidence": 0.8772357
+          },
+          {
+            "endTime": 1.765,
+            "confidence": 0.95980424,
+            "word": "们",
+            "startTime": 1.685
+          },
+          {
+            "startTime": 1.765,
+            "endTime": 1.925,
+            "confidence": 0.7713367,
+            "word": "就"
+          },
+          {
+            "word": "要",
+            "startTime": 1.925,
+            "endTime": 1.955,
+            "confidence": 0.5547123
+          },
+          {
+            "word": "杀",
+            "startTime": 1.955,
+            "endTime": 2.255,
+            "confidence": 0.8769828
+          },
+          {
+            "endTime": 2.345,
+            "confidence": 0.7260528,
+            "word": "了",
+            "startTime": 2.255
+          },
+          {
+            "word": "他。",
+            "startTime": 2.345,
+            "endTime": 2.535,
+            "confidence": 0.7105927
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

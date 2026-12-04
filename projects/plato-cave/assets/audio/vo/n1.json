@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 8,
+    "task_id": "956660ba-147c-4f40-a6d5-776b2118e3dd",
+    "audio_duration_seconds": 1.49,
+    "sentences": [
+      {
+        "text": "你不必走出洞穴，",
+        "startTime": 0,
+        "endTime": 1.115,
+        "words": [
+          {
+            "confidence": 0.86682737,
+            "word": "你",
+            "startTime": 0,
+            "endTime": 0.165
+          },
+          {
+            "endTime": 0.325,
+            "confidence": 0.85536677,
+            "word": "不",
+            "startTime": 0.165
+          },
+          {
+            "word": "必",
+            "startTime": 0.325,
+            "endTime": 0.445,
+            "confidence": 0.6560464
+          },
+          {
+            "word": "走",
+            "startTime": 0.445,
+            "endTime": 0.585,
+            "confidence": 0.6598627
+          },
+          {
+            "endTime": 0.705,
+            "confidence": 0.9101306,
+            "word": "出",
+            "startTime": 0.585
+          },
+          {
+            "confidence": 0.95917124,
+            "word": "洞",
+            "startTime": 0.705,
+            "endTime": 0.845
+          },
+          {
+            "startTime": 0.845,
+            "endTime": 1.115,
+            "confidence": 0.9499608,
+            "word": "穴，"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -154,7 +154,7 @@ export const Mirror: React.FC<{ f: number }> = ({ f }) => {
         {feedOn && (
           <OnWall f={f} blur={4} opacity={0.82}>
             {FEED.map((t, i) => {
-              const y = 470 + i * 190 - (step + stepT) * 190;
+              const y = 300 + ((((170 + i * 190 - (step + stepT) * 190) % 1520) + 1520) % 1520);
               return y > 300 && y < 1150 ? (
                 <div key={i} style={{ position: "absolute", left: 0, width: 1080, top: y, textAlign: "center", fontFamily: F.serif, fontWeight: 900, fontSize: 92, color: "#000" }}>
                   {t}

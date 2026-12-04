@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 8,
+    "task_id": "6f72141b-95e9-49aa-aea2-ee6dc205eebb",
+    "audio_duration_seconds": 2.4,
+    "sentences": [
+      {
+        "text": "影子，就是世界。",
+        "startTime": 0.225,
+        "endTime": 2.065,
+        "words": [
+          {
+            "confidence": 0.49212384,
+            "word": "影",
+            "startTime": 0.225,
+            "endTime": 0.255
+          },
+          {
+            "word": "子，",
+            "startTime": 0.255,
+            "endTime": 0.525,
+            "confidence": 0.76586354
+          },
+          {
+            "endTime": 1.465,
+            "confidence": 0.73316795,
+            "word": "就",
+            "startTime": 1.295
+          },
+          {
+            "startTime": 1.465,
+            "endTime": 1.615,
+            "confidence": 0.96178937,
+            "word": "是"
+          },
+          {
+            "endTime": 1.795,
+            "confidence": 0.9552405,
+            "word": "世",
+            "startTime": 1.615
+          },
+          {
+            "endTime": 2.065,
+            "confidence": 0.9181658,
+            "word": "界。",
+            "startTime": 1.795
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

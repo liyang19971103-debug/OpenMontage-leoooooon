@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 15,
+    "task_id": "be0330b2-6273-4142-97f5-ba666a228196",
+    "audio_duration_seconds": 3.46,
+    "sentences": [
+      {
+        "text": "他们能看到的，只有墙上的影子。",
+        "startTime": 0,
+        "endTime": 3.115,
+        "words": [
+          {
+            "word": "他",
+            "startTime": 0,
+            "endTime": 0.165,
+            "confidence": 0.7856903
+          },
+          {
+            "endTime": 0.255,
+            "confidence": 0.8357342,
+            "word": "们",
+            "startTime": 0.165
+          },
+          {
+            "word": "能",
+            "startTime": 0.255,
+            "endTime": 0.365,
+            "confidence": 0.8959804
+          },
+          {
+            "startTime": 0.365,
+            "endTime": 0.565,
+            "confidence": 0.9381705,
+            "word": "看"
+          },
+          {
+            "startTime": 0.565,
+            "endTime": 0.735,
+            "confidence": 0.91394764,
+            "word": "到"
+          },
+          {
+            "confidence": 0.92117554,
+            "word": "的，",
+            "startTime": 0.735,
+            "endTime": 0.945
+          },
+          {
+            "endTime": 2.045,
+            "confidence": 0.47593617,
+            "word": "只",
+            "startTime": 1.985
+          },
+          {
+            "word": "有",
+            "startTime": 2.045,
+            "endTime": 2.155,
+            "confidence": 0.77531666
+          },
+          {
+            "startTime": 2.155,
+            "endTime": 2.445,
+            "confidence": 0.9263822,
+            "word": "墙"
+          },
+          {
+            "confidence": 0.789696,
+            "word": "上",
+            "startTime": 2.445,
+            "endTime": 2.635
+          },
+          {
+            "startTime": 2.635,
+            "endTime": 2.765,
+            "confidence": 0.91275,
+            "word": "的"
+          },
+          {
+            "word": "影",
+            "startTime": 2.765,
+            "endTime": 2.935,
+            "confidence": 0.79043657
+          },
+          {
+            "word": "子。",
+            "startTime": 2.935,
+            "endTime": 3.115,
+            "confidence": 0.7767061
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

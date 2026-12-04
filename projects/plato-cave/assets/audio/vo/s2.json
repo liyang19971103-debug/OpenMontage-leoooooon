@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 14,
+    "task_id": "85dfbfe1-57e0-4498-be88-ae7d473ef87d",
+    "audio_duration_seconds": 3.1,
+    "sentences": [
+      {
+        "text": "柏拉图的老师，就是这样死的。",
+        "startTime": 0.125,
+        "endTime": 2.765,
+        "words": [
+          {
+            "word": "柏",
+            "startTime": 0.125,
+            "endTime": 0.325,
+            "confidence": 0.85920537
+          },
+          {
+            "word": "拉",
+            "startTime": 0.325,
+            "endTime": 0.455,
+            "confidence": 0.844942
+          },
+          {
+            "word": "图",
+            "startTime": 0.455,
+            "endTime": 0.605,
+            "confidence": 0.9077638
+          },
+          {
+            "word": "的",
+            "startTime": 0.605,
+            "endTime": 0.685,
+            "confidence": 0.9446307
+          },
+          {
+            "word": "老",
+            "startTime": 0.685,
+            "endTime": 0.825,
+            "confidence": 0.95267314
+          },
+          {
+            "endTime": 1.235,
+            "confidence": 0.94161975,
+            "word": "师，",
+            "startTime": 0.825
+          },
+          {
+            "startTime": 1.885,
+            "endTime": 2.055,
+            "confidence": 0.8132221,
+            "word": "就"
+          },
+          {
+            "word": "是",
+            "startTime": 2.055,
+            "endTime": 2.185,
+            "confidence": 0.95735645
+          },
+          {
+            "startTime": 2.185,
+            "endTime": 2.335,
+            "confidence": 0.96283686,
+            "word": "这"
+          },
+          {
+            "word": "样",
+            "startTime": 2.335,
+            "endTime": 2.405,
+            "confidence": 0.90710104
+          },
+          {
+            "word": "死",
+            "startTime": 2.405,
+            "endTime": 2.605,
+            "confidence": 0.7120071
+          },
+          {
+            "word": "的。",
+            "startTime": 2.645,
+            "endTime": 2.765,
+            "confidence": 0.79387075
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 12,
+    "task_id": "851b618d-3464-4e31-9944-a6fc72c69f65",
+    "audio_duration_seconds": 2.38,
+    "sentences": [
+      {
+        "text": "而是开始怀疑，你看到的。",
+        "startTime": 0.085,
+        "endTime": 1.915,
+        "words": [
+          {
+            "startTime": 0.085,
+            "endTime": 0.125,
+            "confidence": 0.61460793,
+            "word": "而"
+          },
+          {
+            "word": "是",
+            "startTime": 0.125,
+            "endTime": 0.265,
+            "confidence": 0.7847987
+          },
+          {
+            "word": "开",
+            "startTime": 0.265,
+            "endTime": 0.355,
+            "confidence": 0.746953
+          },
+          {
+            "word": "始",
+            "startTime": 0.355,
+            "endTime": 0.495,
+            "confidence": 0.80874765
+          },
+          {
+            "word": "怀",
+            "startTime": 0.495,
+            "endTime": 0.705,
+            "confidence": 0.9023332
+          },
+          {
+            "confidence": 0.79914844,
+            "word": "疑，",
+            "startTime": 0.705,
+            "endTime": 0.845
+          },
+          {
+            "word": "你",
+            "startTime": 1.345,
+            "endTime": 1.425,
+            "confidence": 0.9329365
+          },
+          {
+            "word": "看",
+            "startTime": 1.425,
+            "endTime": 1.645,
+            "confidence": 0.9248105
+          },
+          {
+            "word": "到",
+            "startTime": 1.645,
+            "endTime": 1.775,
+            "confidence": 0.9503114
+          },
+          {
+            "confidence": 0.9432134,
+            "word": "的。",
+            "startTime": 1.775,
+            "endTime": 1.915
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 13,
+    "task_id": "4833702f-1516-40bd-aefc-9efe722cfd14",
+    "audio_duration_seconds": 3.1,
+    "sentences": [
+      {
+        "text": "你怕的，可能只是一张纸片。",
+        "startTime": 0.095,
+        "endTime": 2.595,
+        "words": [
+          {
+            "word": "你",
+            "startTime": 0.095,
+            "endTime": 0.215,
+            "confidence": 0.83650136
+          },
+          {
+            "word": "怕",
+            "startTime": 0.215,
+            "endTime": 0.425,
+            "confidence": 0.8383325
+          },
+          {
+            "word": "的，",
+            "startTime": 0.425,
+            "endTime": 0.705,
+            "confidence": 0.9223624
+          },
+          {
+            "word": "可",
+            "startTime": 1.385,
+            "endTime": 1.545,
+            "confidence": 0.9107752
+          },
+          {
+            "word": "能",
+            "startTime": 1.545,
+            "endTime": 1.675,
+            "confidence": 0.9351707
+          },
+          {
+            "confidence": 0.89755535,
+            "word": "只",
+            "startTime": 1.675,
+            "endTime": 1.805
+          },
+          {
+            "word": "是",
+            "startTime": 1.805,
+            "endTime": 1.965,
+            "confidence": 0.900357
+          },
+          {
+            "word": "一",
+            "startTime": 1.965,
+            "endTime": 2.025,
+            "confidence": 0.83676845
+          },
+          {
+            "endTime": 2.165,
+            "confidence": 0.88848627,
+            "word": "张",
+            "startTime": 2.025
+          },
+          {
+            "word": "纸",
+            "startTime": 2.165,
+            "endTime": 2.345,
+            "confidence": 0.91696995
+          },
+          {
+            "startTime": 2.345,
+            "endTime": 2.595,
+            "confidence": 0.92577773,
+            "word": "片。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

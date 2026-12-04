@@ -1,0 +1,95 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 12,
+    "text_length": 14,
+    "task_id": "b064fe5a-7898-4868-90c3-8affeaa84c8f",
+    "audio_duration_seconds": 2.9,
+    "sentences": [
+      {
+        "text": "头不能转，只能看着面前的墙。",
+        "startTime": 0.045,
+        "endTime": 2.425,
+        "words": [
+          {
+            "word": "头",
+            "startTime": 0.045,
+            "endTime": 0.245,
+            "confidence": 0.8765383
+          },
+          {
+            "startTime": 0.245,
+            "endTime": 0.335,
+            "confidence": 0.83867943,
+            "word": "不"
+          },
+          {
+            "word": "能",
+            "startTime": 0.335,
+            "endTime": 0.465,
+            "confidence": 0.9621715
+          },
+          {
+            "word": "转，",
+            "startTime": 0.465,
+            "endTime": 0.705,
+            "confidence": 0.8982011
+          },
+          {
+            "endTime": 1.445,
+            "confidence": 0.83184534,
+            "word": "只",
+            "startTime": 1.305
+          },
+          {
+            "word": "能",
+            "startTime": 1.445,
+            "endTime": 1.555,
+            "confidence": 0.9565107
+          },
+          {
+            "word": "看",
+            "startTime": 1.555,
+            "endTime": 1.755,
+            "confidence": 0.9602435
+          },
+          {
+            "confidence": 0.88406277,
+            "word": "着",
+            "startTime": 1.755,
+            "endTime": 1.835
+          },
+          {
+            "word": "面",
+            "startTime": 1.835,
+            "endTime": 1.955,
+            "confidence": 0.8691832
+          },
+          {
+            "endTime": 2.085,
+            "confidence": 0.9649101,
+            "word": "前",
+            "startTime": 1.955
+          },
+          {
+            "word": "的",
+            "startTime": 2.085,
+            "endTime": 2.165,
+            "confidence": 0.93884575
+          },
+          {
+            "confidence": 0.94361216,
+            "word": "墙。",
+            "startTime": 2.165,
+            "endTime": 2.425
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
