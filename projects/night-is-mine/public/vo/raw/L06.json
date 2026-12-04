@@ -1,0 +1,53 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 6,
+    "task_id": "aa5ef2d5-d3f8-4769-ac16-64251bb31e29",
+    "audio_duration_seconds": 1.66,
+    "sentences": [
+      {
+        "text": "因为很简单。",
+        "startTime": 0.12,
+        "endTime": 0.92,
+        "words": [
+          {
+            "word": "因",
+            "startTime": 0.12,
+            "endTime": 0.36
+          },
+          {
+            "word": "为",
+            "startTime": 0.36,
+            "endTime": 0.48
+          },
+          {
+            "endTime": 0.68,
+            "word": "很",
+            "startTime": 0.56
+          },
+          {
+            "word": "简",
+            "startTime": 0.8,
+            "endTime": 0.88
+          },
+          {
+            "endTime": 0.92,
+            "word": "单",
+            "startTime": 0.88
+          },
+          {
+            "word": "。",
+            "startTime": 0.92,
+            "endTime": 0.92
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

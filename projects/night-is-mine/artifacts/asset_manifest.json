@@ -1,0 +1,229 @@
+{
+ "version": "1.0",
+ "assets": [
+  {
+   "id": "p01_bed",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p01_bed.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s1_hook"
+  },
+  {
+   "id": "p02_alarm",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p02_alarm.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "p03_subway",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p03_subway.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "p04_office",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p04_office.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s3_ask"
+  },
+  {
+   "id": "p05_messages",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p05_messages.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "p06_sofa",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p06_sofa.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "p07_floor",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p07_floor.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "s7_night"
+  },
+  {
+   "id": "p08_dawn",
+   "type": "image",
+   "path": "projects/night-is-mine/public/img/p08_dawn.jpg",
+   "source_tool": "seedream_image",
+   "scene_id": "unused"
+  },
+  {
+   "id": "vo_L01",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L01.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s1_hook"
+  },
+  {
+   "id": "vo_L02",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L02.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s1_hook"
+  },
+  {
+   "id": "vo_L03",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L03.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s2_turn"
+  },
+  {
+   "id": "vo_L04",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L04.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s3_ask"
+  },
+  {
+   "id": "vo_L05",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L05.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s3_ask"
+  },
+  {
+   "id": "vo_L06",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L06.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s4_simple"
+  },
+  {
+   "id": "vo_L07",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L07.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s5_drop"
+  },
+  {
+   "id": "vo_L08",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L08.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L09",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L09.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L10",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L10.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L11",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L11.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L12",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L12.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L13",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L13.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L14",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L14.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s6_ledger"
+  },
+  {
+   "id": "vo_L15",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L15.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s7_night"
+  },
+  {
+   "id": "vo_L16",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L16.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s7_night"
+  },
+  {
+   "id": "vo_L17",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L17.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s7_night"
+  },
+  {
+   "id": "vo_L18",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L18.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s7_night"
+  },
+  {
+   "id": "vo_L19",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L19.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s7_night"
+  },
+  {
+   "id": "vo_L20",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L20.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s8_ending"
+  },
+  {
+   "id": "vo_L21",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L21.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s8_ending"
+  },
+  {
+   "id": "vo_L22",
+   "type": "narration",
+   "path": "projects/night-is-mine/public/vo/L22.wav",
+   "source_tool": "doubao_tts",
+   "scene_id": "s8_ending"
+  },
+  {
+   "id": "mix",
+   "type": "music",
+   "path": "projects/night-is-mine/public/mix.mp3",
+   "source_tool": "music/synth_music.py (procedural, original)",
+   "scene_id": "all"
+  },
+  {
+   "id": "city3d",
+   "type": "3d_world",
+   "path": "projects/night-is-mine/scenes/City3D.tsx",
+   "source_tool": "three.js via @remotion/three",
+   "scene_id": "s5_drop"
+  }
+ ]
+}

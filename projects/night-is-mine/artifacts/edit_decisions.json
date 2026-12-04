@@ -1,0 +1,62 @@
+{
+ "version": "1.0",
+ "render_runtime": "remotion",
+ "composition_mode": "atelier",
+ "cuts": [
+  {
+   "id": "s1_hook",
+   "source": "NightIsMine#s1_hook",
+   "in_seconds": 0.0,
+   "out_seconds": 4.83
+  },
+  {
+   "id": "s2_turn",
+   "source": "NightIsMine#s2_turn",
+   "in_seconds": 4.83,
+   "out_seconds": 5.87
+  },
+  {
+   "id": "s3_ask",
+   "source": "NightIsMine#s3_ask",
+   "in_seconds": 5.87,
+   "out_seconds": 12.03
+  },
+  {
+   "id": "s4_simple",
+   "source": "NightIsMine#s4_simple",
+   "in_seconds": 12.03,
+   "out_seconds": 13.6
+  },
+  {
+   "id": "s5_drop",
+   "source": "NightIsMine#s5_drop",
+   "in_seconds": 13.6,
+   "out_seconds": 17.4
+  },
+  {
+   "id": "s6_ledger",
+   "source": "NightIsMine#s6_ledger",
+   "in_seconds": 17.4,
+   "out_seconds": 41.03
+  },
+  {
+   "id": "s7_night",
+   "source": "NightIsMine#s7_night",
+   "in_seconds": 41.03,
+   "out_seconds": 61.03
+  },
+  {
+   "id": "s8_ending",
+   "source": "NightIsMine#s8_ending",
+   "in_seconds": 61.03,
+   "out_seconds": 76.0
+  }
+ ],
+ "bespoke": {
+  "entry": "projects/night-is-mine/index.tsx",
+  "composition_id": "NightIsMine",
+  "public_dir": "projects/night-is-mine/public",
+  "art_direction": "projects/night-is-mine/art-direction.md",
+  "crf": 18
+ }
+}

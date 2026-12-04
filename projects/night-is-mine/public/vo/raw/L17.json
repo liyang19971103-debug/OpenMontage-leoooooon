@@ -1,0 +1,93 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 14,
+    "task_id": "52b1970d-0290-4fd8-992d-88bb3e7b29d1",
+    "audio_duration_seconds": 3.86,
+    "sentences": [
+      {
+        "text": "心理学管这个，叫报复性熬夜。",
+        "startTime": 0.28,
+        "endTime": 3.4,
+        "words": [
+          {
+            "word": "心",
+            "startTime": 0.28,
+            "endTime": 0.48
+          },
+          {
+            "word": "理",
+            "startTime": 0.48,
+            "endTime": 0.68
+          },
+          {
+            "endTime": 0.92,
+            "word": "学",
+            "startTime": 0.68
+          },
+          {
+            "endTime": 1.16,
+            "word": "管",
+            "startTime": 0.92
+          },
+          {
+            "word": "这",
+            "startTime": 1.24,
+            "endTime": 1.4
+          },
+          {
+            "word": "个",
+            "startTime": 1.4,
+            "endTime": 1.56
+          },
+          {
+            "word": "，",
+            "startTime": 1.56,
+            "endTime": 1.56
+          },
+          {
+            "word": "叫",
+            "startTime": 2.08,
+            "endTime": 2.32
+          },
+          {
+            "word": "报",
+            "startTime": 2.44,
+            "endTime": 2.52
+          },
+          {
+            "word": "复",
+            "startTime": 2.72,
+            "endTime": 2.76
+          },
+          {
+            "word": "性",
+            "startTime": 2.92,
+            "endTime": 3
+          },
+          {
+            "endTime": 3.28,
+            "word": "熬",
+            "startTime": 3.12
+          },
+          {
+            "word": "夜",
+            "startTime": 3.28,
+            "endTime": 3.4
+          },
+          {
+            "endTime": 3.4,
+            "word": "。",
+            "startTime": 3.4
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

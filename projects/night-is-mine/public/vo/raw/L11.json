@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 12,
+    "task_id": "02802256-fe6a-4b98-8007-d29a0c287754",
+    "audio_duration_seconds": 3.07,
+    "sentences": [
+      {
+        "text": "九点到六点，你属于老板。",
+        "startTime": 0.24,
+        "endTime": 2.6,
+        "words": [
+          {
+            "word": "九",
+            "startTime": 0.24,
+            "endTime": 0.48
+          },
+          {
+            "word": "点",
+            "startTime": 0.48,
+            "endTime": 0.68
+          },
+          {
+            "word": "到",
+            "startTime": 0.68,
+            "endTime": 0.88
+          },
+          {
+            "word": "六",
+            "startTime": 0.88,
+            "endTime": 1.04
+          },
+          {
+            "endTime": 1.24,
+            "word": "点",
+            "startTime": 1.04
+          },
+          {
+            "startTime": 1.24,
+            "endTime": 1.24,
+            "word": "，"
+          },
+          {
+            "word": "你",
+            "startTime": 1.68,
+            "endTime": 1.92
+          },
+          {
+            "word": "属",
+            "startTime": 1.92,
+            "endTime": 2.16
+          },
+          {
+            "word": "于",
+            "startTime": 2.16,
+            "endTime": 2.28
+          },
+          {
+            "word": "老",
+            "startTime": 2.28,
+            "endTime": 2.44
+          },
+          {
+            "word": "板",
+            "startTime": 2.44,
+            "endTime": 2.6
+          },
+          {
+            "startTime": 2.6,
+            "endTime": 2.6,
+            "word": "。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

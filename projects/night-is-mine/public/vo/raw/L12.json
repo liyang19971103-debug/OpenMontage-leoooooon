@@ -1,0 +1,93 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 14,
+    "task_id": "e55240db-474c-4e7f-b2d1-b90576293be7",
+    "audio_duration_seconds": 3.46,
+    "sentences": [
+      {
+        "text": "下了班，你属于回不完的消息。",
+        "startTime": 0.28,
+        "endTime": 2.96,
+        "words": [
+          {
+            "word": "下",
+            "startTime": 0.28,
+            "endTime": 0.52
+          },
+          {
+            "endTime": 0.68,
+            "word": "了",
+            "startTime": 0.52
+          },
+          {
+            "word": "班",
+            "startTime": 0.68,
+            "endTime": 0.92
+          },
+          {
+            "word": "，",
+            "startTime": 0.92,
+            "endTime": 0.92
+          },
+          {
+            "word": "你",
+            "startTime": 1.4,
+            "endTime": 1.6
+          },
+          {
+            "word": "属",
+            "startTime": 1.64,
+            "endTime": 1.84
+          },
+          {
+            "word": "于",
+            "startTime": 1.84,
+            "endTime": 2
+          },
+          {
+            "word": "回",
+            "startTime": 2.04,
+            "endTime": 2.24
+          },
+          {
+            "word": "不",
+            "startTime": 2.24,
+            "endTime": 2.4
+          },
+          {
+            "word": "完",
+            "startTime": 2.4,
+            "endTime": 2.56
+          },
+          {
+            "word": "的",
+            "startTime": 2.56,
+            "endTime": 2.72
+          },
+          {
+            "word": "消",
+            "startTime": 2.72,
+            "endTime": 2.84
+          },
+          {
+            "startTime": 2.84,
+            "endTime": 2.96,
+            "word": "息"
+          },
+          {
+            "startTime": 2.96,
+            "endTime": 2.96,
+            "word": "。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

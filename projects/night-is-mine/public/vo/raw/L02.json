@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 12,
+    "task_id": "87a24008-dadf-40b4-a184-e2303ebfe245",
+    "audio_duration_seconds": 2.86,
+    "sentences": [
+      {
+        "text": "因为我的生活，是空虚的。",
+        "startTime": 0.24,
+        "endTime": 2.48,
+        "words": [
+          {
+            "word": "因",
+            "startTime": 0.24,
+            "endTime": 0.48
+          },
+          {
+            "endTime": 0.6,
+            "word": "为",
+            "startTime": 0.48
+          },
+          {
+            "endTime": 0.76,
+            "word": "我",
+            "startTime": 0.6
+          },
+          {
+            "startTime": 0.76,
+            "endTime": 0.84,
+            "word": "的"
+          },
+          {
+            "word": "生",
+            "startTime": 0.84,
+            "endTime": 1
+          },
+          {
+            "word": "活",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "endTime": 1.2,
+            "word": "，",
+            "startTime": 1.2
+          },
+          {
+            "word": "是",
+            "startTime": 1.48,
+            "endTime": 1.72
+          },
+          {
+            "word": "空",
+            "startTime": 1.8,
+            "endTime": 1.96
+          },
+          {
+            "word": "虚",
+            "startTime": 2.12,
+            "endTime": 2.2
+          },
+          {
+            "endTime": 2.48,
+            "word": "的",
+            "startTime": 2.32
+          },
+          {
+            "startTime": 2.48,
+            "endTime": 2.48,
+            "word": "。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

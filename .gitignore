@@ -36,6 +36,7 @@ projects/*
 !projects/subtraction/
 !projects/yuanfen/
 !projects/human-ai-desire/
+!projects/night-is-mine/
 projects/*/renders/*.mp4
 projects/*/renders/*.mov
 projects/*/renders/*.webm
@@ -148,3 +149,11 @@ projects/subtraction/public/*.wav
 projects/subtraction/assets/
 projects/subtraction/renders/
 projects/subtraction/snapshots/
+
+# night-is-mine: commit mix.mp3, plates (jpg) and VO wavs; regenerable heavy files stay out
+projects/night-is-mine/public/mix.wav
+projects/night-is-mine/public/stems/
+projects/night-is-mine/assets/
+projects/night-is-mine/renders/
+remotion-composer/stills-night.mjs
+projects/night-is-mine/public/vo/*.wav
