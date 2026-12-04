@@ -148,3 +148,9 @@ projects/subtraction/public/*.wav
 projects/subtraction/assets/
 projects/subtraction/renders/
 projects/subtraction/snapshots/
+
+# plato-cave
+!projects/plato-cave/
+projects/plato-cave/public/*.wav
+projects/plato-cave/assets/
+projects/plato-cave/renders/

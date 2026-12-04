@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "animation",
+      "description": "墙上巨兽影子 → 投影装置揭底",
+      "start_seconds": 0.0,
+      "end_seconds": 5.0,
+      "script_section_id": "hook",
+      "narrative_role": "introduce_subject",
+      "overlay_notes": "素材库：threejs:webgl_shadowmap_pointlight · atlas:silhouette-animation"
+    },
+    {
+      "id": "cave",
+      "type": "animation",
+      "description": "火光岩壁 + 囚犯背影 + 影子游行",
+      "start_seconds": 5.0,
+      "end_seconds": 20.0,
+      "script_section_id": "cave",
+      "narrative_role": "establish_context",
+      "overlay_notes": "素材库：r3f:shader-fire · atlas:particle-systems · atlas:perlin-noise"
+    },
+    {
+      "id": "mirror",
+      "type": "animation",
+      "description": "岩壁变屏幕、影子变信息流",
+      "start_seconds": 20.0,
+      "end_seconds": 34.0,
+      "script_section_id": "mirror",
+      "narrative_role": "build_tension",
+      "overlay_notes": "素材库：atlas:volumetric-light"
+    },
+    {
+      "id": "escape",
+      "type": "animation",
+      "description": "锁链碎裂 → 过曝的火 → 向上的竖井与光束",
+      "start_seconds": 34.0,
+      "end_seconds": 44.0,
+      "script_section_id": "escape",
+      "narrative_role": "transition",
+      "overlay_notes": "素材库：atlas:volumetric-light · atlas:halation"
+    },
+    {
+      "id": "outside",
+      "type": "animation",
+      "description": "纸白日光 + 真实/影子并置",
+      "start_seconds": 44.0,
+      "end_seconds": 52.0,
+      "script_section_id": "outside",
+      "narrative_role": "deliver_payload",
+      "overlay_notes": "素材库：atlas:halation"
+    },
+    {
+      "id": "return",
+      "type": "animation",
+      "description": "金色轮廓的人 vs 嘲笑与逼近的影子",
+      "start_seconds": 52.0,
+      "end_seconds": 61.0,
+      "script_section_id": "return",
+      "narrative_role": "emotional_beat",
+      "overlay_notes": "素材库：atlas:silhouette-animation"
+    },
+    {
+      "id": "socrates",
+      "type": "text_card",
+      "description": "纯黑 + 一粒下落的火星",
+      "start_seconds": 61.0,
+      "end_seconds": 65.0,
+      "script_section_id": "socrates",
+      "narrative_role": "emotional_beat",
+      "overlay_notes": "素材库：自写"
+    },
+    {
+      "id": "awaken",
+      "type": "animation",
+      "description": "投影装置 ×3 → 囚犯转头",
+      "start_seconds": 65.0,
+      "end_seconds": 84.0,
+      "script_section_id": "awaken",
+      "narrative_role": "deliver_payload",
+      "overlay_notes": "素材库：threejs:webgl_shadowmap_pointlight"
+    },
+    {
+      "id": "meta",
+      "type": "animation",
+      "description": "手机 = 墙；观众 = 囚犯",
+      "start_seconds": 84.0,
+      "end_seconds": 89.0,
+      "script_section_id": "meta",
+      "narrative_role": "resolution",
+      "overlay_notes": "素材库：atlas:volumetric-light"
+    },
+    {
+      "id": "cta",
+      "type": "animation",
+      "description": "三个影子图标",
+      "start_seconds": 89.0,
+      "end_seconds": 98.0,
+      "script_section_id": "cta",
+      "narrative_role": "call_to_action",
+      "overlay_notes": "素材库：atlas:silhouette-animation"
+    }
+  ]
+}
