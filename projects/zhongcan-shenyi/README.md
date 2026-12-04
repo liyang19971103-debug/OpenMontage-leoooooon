@@ -30,10 +30,10 @@ cd remotion-composer && npx remotion render projects/zhongcan-shenyi/index.tsx Z
 cd remotion-composer && npx remotion studio projects/zhongcan-shenyi/index.tsx --public-dir=../projects/zhongcan-shenyi/public
 ```
 
-### 封面（已渲好在 `covers/`）
-`Cover3x4.png`（1080×1440）、`Cover9x16.png`（1080×1920）。改字后重出：
+### 封面（已渲好在 `covers/`，说明见 release.md）
+竖版 3:4 `Cover3x4A/B.png`（1080×1440）、横版 4:3 `Cover4x3A/B.png`（1440×1080）。改字后重出（Still id 同文件名）：
 ```bash
-cd remotion-composer && npx remotion still projects/zhongcan-shenyi/index.tsx Cover3x4 ../projects/zhongcan-shenyi/covers/Cover3x4.png --public-dir=../projects/zhongcan-shenyi/public
+cd remotion-composer && npx remotion still projects/zhongcan-shenyi/index.tsx Cover3x4A ../projects/zhongcan-shenyi/covers/Cover3x4A.png --public-dir=../projects/zhongcan-shenyi/public
 ```
 
 ## 文件
