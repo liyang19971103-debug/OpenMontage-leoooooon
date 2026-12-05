@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 10,
+    "task_id": "d29e7bb4-51ad-4b8f-b1f1-0ac7c375a9db",
+    "audio_duration_seconds": 1.94,
+    "sentences": [
+      {
+        "text": "光，刺得他眼睛生疼。",
+        "startTime": 0,
+        "endTime": 1.625,
+        "words": [
+          {
+            "word": "光，",
+            "startTime": 0,
+            "endTime": 0.205,
+            "confidence": 0.81497586
+          },
+          {
+            "word": "刺",
+            "startTime": 0.745,
+            "endTime": 0.865,
+            "confidence": 0.72878593
+          },
+          {
+            "startTime": 0.865,
+            "endTime": 0.935,
+            "confidence": 0.8224602,
+            "word": "得"
+          },
+          {
+            "word": "他",
+            "startTime": 0.935,
+            "endTime": 1.065,
+            "confidence": 0.8753665
+          },
+          {
+            "word": "眼",
+            "startTime": 1.065,
+            "endTime": 1.145,
+            "confidence": 0.8547583
+          },
+          {
+            "startTime": 1.145,
+            "endTime": 1.265,
+            "confidence": 0.86976045,
+            "word": "睛"
+          },
+          {
+            "word": "生",
+            "startTime": 1.265,
+            "endTime": 1.415,
+            "confidence": 0.91716915
+          },
+          {
+            "word": "疼。",
+            "startTime": 1.415,
+            "endTime": 1.625,
+            "confidence": 0.9425277
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

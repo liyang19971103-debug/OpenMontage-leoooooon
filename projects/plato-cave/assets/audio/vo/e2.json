@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 13,
+    "task_id": "657ec129-04ed-4eb2-90cf-01c66cf38d43",
+    "audio_duration_seconds": 2.18,
+    "sentences": [
+      {
+        "text": "他转过头，第一次看见了火。",
+        "startTime": 0,
+        "endTime": 1.925,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.125,
+            "confidence": 0.9495615,
+            "word": "他"
+          },
+          {
+            "word": "转",
+            "startTime": 0.125,
+            "endTime": 0.235,
+            "confidence": 0.819106
+          },
+          {
+            "startTime": 0.235,
+            "endTime": 0.335,
+            "confidence": 0.8946552,
+            "word": "过"
+          },
+          {
+            "endTime": 0.645,
+            "confidence": 0.9549721,
+            "word": "头，",
+            "startTime": 0.335
+          },
+          {
+            "word": "第",
+            "startTime": 1.015,
+            "endTime": 1.165,
+            "confidence": 0.85897607
+          },
+          {
+            "endTime": 1.215,
+            "confidence": 0.8588707,
+            "word": "一",
+            "startTime": 1.165
+          },
+          {
+            "word": "次",
+            "startTime": 1.215,
+            "endTime": 1.345,
+            "confidence": 0.933657
+          },
+          {
+            "word": "看",
+            "startTime": 1.345,
+            "endTime": 1.505,
+            "confidence": 0.89968157
+          },
+          {
+            "word": "见",
+            "startTime": 1.505,
+            "endTime": 1.615,
+            "confidence": 0.8604367
+          },
+          {
+            "word": "了",
+            "startTime": 1.615,
+            "endTime": 1.675,
+            "confidence": 0.70206076
+          },
+          {
+            "word": "火。",
+            "startTime": 1.675,
+            "endTime": 1.925,
+            "confidence": 0.9269056
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 17,
+    "task_id": "463ebe85-efc7-4c89-97e4-882b867cf800",
+    "audio_duration_seconds": 3.53,
+    "sentences": [
+      {
+        "text": "他却坚持，外面的世界，才是真实的。",
+        "startTime": 0,
+        "endTime": 3.305,
+        "words": [
+          {
+            "confidence": 0.92974687,
+            "word": "他",
+            "startTime": 0,
+            "endTime": 0.125
+          },
+          {
+            "word": "却",
+            "startTime": 0.125,
+            "endTime": 0.215,
+            "confidence": 0.64876723
+          },
+          {
+            "word": "坚",
+            "startTime": 0.215,
+            "endTime": 0.345,
+            "confidence": 0.8625773
+          },
+          {
+            "word": "持，",
+            "startTime": 0.345,
+            "endTime": 0.595,
+            "confidence": 0.9445054
+          },
+          {
+            "startTime": 1.505,
+            "endTime": 1.595,
+            "confidence": 0.5604453,
+            "word": "外"
+          },
+          {
+            "word": "面",
+            "startTime": 1.595,
+            "endTime": 1.675,
+            "confidence": 0.7491663
+          },
+          {
+            "startTime": 1.675,
+            "endTime": 1.735,
+            "confidence": 0.86481214,
+            "word": "的"
+          },
+          {
+            "word": "世",
+            "startTime": 1.735,
+            "endTime": 1.895,
+            "confidence": 0.90483916
+          },
+          {
+            "confidence": 0.8420595,
+            "word": "界，",
+            "startTime": 1.895,
+            "endTime": 2.115
+          },
+          {
+            "endTime": 2.765,
+            "confidence": 0.9320414,
+            "word": "才",
+            "startTime": 2.615
+          },
+          {
+            "word": "是",
+            "startTime": 2.765,
+            "endTime": 2.865,
+            "confidence": 0.96191406
+          },
+          {
+            "word": "真",
+            "startTime": 2.865,
+            "endTime": 2.995,
+            "confidence": 0.95853066
+          },
+          {
+            "word": "实",
+            "startTime": 2.995,
+            "endTime": 3.165,
+            "confidence": 0.8732848
+          },
+          {
+            "word": "的。",
+            "startTime": 3.165,
+            "endTime": 3.305,
+            "confidence": 0.8903858
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

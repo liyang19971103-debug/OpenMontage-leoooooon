@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 11,
+    "task_id": "1e709d01-b24a-4a0b-8bba-78d9c9d469fe",
+    "audio_duration_seconds": 1.92,
+    "sentences": [
+      {
+        "text": "可他还是，爬向了洞口。",
+        "startTime": 0,
+        "endTime": 1.675,
+        "words": [
+          {
+            "confidence": 0.73985744,
+            "word": "可",
+            "startTime": 0,
+            "endTime": 0.125
+          },
+          {
+            "word": "他",
+            "startTime": 0.125,
+            "endTime": 0.225,
+            "confidence": 0.7271643
+          },
+          {
+            "word": "还",
+            "startTime": 0.225,
+            "endTime": 0.405,
+            "confidence": 0.89539087
+          },
+          {
+            "word": "是，",
+            "startTime": 0.405,
+            "endTime": 0.715,
+            "confidence": 0.8777717
+          },
+          {
+            "endTime": 1.165,
+            "confidence": 0.831676,
+            "word": "爬",
+            "startTime": 1.015
+          },
+          {
+            "endTime": 1.305,
+            "confidence": 0.9279871,
+            "word": "向",
+            "startTime": 1.165
+          },
+          {
+            "endTime": 1.365,
+            "confidence": 0.85222185,
+            "word": "了",
+            "startTime": 1.305
+          },
+          {
+            "word": "洞",
+            "startTime": 1.365,
+            "endTime": 1.465,
+            "confidence": 0.82559216
+          },
+          {
+            "startTime": 1.465,
+            "endTime": 1.675,
+            "confidence": 0.9385542,
+            "word": "口。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

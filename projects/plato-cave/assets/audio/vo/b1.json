@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 13,
+    "task_id": "81f5cd83-9837-42b6-bc3a-cb3824b08699",
+    "audio_duration_seconds": 1.8,
+    "sentences": [
+      {
+        "text": "他跑回洞里，想叫醒所有人。",
+        "startTime": 0,
+        "endTime": 1.505,
+        "words": [
+          {
+            "word": "他",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.825824
+          },
+          {
+            "word": "跑",
+            "startTime": 0.115,
+            "endTime": 0.245,
+            "confidence": 0.8177039
+          },
+          {
+            "startTime": 0.245,
+            "endTime": 0.355,
+            "confidence": 0.8974828,
+            "word": "回"
+          },
+          {
+            "word": "洞",
+            "startTime": 0.355,
+            "endTime": 0.475,
+            "confidence": 0.8927972
+          },
+          {
+            "confidence": 0.842843,
+            "word": "里，",
+            "startTime": 0.475,
+            "endTime": 0.615
+          },
+          {
+            "startTime": 0.715,
+            "endTime": 0.855,
+            "confidence": 0.7937713,
+            "word": "想"
+          },
+          {
+            "word": "叫",
+            "startTime": 0.855,
+            "endTime": 0.995,
+            "confidence": 0.8926736
+          },
+          {
+            "word": "醒",
+            "startTime": 0.995,
+            "endTime": 1.105,
+            "confidence": 0.8357022
+          },
+          {
+            "startTime": 1.105,
+            "endTime": 1.295,
+            "confidence": 0.96523046,
+            "word": "所"
+          },
+          {
+            "word": "有",
+            "startTime": 1.295,
+            "endTime": 1.375,
+            "confidence": 0.95939404
+          },
+          {
+            "startTime": 1.375,
+            "endTime": 1.505,
+            "confidence": 0.94746643,
+            "word": "人。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

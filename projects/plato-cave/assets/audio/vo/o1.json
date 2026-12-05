@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 12,
+    "task_id": "2698e6c5-5fcb-412c-9b67-f5808babbf9a",
+    "audio_duration_seconds": 2.18,
+    "sentences": [
+      {
+        "text": "真相，第一眼总是刺眼的。",
+        "startTime": 0,
+        "endTime": 1.965,
+        "words": [
+          {
+            "word": "真",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.925089
+          },
+          {
+            "endTime": 0.345,
+            "confidence": 0.8006227,
+            "word": "相，",
+            "startTime": 0.115
+          },
+          {
+            "confidence": 0.91661084,
+            "word": "第",
+            "startTime": 1.005,
+            "endTime": 1.215
+          },
+          {
+            "word": "一",
+            "startTime": 1.215,
+            "endTime": 1.275,
+            "confidence": 0.7821658
+          },
+          {
+            "word": "眼",
+            "startTime": 1.275,
+            "endTime": 1.305,
+            "confidence": 0.4503025
+          },
+          {
+            "endTime": 1.435,
+            "confidence": 0.7071506,
+            "word": "总",
+            "startTime": 1.305
+          },
+          {
+            "endTime": 1.545,
+            "confidence": 0.9373167,
+            "word": "是",
+            "startTime": 1.435
+          },
+          {
+            "word": "刺",
+            "startTime": 1.545,
+            "endTime": 1.725,
+            "confidence": 0.8492036
+          },
+          {
+            "startTime": 1.725,
+            "endTime": 1.795,
+            "confidence": 0.78110784,
+            "word": "眼"
+          },
+          {
+            "word": "的。",
+            "startTime": 1.795,
+            "endTime": 1.965,
+            "confidence": 0.9206694
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 13,
+    "task_id": "4acd5b72-b82d-4e68-8189-a67a60a46ab8",
+    "audio_duration_seconds": 2.18,
+    "sentences": [
+      {
+        "text": "你焦虑的那条线，是谁画的？",
+        "startTime": 0,
+        "endTime": 1.865,
+        "words": [
+          {
+            "endTime": 0.135,
+            "confidence": 0.90402764,
+            "word": "你",
+            "startTime": 0
+          },
+          {
+            "word": "焦",
+            "startTime": 0.135,
+            "endTime": 0.275,
+            "confidence": 0.8209833
+          },
+          {
+            "word": "虑",
+            "startTime": 0.275,
+            "endTime": 0.355,
+            "confidence": 0.7573433
+          },
+          {
+            "word": "的",
+            "startTime": 0.355,
+            "endTime": 0.415,
+            "confidence": 0.8671134
+          },
+          {
+            "word": "那",
+            "startTime": 0.415,
+            "endTime": 0.485,
+            "confidence": 0.75797087
+          },
+          {
+            "startTime": 0.485,
+            "endTime": 0.585,
+            "confidence": 0.8815574,
+            "word": "条"
+          },
+          {
+            "word": "线，",
+            "startTime": 0.585,
+            "endTime": 0.875,
+            "confidence": 0.9207717
+          },
+          {
+            "endTime": 1.475,
+            "confidence": 0.89631146,
+            "word": "是",
+            "startTime": 1.345
+          },
+          {
+            "endTime": 1.595,
+            "confidence": 0.91449565,
+            "word": "谁",
+            "startTime": 1.475
+          },
+          {
+            "word": "画",
+            "startTime": 1.595,
+            "endTime": 1.735,
+            "confidence": 0.8732262
+          },
+          {
+            "confidence": 0.92296857,
+            "word": "的？",
+            "startTime": 1.735,
+            "endTime": 1.865
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

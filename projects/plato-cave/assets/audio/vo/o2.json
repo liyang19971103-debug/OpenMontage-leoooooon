@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 9,
+    "task_id": "6bd54cf2-fd52-4302-be0f-4155776ed811",
+    "audio_duration_seconds": 2.21,
+    "sentences": [
+      {
+        "text": "原来，墙上的一切，",
+        "startTime": 0,
+        "endTime": 1.975,
+        "words": [
+          {
+            "word": "原",
+            "startTime": 0,
+            "endTime": 0.045,
+            "confidence": 0.4062578
+          },
+          {
+            "startTime": 0.485,
+            "endTime": 0.545,
+            "confidence": 0.3375763,
+            "word": "来，"
+          },
+          {
+            "word": "墙",
+            "startTime": 1.085,
+            "endTime": 1.295,
+            "confidence": 0.84814787
+          },
+          {
+            "word": "上",
+            "startTime": 1.295,
+            "endTime": 1.445,
+            "confidence": 0.96544045
+          },
+          {
+            "word": "的",
+            "startTime": 1.445,
+            "endTime": 1.525,
+            "confidence": 0.8781298
+          },
+          {
+            "confidence": 0.8169799,
+            "word": "一",
+            "startTime": 1.525,
+            "endTime": 1.635
+          },
+          {
+            "word": "切，",
+            "startTime": 1.635,
+            "endTime": 1.975,
+            "confidence": 0.9584741
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

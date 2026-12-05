@@ -1,0 +1,107 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 16,
+    "task_id": "b10f8bab-497c-4071-9278-79ffd3c652a6",
+    "audio_duration_seconds": 2.47,
+    "sentences": [
+      {
+        "text": "火光把影子，投在他们面前的墙上。",
+        "startTime": 0,
+        "endTime": 2.055,
+        "words": [
+          {
+            "word": "火",
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.76829994
+          },
+          {
+            "word": "光",
+            "startTime": 0.155,
+            "endTime": 0.275,
+            "confidence": 0.8541979
+          },
+          {
+            "word": "把",
+            "startTime": 0.275,
+            "endTime": 0.415,
+            "confidence": 0.74816203
+          },
+          {
+            "confidence": 0.69474155,
+            "word": "影",
+            "startTime": 0.415,
+            "endTime": 0.515
+          },
+          {
+            "endTime": 0.725,
+            "confidence": 0.78802896,
+            "word": "子，",
+            "startTime": 0.565
+          },
+          {
+            "startTime": 0.985,
+            "endTime": 1.185,
+            "confidence": 0.943237,
+            "word": "投"
+          },
+          {
+            "startTime": 1.185,
+            "endTime": 1.265,
+            "confidence": 0.80970156,
+            "word": "在"
+          },
+          {
+            "word": "他",
+            "startTime": 1.265,
+            "endTime": 1.365,
+            "confidence": 0.7427416
+          },
+          {
+            "word": "们",
+            "startTime": 1.365,
+            "endTime": 1.425,
+            "confidence": 0.9072277
+          },
+          {
+            "endTime": 1.545,
+            "confidence": 0.8566931,
+            "word": "面",
+            "startTime": 1.425
+          },
+          {
+            "startTime": 1.545,
+            "endTime": 1.675,
+            "confidence": 0.7424105,
+            "word": "前"
+          },
+          {
+            "startTime": 1.675,
+            "endTime": 1.735,
+            "confidence": 0.8083402,
+            "word": "的"
+          },
+          {
+            "startTime": 1.735,
+            "endTime": 1.905,
+            "confidence": 0.9386152,
+            "word": "墙"
+          },
+          {
+            "confidence": 0.90275925,
+            "word": "上。",
+            "startTime": 1.905,
+            "endTime": 2.055
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

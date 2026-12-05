@@ -1,0 +1,47 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 5,
+    "task_id": "f1cb45cb-7ae5-44b8-8fe2-0df993ab7457",
+    "audio_duration_seconds": 0.86,
+    "sentences": [
+      {
+        "text": "苏格拉底。",
+        "startTime": 0.055,
+        "endTime": 0.635,
+        "words": [
+          {
+            "word": "苏",
+            "startTime": 0.055,
+            "endTime": 0.235,
+            "confidence": 0.6605543
+          },
+          {
+            "confidence": 0.61944896,
+            "word": "格",
+            "startTime": 0.235,
+            "endTime": 0.325
+          },
+          {
+            "word": "拉",
+            "startTime": 0.325,
+            "endTime": 0.445,
+            "confidence": 0.8341968
+          },
+          {
+            "startTime": 0.445,
+            "endTime": 0.635,
+            "confidence": 0.73223656,
+            "word": "底。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

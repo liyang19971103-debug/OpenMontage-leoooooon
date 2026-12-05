@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 13,
+    "task_id": "8deae2d8-ecad-42eb-9185-3287800e6790",
+    "audio_duration_seconds": 2.59,
+    "sentences": [
+      {
+        "text": "影子，是别人剪辑过的人生。",
+        "startTime": 0.095,
+        "endTime": 2.235,
+        "words": [
+          {
+            "word": "影",
+            "startTime": 0.095,
+            "endTime": 0.185,
+            "confidence": 0.64375967
+          },
+          {
+            "confidence": 0.8344921,
+            "word": "子，",
+            "startTime": 0.185,
+            "endTime": 0.425
+          },
+          {
+            "word": "是",
+            "startTime": 0.955,
+            "endTime": 1.135,
+            "confidence": 0.8547996
+          },
+          {
+            "startTime": 1.135,
+            "endTime": 1.275,
+            "confidence": 0.8430617,
+            "word": "别"
+          },
+          {
+            "word": "人",
+            "startTime": 1.275,
+            "endTime": 1.375,
+            "confidence": 0.93032426
+          },
+          {
+            "endTime": 1.555,
+            "confidence": 0.8907233,
+            "word": "剪",
+            "startTime": 1.375
+          },
+          {
+            "word": "辑",
+            "startTime": 1.555,
+            "endTime": 1.705,
+            "confidence": 0.8693715
+          },
+          {
+            "confidence": 0.95394653,
+            "word": "过",
+            "startTime": 1.705,
+            "endTime": 1.835
+          },
+          {
+            "confidence": 0.91353464,
+            "word": "的",
+            "startTime": 1.835,
+            "endTime": 1.915
+          },
+          {
+            "endTime": 2.005,
+            "confidence": 0.9029924,
+            "word": "人",
+            "startTime": 1.915
+          },
+          {
+            "confidence": 0.9425497,
+            "word": "生。",
+            "startTime": 2.005,
+            "endTime": 2.235
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

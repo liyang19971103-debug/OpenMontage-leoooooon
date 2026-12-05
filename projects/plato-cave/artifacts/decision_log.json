@@ -1,0 +1,245 @@
+{
+  "version": "1.0",
+  "project_id": "plato-cave",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "approval_policy",
+      "subject": "全流程审批方式",
+      "options_considered": [
+        {
+          "option_id": "preauth",
+          "label": "用户全权预授权，代理自主推进",
+          "score": 1,
+          "reason": "用户原话：中间我不会做任何的决策参与，计划也由你自己出"
+        },
+        {
+          "option_id": "gated",
+          "label": "每个闸门停下等用户",
+          "score": 0.2,
+          "reason": "标准流程",
+          "rejected_because": "用户明确放弃中间参与"
+        }
+      ],
+      "selected": "preauth",
+      "reason": "用户明确预授权全部闸门；所有关键决策仍记录在本日志。"
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "生产管线",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation（纯动画/动效）",
+          "score": 0.95,
+          "reason": "无实拍、无旁白、纯代码画面"
+        },
+        {
+          "option_id": "cinematic",
+          "label": "cinematic",
+          "score": 0.5,
+          "reason": "依赖生成视频片段",
+          "rejected_because": "视频生成 0/35 已配置"
+        }
+      ],
+      "selected": "animation",
+      "reason": "全部画面由代码生成，animation 管线最匹配。"
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "合成运行时",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion（React，逐帧确定性）",
+          "score": 0.95,
+          "reason": "复用仓库现成的 beat-clock-atelier 机制：配乐即时钟、讲述者字幕轨、低清静帧自检"
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames（HTML/GSAP）",
+          "score": 0.6,
+          "reason": "擅长动态排版",
+          "rejected_because": "本片核心是 canvas 火光/颗粒/投影与节拍表，Remotion 链路在仓库里已验证"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.1,
+          "reason": "只能剪拼",
+          "rejected_because": "无法满足动效与审美要求"
+        }
+      ],
+      "selected": "remotion",
+      "reason": "两者均可用；用户授权自主决定，选 Remotion。"
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "合成方式",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier 手写合成",
+          "score": 0.95,
+          "reason": "高审美、避免 PPT 感，需专属视觉语言"
+        },
+        {
+          "option_id": "templated",
+          "label": "模板场景拼装",
+          "score": 0.2,
+          "reason": "快",
+          "rejected_because": "会做成 PPT 感，用户明确禁止"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "爆款短片 + 极高审美要求。"
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "配乐来源",
+      "options_considered": [
+        {
+          "option_id": "procedural",
+          "label": "原创程序化配乐（numpy 合成，同时导出 beatmap 作全片时钟）",
+          "score": 0.95,
+          "reason": "音乐生成 0/8 已配置；程序化配乐可让每一记砸字、闪白、震屏都锁在节拍上，满足'律动感强'"
+        },
+        {
+          "option_id": "library",
+          "label": "music_library",
+          "score": 0,
+          "reason": "",
+          "rejected_because": "目录不存在、无曲目"
+        },
+        {
+          "option_id": "none",
+          "label": "无配乐",
+          "score": 0,
+          "reason": "",
+          "rejected_because": "违背律动要求"
+        }
+      ],
+      "selected": "procedural",
+      "reason": "唯一可用且最贴合律动需求的方案。"
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "旁白",
+      "options_considered": [
+        {
+          "option_id": "none",
+          "label": "无旁白，讲述者字幕轨",
+          "score": 0.9,
+          "reason": "用户允许无旁白；静音可看懂"
+        },
+        {
+          "option_id": "tts",
+          "label": "TTS 旁白",
+          "score": 0.3,
+          "reason": "",
+          "rejected_because": "TTS 0/19 已配置，且用户说可以不要"
+        }
+      ],
+      "selected": "none",
+      "reason": "字幕轨承担叙事。"
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "创意方向",
+      "options_considered": [
+        {
+          "option_id": "wall-screen",
+          "label": "《你看到的，是真的吗》：洞穴墙＝手机屏幕，火＝算法，影子＝别人剪辑过的人生，锁链＝舒适；结尾把镜头转向正在看手机的观众",
+          "score": 0.95,
+          "reason": "隐喻直接落在观众此刻的行为上（他就在看一面发光的墙），共鸣最强，逻辑可自洽"
+        },
+        {
+          "option_id": "history",
+          "label": "按原典顺序讲完洞穴寓言再总结",
+          "score": 0.5,
+          "reason": "稳妥",
+          "rejected_because": "偏科普，缺少观众代入"
+        },
+        {
+          "option_id": "career",
+          "label": "映射职场/内卷",
+          "score": 0.6,
+          "reason": "共鸣强",
+          "rejected_because": "只覆盖部分人群"
+        }
+      ],
+      "selected": "wall-screen",
+      "reason": "把思想实验接到观众的手上：最后一句'此刻，你也正盯着一面墙'是全片的回收点。"
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "assets",
+      "category": "voice_selection",
+      "subject": "旁白",
+      "options_considered": [
+        {
+          "option_id": "ruyayichen",
+          "label": "豆包 Seed-TTS 3.0 · 儒雅逸辰 multi_male_ruyayichen_v3_uranus_bigtts",
+          "score": 0.95,
+          "reason": "六个可用男声中最低沉（中位基频 110 Hz，低至 84 Hz）、语速最沉稳（4.1 字/秒），儒雅质感契合哲学叙事"
+        },
+        {
+          "option_id": "wennuanahu",
+          "label": "温暖阿虎 multi_male_wennuanahu_v3_uranus_bigtts",
+          "score": 0.6,
+          "reason": "温暖",
+          "rejected_because": "偏快（5.5 字/秒）、偏亲切，不够厚重"
+        },
+        {
+          "option_id": "taocheng",
+          "label": "multi_male_taocheng_v3_uranus_bigtts",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "最快（5.6 字/秒），偏轻"
+        },
+        {
+          "option_id": "dayi",
+          "label": "multi_male_dayi_v3_uranus_bigtts",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "音高最高（146 Hz），不够沉"
+        },
+        {
+          "option_id": "m191",
+          "label": "multi_male_m191_v3_uranus_bigtts",
+          "score": 0.6,
+          "reason": "中性"
+        },
+        {
+          "option_id": "shaonianzixin",
+          "label": "multi_male_shaonianzixin_v3_uranus_bigtts",
+          "score": 0.45,
+          "reason": "",
+          "rejected_because": "少年感，不符合主题"
+        },
+        {
+          "option_id": "none",
+          "label": "无旁白（v1）",
+          "score": 0.3,
+          "reason": "",
+          "rejected_because": "用户要求加入男声旁白"
+        }
+      ],
+      "selected": "ruyayichen",
+      "reason": "用户要求配男声旁白并授权自选音色。语速 1.12、风格指令为'低沉平静的纪录片旁白'；时间线按旁白拉伸（98s→140s），配乐在旁白下自动压低，字幕改由旁白文本生成。"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 9,
+    "task_id": "39861d56-8e11-4bd8-9cb9-56158c336a36",
+    "audio_duration_seconds": 2.33,
+    "sentences": [
+      {
+        "text": "身后，燃着一堆火。",
+        "startTime": 0,
+        "endTime": 2.015,
+        "words": [
+          {
+            "word": "身",
+            "startTime": 0,
+            "endTime": 0.185,
+            "confidence": 0.73068345
+          },
+          {
+            "endTime": 0.525,
+            "confidence": 0.9545892,
+            "word": "后，",
+            "startTime": 0.185
+          },
+          {
+            "endTime": 1.465,
+            "confidence": 0.48361838,
+            "word": "燃",
+            "startTime": 1.395
+          },
+          {
+            "word": "着",
+            "startTime": 1.465,
+            "endTime": 1.585,
+            "confidence": 0.5980771
+          },
+          {
+            "word": "一",
+            "startTime": 1.585,
+            "endTime": 1.635,
+            "confidence": 0.80678284
+          },
+          {
+            "confidence": 0.72795606,
+            "word": "堆",
+            "startTime": 1.635,
+            "endTime": 1.735
+          },
+          {
+            "startTime": 1.735,
+            "endTime": 2.015,
+            "confidence": 0.8943134,
+            "word": "火。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

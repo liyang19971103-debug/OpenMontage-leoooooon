@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 12,
+    "task_id": "5f27dc2c-0109-449a-9fd6-e1cf6f82c7cc",
+    "audio_duration_seconds": 2.33,
+    "sentences": [
+      {
+        "text": "你羡慕的生活，是谁剪的？",
+        "startTime": 0,
+        "endTime": 1.985,
+        "words": [
+          {
+            "word": "你",
+            "startTime": 0,
+            "endTime": 0.105,
+            "confidence": 0.89566654
+          },
+          {
+            "startTime": 0.105,
+            "endTime": 0.275,
+            "confidence": 0.91293633,
+            "word": "羡"
+          },
+          {
+            "word": "慕",
+            "startTime": 0.275,
+            "endTime": 0.345,
+            "confidence": 0.7527991
+          },
+          {
+            "word": "的",
+            "startTime": 0.345,
+            "endTime": 0.405,
+            "confidence": 0.8090254
+          },
+          {
+            "word": "生",
+            "startTime": 0.405,
+            "endTime": 0.535,
+            "confidence": 0.90083784
+          },
+          {
+            "word": "活，",
+            "startTime": 0.535,
+            "endTime": 0.835,
+            "confidence": 0.9310848
+          },
+          {
+            "word": "是",
+            "startTime": 1.355,
+            "endTime": 1.525,
+            "confidence": 0.95158404
+          },
+          {
+            "endTime": 1.695,
+            "confidence": 0.9645908,
+            "word": "谁",
+            "startTime": 1.525
+          },
+          {
+            "endTime": 1.835,
+            "confidence": 0.9065602,
+            "word": "剪",
+            "startTime": 1.695
+          },
+          {
+            "word": "的？",
+            "startTime": 1.835,
+            "endTime": 1.985,
+            "confidence": 0.9098067
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

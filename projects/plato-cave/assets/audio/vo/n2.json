@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 9,
+    "task_id": "10f4041c-1c54-4496-a0e5-e2897dafede0",
+    "audio_duration_seconds": 2.06,
+    "sentences": [
+      {
+        "text": "只需要，先转过头。",
+        "startTime": 0,
+        "endTime": 1.835,
+        "words": [
+          {
+            "word": "只",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.6895682
+          },
+          {
+            "word": "需",
+            "startTime": 0.115,
+            "endTime": 0.285,
+            "confidence": 0.59494495
+          },
+          {
+            "confidence": 0.73501605,
+            "word": "要，",
+            "startTime": 0.285,
+            "endTime": 0.445
+          },
+          {
+            "endTime": 1.345,
+            "confidence": 0.8471025,
+            "word": "先",
+            "startTime": 1.185
+          },
+          {
+            "word": "转",
+            "startTime": 1.345,
+            "endTime": 1.475,
+            "confidence": 0.7775438
+          },
+          {
+            "word": "过",
+            "startTime": 1.475,
+            "endTime": 1.585,
+            "confidence": 0.7965732
+          },
+          {
+            "endTime": 1.835,
+            "confidence": 0.86519235,
+            "word": "头。",
+            "startTime": 1.585
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

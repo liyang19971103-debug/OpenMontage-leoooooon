@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "title": "洞穴 · 你看到的世界，是真的吗？",
+  "total_duration_seconds": 108.0,
+  "sections": [
+    {
+      "id": "hook",
+      "label": "开头钩子",
+      "text": "大字：你看到的世界，是真实的吗？（第 0 帧完整一句）→ 镜头拉开：墙上一头巨兽 vs 真相一张纸片 → 现在你深信不疑的，接下来可能会被彻底颠覆—— → 2400 年前，柏拉图做过一个思想实验——",
+      "start_seconds": 0.0,
+      "end_seconds": 8.5,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "cave",
+      "label": "洞穴",
+      "text": "洞穴寓言 · 柏拉图《理想国》卷七 → 一批从未见过真实世界的囚犯，被关在洞穴里，→ 锁链砸下 → 他们只能朝前看。→ 反打：身后燃着一堆火，有人举着东西走过 → 火光把影子，投在他们面前的墙上。→ 于是，他们以为—— → 大字：影子，就是世界的全部真实。",
+      "start_seconds": 8.5,
+      "end_seconds": 24.0,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "mirror",
+      "label": "墙＝屏幕",
+      "text": "听起来很荒谬？→ 可如果，把墙换成屏幕——（火光变冷蓝，墙收成手机屏）→ 屏幕＝你的墙 / 火＝算法 / 影子＝别人剪辑过的人生 / 锁链＝舒适圈 → 大字：我们，就是洞里的人。",
+      "start_seconds": 24.0,
+      "end_seconds": 44.5,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "escape",
+      "label": "挣脱",
+      "text": "直到有一天，有个人挣脱了——（锁链碎裂）→ 他转过头，第一次看见了火，→ 光刺得他眼睛生疼。→ 可他还是，爬向了洞口——",
+      "start_seconds": 44.5,
+      "end_seconds": 54.0,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "outside",
+      "label": "洞外",
+      "text": "大字：真相，第一眼总是刺眼的。→ 洞外（构图偏右）：人、狗、树、鹿从左到右互不重叠，飞鸟在天上，每样都在地面投下完整的影子 → 原来，墙上的一切，都只是真东西的影子。",
+      "start_seconds": 54.0,
+      "end_seconds": 61.5,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "return",
+      "label": "回到洞里",
+      "text": "他跑回洞里，想叫醒所有人——→ 大家却笑他：「你疯了吧。」→ 他却坚持：外面的世界，才是真实的。（金色光晕）→ 他的笃定引来所有人的排斥（异类 / 闭嘴 / 滚出去）——最终，他们杀了他。",
+      "start_seconds": 61.5,
+      "end_seconds": 75.5,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "socrates",
+      "label": "苏格拉底",
+      "text": "苏格拉底 · 公元前 399 年 · 雅典 · 以“败坏青年、不敬城邦之神”被判处死刑 → 柏拉图的老师，就是这样死的。",
+      "start_seconds": 75.5,
+      "end_seconds": 79.5,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "awaken",
+      "label": "觉醒",
+      "text": "所以，觉醒到底是什么？→ 大字：不是看到更多，而是开始怀疑，你看到的。→ 三个追问（投影装置复现）：你焦虑的那条线 / 你羡慕的生活 / 你信的答案——是谁？→ 大字：你不必走出洞穴，只需要，先转过头。",
+      "start_seconds": 79.5,
+      "end_seconds": 98.0,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "meta",
+      "label": "此刻的你",
+      "text": "近静音。手机里是那面洞穴墙，屏幕光照着你的背影：此刻，你也正盯着一面墙。→ 身后升起暖光：要不要，转过头看看？",
+      "start_seconds": 98.0,
+      "end_seconds": 102.5,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    },
+    {
+      "id": "cta",
+      "label": "互动钩子",
+      "text": "两行大字配跳动图标：❤ 点赞 / ＋ 关注，第三行：带你了解更多思想实验。旁白同句。",
+      "start_seconds": 102.5,
+      "end_seconds": 108.0,
+      "speaker_directions": "无旁白：讲述者字幕轨（src/subs.ts）",
+      "source_ref": "柏拉图《理想国》卷七"
+    }
+  ]
+}

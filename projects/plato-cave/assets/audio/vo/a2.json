@@ -1,0 +1,59 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 7,
+    "task_id": "b61426e3-2674-4946-b903-f418cec82f9a",
+    "audio_duration_seconds": 1.13,
+    "sentences": [
+      {
+        "text": "不是看到更多，",
+        "startTime": 0.075,
+        "endTime": 0.815,
+        "words": [
+          {
+            "word": "不",
+            "startTime": 0.075,
+            "endTime": 0.155,
+            "confidence": 0.77575564
+          },
+          {
+            "confidence": 0.85080683,
+            "word": "是",
+            "startTime": 0.155,
+            "endTime": 0.245
+          },
+          {
+            "endTime": 0.335,
+            "confidence": 0.80378795,
+            "word": "看",
+            "startTime": 0.245
+          },
+          {
+            "endTime": 0.425,
+            "confidence": 0.8332797,
+            "word": "到",
+            "startTime": 0.335
+          },
+          {
+            "word": "更",
+            "startTime": 0.425,
+            "endTime": 0.575,
+            "confidence": 0.8187314
+          },
+          {
+            "word": "多，",
+            "startTime": 0.575,
+            "endTime": 0.815,
+            "confidence": 0.91185975
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

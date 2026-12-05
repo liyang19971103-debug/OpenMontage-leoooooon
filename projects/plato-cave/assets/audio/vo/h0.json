@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 13,
+    "task_id": "fad9cd40-dc63-460b-9daa-283aa220de21",
+    "audio_duration_seconds": 2.33,
+    "sentences": [
+      {
+        "text": "你看到的世界，是真实的吗？",
+        "startTime": 0,
+        "endTime": 2.105,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.75059766,
+            "word": "你"
+          },
+          {
+            "word": "看",
+            "startTime": 0.135,
+            "endTime": 0.265,
+            "confidence": 0.9674194
+          },
+          {
+            "startTime": 0.265,
+            "endTime": 0.345,
+            "confidence": 0.9668573,
+            "word": "到"
+          },
+          {
+            "startTime": 0.345,
+            "endTime": 0.415,
+            "confidence": 0.9411205,
+            "word": "的"
+          },
+          {
+            "endTime": 0.555,
+            "confidence": 0.95502096,
+            "word": "世",
+            "startTime": 0.415
+          },
+          {
+            "word": "界，",
+            "startTime": 0.555,
+            "endTime": 0.775,
+            "confidence": 0.8165871
+          },
+          {
+            "word": "是",
+            "startTime": 1.505,
+            "endTime": 1.655,
+            "confidence": 0.90010446
+          },
+          {
+            "startTime": 1.655,
+            "endTime": 1.765,
+            "confidence": 0.9305579,
+            "word": "真"
+          },
+          {
+            "word": "实",
+            "startTime": 1.765,
+            "endTime": 1.905,
+            "confidence": 0.85720575
+          },
+          {
+            "word": "的",
+            "startTime": 1.905,
+            "endTime": 1.965,
+            "confidence": 0.7796521
+          },
+          {
+            "word": "吗？",
+            "startTime": 1.965,
+            "endTime": 2.105,
+            "confidence": 0.8701862
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

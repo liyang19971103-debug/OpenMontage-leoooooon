@@ -1,0 +1,77 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 11,
+    "task_id": "1dbbe75a-890a-4be4-97f9-7ea82d3b5f72",
+    "audio_duration_seconds": 2.06,
+    "sentences": [
+      {
+        "text": "所以，觉醒到底是什么？",
+        "startTime": 0.045,
+        "endTime": 1.825,
+        "words": [
+          {
+            "confidence": 0.84928924,
+            "word": "所",
+            "startTime": 0.045,
+            "endTime": 0.175
+          },
+          {
+            "word": "以，",
+            "startTime": 0.175,
+            "endTime": 0.425,
+            "confidence": 0.907645
+          },
+          {
+            "word": "觉",
+            "startTime": 0.995,
+            "endTime": 1.135,
+            "confidence": 0.7150693
+          },
+          {
+            "word": "醒",
+            "startTime": 1.135,
+            "endTime": 1.265,
+            "confidence": 0.9318179
+          },
+          {
+            "endTime": 1.375,
+            "confidence": 0.88821876,
+            "word": "到",
+            "startTime": 1.265
+          },
+          {
+            "word": "底",
+            "startTime": 1.375,
+            "endTime": 1.455,
+            "confidence": 0.797076
+          },
+          {
+            "word": "是",
+            "startTime": 1.455,
+            "endTime": 1.575,
+            "confidence": 0.9422052
+          },
+          {
+            "confidence": 0.9711322,
+            "word": "什",
+            "startTime": 1.575,
+            "endTime": 1.685
+          },
+          {
+            "word": "么？",
+            "startTime": 1.685,
+            "endTime": 1.825,
+            "confidence": 0.9691971
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

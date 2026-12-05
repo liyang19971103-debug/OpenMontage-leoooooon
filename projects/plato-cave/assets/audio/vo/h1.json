@@ -1,0 +1,137 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 22,
+    "task_id": "70616060-36f6-42ea-b82b-300c6efaa039",
+    "audio_duration_seconds": 3.53,
+    "sentences": [
+      {
+        "text": "现在你深信不疑的，接下来，可能会被彻底颠覆。",
+        "startTime": 0,
+        "endTime": 3.245,
+        "words": [
+          {
+            "word": "现",
+            "startTime": 0,
+            "endTime": 0.195,
+            "confidence": 0.8211934
+          },
+          {
+            "confidence": 0.93140876,
+            "word": "在",
+            "startTime": 0.195,
+            "endTime": 0.335
+          },
+          {
+            "word": "你",
+            "startTime": 0.335,
+            "endTime": 0.475,
+            "confidence": 0.8677516
+          },
+          {
+            "word": "深",
+            "startTime": 0.475,
+            "endTime": 0.615,
+            "confidence": 0.9542085
+          },
+          {
+            "word": "信",
+            "startTime": 0.615,
+            "endTime": 0.735,
+            "confidence": 0.79669344
+          },
+          {
+            "word": "不",
+            "startTime": 0.735,
+            "endTime": 0.865,
+            "confidence": 0.9718216
+          },
+          {
+            "word": "疑",
+            "startTime": 0.865,
+            "endTime": 0.925,
+            "confidence": 0.8422226
+          },
+          {
+            "endTime": 1.075,
+            "confidence": 0.9038409,
+            "word": "的，",
+            "startTime": 0.925
+          },
+          {
+            "word": "接",
+            "startTime": 1.515,
+            "endTime": 1.665,
+            "confidence": 0.90560347
+          },
+          {
+            "word": "下",
+            "startTime": 1.665,
+            "endTime": 1.775,
+            "confidence": 0.88950145
+          },
+          {
+            "word": "来，",
+            "startTime": 1.775,
+            "endTime": 2.005,
+            "confidence": 0.9558277
+          },
+          {
+            "word": "可",
+            "startTime": 2.305,
+            "endTime": 2.455,
+            "confidence": 0.95811445
+          },
+          {
+            "startTime": 2.455,
+            "endTime": 2.535,
+            "confidence": 0.93586844,
+            "word": "能"
+          },
+          {
+            "startTime": 2.535,
+            "endTime": 2.635,
+            "confidence": 0.9662951,
+            "word": "会"
+          },
+          {
+            "confidence": 0.83715975,
+            "word": "被",
+            "startTime": 2.635,
+            "endTime": 2.705
+          },
+          {
+            "word": "彻",
+            "startTime": 2.705,
+            "endTime": 2.875,
+            "confidence": 0.89501345
+          },
+          {
+            "word": "底",
+            "startTime": 2.875,
+            "endTime": 2.975,
+            "confidence": 0.8454372
+          },
+          {
+            "word": "颠",
+            "startTime": 2.975,
+            "endTime": 3.095,
+            "confidence": 0.8236961
+          },
+          {
+            "word": "覆。",
+            "startTime": 3.095,
+            "endTime": 3.245,
+            "confidence": 0.8385617
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

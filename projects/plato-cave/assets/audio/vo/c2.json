@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 8,
+    "task_id": "d41dfa02-d325-4eb4-8e7a-e2783adcf6db",
+    "audio_duration_seconds": 1.27,
+    "sentences": [
+      {
+        "text": "他们只能朝前看。",
+        "startTime": 0.075,
+        "endTime": 0.915,
+        "words": [
+          {
+            "word": "他",
+            "startTime": 0.075,
+            "endTime": 0.175,
+            "confidence": 0.86348313
+          },
+          {
+            "word": "们",
+            "startTime": 0.175,
+            "endTime": 0.245,
+            "confidence": 0.9583021
+          },
+          {
+            "startTime": 0.245,
+            "endTime": 0.375,
+            "confidence": 0.88127965,
+            "word": "只"
+          },
+          {
+            "confidence": 0.72293454,
+            "word": "能",
+            "startTime": 0.375,
+            "endTime": 0.455
+          },
+          {
+            "word": "朝",
+            "startTime": 0.455,
+            "endTime": 0.615,
+            "confidence": 0.8826768
+          },
+          {
+            "endTime": 0.765,
+            "confidence": 0.8994988,
+            "word": "前",
+            "startTime": 0.615
+          },
+          {
+            "word": "看。",
+            "startTime": 0.765,
+            "endTime": 0.915,
+            "confidence": 0.87676865
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

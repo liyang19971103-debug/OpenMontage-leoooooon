@@ -1,0 +1,125 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 19,
+    "task_id": "adccdee7-e31c-4e05-9322-117af1d45e37",
+    "audio_duration_seconds": 2.74,
+    "sentences": [
+      {
+        "text": "两千四百年前，柏拉图做过一个思想实验。",
+        "startTime": 0.065,
+        "endTime": 2.345,
+        "words": [
+          {
+            "word": "两",
+            "startTime": 0.065,
+            "endTime": 0.135,
+            "confidence": 0.6893737
+          },
+          {
+            "word": "千",
+            "startTime": 0.135,
+            "endTime": 0.265,
+            "confidence": 0.8171177
+          },
+          {
+            "word": "四",
+            "startTime": 0.265,
+            "endTime": 0.385,
+            "confidence": 0.81299037
+          },
+          {
+            "confidence": 0.92311615,
+            "word": "百",
+            "startTime": 0.385,
+            "endTime": 0.455
+          },
+          {
+            "word": "年",
+            "startTime": 0.455,
+            "endTime": 0.555,
+            "confidence": 0.9339572
+          },
+          {
+            "word": "前，",
+            "startTime": 0.555,
+            "endTime": 0.815,
+            "confidence": 0.9289673
+          },
+          {
+            "endTime": 1.345,
+            "confidence": 0.8391393,
+            "word": "柏",
+            "startTime": 1.215
+          },
+          {
+            "word": "拉",
+            "startTime": 1.345,
+            "endTime": 1.425,
+            "confidence": 0.79803133
+          },
+          {
+            "confidence": 0.90417844,
+            "word": "图",
+            "startTime": 1.425,
+            "endTime": 1.565
+          },
+          {
+            "word": "做",
+            "startTime": 1.565,
+            "endTime": 1.665,
+            "confidence": 0.8052014
+          },
+          {
+            "word": "过",
+            "startTime": 1.665,
+            "endTime": 1.765,
+            "confidence": 0.866739
+          },
+          {
+            "word": "一",
+            "startTime": 1.765,
+            "endTime": 1.805,
+            "confidence": 0.89478904
+          },
+          {
+            "confidence": 0.9563054,
+            "word": "个",
+            "startTime": 1.805,
+            "endTime": 1.875
+          },
+          {
+            "word": "思",
+            "startTime": 1.875,
+            "endTime": 1.995,
+            "confidence": 0.8567342
+          },
+          {
+            "endTime": 2.085,
+            "confidence": 0.73808527,
+            "word": "想",
+            "startTime": 1.995
+          },
+          {
+            "word": "实",
+            "startTime": 2.085,
+            "endTime": 2.255,
+            "confidence": 0.8560841
+          },
+          {
+            "startTime": 2.255,
+            "endTime": 2.345,
+            "confidence": 0.88701236,
+            "word": "验。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

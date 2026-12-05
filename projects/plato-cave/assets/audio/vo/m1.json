@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 12,
+    "task_id": "07bb0437-2c1f-46a6-98a5-c08aec65af82",
+    "audio_duration_seconds": 2.33,
+    "sentences": [
+      {
+        "text": "此刻，你也正盯着一面墙。",
+        "startTime": 0.145,
+        "endTime": 2.005,
+        "words": [
+          {
+            "endTime": 0.245,
+            "confidence": 0.5685411,
+            "word": "此",
+            "startTime": 0.145
+          },
+          {
+            "word": "刻，",
+            "startTime": 0.245,
+            "endTime": 0.585,
+            "confidence": 0.84646547
+          },
+          {
+            "startTime": 1.025,
+            "endTime": 1.205,
+            "confidence": 0.8676988,
+            "word": "你"
+          },
+          {
+            "word": "也",
+            "startTime": 1.205,
+            "endTime": 1.235,
+            "confidence": 0.5520502
+          },
+          {
+            "word": "正",
+            "startTime": 1.235,
+            "endTime": 1.375,
+            "confidence": 0.8221382
+          },
+          {
+            "word": "盯",
+            "startTime": 1.375,
+            "endTime": 1.505,
+            "confidence": 0.9030223
+          },
+          {
+            "startTime": 1.505,
+            "endTime": 1.605,
+            "confidence": 0.7997533,
+            "word": "着"
+          },
+          {
+            "word": "一",
+            "startTime": 1.605,
+            "endTime": 1.645,
+            "confidence": 0.69330543
+          },
+          {
+            "word": "面",
+            "startTime": 1.645,
+            "endTime": 1.755,
+            "confidence": 0.9223688
+          },
+          {
+            "word": "墙。",
+            "startTime": 1.755,
+            "endTime": 2.005,
+            "confidence": 0.8194703
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

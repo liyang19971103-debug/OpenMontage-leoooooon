@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 50,
+    "text_length": 9,
+    "task_id": "b789fd91-97a8-451d-9bbd-43bcfd42558a",
+    "audio_duration_seconds": 1.39,
+    "sentences": [
+      {
+        "text": "屏幕，就是你的墙。",
+        "startTime": 0,
+        "endTime": 1.115,
+        "words": [
+          {
+            "word": "屏",
+            "startTime": 0,
+            "endTime": 0.145,
+            "confidence": 0.88465726
+          },
+          {
+            "endTime": 0.365,
+            "confidence": 0.9623207,
+            "word": "幕，",
+            "startTime": 0.145
+          },
+          {
+            "confidence": 0.90734196,
+            "word": "就",
+            "startTime": 0.565,
+            "endTime": 0.675
+          },
+          {
+            "endTime": 0.795,
+            "confidence": 0.9659957,
+            "word": "是",
+            "startTime": 0.675
+          },
+          {
+            "endTime": 0.865,
+            "confidence": 0.9571826,
+            "word": "你",
+            "startTime": 0.795
+          },
+          {
+            "word": "的",
+            "startTime": 0.865,
+            "endTime": 0.935,
+            "confidence": 0.92351615
+          },
+          {
+            "word": "墙。",
+            "startTime": 0.935,
+            "endTime": 1.115,
+            "confidence": 0.84988636
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
