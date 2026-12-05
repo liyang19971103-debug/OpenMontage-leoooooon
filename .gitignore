@@ -167,3 +167,9 @@ projects/night-is-mine/assets/
 projects/night-is-mine/renders/
 remotion-composer/stills-night.mjs
 projects/night-is-mine/public/vo/*.wav
+# btc-quantum-crash: keep sources + render-ready public/, drop raw downloads and renders
+!projects/btc-quantum-crash/
+projects/btc-quantum-crash/assets/video/raw/*.mp4
+projects/btc-quantum-crash/renders/
+remotion-composer/.stills-btc.mjs
+remotion-composer/.covers-btc.mjs
