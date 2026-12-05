@@ -582,6 +582,8 @@ Each stage produces one canonical artifact that becomes the contract for the nex
 | `edit` | `*-director.md` | `edit_decisions` | Concrete cuts, overlays, subtitle/music decisions |
 | `compose` | `*-director.md` | `render_report` | Output paths, encoding profile, verification notes |
 
+**Opening hook (binding for short-form vertical video — Douyin / Xiaohongshu / Channels / TikTok):** before writing the hook at `idea` or the opening section at `script`, read `.agents/skills/shortform-hook-cover/SKILL.md`. For news-science / knowledge videos, follow its "新闻科普 / 知识类钩子" section: the hook asks the one question the body answers.
+
 Stage contract rules:
 
 - A completed or awaiting-human checkpoint must include the stage's canonical artifact.

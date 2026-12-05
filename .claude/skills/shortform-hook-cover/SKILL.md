@@ -6,8 +6,11 @@ description: >-
   high-performing no-voiceover references and user review: complete sentence on frame 0,
   a concrete protagonist, a visible contrast beat, sentences that end on suspense, turning
   the setup onto the viewer, and never breaking logic into the next scene. Cover rules:
-  three-level poster, one glowing hero, and symbol-misread checks. Use when designing or
-  revising a hook, opening variants for A/B tests, covers/thumbnails, or publish copy.
+  three-level poster, one glowing hero, and symbol-misread checks. Also covers news-science /
+  knowledge hooks (热点科普, 新闻科普, 科技解读): the hook must ask the one question the body
+  answers, built from an information gap on an object the viewer has personally seen. Use when
+  designing or revising a hook, writing a script's opening, opening variants for A/B tests,
+  covers/thumbnails, or publish copy.
 ---
 
 # Short-form Hook & Cover（开头 5 秒与封面）
@@ -24,6 +27,33 @@ description: >-
 7. **悬念不能和下一场断开**：抛出"把它删掉——"却接到一个无关的新场景，会让人困惑。悬念的答案可以延后，但下一场必须是它的自然延伸。
 8. **每句字幕停留 ≥ 1.2 秒**；节拍点可以用半拍（7.5 帧）落位。
 9. 3–5 秒同样决定 5 秒完播：开头之后的第一场不要用慢节奏（逐字打字、空镜）。
+
+## 新闻科普 / 知识类钩子（热点 + 讲原理）
+来源：CR450 设计定型项目的钩子迭代（三版被用户否掉后定稿）+ 抖音/视频号运营文章的共识（多为经验总结，无平台官方数据，阈值数字不要引用）。
+
+### 核心原则：钩子提问，正文回答
+**钩子 = 一个观众必须看完才能得到答案的问题，而全片就是这个问题的答案。** 写钩子之前先写出全片的"答案段"（通常是讲原理的那一段），再倒推：这段在回答什么问题？那个问题就是钩子。钩子抛出的悬念与正文主体无关 = 承诺没兑现，必废。
+
+### 钩子的原料（按强度排）
+1. **观众亲眼见过的东西 + 他不知道的事实**（信息差）。例：人人拍过的高铁车厢速度屏「350 km/h」+「16 年前就跑出过 486」→「为什么你坐的永远只有 350？」。熟悉物件让第 0 帧画面自己成立，信息差制造必须点开的问题。
+2. **反常识**：违背直觉的因果（「快了 50 公里，反而更省电」）。必须由正文的原理段兑现。
+3. **对手的"不敢/做不到"**：权威方自己承认的限制（「日本人说：360 能造，但不开」）。主角是对手时，第 2 秒内必须转回己方。
+
+### 自检：出现任一条就重写
+- **只是陈述、没有问题**：看完不会想"为什么" →「在它面前只能算慢车」「世界最快完成设计定型」都属此类。
+- **夸张到不可信**：对比差距本身不大（350 vs 400 = 14%）却用"慢车""碾压"等词，观众觉得在吹。
+- **观众感受不到**：诉诸体验但体验并不存在（坐车时感觉不出 350 和 400 的区别）。
+- **抽象类比**：「快过一架客机」——观众对客机速度没有体感，等于没说。
+- **和官媒同一句**：热点期所有号都在用「国际领先」「刚刚，××完成××」，同质化 = 被划走。
+- **主角只有自己**：没有对手、没有参照，就只是一条新闻。
+
+### 写法要点
+- 钩子里的数字必须是已核实的事实（年份、纪录都要能追到来源）；推算值只能放正文并标明。
+- 第 2 段（点题）紧接着给半个答案 + 热点关键词：「跑快一次不难，难的是天天这么跑。现在，终于有一列车能天天跑 400——CR450，刚刚完成设计定型。」热点词（车型名、"设计定型"）必须在 5 秒内出现，接住官方热点流量。
+- 观众想要的是"它意味着什么"，不是参数表：全片只留能讲出意思的 3–5 个数字，其余翻译成大白话。
+- 第 0 帧画面优先用可在 Remotion 中 1:1 还原的熟悉物件（屏幕、票面、App 界面），不依赖素材到位。
+
+### 交付前把 3 个候选钩子按上面的原料和自检打分，推荐一个并说明理由；有条件时先拆解同话题下播放量最高的 3–5 条视频的前 3 秒，避开它们已经用过的角度。
 
 ## 开头的 A/B
 - 一次只测一个变量（开头**或**画幅），否则数据分不清。
