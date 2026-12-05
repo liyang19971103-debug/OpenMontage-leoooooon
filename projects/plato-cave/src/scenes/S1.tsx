@@ -21,7 +21,7 @@ export const Whip: React.FC<{ f: number; at: number; dir?: 1 | -1; children: Rea
 export const Hook: React.FC<{ f: number }> = ({ f }) => {
   // camera: tight on the shadow, then a spring pull-back reveals the rig on the contrast beat
   const r = spr(f, CUE.reveal, { damping: 16, stiffness: 120, mass: 1 });
-  const sc = 1.32 - 0.32 * r + 0.02 * (f / 45) * (1 - r);
+  const sc = 1.15 - 0.15 * r + 0.015 * (f / 45) * (1 - r);
   const toDark = prog(f, CUE.plato + 10, Math.max(12, Math.min(35, CUE.cave - CUE.plato - 12)), easeIn);
   const fx = 540;
   const fy = 1800;
@@ -30,17 +30,17 @@ export const Hook: React.FC<{ f: number }> = ({ f }) => {
     <AbsoluteFill style={{ transform: `scale(${sc * (1 + toDark * 0.25)})`, transformOrigin: "50% 22%" }}>
       <Wall f={f} light={1.15 * (1 - toDark * 0.85)}>
         <OnWall f={f} blur={6} opacity={0.92}>
-          <Silhouette id="beast" x={540 - 430 * grow} y={170} size={860 * grow} fill="#000" />
+          <Silhouette id="beast" x={570 - 360 * grow} y={570} size={720 * grow} fill="#000" />
         </OnWall>
       </Wall>
       <Fire f={f} x={fx} y={fy} scale={0.9} intensity={1 - toDark} />
       <Puppet f={f} x={540} y={1395} size={210} shape="beast" lit={1 - toDark} />
-      <ProjectionLines f={f} fx={fx} fy={fy - 80} pts={[[120, 400], [1000, 420], [100, 1000], [980, 980]]} amt={prog(f, CUE.reveal + 6, 14) * (1 - toDark)} />
-      <RigLabel x={70} y={1050} kicker="墙上" word="一头巨兽" op={prog(f, CUE.reveal + 4, 8) * (1 - toDark)} />
+      <ProjectionLines f={f} fx={fx} fy={fy - 80} pts={[[150, 600], [930, 560], [150, 1300], [940, 1310]]} amt={prog(f, CUE.reveal + 6, 14) * (1 - toDark)} />
+      <RigLabel x={70} y={420} kicker="墙上" word="一头巨兽" op={prog(f, CUE.reveal + 4, 8) * (1 - toDark)} />
       <RigLabel x={985} y={1560} kicker="真相" word="一张纸片" color={C.fire} align="right" op={prog(f, CUE.reveal + 10, 8) * (1 - toDark)} />
       <Embers f={f} n={26} y0={900} />
       {/* frame 0: the complete question */}
-      <Center top={230} style={{ opacity: 1 - prog(f, CUE.reveal - 2, 6), transform: `scale(${1 / sc})`, transformOrigin: "50% 0%" }}>
+      <Center top={150} style={{ opacity: 1 - prog(f, CUE.reveal - 2, 6), transform: `scale(${1 / sc})`, transformOrigin: "50% 0%" }}>
         <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 104, color: C.text, letterSpacing: "0.04em", textShadow: "0 6px 40px rgba(0,0,0,.9)" }}>你看到的世界，</div>
         <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 132, color: C.fire, letterSpacing: "0.04em", textShadow: `0 0 40px ${C.ember}aa, 0 6px 40px rgba(0,0,0,.9)` }}>是真实的吗？</div>
       </Center>

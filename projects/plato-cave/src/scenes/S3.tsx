@@ -5,7 +5,7 @@ import { CUE } from "../beatmap";
 import { BEAT, C, F } from "../timeline";
 import { Embers, Fire, OnWall, Prisoner, PrisonerRow, Rays, Wall } from "../lib/Cave";
 import { Puppet, ProjectionLines, RigLabel } from "../lib/Rig";
-import { Silhouette, ShapeId } from "../lib/shapes";
+import { SHAPES, Silhouette, ShapeId } from "../lib/shapes";
 import { Center, Rise, Slam } from "../lib/Type";
 import { clamp, easeOut, flicker, kickAt, prog, spr } from "../lib/util";
 import { Whip } from "./S1";
@@ -116,21 +116,42 @@ export const Meta: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-// ------------------------------------------------------------------ CTA (one line)
+// ------------------------------------------------------------------ CTA (点赞 / 关注 / 一行说明)
+const CTA_ROWS: [number, ShapeId, string][] = [
+  [CUE.like, "heart", "点赞"],
+  [CUE.follow, "plus", "关注"],
+];
+
 export const Cta: React.FC<{ f: number }> = ({ f }) => {
   const up = prog(f, CUE.cta, 30);
-  const k = kickAt(f);
   return (
     <AbsoluteFill>
       <Wall f={f} light={0.6 + 0.6 * up} rx={1000} ry={1500} />
-      <Center top={700} style={{ flexDirection: "row", justifyContent: "center", alignItems: "baseline", height: 200 }}>
-        <Slam f={f} at={CUE.like} size={84} color={C.fire} glow={`${C.ember}99`} style={{ transform: `scale(${1 + 0.03 * k})` }}>
-          点赞关注，
-        </Slam>
-        <Slam f={f} at={CUE.follow} size={64} color={C.text}>
-          带你看点不一样的
-        </Slam>
-      </Center>
+      {CTA_ROWS.map(([at, id, word], i) => {
+        if (f < at) return null;
+        const pop = spr(f, at, { damping: 9, stiffness: 220 });
+        // the icon keeps jumping on the beat: hop up on every kick, squash on landing
+        const k = kickAt(f);
+        const ph = ((((f - at + i * 15) % (2 * BEAT)) + 2 * BEAT) % (2 * BEAT)) / (2 * BEAT); // one hop per 2 beats, rows alternate
+        const hop = -46 * Math.sin(Math.PI * ph);
+        const squash = 1 + 0.16 * Math.max(0, 1 - ph * 7) + 0.1 * Math.max(0, (ph - 0.86) * 7);
+        const top = 560 + i * 230;
+        return (
+          <div key={i} style={{ position: "absolute", left: 0, width: 1080, top, display: "flex", justifyContent: "center", alignItems: "center", gap: 44 }}>
+            <div style={{ width: 150, height: 150, transform: `translateY(${hop}px) scale(${pop * (2 - squash)}, ${pop * squash})`, transformOrigin: "50% 100%" }}>
+              <svg viewBox="0 0 200 200" width={150} height={150} style={{ overflow: "visible", filter: `drop-shadow(0 0 ${18 + 22 * k}px ${C.ember})` }}>
+                <g fill={i === 0 ? "#FF5A3C" : C.fire}>{SHAPES[id]}</g>
+              </svg>
+            </div>
+            <div style={{ fontFamily: F.serif, fontWeight: 900, fontSize: 132, letterSpacing: "0.12em", color: C.text, opacity: clamp(pop), transform: `scale(${0.8 + 0.2 * pop})`, textShadow: `0 0 40px ${C.ember}88, 0 6px 30px rgba(0,0,0,.9)` }}>
+              {word}
+            </div>
+          </div>
+        );
+      })}
+      <Rise f={f} at={CUE.follow + 14} style={{ position: "absolute", left: 0, width: 1080, top: 1060, textAlign: "center", fontFamily: F.sans, fontWeight: 700, fontSize: 64, letterSpacing: "0.08em", color: C.fire, textShadow: "0 2px 18px rgba(0,0,0,.9)" }}>
+        带你了解更多思想实验
+      </Rise>
       <PrisonerRow f={f} rim={C.sunGold} turns={[0, 0, 0.6, 0, 0].map((v) => v * prog(f, CUE.follow + 10, 20))} />
       <Embers f={f} n={30} color={C.sunGold} />
     </AbsoluteFill>

@@ -80,11 +80,17 @@ export const Outside: React.FC<{ f: number }> = ({ f }) => {
   const sunY = 300 - 30 * t;
   // shadows deepen on "都只是真东西的影子"
   const sh = 0.5 + 0.3 * prog(f, CUE.proj, 14) + 0.04 * kickAt(f);
-  const dogX = -240 + 8 * df;
-  const birdX = 1180 - 7 * df;
+  // final layout, left → right, nothing overlapping: man · dog · tree · deer (bird in the sky)
+  const walk = prog(f, CUE.outside, 75, easeOut);
+  const run = prog(f, CUE.outside + 10, 45, easeOut);
+  const manX = 40 - 260 * (1 - walk);
+  const dogX = 280 - 620 * (1 - run);
+  const manBob = Math.abs(Math.sin(df * 0.3)) * 6 * (1 - walk);
+  const dogBob = Math.abs(Math.sin(df * 0.5)) * 9 * (1 - run);
+  const birdX = 1180 - 1000 * prog(f, CUE.outside, 120, easeOut);
   return (
     <Whip f={f} at={CUE.outside} dir={1}>
-      <AbsoluteFill style={{ background: "linear-gradient(#EAD9BE 0%, #F6EEDD 44%, #EBDDC4 47%, #D9C6A4 100%)", transform: `scale(${1.06 - 0.06 * r})`, transformOrigin: "60% 55%" }}>
+      <AbsoluteFill style={{ background: "linear-gradient(#EAD9BE 0%, #F6EEDD 44%, #EBDDC4 47%, #D9C6A4 100%)", transform: `scale(${1.06 - 0.06 * r})`, transformOrigin: "50% 55%" }}>
         {/* sun + halation (atlas:halation), behind the scene: shadows fall toward us */}
         <div style={{ position: "absolute", left: sunX - 420, top: sunY - 420, width: 840, height: 840, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,214,130,.8) 0%, rgba(255,214,130,0) 65%)" }} />
         <div style={{ position: "absolute", left: sunX - 70, top: sunY - 70, width: 140, height: 140, borderRadius: "50%", background: "#FFF8E8", boxShadow: "0 0 80px 30px rgba(255,236,190,.9)" }} />
@@ -93,24 +99,22 @@ export const Outside: React.FC<{ f: number }> = ({ f }) => {
         <div style={{ position: "absolute", left: -100, top: 860, width: 1300, height: 140, borderRadius: "50% 50% 0 0", background: "#CDB58E", opacity: 0.55 }} />
         <div style={{ position: "absolute", left: 0, top: 900, width: 1080, height: 2, background: "#8C7656", opacity: 0.5 }} />
         {/* ground shadows first (under the objects): the same shapes, flipped and cast toward us */}
-        <CastShadow id="tree" x={520} base={1010} size={600} op={sh} k={1.0} skew={-12} />
-        <CastShadow id="deer" x={860} base={985} size={230} op={sh} k={1.1} skew={-12} />
-        <CastShadow id="vase" x={400} base={1050} size={120} op={sh} k={1.1} skew={-12} />
-        <CastShadow id="man" x={170 + 1.4 * df} base={1040} size={300} op={sh} k={1.1} skew={-12} />
-        <CastShadow id="dog" x={dogX} base={1080} size={190} op={sh} k={1.1} skew={-12} bob={Math.abs(Math.sin(df * 0.45)) * 8} />
+        <CastShadow id="tree" x={480} base={1010} size={540} op={sh} k={1.0} skew={-10} />
+        <CastShadow id="deer" x={830} base={1000} size={220} op={sh} k={1.1} skew={-10} />
+        <CastShadow id="man" x={manX} base={1040} size={300} op={sh} k={1.1} skew={-10} bob={manBob} />
+        <CastShadow id="dog" x={dogX} base={1050} size={180} op={sh} k={1.1} skew={-10} bob={dogBob} />
         {/* bird's shadow glides over the ground */}
-        <div style={{ position: "absolute", left: 0, top: 0, opacity: sh * 0.8, transform: `translate(${birdX - 260}px, 1480px) scaleY(0.5)` }}>
-          <Silhouette id="bird" x={0} y={0} size={150} fill="#3a2c1c" blur={3} />
+        <div style={{ position: "absolute", left: 0, top: 0, opacity: sh * 0.8, transform: `translate(${birdX - 120}px, 1560px) scaleY(0.5)` }}>
+          <Silhouette id="bird" x={0} y={0} size={140} fill="#3a2c1c" blur={2} />
         </div>
         {/* the real things, lit by the sun */}
-        <div style={{ position: "absolute", left: 0, top: 0, transform: `rotate(${0.6 * Math.sin(f * 0.05)}deg)`, transformOrigin: "800px 1010px" }}>
-          <Silhouette id="tree" x={520} y={410} size={600} fill="#263A27" />
+        <div style={{ position: "absolute", left: 0, top: 0, transform: `rotate(${0.6 * Math.sin(f * 0.05)}deg)`, transformOrigin: "750px 1010px" }}>
+          <Silhouette id="tree" x={480} y={1010 - 540} size={540} fill="#263A27" />
         </div>
-        <Silhouette id="deer" x={860} y={985 - 230} size={230} fill="#3B2F22" />
-        <Silhouette id="vase" x={400} y={1050 - 120} size={120} fill="#7A4A2A" />
-        <Silhouette id="man" x={170 + 1.4 * df} y={1040 - 300 - Math.abs(Math.sin(df * 0.3)) * 6} size={300} fill="#2B241C" />
-        <Silhouette id="dog" x={dogX} y={1080 - 190 - Math.abs(Math.sin(df * 0.45)) * 8} size={190} fill="#4A3520" />
-        <Silhouette id="bird" x={birdX} y={240 + 30 * Math.sin(f * 0.2)} size={130} fill="#2B241C" />
+        <Silhouette id="deer" x={830} y={1000 - 220} size={220} fill="#3B2F22" />
+        <Silhouette id="man" x={manX} y={1040 - 300 - manBob} size={300} fill="#2B241C" />
+        <Silhouette id="dog" x={dogX} y={1050 - 180 - dogBob} size={180} fill="#4A3520" />
+        <Silhouette id="bird" x={birdX} y={250 + 30 * Math.sin(f * 0.2)} size={120} fill="#2B241C" />
         <Rise f={f} at={CUE.outside + 10} style={{ position: "absolute", left: 70, top: 640, fontFamily: F.serif, fontWeight: 900, fontSize: 46, letterSpacing: "0.2em", color: "#3A2E20" }}>
           真实 →
         </Rise>
