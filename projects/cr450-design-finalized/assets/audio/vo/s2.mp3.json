@@ -1,0 +1,307 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 15,
+    "text_length": 52,
+    "task_id": "e40cdee0-4a34-4ce2-ab09-84ab49e32796",
+    "audio_duration_seconds": 8.06,
+    "sentences": [
+      {
+        "text": "跑快一次不难，难的是天天这么跑。",
+        "startTime": 0,
+        "endTime": 2.475,
+        "words": [
+          {
+            "word": "跑",
+            "startTime": 0,
+            "endTime": 0.225,
+            "confidence": 0.8228158
+          },
+          {
+            "word": "快",
+            "startTime": 0.225,
+            "endTime": 0.385,
+            "confidence": 0.92393655
+          },
+          {
+            "word": "一",
+            "startTime": 0.385,
+            "endTime": 0.475,
+            "confidence": 0.87008303
+          },
+          {
+            "word": "次",
+            "startTime": 0.475,
+            "endTime": 0.645,
+            "confidence": 0.96037334
+          },
+          {
+            "word": "不",
+            "startTime": 0.645,
+            "endTime": 0.795,
+            "confidence": 0.9190082
+          },
+          {
+            "startTime": 0.795,
+            "endTime": 1.035,
+            "confidence": 0.9187039,
+            "word": "难，"
+          },
+          {
+            "startTime": 1.255,
+            "endTime": 1.405,
+            "confidence": 0.8930656,
+            "word": "难"
+          },
+          {
+            "word": "的",
+            "startTime": 1.405,
+            "endTime": 1.495,
+            "confidence": 0.9070581
+          },
+          {
+            "word": "是",
+            "startTime": 1.495,
+            "endTime": 1.715,
+            "confidence": 0.8692678
+          },
+          {
+            "word": "天",
+            "startTime": 1.745,
+            "endTime": 1.935,
+            "confidence": 0.96953297
+          },
+          {
+            "endTime": 2.075,
+            "confidence": 0.958001,
+            "word": "天",
+            "startTime": 1.935
+          },
+          {
+            "startTime": 2.075,
+            "endTime": 2.165,
+            "confidence": 0.81829995,
+            "word": "这"
+          },
+          {
+            "word": "么",
+            "startTime": 2.165,
+            "endTime": 2.245,
+            "confidence": 0.8961096
+          },
+          {
+            "endTime": 2.475,
+            "confidence": 0.9546712,
+            "word": "跑。",
+            "startTime": 2.245
+          }
+        ]
+      },
+      {
+        "text": "而它，是第一列为天天跑四百造的高铁——C R 四五零，",
+        "startTime": 2.8600416,
+        "endTime": 6.5050416,
+        "words": [
+          {
+            "word": "而",
+            "startTime": 2.8600416,
+            "endTime": 2.9350417,
+            "confidence": 0.8576037
+          },
+          {
+            "word": "它，",
+            "startTime": 2.9350417,
+            "endTime": 3.2150416,
+            "confidence": 0.81241375
+          },
+          {
+            "confidence": 0.89815897,
+            "word": "是",
+            "startTime": 3.3550415,
+            "endTime": 3.5750415
+          },
+          {
+            "startTime": 3.5750415,
+            "endTime": 3.7550416,
+            "confidence": 0.8971876,
+            "word": "第"
+          },
+          {
+            "startTime": 3.7550416,
+            "endTime": 3.8150415,
+            "confidence": 0.9205957,
+            "word": "一"
+          },
+          {
+            "word": "列",
+            "startTime": 3.8150415,
+            "endTime": 3.9650416,
+            "confidence": 0.92867833
+          },
+          {
+            "word": "为",
+            "startTime": 3.9650416,
+            "endTime": 4.1150417,
+            "confidence": 0.7208001
+          },
+          {
+            "word": "天",
+            "startTime": 4.1150417,
+            "endTime": 4.2950416,
+            "confidence": 0.89434105
+          },
+          {
+            "confidence": 0.922745,
+            "word": "天",
+            "startTime": 4.2950416,
+            "endTime": 4.4350414
+          },
+          {
+            "word": "跑",
+            "startTime": 4.4350414,
+            "endTime": 4.6150417,
+            "confidence": 0.9198287
+          },
+          {
+            "word": "四",
+            "startTime": 4.6150417,
+            "endTime": 4.825042,
+            "confidence": 0.8689556
+          },
+          {
+            "endTime": 4.9650416,
+            "confidence": 0.9746198,
+            "word": "百",
+            "startTime": 4.825042
+          },
+          {
+            "word": "造",
+            "startTime": 4.9650416,
+            "endTime": 5.075042,
+            "confidence": 0.87192744
+          },
+          {
+            "startTime": 5.075042,
+            "endTime": 5.1550417,
+            "confidence": 0.9553801,
+            "word": "的"
+          },
+          {
+            "word": "高",
+            "startTime": 5.1550417,
+            "endTime": 5.3150415,
+            "confidence": 0.97420555
+          },
+          {
+            "word": "铁",
+            "startTime": 5.3150415,
+            "endTime": 5.4750414,
+            "confidence": 0.83345824
+          },
+          {
+            "confidence": 0.38967243,
+            "word": "—",
+            "startTime": 5.4750414,
+            "endTime": 5.5050416
+          },
+          {
+            "word": "—",
+            "startTime": 5.535042,
+            "endTime": 5.5650415,
+            "confidence": 0.23556894
+          },
+          {
+            "endTime": 5.9250417,
+            "confidence": 0.8782435,
+            "word": "C",
+            "startTime": 5.6550417
+          },
+          {
+            "startTime": 5.9250417,
+            "endTime": 6.0550413,
+            "confidence": 0.7249929,
+            "word": "R"
+          },
+          {
+            "confidence": 0.81239015,
+            "word": "四",
+            "startTime": 6.0550413,
+            "endTime": 6.205042
+          },
+          {
+            "confidence": 0.83657515,
+            "word": "五",
+            "startTime": 6.205042,
+            "endTime": 6.2650414
+          },
+          {
+            "word": "零，",
+            "startTime": 6.2650414,
+            "endTime": 6.5050416,
+            "confidence": 0.9499077
+          }
+        ]
+      },
+      {
+        "text": "刚刚完成设计定型。",
+        "startTime": 6.740083,
+        "endTime": 7.835083,
+        "words": [
+          {
+            "confidence": 0.73603755,
+            "word": "刚",
+            "startTime": 6.740083,
+            "endTime": 6.815083
+          },
+          {
+            "endTime": 6.985083,
+            "confidence": 0.89280325,
+            "word": "刚",
+            "startTime": 6.815083
+          },
+          {
+            "word": "完",
+            "startTime": 6.985083,
+            "endTime": 7.1050835,
+            "confidence": 0.91029197
+          },
+          {
+            "word": "成",
+            "startTime": 7.1050835,
+            "endTime": 7.2250834,
+            "confidence": 0.96642154
+          },
+          {
+            "word": "设",
+            "startTime": 7.2250834,
+            "endTime": 7.3950834,
+            "confidence": 0.87362593
+          },
+          {
+            "endTime": 7.485083,
+            "confidence": 0.894046,
+            "word": "计",
+            "startTime": 7.3950834
+          },
+          {
+            "confidence": 0.9485524,
+            "word": "定",
+            "startTime": 7.485083,
+            "endTime": 7.615083
+          },
+          {
+            "word": "型。",
+            "startTime": 7.615083,
+            "endTime": 7.835083,
+            "confidence": 0.9045721
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

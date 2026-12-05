@@ -1,0 +1,296 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 28,
+    "text_length": 49,
+    "task_id": "00e03db0-c1a8-4c25-9578-bee247909db1",
+    "audio_duration_seconds": 9.77,
+    "sentences": [
+      {
+        "text": "第三招：换心脏。",
+        "startTime": 0,
+        "endTime": 1.745,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.205,
+            "confidence": 0.879674,
+            "word": "第"
+          },
+          {
+            "endTime": 0.425,
+            "confidence": 0.8991381,
+            "word": "三",
+            "startTime": 0.205
+          },
+          {
+            "word": "招：",
+            "startTime": 0.425,
+            "endTime": 0.455,
+            "confidence": 0.13902165
+          },
+          {
+            "word": "换",
+            "startTime": 1.015,
+            "endTime": 1.315,
+            "confidence": 0.95181775
+          },
+          {
+            "word": "心",
+            "startTime": 1.315,
+            "endTime": 1.545,
+            "confidence": 0.9351589
+          },
+          {
+            "word": "脏。",
+            "startTime": 1.545,
+            "endTime": 1.745,
+            "confidence": 0.9270868
+          }
+        ]
+      },
+      {
+        "text": "永磁电机。",
+        "startTime": 2.4000416,
+        "endTime": 3.0750415,
+        "words": [
+          {
+            "word": "永",
+            "startTime": 2.4000416,
+            "endTime": 2.4450417,
+            "confidence": 0.59940016
+          },
+          {
+            "word": "磁",
+            "startTime": 2.5350416,
+            "endTime": 2.6950417,
+            "confidence": 0.74798226
+          },
+          {
+            "word": "电",
+            "startTime": 2.6950417,
+            "endTime": 2.8450415,
+            "confidence": 0.9337699
+          },
+          {
+            "word": "机。",
+            "startTime": 2.8450415,
+            "endTime": 3.0750415,
+            "confidence": 0.95341957
+          }
+        ]
+      },
+      {
+        "text": "结果，跑得更快，反而更省电，",
+        "startTime": 3.6050835,
+        "endTime": 6.0150833,
+        "words": [
+          {
+            "endTime": 3.7350833,
+            "confidence": 0.9522785,
+            "word": "结",
+            "startTime": 3.6050835
+          },
+          {
+            "word": "果，",
+            "startTime": 3.7350833,
+            "endTime": 4.0050836,
+            "confidence": 0.97770023
+          },
+          {
+            "word": "跑",
+            "startTime": 4.1650834,
+            "endTime": 4.3950834,
+            "confidence": 0.94562465
+          },
+          {
+            "confidence": 0.966958,
+            "word": "得",
+            "startTime": 4.3950834,
+            "endTime": 4.5150833
+          },
+          {
+            "startTime": 4.5150833,
+            "endTime": 4.7450833,
+            "confidence": 0.9500963,
+            "word": "更"
+          },
+          {
+            "word": "快，",
+            "startTime": 4.7450833,
+            "endTime": 5.0350833,
+            "confidence": 0.96511126
+          },
+          {
+            "word": "反",
+            "startTime": 5.1950836,
+            "endTime": 5.3950834,
+            "confidence": 0.8886417
+          },
+          {
+            "startTime": 5.3950834,
+            "endTime": 5.4750834,
+            "confidence": 0.84371513,
+            "word": "而"
+          },
+          {
+            "startTime": 5.4750834,
+            "endTime": 5.6050835,
+            "confidence": 0.94257283,
+            "word": "更"
+          },
+          {
+            "word": "省",
+            "startTime": 5.6050835,
+            "endTime": 5.7850833,
+            "confidence": 0.8629467
+          },
+          {
+            "word": "电，",
+            "startTime": 5.7850833,
+            "endTime": 6.0150833,
+            "confidence": 0.9219722
+          }
+        ]
+      },
+      {
+        "text": "能耗降了两成——这才是它敢天天跑四百的底气。",
+        "startTime": 6.420125,
+        "endTime": 9.695126,
+        "words": [
+          {
+            "word": "能",
+            "startTime": 6.420125,
+            "endTime": 6.575125,
+            "confidence": 0.8836476
+          },
+          {
+            "confidence": 0.84181696,
+            "word": "耗",
+            "startTime": 6.575125,
+            "endTime": 6.765125
+          },
+          {
+            "word": "降",
+            "startTime": 6.765125,
+            "endTime": 6.885125,
+            "confidence": 0.9236202
+          },
+          {
+            "word": "了",
+            "startTime": 6.885125,
+            "endTime": 6.965125,
+            "confidence": 0.8968632
+          },
+          {
+            "word": "两",
+            "startTime": 6.965125,
+            "endTime": 7.145125,
+            "confidence": 0.94035536
+          },
+          {
+            "word": "成",
+            "startTime": 7.145125,
+            "endTime": 7.3251247,
+            "confidence": 0.9086126
+          },
+          {
+            "word": "—",
+            "startTime": 7.3251247,
+            "endTime": 7.355125,
+            "confidence": 0.14627814
+          },
+          {
+            "word": "—",
+            "startTime": 7.355125,
+            "endTime": 7.385125,
+            "confidence": 0.16440627
+          },
+          {
+            "word": "这",
+            "startTime": 7.735125,
+            "endTime": 7.945125,
+            "confidence": 0.9534656
+          },
+          {
+            "confidence": 0.9486671,
+            "word": "才",
+            "startTime": 7.945125,
+            "endTime": 8.075125
+          },
+          {
+            "confidence": 0.822752,
+            "word": "是",
+            "startTime": 8.075125,
+            "endTime": 8.145125
+          },
+          {
+            "word": "它",
+            "startTime": 8.145125,
+            "endTime": 8.295125,
+            "confidence": 0.9273066
+          },
+          {
+            "confidence": 0.9404386,
+            "word": "敢",
+            "startTime": 8.295125,
+            "endTime": 8.435125
+          },
+          {
+            "word": "天",
+            "startTime": 8.435125,
+            "endTime": 8.645124,
+            "confidence": 0.8932886
+          },
+          {
+            "startTime": 8.645124,
+            "endTime": 8.7751255,
+            "confidence": 0.9193207,
+            "word": "天"
+          },
+          {
+            "endTime": 8.945126,
+            "confidence": 0.94084245,
+            "word": "跑",
+            "startTime": 8.7751255
+          },
+          {
+            "startTime": 8.945126,
+            "endTime": 9.115125,
+            "confidence": 0.82280785,
+            "word": "四"
+          },
+          {
+            "word": "百",
+            "startTime": 9.115125,
+            "endTime": 9.215125,
+            "confidence": 0.9643073
+          },
+          {
+            "word": "的",
+            "startTime": 9.215125,
+            "endTime": 9.285125,
+            "confidence": 0.890139
+          },
+          {
+            "word": "底",
+            "startTime": 9.285125,
+            "endTime": 9.405125,
+            "confidence": 0.933845
+          },
+          {
+            "word": "气。",
+            "startTime": 9.405125,
+            "endTime": 9.695126,
+            "confidence": 0.8968403
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

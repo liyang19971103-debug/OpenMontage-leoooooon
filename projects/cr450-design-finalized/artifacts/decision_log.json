@@ -1,0 +1,327 @@
+{
+  "version": "1.0",
+  "project_id": "cr450-design-finalized",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "idea",
+      "category": "pipeline_selection",
+      "subject": "Production pipeline",
+      "options_considered": [
+        {
+          "option_id": "hybrid",
+          "label": "hybrid（官方素材 + 动效/3D 支撑层）",
+          "score": 0.9,
+          "reason": "官方素材是真实感锚点，数据动效与3D原理段是支撑层，正好匹配"
+        },
+        {
+          "option_id": "animated-explainer",
+          "label": "animated-explainer",
+          "score": 0.6,
+          "reason": "全生成式讲解",
+          "rejected_because": "用户要求官方素材必须使用并放在开头"
+        },
+        {
+          "option_id": "documentary-montage",
+          "label": "documentary-montage",
+          "score": 0.4,
+          "reason": "检索真实素材蒙太奇",
+          "rejected_because": "beta；以免费素材库检索为主，不适合官方新闻素材+3D讲解"
+        }
+      ],
+      "selected": "hybrid",
+      "reason": "结构为官方素材+数据动效+3D原理讲解，hybrid 的 source/support 模型最贴合",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "idea",
+      "category": "concept_selection",
+      "subject": "Opening hook angle",
+      "options_considered": [
+        {
+          "option_id": "C",
+          "label": "C 观众代入：你坐过最快的高铁，在它面前只能算慢车——",
+          "score": 0.85,
+          "reason": "调动观众自身经验，2秒内用350→400兑现"
+        },
+        {
+          "option_id": "A",
+          "label": "A 日本E10 2030年仍是320 vs 我们400",
+          "score": 0.8,
+          "reason": "对比最强",
+          "rejected_because": "用户选择C；A 的事实移入第3段"
+        },
+        {
+          "option_id": "B",
+          "label": "B 天花板",
+          "score": 0.6,
+          "reason": "与第3段衔接好",
+          "rejected_because": "第0帧无对手"
+        }
+      ],
+      "selected": "C",
+      "reason": "用户选定",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "idea",
+      "category": "concept_selection",
+      "subject": "Overall structure",
+      "options_considered": [
+        {
+          "option_id": "seven-part-principle",
+          "label": "7段结构，第4段为『一难三招』3D原理讲解",
+          "score": 0.9,
+          "reason": "大白话+原理讲解，与新闻区分"
+        },
+        {
+          "option_id": "with-574-rebuttal",
+          "label": "含『法国574试验纪录』堵杠精段",
+          "score": 0.4,
+          "reason": "能引评论",
+          "rejected_because": "用户判断观众不了解此信息，删除"
+        }
+      ],
+      "selected": "seven-part-principle",
+      "reason": "用户确认整体结构通过",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "idea",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.9,
+          "reason": "官方视频素材+React动效+three.js 3D 一次合成"
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.6,
+          "reason": "HTML/GSAP 文字动效灵活",
+          "rejected_because": "3D 与视频素材合成不如 Remotion 顺手"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg only",
+          "score": 0.2,
+          "reason": "只能拼接",
+          "rejected_because": "无法承载数据动效与3D"
+        }
+      ],
+      "selected": "remotion",
+      "reason": "用户选定 Remotion",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "idea",
+      "category": "composition_mode",
+      "subject": "Authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "atelier 手工定制",
+          "score": 0.9,
+          "reason": "与新闻搬运号拉开差距"
+        },
+        {
+          "option_id": "templated",
+          "label": "templated 模板",
+          "score": 0.5,
+          "reason": "快",
+          "rejected_because": "画面同质化"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "用户选定 atelier",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "idea",
+      "category": "renderer_family_selection",
+      "subject": "3D approach for principle section",
+      "options_considered": [
+        {
+          "option_id": "threejs",
+          "label": "three.js（@react-three/fiber in Remotion）",
+          "score": 0.85,
+          "reason": "科技解剖风足够，可即时迭代"
+        },
+        {
+          "option_id": "blender",
+          "label": "Blender",
+          "score": 0.6,
+          "reason": "更写实",
+          "rejected_because": "未安装、CPU 渲染慢；样片不满意时再升级"
+        }
+      ],
+      "selected": "threejs",
+      "reason": "用户选定 three.js",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "idea",
+      "category": "voice_selection",
+      "subject": "Narration",
+      "options_considered": [
+        {
+          "option_id": "narrated",
+          "label": "有旁白（TTS，音色在 assets 阶段试听确定）",
+          "score": 0.85,
+          "reason": "热点科普信息传达更快"
+        },
+        {
+          "option_id": "captions_only",
+          "label": "无旁白纯字幕",
+          "score": 0.5,
+          "reason": "",
+          "rejected_because": "用户要旁白"
+        }
+      ],
+      "selected": "narrated",
+      "reason": "用户选定要旁白",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "idea",
+      "category": "music_source",
+      "subject": "Background music",
+      "options_considered": [
+        {
+          "option_id": "generated",
+          "label": "AI 生成音乐（fal.ai 通道）",
+          "score": 0.8,
+          "reason": "可按时长与节奏定制"
+        },
+        {
+          "option_id": "pixabay",
+          "label": "Pixabay 免版权曲库",
+          "score": 0.6,
+          "reason": "免费",
+          "rejected_because": "用户选生成"
+        }
+      ],
+      "selected": "generated",
+      "reason": "用户选定生成音乐",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-009",
+      "stage": "script",
+      "category": "concept_selection",
+      "subject": "Opening hook angle",
+      "options_considered": [
+        {
+          "option_id": "screen-486",
+          "label": "车厢屏350 + 16年前跑出486：为什么你坐的最快只有350？",
+          "score": 0.9,
+          "reason": "熟悉物件+信息差+提问，正文原理段即答案"
+        },
+        {
+          "option_id": "C",
+          "label": "C 你坐过最快的高铁只能算慢车",
+          "score": 0.4,
+          "reason": "陈述无问题",
+          "rejected_because": "用户否决：无信息差、夸张、与正文无关"
+        },
+        {
+          "option_id": "energy",
+          "label": "快了50公里反而更省电",
+          "score": 0.7,
+          "reason": "反常识",
+          "rejected_because": "对普通观众吸引力弱于①"
+        },
+        {
+          "option_id": "japan",
+          "label": "日本人说360能造但不开",
+          "score": 0.65,
+          "reason": "悬念强",
+          "rejected_because": "主角是对手，转回慢；移入第3段"
+        }
+      ],
+      "selected": "screen-486",
+      "reason": "用户认可此方向",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-010",
+      "stage": "assets",
+      "category": "capability_extension",
+      "subject": "style frame look (v2)",
+      "options_considered": [
+        {
+          "option_id": "flat-2d",
+          "label": "平面瑞士/蓝图矢量（v1）",
+          "score": 0.2,
+          "reason": "干净但无光影材质",
+          "rejected_because": "用户：像 PPT，质感拉"
+        },
+        {
+          "option_id": "dark-studio-3d",
+          "label": "暗棚 3D（three.js 物理材质 + 胶片质感）+ 车厢底板",
+          "score": 0.8,
+          "reason": "有光、有材质、有景深，数据变成实物"
+        }
+      ],
+      "selected": "dark-studio-3d",
+      "reason": "用户否决 v1 样片并授权按我的审美重做",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.7
+    },
+    {
+      "decision_id": "d-011",
+      "stage": "assets",
+      "category": "voice_selection",
+      "subject": "Narration voice",
+      "options_considered": [
+        {
+          "option_id": "wennuanahu",
+          "label": "豆包 3.0 · 温暖阿虎 multi_male_wennuanahu_v3_uranus_bigtts",
+          "score": 0.85,
+          "reason": "节奏更紧（s4b 8.04s，停顿 0.29–0.42s），适合抖音前 2 秒留存；带词级时间戳"
+        },
+        {
+          "option_id": "ruyayichen",
+          "label": "豆包 3.0 · 儒雅逸辰 multi_male_ruyayichen_v3_uranus_bigtts",
+          "score": 0.75,
+          "reason": "更沉稳的纪录片腔",
+          "rejected_because": "同一句慢 0.5s，开头停顿更长，对高节奏热点科普偏慢"
+        }
+      ],
+      "selected": "wennuanahu",
+      "reason": "用户授权由 agent 自选音色；两条试听都带完整时间戳，选节奏更紧的一条",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.75
+    }
+  ]
+}

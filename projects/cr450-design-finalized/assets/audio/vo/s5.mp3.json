@@ -1,0 +1,167 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 28,
+    "task_id": "4bcf7fa8-0f6f-4024-8090-0e857dc96e4c",
+    "audio_duration_seconds": 3.89,
+    "sentences": [
+      {
+        "text": "对你来说就是：同样坐一个小时，它比复兴号，多跑五十公里。",
+        "startTime": 0,
+        "endTime": 3.755,
+        "words": [
+          {
+            "word": "对",
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.71048415
+          },
+          {
+            "word": "你",
+            "startTime": 0.135,
+            "endTime": 0.215,
+            "confidence": 0.937333
+          },
+          {
+            "endTime": 0.315,
+            "confidence": 0.96698314,
+            "word": "来",
+            "startTime": 0.215
+          },
+          {
+            "word": "说",
+            "startTime": 0.315,
+            "endTime": 0.445,
+            "confidence": 0.98713136
+          },
+          {
+            "word": "就",
+            "startTime": 0.445,
+            "endTime": 0.555,
+            "confidence": 0.73754704
+          },
+          {
+            "confidence": 0.1971862,
+            "word": "是：",
+            "startTime": 0.625,
+            "endTime": 0.655
+          },
+          {
+            "word": "同",
+            "startTime": 1.005,
+            "endTime": 1.195,
+            "confidence": 0.9341217
+          },
+          {
+            "confidence": 0.9768406,
+            "word": "样",
+            "startTime": 1.195,
+            "endTime": 1.305
+          },
+          {
+            "word": "坐",
+            "startTime": 1.305,
+            "endTime": 1.465,
+            "confidence": 0.97183394
+          },
+          {
+            "startTime": 1.465,
+            "endTime": 1.535,
+            "confidence": 0.8849362,
+            "word": "一"
+          },
+          {
+            "word": "个",
+            "startTime": 1.535,
+            "endTime": 1.595,
+            "confidence": 0.9303945
+          },
+          {
+            "word": "小",
+            "startTime": 1.595,
+            "endTime": 1.735,
+            "confidence": 0.9742036
+          },
+          {
+            "confidence": 0.9258196,
+            "word": "时，",
+            "startTime": 1.735,
+            "endTime": 2.015
+          },
+          {
+            "confidence": 0.95322084,
+            "word": "它",
+            "startTime": 2.055,
+            "endTime": 2.185
+          },
+          {
+            "word": "比",
+            "startTime": 2.185,
+            "endTime": 2.295,
+            "confidence": 0.9611634
+          },
+          {
+            "word": "复",
+            "startTime": 2.295,
+            "endTime": 2.445,
+            "confidence": 0.91730034
+          },
+          {
+            "startTime": 2.445,
+            "endTime": 2.555,
+            "confidence": 0.8863211,
+            "word": "兴"
+          },
+          {
+            "word": "号，",
+            "startTime": 2.555,
+            "endTime": 2.805,
+            "confidence": 0.9372423
+          },
+          {
+            "confidence": 0.9661243,
+            "word": "多",
+            "startTime": 2.975,
+            "endTime": 3.105
+          },
+          {
+            "word": "跑",
+            "startTime": 3.105,
+            "endTime": 3.255,
+            "confidence": 0.922034
+          },
+          {
+            "word": "五",
+            "startTime": 3.255,
+            "endTime": 3.335,
+            "confidence": 0.830995
+          },
+          {
+            "word": "十",
+            "startTime": 3.335,
+            "endTime": 3.475,
+            "confidence": 0.9430495
+          },
+          {
+            "word": "公",
+            "startTime": 3.475,
+            "endTime": 3.605,
+            "confidence": 0.9674065
+          },
+          {
+            "confidence": 0.9588319,
+            "word": "里。",
+            "startTime": 3.605,
+            "endTime": 3.755
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

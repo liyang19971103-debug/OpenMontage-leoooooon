@@ -1,0 +1,331 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 28,
+    "text_length": 59,
+    "task_id": "c87a2d70-da83-418d-873a-fa338cda7adc",
+    "audio_duration_seconds": 7.7,
+    "sentences": [
+      {
+        "text": "不只是我们，全世界都卡在这：法国、日本，都是三百二。",
+        "startTime": 0,
+        "endTime": 2.995,
+        "words": [
+          {
+            "word": "不",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.8259145
+          },
+          {
+            "startTime": 0.115,
+            "endTime": 0.205,
+            "confidence": 0.9284368,
+            "word": "只"
+          },
+          {
+            "word": "是",
+            "startTime": 0.205,
+            "endTime": 0.305,
+            "confidence": 0.9386602
+          },
+          {
+            "word": "我",
+            "startTime": 0.305,
+            "endTime": 0.425,
+            "confidence": 0.9772528
+          },
+          {
+            "word": "们，",
+            "startTime": 0.425,
+            "endTime": 0.585,
+            "confidence": 0.97720206
+          },
+          {
+            "word": "全",
+            "startTime": 0.795,
+            "endTime": 0.975,
+            "confidence": 0.95255274
+          },
+          {
+            "confidence": 0.9655251,
+            "word": "世",
+            "startTime": 0.975,
+            "endTime": 1.095
+          },
+          {
+            "word": "界",
+            "startTime": 1.095,
+            "endTime": 1.205,
+            "confidence": 0.9531801
+          },
+          {
+            "startTime": 1.205,
+            "endTime": 1.275,
+            "confidence": 0.94685215,
+            "word": "都"
+          },
+          {
+            "endTime": 1.425,
+            "confidence": 0.91408604,
+            "word": "卡",
+            "startTime": 1.275
+          },
+          {
+            "word": "在",
+            "startTime": 1.425,
+            "endTime": 1.535,
+            "confidence": 0.48849055
+          },
+          {
+            "startTime": 1.535,
+            "endTime": 1.635,
+            "confidence": 0.5466688,
+            "word": "这："
+          },
+          {
+            "word": "法",
+            "startTime": 1.805,
+            "endTime": 2.025,
+            "confidence": 0.7023508
+          },
+          {
+            "confidence": 0.14281262,
+            "word": "国、",
+            "startTime": 2.025,
+            "endTime": 2.055
+          },
+          {
+            "word": "日",
+            "startTime": 2.055,
+            "endTime": 2.215,
+            "confidence": 0.6264209
+          },
+          {
+            "word": "本，",
+            "startTime": 2.215,
+            "endTime": 2.405,
+            "confidence": 0.97142506
+          },
+          {
+            "confidence": 0.9718214,
+            "word": "都",
+            "startTime": 2.485,
+            "endTime": 2.585
+          },
+          {
+            "word": "是",
+            "startTime": 2.585,
+            "endTime": 2.675,
+            "confidence": 0.9638506
+          },
+          {
+            "word": "三",
+            "startTime": 2.675,
+            "endTime": 2.765,
+            "confidence": 0.80488753
+          },
+          {
+            "word": "百",
+            "startTime": 2.765,
+            "endTime": 2.855,
+            "confidence": 0.7890229
+          },
+          {
+            "endTime": 2.995,
+            "confidence": 0.82255596,
+            "word": "二。",
+            "startTime": 2.855
+          }
+        ]
+      },
+      {
+        "text": "日本人甚至说，三百六能造，但第一批，只开三百二。",
+        "startTime": 3.2800417,
+        "endTime": 6.2250414,
+        "words": [
+          {
+            "word": "日",
+            "startTime": 3.2800417,
+            "endTime": 3.3750417,
+            "confidence": 0.8007309
+          },
+          {
+            "confidence": 0.87315893,
+            "word": "本",
+            "startTime": 3.3750417,
+            "endTime": 3.4650416
+          },
+          {
+            "confidence": 0.8572022,
+            "word": "人",
+            "startTime": 3.4650416,
+            "endTime": 3.5350418
+          },
+          {
+            "endTime": 3.6750417,
+            "confidence": 0.8579093,
+            "word": "甚",
+            "startTime": 3.5350418
+          },
+          {
+            "endTime": 3.7450416,
+            "confidence": 0.87499046,
+            "word": "至",
+            "startTime": 3.6750417
+          },
+          {
+            "confidence": 0.94439244,
+            "word": "说，",
+            "startTime": 3.7450416,
+            "endTime": 3.9950416
+          },
+          {
+            "word": "三",
+            "startTime": 4.0850415,
+            "endTime": 4.245042,
+            "confidence": 0.8655351
+          },
+          {
+            "word": "百",
+            "startTime": 4.245042,
+            "endTime": 4.3550415,
+            "confidence": 0.9648359
+          },
+          {
+            "confidence": 0.9637624,
+            "word": "六",
+            "startTime": 4.3550415,
+            "endTime": 4.4650416
+          },
+          {
+            "word": "能",
+            "startTime": 4.4650416,
+            "endTime": 4.575042,
+            "confidence": 0.84057987
+          },
+          {
+            "word": "造，",
+            "startTime": 4.575042,
+            "endTime": 4.7950416,
+            "confidence": 0.8665003
+          },
+          {
+            "word": "但",
+            "startTime": 4.9350414,
+            "endTime": 5.0650415,
+            "confidence": 0.9422634
+          },
+          {
+            "endTime": 5.165042,
+            "confidence": 0.9305905,
+            "word": "第",
+            "startTime": 5.0650415
+          },
+          {
+            "startTime": 5.165042,
+            "endTime": 5.265042,
+            "confidence": 0.9397848,
+            "word": "一"
+          },
+          {
+            "word": "批，",
+            "startTime": 5.265042,
+            "endTime": 5.4750414,
+            "confidence": 0.8231256
+          },
+          {
+            "word": "只",
+            "startTime": 5.5950418,
+            "endTime": 5.7650414,
+            "confidence": 0.9348495
+          },
+          {
+            "word": "开",
+            "startTime": 5.7650414,
+            "endTime": 5.9050417,
+            "confidence": 0.9683518
+          },
+          {
+            "word": "三",
+            "startTime": 5.9050417,
+            "endTime": 5.995042,
+            "confidence": 0.68347263
+          },
+          {
+            "word": "百",
+            "startTime": 5.995042,
+            "endTime": 6.0950418,
+            "confidence": 0.89820206
+          },
+          {
+            "confidence": 0.9101342,
+            "word": "二。",
+            "startTime": 6.0950418,
+            "endTime": 6.2250414
+          }
+        ]
+      },
+      {
+        "text": "凭什么它敢开四百？",
+        "startTime": 6.5400834,
+        "endTime": 7.4450836,
+        "words": [
+          {
+            "word": "凭",
+            "startTime": 6.5400834,
+            "endTime": 6.6850834,
+            "confidence": 0.812456
+          },
+          {
+            "word": "什",
+            "startTime": 6.6850834,
+            "endTime": 6.7950835,
+            "confidence": 0.9323828
+          },
+          {
+            "confidence": 0.95685154,
+            "word": "么",
+            "startTime": 6.7950835,
+            "endTime": 6.865083
+          },
+          {
+            "word": "它",
+            "startTime": 6.865083,
+            "endTime": 6.9750834,
+            "confidence": 0.9389582
+          },
+          {
+            "word": "敢",
+            "startTime": 6.9750834,
+            "endTime": 7.0350833,
+            "confidence": 0.66003984
+          },
+          {
+            "word": "开",
+            "startTime": 7.0350833,
+            "endTime": 7.1550837,
+            "confidence": 0.9200182
+          },
+          {
+            "word": "四",
+            "startTime": 7.1550837,
+            "endTime": 7.2850833,
+            "confidence": 0.6434249
+          },
+          {
+            "word": "百？",
+            "startTime": 7.2850833,
+            "endTime": 7.4450836,
+            "confidence": 0.85763574
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

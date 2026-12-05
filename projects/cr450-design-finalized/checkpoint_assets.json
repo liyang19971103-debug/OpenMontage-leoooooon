@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "project_id": "cr450-design-finalized",
+  "pipeline_type": "hybrid",
+  "stage": "assets",
+  "status": "in_progress",
+  "timestamp": "2026-12-05T08:50:29.782546+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {},
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  },
+  "metadata": {
+    "partial_progress": {
+      "phase": "shared kit + samples",
+      "done": [],
+      "pending": [
+        "shared kit",
+        "tts sample s4b",
+        "style frames sc01/sc06/sc04"
+      ]
+    }
+  }
+}

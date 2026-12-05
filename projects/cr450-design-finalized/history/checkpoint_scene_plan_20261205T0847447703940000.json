@@ -1,0 +1,571 @@
+{
+  "version": "1.0",
+  "project_id": "cr450-design-finalized",
+  "pipeline_type": "hybrid",
+  "stage": "scene_plan",
+  "status": "awaiting_human",
+  "timestamp": "2026-12-05T08:47:44.770394+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "custom: cr450-blueprint (atelier, see art-direction.md)",
+      "scenes": [
+        {
+          "id": "sc01",
+          "script_section_id": "s1",
+          "type": "animation",
+          "start_seconds": 0.0,
+          "end_seconds": 4.1,
+          "description": "\u3010\u7b7e\u540d\u88c5\u7f6e\u3011\u8f66\u53a2 LED \u901f\u5ea6\u5c4f\u7279\u5199\uff08\u7425\u73c0\u70b9\u9635\u300e350 km/h\u300f\uff09\uff0c\u80cc\u666f\u4e3a\u865a\u5316\u8f66\u53a2\u5185\u666f\u3002\u7b2c0\u5e27\u94a9\u5b50\u5927\u5b57\u5df2\u5728\u5c4f\uff08\u5f53\u62cd\u4e0d\u51fa\u5b57\u5e55\uff09\u3002\u8bfb\u5230\u300e486\u300f\u65f6\uff0c\u4fe1\u53f7\u7ea2\u300e486.1\u300f\u4ece\u4e0a\u65b9\u7838\u5165\u5c4f\u5e55\u5de6\u4fa7\uff08back.out \u56de\u5f39+2\u5e27\u9707\u5c4f\uff09\uff0c\u89d2\u6807\u300e2010 \u00b7 \u4eac\u6caa\u9ad8\u94c1\u8bd5\u9a8c\u300f\uff1b\u8bfb\u5230\u300e350\u300f\u65f6\u955c\u5934\u7f13\u63a8\u5230 350",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u7f13\u63a8 \u22644%",
+          "transition_in": "\u786c\u5207\uff08\u7b2c0\u5e27\u5373\u6210\u753b\uff09",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "\u94a9\u5b50\u5927\u5b57 y 560\u2013900\uff1b\u51b2\u51fb\u70b9 1/3",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "dolly_in",
+            "lens_mm": 85,
+            "lighting_key": "low_key",
+            "depth_of_field": "shallow",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "\u7b2c0\u5e27\u5c31\u6709\u89c2\u4f17\u89c1\u8fc7\u7684\u7269\u4ef6+\u4ed6\u4e0d\u77e5\u9053\u7684\u6570\u5b57",
+          "narrative_role": "build_tension",
+          "information_role": "\u6211\u5750\u7684\u6700\u5feb350\uff0c16\u5e74\u524d\u5374\u8dd1\u8fc7486\u2014\u2014\u4e3a\u4ec0\u4e48\uff1f",
+          "hero_moment": true,
+          "required_assets": [
+            {
+              "type": "remotion_component",
+              "description": "LED \u901f\u5ea6\u5c4f\u7ec4\u4ef6\uff08\u81ea\u7ed8 5\u00d77 \u70b9\u9635\uff09",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "\u7d20\u67504 \u8f66\u53a2\u5185\u666f\uff0c\u7528\u4f5c\u865a\u5316\u80cc\u666f",
+              "source": "provided"
+            },
+            {
+              "type": "sfx",
+              "description": "\u7b2c0\u5e27\u547c\u5578\uff1b486 \u7838\u5165\u91cd\u51fb",
+              "source": "generate"
+            }
+          ],
+          "texture_keywords": [
+            "\u7425\u73c0\u70b9\u9635",
+            "\u6d45\u666f\u6df1",
+            "\u8f66\u53a2\u6697\u5149"
+          ]
+        },
+        {
+          "id": "sc02",
+          "script_section_id": "s2",
+          "type": "broll",
+          "start_seconds": 4.1,
+          "end_seconds": 7.0,
+          "description": "\u3010\u5b9e\u62cd\u3011CR450 \u9ad8\u901f\u9a76\u8fc7\uff0c\u5bf9\u89d2\u7ebf\u6784\u56fe\uff0c\u53ea\u6709\u5b57\u5e55",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u7d20\u6750\u539f\u8fd0\u52a8",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "\u4ec5\u5b57\u5e55\uff1b\u7edf\u4e00\u51b7\u8c03\u8c03\u8272",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "tracking_left",
+            "lighting_key": "natural",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u4ece\u5c4f\u5e55\u56de\u5230\u771f\u8f66",
+          "narrative_role": "introduce_subject",
+          "information_role": "\u4e3b\u89d2\uff1a\u8fd9\u662f\u4e00\u5217\u771f\u8f66",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "video",
+              "description": "\u7d20\u67502/5 \u884c\u9a76\u955c\u5934 \u22653\u79d2",
+              "source": "provided"
+            }
+          ]
+        },
+        {
+          "id": "sc03",
+          "script_section_id": "s2",
+          "type": "broll",
+          "start_seconds": 7.0,
+          "end_seconds": 12.3,
+          "description": "\u3010\u5b9e\u62cd\u3011\u8f66\u5934\u6b63\u9762\u63a8\u8fd1\uff0c\u5c45\u4e2d\u5bf9\u79f0\uff1b\u8bfb\u5230\u300e\u8bbe\u8ba1\u5b9a\u578b\u300f\u65f6\u4e00\u679a\u51b7\u767d\u538b\u5370\u5f0f\u5370\u7ae0\u843d\u4e0b\uff08\u4e0d\u7528\u7ea2\u8272\uff09\uff0c\u53f3\u4e0a\u89d2\u5c0f\u5b57\u300e\u56fd\u94c1\u96c6\u56e2 \u00b7 2026.12\u300f\uff1b\u7ed3\u5c3e\u8f66\u5934\u524d\u65b9\u62bd\u51fa\u4e00\u6761\u51b7\u767d\u7a7a\u6c14\u7ebf\uff0c\u5e26\u5165 sc04",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u7d20\u6750\u539f\u63a8\u8fd1",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u7279\u6b8a\u8f6c\u573a\u2460\uff1a\u7a7a\u6c14\u7ebf \u2192 sc04 \u6a2a\u8f74",
+          "overlay_notes": "\u5370\u7ae0 y\u22481100\uff0c\u4e0d\u538b\u8f66\u5934",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "dolly_in",
+            "lighting_key": "natural",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "5 \u79d2\u5185\u4ea4\u4ed8\u70ed\u70b9\u5173\u952e\u8bcd",
+          "narrative_role": "introduce_subject",
+          "information_role": "CR450 \u521a\u5b8c\u6210\u8bbe\u8ba1\u5b9a\u578b",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "video",
+              "description": "\u7d20\u67501/3 \u8f66\u5934\u6b63\u9762 \u22654\u79d2",
+              "source": "provided"
+            },
+            {
+              "type": "sfx",
+              "description": "\u538b\u5370\u58f0",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "sc04",
+          "script_section_id": "s3",
+          "type": "animation",
+          "start_seconds": 12.3,
+          "end_seconds": 21.5,
+          "description": "\u3010\u6570\u636e\u573a\u00b7\u745e\u58eb\u7248\u5f0f\u3011\u4e00\u6761\u6a2a\u5411\u901f\u5ea6\u8f74\uff080\u2013450\uff0cIBM Plex Mono \u523b\u5ea6\uff09\u5728\u7f51\u683c\u4e0a\u751f\u957f\uff1b\u6cd5\u56fd\u3001\u65e5\u672c\u6807\u8bb0\u4f9d\u6b21\u6392\u7248\u843d\u5728 320\uff0824px \u5c0f\u56fd\u65d7+\u526a\u5f71\uff09\uff1b\u4e00\u6761\u4fe1\u53f7\u7ea2\u5929\u82b1\u677f\u5e26\u6a2a\u538b\u5728 300\u2013350\uff1b\u65e5\u672c\u6807\u8bb0\u65c1\u6ce8\u91ca\u300e360 \u80fd\u9020\u300f\u88ab\u4e00\u9053\u7ebf\u5212\u4e3a\u300e\u53ea\u5f00 320 \u00b7 2030\u300f\uff1b\u6700\u540e CR450 \u6807\u8bb0\u6cbf\u8f74\u51b2\u51fa\u5230 400\uff0c\u649e\u788e\u7ea2\u8272\u5929\u82b1\u677f\u5e26\uff082D \u788e\u7247\uff0c\u53c2\u8003 physics_ammo_break\uff09",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u6392\u7248\u5f0f\u8fdb\u5165\uff08expo.out\uff09\uff1b\u649e\u788e\u4e3a\u5168\u7247\u7b2c 2 \u4e2a\u51b2\u51fb\u70b9",
+          "transition_in": "\u7a7a\u6c14\u7ebf\u53d8\u6210\u6a2a\u8f74",
+          "transition_out": "\u788e\u7247\u5316\u4e3a\u7c92\u5b50 \u2192 sc05",
+          "overlay_notes": "\u5de6\u5bf9\u9f50\uff0c\u7559\u767d \u226540%",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u628a\u300e\u5168\u4e16\u754c\u90fd\u5361\u5728\u8fd9\u300f\u753b\u6210\u4e00\u6761\u770b\u5f97\u89c1\u7684\u7ebf\uff0c\u518d\u8ba9\u5b83\u88ab\u649e\u788e",
+          "narrative_role": "comparison",
+          "information_role": "\u5168\u4e16\u754c\u5361\u5728 300 \u51fa\u5934\uff0c\u5b83\u51b2\u7834\u4e86\u2014\u2014\u51ed\u4ec0\u4e48\uff1f",
+          "hero_moment": true,
+          "required_assets": [
+            {
+              "type": "remotion_component",
+              "description": "\u901f\u5ea6\u8f74+\u5929\u82b1\u677f\u5e26+2D \u788e\u88c2",
+              "source": "generate"
+            },
+            {
+              "type": "sfx",
+              "description": "\u649e\u788e\u91cd\u51fb",
+              "source": "generate"
+            }
+          ],
+          "texture_keywords": [
+            "\u745e\u58eb\u7f51\u683c",
+            "\u7559\u767d",
+            "\u7b49\u5bbd\u6570\u5b57"
+          ]
+        },
+        {
+          "id": "sc05",
+          "script_section_id": "s4a",
+          "type": "animation",
+          "start_seconds": 21.5,
+          "end_seconds": 28.4,
+          "description": "\u3010\u84dd\u56fe 3D\u3011\u56fe\u7eb8\u591c\u84dd\u7a7a\u95f4\uff0c\u7b80\u5316 CR450 \u8f66\u5934\uff08\u4e24\u7ea7\u7ebf\u5bbd\u8f6e\u5ed3\uff09\u4f4d\u4e8e\u5de6\u4e09\u5206\u7ebf\u5411\u53f3\u63a8\u8fdb\uff1b\u524d\u65b9\u7a7a\u6c14\u7c92\u5b50\u88ab\u538b\u7f29\u3001\u53d8\u5bc6\u3001\u6e10\u53d8\u4e3a\u4fe1\u53f7\u7ea2\uff0c\u5f62\u6210\u6c14\u5899\uff1b\u5de5\u7a0b\u5f15\u7ebf\u6807\u6ce8\u300e\u963b\u529b \u2248 +30%\u300f\uff1b\u300e\u5929\u5929\u8dd1\uff0c\u625b\u4e0d\u4f4f\u300f\u65f6\u6c14\u5899\u5c06\u8f66\u5934\u9876\u9000\u534a\u6b65",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u7f13\u6162\u73af\u7ed5 30\u00b0\uff08sine.inOut\uff09",
+          "transition_in": "\u7c92\u5b50\u8fde\u7eed",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "\u6807\u6ce8\u5728\u53f3\u4e0a 3:4 \u533a",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "orbital",
+            "lens_mm": 85,
+            "lighting_key": "low_key",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u8ba9\u770b\u4e0d\u89c1\u7684\u7a7a\u6c14\u963b\u529b\u88ab\u770b\u89c1",
+          "narrative_role": "build_tension",
+          "information_role": "\u96be\u70b9\uff1a\u8d8a\u5feb\uff0c\u7a7a\u6c14\u8d8a\u50cf\u5899",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "threejs_scene",
+              "description": "CR450 \u8f66\u5934\u8f6e\u5ed3\u6a21\u578b+\u7c92\u5b50\u6c14\u5899",
+              "source": "generate"
+            }
+          ],
+          "texture_keywords": [
+            "\u84dd\u56fe",
+            "\u7c92\u5b50",
+            "\u4e24\u7ea7\u7ebf\u5bbd"
+          ]
+        },
+        {
+          "id": "sc06",
+          "script_section_id": "s4b",
+          "type": "animation",
+          "start_seconds": 28.4,
+          "end_seconds": 31.6,
+          "description": "\u3010\u84dd\u56fe 3D\u00b7\u6b63\u4ea4\u3011\u8f66\u4f53\u6a2a\u622a\u9762\u5bf9\u6bd4\uff1a\u94a2\u7070\u590d\u5174\u53f7\u622a\u9762\u4e0e\u51b7\u767d CR450 \u622a\u9762\u91cd\u53e0\uff0cCR450 \u8f66\u9876\u4e0b\u6c89\uff0c\u5c3a\u5bf8\u7ebf\u6807\u6ce8\u300e-20 cm\u300f\uff0c\u8fce\u98ce\u9762\u79ef\u9634\u5f71\u6536\u7f29\uff1b\u9876\u90e8\u7ae0\u8282\u6807\u300e\u7b2c\u4e00\u62db \u00b7 \u8ba9\u7a7a\u6c14\u6ed1\u8fc7\u53bb\u300f",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u622a\u9762\u5f62\u53d8",
+          "transition_in": "\u786c\u5207 + \u7ae0\u8282\u6807",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "\u5c3a\u5bf8\u7ebf\u7528\u5de5\u7a0b\u6807\u6ce8\u6837\u5f0f",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 135,
+            "lighting_key": "high_key",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u7528\u622a\u9762\u76f4\u63a5\u8bf4\u660e\u300e\u77ee 20 \u5398\u7c73 = \u8fce\u98ce\u9762\u66f4\u5c0f\u300f",
+          "narrative_role": "deliver_payload",
+          "information_role": "\u7b2c\u4e00\u62db\uff1a\u66f4\u77ee\u3001\u66f4\u5c16",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "threejs_scene",
+              "description": "\u4e24\u8f66\u6a2a\u622a\u9762\u8f6e\u5ed3",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "sc07",
+          "script_section_id": "s4b",
+          "type": "animation",
+          "start_seconds": 31.6,
+          "end_seconds": 36.8,
+          "description": "\u3010\u84dd\u56fe 3D\u3011\u4f4e\u673a\u4f4d\u4ef0\u89c6\u8f66\u5e95\uff1a\u8f6c\u5411\u67b6\u533a\u57df\u6321\u677f\u4e00\u5757\u5757\u5408\u62e2\u6210\u5e73\u6574\u8f66\u5e95\uff1b\u8f66\u5e95\u7ea2\u8272\u7d0a\u6d41\u7ebf\u9010\u6761\u53d8\u4e3a\u5e73\u884c\u51b7\u767d\u6d41\u7ebf\uff1b\u955c\u5934\u4e0b\u6f5c\u540e\u62c9\u51fa\u6210 3/4 \u6574\u8f66\uff0c\u5f15\u7ebf\u6807\u6ce8\u300e\u6574\u8f66\u963b\u529b -22%\u300f",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u4e0b\u6f5c\u2192\u62c9\u51fa\uff08sine.inOut\uff09",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "crane_down",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u8f66\u5e95\u5305\u8986\u662f\u9996\u6b21\u91c7\u7528\u7684\u51cf\u963b\u8bbe\u8ba1\uff0c\u6700\u9002\u5408 3D",
+          "narrative_role": "deliver_payload",
+          "information_role": "\u8fde\u8f66\u5e95\u90fd\u5305\u5e73\u4e86\u2014\u2014\u963b\u529b\u964d 22%",
+          "hero_moment": true,
+          "required_assets": [
+            {
+              "type": "threejs_scene",
+              "description": "\u8f66\u5e95\u8f6c\u5411\u67b6+\u6321\u677f+\u6d41\u7ebf",
+              "source": "generate"
+            }
+          ],
+          "texture_keywords": [
+            "\u6d41\u7ebf",
+            "\u84dd\u56fe"
+          ]
+        },
+        {
+          "id": "sc08",
+          "script_section_id": "s4c",
+          "type": "animation",
+          "start_seconds": 36.8,
+          "end_seconds": 40.3,
+          "description": "\u3010\u84dd\u56fe 3D\u30113/4 \u89c6\u89d2\u8f66\u4f53\u4e00\u6bb5\u6cbf\u6a2a\u5411\u5206\u5c42\u5c55\u5f00\uff08\u5916\u58f3/\u9aa8\u67b6/\u5185\u9970\uff09\uff0c\u5916\u58f3\u5c42\u7ffb\u8f6c\u663e\u51fa\u78b3\u7ea4\u7ef4\u7f16\u7ec7\u7eb9\u7406\uff0c\u90e8\u5206\u6784\u4ef6\u6807\u6ce8\u300e\u9541\u5408\u91d1\u300f\uff1b\u5f15\u7ebf\u6807\u6ce8\u300e\u6574\u8f66 -10%\u300f\uff1b\u7ae0\u8282\u6807\u300e\u7b2c\u4e8c\u62db \u00b7 \u7626\u8eab\u300f",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u5206\u5c42\u5c55\u5f00\u2192\u5408\u62e2",
+          "transition_in": "\u786c\u5207 + \u7ae0\u8282\u6807",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 85,
+            "lighting_key": "rim_lit",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u6750\u6599\u66ff\u6362\u5fc5\u987b\u770b\u5f97\u89c1",
+          "narrative_role": "deliver_payload",
+          "information_role": "\u7b2c\u4e8c\u62db\uff1a\u66f4\u8f7b",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "threejs_scene",
+              "description": "\u8f66\u4f53\u5206\u5c42\u7206\u70b8\u56fe+\u78b3\u7ea4\u7ef4\u6750\u8d28",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "sc09",
+          "script_section_id": "s4d",
+          "type": "animation",
+          "start_seconds": 40.3,
+          "end_seconds": 44.3,
+          "description": "\u3010\u84dd\u56fe 3D\u3011\u300e\u5916\u5c42\u9000\u53bb\uff0c\u5185\u90e8\u663e\u9732\u300f\uff1a\u8f6c\u5411\u67b6\u5916\u89c2\u2192\u5916\u58f3\u7ebf\u6de1\u51fa\u2192\u6784\u56fe\u4e0a\u79fb\u63a8\u8fdb\u5230\u7275\u5f15\u7535\u673a\uff0c\u6c38\u78c1\u4f53\u4e00\u5708\u5708\u70b9\u4eae\uff08\u51b7\u767d\uff0c\u4e0d\u7528\u7ea2\uff09\uff1b\u5f15\u7ebf\u6807\u6ce8\u300e\u80fd\u8017 -20%\u300f\uff1b\u7ae0\u8282\u6807\u300e\u7b2c\u4e09\u62db \u00b7 \u6362\u5fc3\u810f\u300f",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u63a8\u8fdb\uff08sine.inOut\uff09",
+          "transition_in": "\u786c\u5207 + \u7ae0\u8282\u6807",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "",
+          "shot_language": {
+            "shot_size": "extreme_close_up",
+            "camera_movement": "dolly_in",
+            "lens_mm": 135,
+            "lighting_key": "low_key",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u628a\u300e\u6c38\u78c1\u7535\u673a\u300f\u53d8\u6210\u53ef\u89c1\u7684\u5fc3\u810f",
+          "narrative_role": "deliver_payload",
+          "information_role": "\u7b2c\u4e09\u62db\uff1a\u66f4\u7701\u7535",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "threejs_scene",
+              "description": "\u8f6c\u5411\u67b6+\u7535\u673a+\u78c1\u4f53",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "sc10",
+          "script_section_id": "s4d",
+          "type": "broll",
+          "start_seconds": 44.3,
+          "end_seconds": 48.2,
+          "description": "\u7279\u6b8a\u8f6c\u573a\u2461\uff1a\u84dd\u56fe\u7ebf\u6846\u6574\u8f66\u52a0\u901f\uff08\u53d8\u901f+\u8fd0\u52a8\u6a21\u7cca\uff09\uff0c0.5 \u79d2\u5185\u6eb6\u89e3\u4e3a\u540c\u89d2\u5ea6\u7684\u3010\u5b9e\u62cd\u3011CR450 \u9ad8\u901f\u884c\u9a76\uff0c\u843d\u5728\u300e\u8fd9\u624d\u662f\u5b83\u6562\u5929\u5929\u8dd1 400 \u7684\u5e95\u6c14\u300f",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u52a0\u901f\u2192\u6eb6\u89e3",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "3D \u955c\u5934\u89d2\u5ea6\u5728\u7d20\u6750\u5230\u4f4d\u540e\u6309\u5b9e\u62cd\u53cd\u63a8",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_right",
+            "lighting_key": "natural",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u4ece\u539f\u7406\u56de\u5230\u771f\u8f66\uff0c\u5151\u73b0\u94a9\u5b50\u7684\u7b54\u6848",
+          "narrative_role": "resolution",
+          "information_role": "\u7b54\u6848\uff1a\u4e09\u62db\u8ba9\u5b83\u80fd\u5929\u5929\u8dd1 400",
+          "hero_moment": true,
+          "required_assets": [
+            {
+              "type": "video",
+              "description": "\u7d20\u67502/3/5 \u4e0e 3D \u540c\u89d2\u5ea6\u884c\u9a76 \u22653\u79d2",
+              "source": "provided"
+            }
+          ]
+        },
+        {
+          "id": "sc11",
+          "script_section_id": "s5",
+          "type": "animation",
+          "start_seconds": 48.2,
+          "end_seconds": 52.6,
+          "description": "\u3010\u6570\u636e\u573a\u3011\u4fef\u89c6\u6781\u7b80\u5730\u56fe\uff08\u53ea\u6709\u6d77\u5cb8\u7ebf\u4e0e\u4e00\u4e2a\u8d77\u70b9\uff0c\u4e0d\u6807\u57ce\u5e02\uff09\uff0c\u4e24\u6761\u7ebf\u540c\u65f6\u51fa\u53d1\uff1a\u94a2\u7070\uff08\u590d\u5174\u53f7\uff09\u4e0e\u51b7\u767d\uff08CR450\uff09\uff1b1 \u5c0f\u65f6\u540e\u51b7\u767d\u7ebf\u591a\u51fa\u4e00\u622a\uff0c\u6807\u6ce8\u300e+50 km\u300f",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u7ebf\u751f\u957f\uff08expo.out\uff09",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "\u4e0d\u6807\u5177\u4f53\u57ce\u5e02",
+          "shot_language": {
+            "shot_size": "extreme_wide",
+            "camera_movement": "static",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u628a 400-350 \u7ffb\u8bd1\u6210\u80fd\u611f\u77e5\u7684\u8ddd\u79bb",
+          "narrative_role": "deliver_payload",
+          "information_role": "\u540c\u6837\u4e00\u5c0f\u65f6\u591a\u8dd1 50 \u516c\u91cc",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "remotion_component",
+              "description": "\u6781\u7b80\u5730\u56fe\u53cc\u7ebf",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "sc12",
+          "script_section_id": "s6",
+          "type": "broll",
+          "start_seconds": 52.6,
+          "end_seconds": 56.4,
+          "description": "\u3010\u5b9e\u62cd\u4e3a\u5e95+\u6570\u636e\u573a\u3011\u7ad9\u53f0/\u8f66\u53a2\u753b\u9762\u538b\u6697 40%\uff0c\u5de6\u5bf9\u9f50\u56db\u683c\u6e05\u5355\uff1a\u8bbe\u8ba1\u5b9a\u578b \u2611\uff08\u5df2\u52fe\uff09/ \u578b\u53f7\u5408\u683c\u8bc1\u4e0e\u5236\u9020\u8bb8\u53ef\u8bc1 / \u91cf\u4ea7 / \u5f00\u7ebf\uff0c\u7b2c\u4e8c\u683c\u5149\u6807\u95ea\u70c1",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u9010\u9879\u6392\u7248\u843d\u4f4d",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "\u6e05\u5355 y 900\u20131250",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lighting_key": "natural",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "\u771f\u5b9e\u65f6\u95f4\u611f\uff0c\u4e0d\u627f\u8bfa\u65e5\u671f",
+          "narrative_role": "resolution",
+          "information_role": "\u8fd8\u5dee\u4e09\u6b65",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "video",
+              "description": "\u7d20\u67504 \u7ad9\u53f0/\u8f66\u53a2 \u22654\u79d2",
+              "source": "provided"
+            },
+            {
+              "type": "remotion_component",
+              "description": "\u56db\u683c\u6e05\u5355",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "sc13",
+          "script_section_id": "s7",
+          "type": "animation",
+          "start_seconds": 56.4,
+          "end_seconds": 59.6,
+          "description": "\u3010\u7b7e\u540d\u88c5\u7f6e\u56de\u5f52\u3011\u4e0e sc01 \u5b8c\u5168\u76f8\u540c\u7684\u6784\u56fe\uff1aLED \u5c4f\u6570\u5b57\u6eda\u52a8\u540e\u505c\u5728 400\uff08\u7b2c 3 \u4e2a\u51b2\u51fb\u70b9\uff09\uff0c\u7425\u73c0\u5149\u7167\u4eae\u753b\u9762",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u6570\u5b57\u6eda\u52a8\u540e\u505c\u7559",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u786c\u5207",
+          "overlay_notes": "",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "dolly_in",
+            "lens_mm": 85,
+            "lighting_key": "low_key",
+            "depth_of_field": "shallow",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "\u9996\u5c3e\u547c\u5e94\uff0c\u7b54\u6848\u843d\u5728\u89c2\u4f17\u719f\u6089\u7684\u7269\u4ef6\u4e0a",
+          "narrative_role": "resolution",
+          "information_role": "\u4ee5\u540e\u4f60\u8f66\u53a2\u91cc\u7684\u5c4f\u4f1a\u663e\u793a 400",
+          "hero_moment": true,
+          "required_assets": [
+            {
+              "type": "sfx",
+              "description": "\u6570\u5b57\u8df3\u53d8\u91cd\u51fb",
+              "source": "generate"
+            }
+          ],
+          "texture_keywords": [
+            "\u7425\u73c0\u70b9\u9635"
+          ]
+        },
+        {
+          "id": "sc14",
+          "script_section_id": "s7",
+          "type": "broll",
+          "start_seconds": 59.6,
+          "end_seconds": 62.9,
+          "description": "\u3010\u5b9e\u62cd\u3011\u5927\u8fdc\u666f\u3001\u4f4e\u5730\u5e73\u7ebf\uff0cCR450 \u9a76\u8fc7\uff1b\u4e92\u52a8\u95ee\u9898\u4ee5\u5b57\u5e55\u5f62\u5f0f\u51fa\u73b0",
+          "framing": "9:16 \u7ad6\u5c4f\uff0c\u4e3b\u4f53\u5c45\u4e2d 3:4 \u5b89\u5168\u533a",
+          "movement": "\u7d20\u6750\u539f\u8fd0\u52a8",
+          "transition_in": "\u786c\u5207",
+          "transition_out": "\u7ed3\u675f",
+          "overlay_notes": "\u4e92\u52a8\u95ee\u9898 y 1250\u20131450\uff0c\u907f\u5f00\u53f3\u4fa7\u6309\u94ae\u533a",
+          "shot_language": {
+            "shot_size": "extreme_wide",
+            "camera_movement": "static",
+            "lighting_key": "natural",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "\u7ed9\u8bc4\u8bba\u52a8\u4f5c\u7559\u65f6\u95f4",
+          "narrative_role": "call_to_action",
+          "information_role": "\u8bc4\u8bba\u4f60\u7684\u57ce\u5e02",
+          "hero_moment": false,
+          "required_assets": [
+            {
+              "type": "video",
+              "description": "\u7d20\u67503 \u5927\u8fdc\u666f \u22653\u79d2",
+              "source": "provided"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "art_direction": "projects/cr450-design-finalized/art-direction.md",
+        "signature_device": "\u8f66\u53a2 LED \u901f\u5ea6\u5c4f\uff0c\u4ec5 sc01/sc13",
+        "taste_profile": {
+          "design_read": "\u56fe\u7eb8\u4e0a\u7684\u901f\u5ea6\uff1a\u7cbe\u786e\u3001\u514b\u5236\u3001\u53ef\u4fe1\uff0c\u53ea\u5728 486 \u7838\u5165\u3001\u5929\u82b1\u677f\u649e\u788e\u3001\u5c4f\u5e55\u8df3\u5230 400 \u4e09\u4e2a\u77ac\u95f4\u7206\u53d1",
+          "visual_variance": 5,
+          "motion_intensity": 6,
+          "information_density": 3,
+          "palette_discipline": "\u89c1 art-direction.md \u00a74\uff1a\u56fe\u7eb8\u591c\u84dd/\u7f51\u683c\u84dd/\u51b7\u767d/\u94a2\u7070\uff1b\u4fe1\u53f7\u7ea2\u22644 \u6b21\u53ea\u7528\u4e8e\u95ee\u9898\uff1bLED \u7425\u73c0\u53ea\u7528\u4e8e\u7b7e\u540d\u88c5\u7f6e",
+          "layout_variation": "\u4e09\u5bb6\u65cf\uff1aA \u5b98\u65b9\u5b9e\u62cd / B \u5de5\u7a0b\u84dd\u56fe 3D / C \u745e\u58eb\u7248\u5f0f\u6570\u636e\u573a\uff1b\u7279\u6b8a\u8f6c\u573a\u4ec5 2 \u5904",
+          "reference_strategy": "3D \u8f66\u5934\u8f6e\u5ed3\u4ee5\u5b98\u65b9 CR450AF \u7167\u7247\u4e3a\u53c2\u8003\uff1b\u8f66\u53a2\u5c4f\u4ee5\u7d20\u67504\u4e2d\u7684\u771f\u5b9e\u5c4f\u5e55\u4e3a\u53c2\u8003",
+          "anti_patterns": [
+            "\u901a\u7528\u79d1\u6280\u84dd\u53d1\u5149",
+            "\u4ed6\u56fd\u5217\u8f66\u771f\u5b9e\u7167\u7247",
+            "\u6bcf\u4e2a\u8f6c\u573a\u90fd\u4e00\u6837",
+            "\u5b57\u5e55\u538b\u5728\u8f66\u5934\u4e0a"
+          ],
+          "quality_gates": [
+            "\u6362\u6389\u6807\u9898\u540e\uff0c\u8fd9\u6761\u7247\u5b50\u4ecd\u7136\u53ea\u80fd\u662f\u5173\u4e8e CR450 \u7684",
+            "\u6bcf\u4e2a\u6570\u5b57\u90fd\u80fd\u8ffd\u5230 script \u7684 source_ref"
+          ]
+        },
+        "anchor_rules": "\u5b98\u65b9\u5b9e\u62cd\u573a\uff08sc02/03/13/15/17\uff09\u5b9e\u62cd\u4e3a\u4e3b\uff0c\u6700\u591a\u53e0 1 \u5c42\u56fe\u5f62+\u5b57\u5e55",
+        "support_rules": "\u652f\u6491\u5c42\u53ea\u505a\u4e09\u4ef6\u4e8b\uff1a\u6570\u5b57\u3001\u539f\u7406\u3001\u8fdb\u5ea6\uff1b\u4e0d\u505a\u88c5\u9970\u6027\u56fe\u5f62",
+        "overlay_density_limits": "\u540c\u65f6\u6700\u591a 2 \u5c42\u53e0\u52a0\uff08\u5b57\u5e55\u4e4b\u5916\uff09",
+        "safe_zones": {
+          "canvas": "1080x1920",
+          "subtitle_band": "y 1340\u20131560\uff0c\u6700\u591a\u4e24\u884c\uff0c\u6bcf\u884c \u226414 \u5b57\uff0c\u505c\u7559 \u22651.2 \u79d2",
+          "platform_ui_avoid": [
+            "\u9876\u90e8 y 0\u2013200",
+            "\u5e95\u90e8 y 1680\u20131920",
+            "\u53f3\u4fa7 x 900\u20131080 / y 900\u20131600\uff08\u6296\u97f3\u6309\u94ae\uff09"
+          ],
+          "cover_safe": "\u4e2d\u95f4 3:4 \u533a\u57df y 240\u20131680"
+        },
+        "variant_rules": "\u53ea\u51fa 9:16 \u4e00\u4e2a\u7248\u672c\uff1b16:9 \u7d20\u6750\u7edf\u4e00\u4e2d\u5fc3\u88c1\u5207\uff0c\u88c1\u5207\u524d\u68c0\u67e5\u8f66\u5934\u662f\u5426\u5728\u6846\u5185",
+        "source_footage_map": {
+          "\u7d20\u67501": "\u770b\u770b\u65b0\u95fb Knews \u8bbe\u8ba1\u5b9a\u578b\uff08BV1Shkaz8EAg\uff09",
+          "\u7d20\u67502": "CR450 \u5b8c\u6210\u8bbe\u8ba1\u5b9a\u578b 86\u79d2\uff08BV1j9kazyED6\uff09",
+          "\u7d20\u67503": "\u592e\u89c6 CR450 \u6837\u8f66\u53d1\u5e03",
+          "\u7d20\u67504": "\u592e\u89c6\u65b0\u95fb\u76f4\u64ad\u95f4 \u8bb0\u8005\u4f53\u9a8c CR450\uff08\u8f66\u53a2\u5185\u666f/\u901f\u5ea6\u5c4f\uff09",
+          "\u7d20\u67505\uff08\u53ef\u9009\uff09": "\u592e\u89c6 \u8bd5\u9a8c\u9a8c\u8bc1"
+        },
+        "source_fallback": "\u82e5\u67d0\u4e2a\u5b9e\u62cd\u955c\u5934\u5728\u7d20\u6750\u91cc\u627e\u4e0d\u5230\u5e72\u51c0\u7247\u6bb5\uff1asc02/sc13 \u53ef\u4e92\u6362\u7d20\u6750\uff1bsc15 \u8f66\u53a2\u7f3a\u5931\u65f6\u7528\u7ad9\u53f0\uff1b\u5168\u90e8\u7f3a\u5931\u65f6\u5411\u7528\u6237\u62a5\u544a\uff0c\u4e0d\u7528 AI \u5192\u5145\u5b98\u65b9\u753b\u9762",
+        "sound_plan": {
+          "music": "\u751f\u6210\uff1a\u7d27\u5f20\u63a8\u8fdb\u578b\u7535\u5b50+\u7ba1\u5f26\uff0c120 BPM \u5de6\u53f3\uff0c\u91cd\u62cd\u843d\u5728 0.0 / 20.3 / 28.4 / 56.4",
+          "sfx_hits": [
+            "0.0 \u547c\u5578",
+            "~2.0 486 \u7838\u5165",
+            "~10 \u76d6\u7ae0",
+            "20.3 \u51b2\u7834\u788e\u88c2",
+            "56.4 \u6570\u5b57\u8df3\u53d8"
+          ],
+          "sfx_source": "\u5f53\u524d\u65e0\u97f3\u6548\u751f\u6210\u5de5\u5177\uff0cassets \u9636\u6bb5\u518d\u5b9a\u6765\u6e90"
+        },
+        "render_runtime": "remotion",
+        "composition_mode": "atelier",
+        "threejs": "@react-three/fiber \u5d4c\u5165 Remotion",
+        "scene_distinctness": "\u89c1 art-direction.md \u00a77\uff1a14 \u955c\u5934\u4e3b\u89c6\u89c9\u4e92\u4e0d\u91cd\u590d\uff1b\u7b7e\u540d\u88c5\u7f6e 2/14"
+      }
+    }
+  },
+  "review": {
+    "rounds": 1,
+    "status": "pass",
+    "findings": [
+      {
+        "severity": "suggestion",
+        "note": "\u5b98\u65b9\u7d20\u6750\u5c1a\u672a\u5230\u4f4d\uff0c\u5b9e\u62cd\u573a\u666f\u7684\u5177\u4f53\u7247\u6bb5\u5f85\u7d20\u6750\u5230\u540e\u9009\u5b9a"
+      },
+      {
+        "severity": "suggestion",
+        "note": "\u97f3\u6548\u6765\u6e90\u672a\u5b9a"
+      }
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 15,
+    "text_length": 25,
+    "task_id": "654e6336-f707-4e4f-a82e-7dd15c4be0ca",
+    "audio_duration_seconds": 4.75,
+    "sentences": [
+      {
+        "text": "不过，离你真正坐上它，还差三步：拿证，量产，开线。",
+        "startTime": 0,
+        "endTime": 4.555,
+        "words": [
+          {
+            "word": "不",
+            "startTime": 0,
+            "endTime": 0.125,
+            "confidence": 0.90846324
+          },
+          {
+            "word": "过，",
+            "startTime": 0.125,
+            "endTime": 0.575,
+            "confidence": 0.93473274
+          },
+          {
+            "word": "离",
+            "startTime": 0.705,
+            "endTime": 0.815,
+            "confidence": 0.76982474
+          },
+          {
+            "endTime": 0.925,
+            "confidence": 0.9360068,
+            "word": "你",
+            "startTime": 0.815
+          },
+          {
+            "word": "真",
+            "startTime": 0.925,
+            "endTime": 1.105,
+            "confidence": 0.96402925
+          },
+          {
+            "confidence": 0.98155785,
+            "word": "正",
+            "startTime": 1.105,
+            "endTime": 1.275
+          },
+          {
+            "startTime": 1.275,
+            "endTime": 1.385,
+            "confidence": 0.97883517,
+            "word": "坐"
+          },
+          {
+            "word": "上",
+            "startTime": 1.385,
+            "endTime": 1.505,
+            "confidence": 0.9392193
+          },
+          {
+            "word": "它，",
+            "startTime": 1.505,
+            "endTime": 1.755,
+            "confidence": 0.9626099
+          },
+          {
+            "word": "还",
+            "startTime": 1.945,
+            "endTime": 2.065,
+            "confidence": 0.932569
+          },
+          {
+            "word": "差",
+            "startTime": 2.065,
+            "endTime": 2.185,
+            "confidence": 0.8764168
+          },
+          {
+            "word": "三",
+            "startTime": 2.185,
+            "endTime": 2.375,
+            "confidence": 0.8189342
+          },
+          {
+            "word": "步：",
+            "startTime": 2.375,
+            "endTime": 2.405,
+            "confidence": 0.16207755
+          },
+          {
+            "word": "拿",
+            "startTime": 2.915,
+            "endTime": 3.105,
+            "confidence": 0.9065552
+          },
+          {
+            "word": "证，",
+            "startTime": 3.105,
+            "endTime": 3.315,
+            "confidence": 0.9491728
+          },
+          {
+            "word": "量",
+            "startTime": 3.535,
+            "endTime": 3.725,
+            "confidence": 0.9586615
+          },
+          {
+            "startTime": 3.725,
+            "endTime": 3.985,
+            "confidence": 0.87893665,
+            "word": "产，"
+          },
+          {
+            "startTime": 4.175,
+            "endTime": 4.335,
+            "confidence": 0.96687764,
+            "word": "开"
+          },
+          {
+            "endTime": 4.555,
+            "confidence": 0.9564668,
+            "word": "线。",
+            "startTime": 4.335
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 25,
+    "text_length": 28,
+    "task_id": "2a94328d-8907-4aa7-8e52-87024ef1af34",
+    "audio_duration_seconds": 3.58,
+    "sentences": [
+      {
+        "text": "高铁早就跑出过四百八十六，为什么你坐的，最快只有三百五？",
+        "startTime": 0,
+        "endTime": 3.455,
+        "words": [
+          {
+            "word": "高",
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.8143074
+          },
+          {
+            "word": "铁",
+            "startTime": 0.155,
+            "endTime": 0.265,
+            "confidence": 0.90044665
+          },
+          {
+            "word": "早",
+            "startTime": 0.265,
+            "endTime": 0.405,
+            "confidence": 0.96364146
+          },
+          {
+            "word": "就",
+            "startTime": 0.405,
+            "endTime": 0.485,
+            "confidence": 0.888322
+          },
+          {
+            "startTime": 0.485,
+            "endTime": 0.645,
+            "confidence": 0.9744791,
+            "word": "跑"
+          },
+          {
+            "word": "出",
+            "startTime": 0.645,
+            "endTime": 0.765,
+            "confidence": 0.9422988
+          },
+          {
+            "endTime": 0.865,
+            "confidence": 0.90642166,
+            "word": "过",
+            "startTime": 0.765
+          },
+          {
+            "word": "四",
+            "startTime": 0.865,
+            "endTime": 0.975,
+            "confidence": 0.7981204
+          },
+          {
+            "startTime": 0.975,
+            "endTime": 1.075,
+            "confidence": 0.93137616,
+            "word": "百"
+          },
+          {
+            "word": "八",
+            "startTime": 1.075,
+            "endTime": 1.185,
+            "confidence": 0.9839542
+          },
+          {
+            "word": "十",
+            "startTime": 1.185,
+            "endTime": 1.285,
+            "confidence": 0.9466552
+          },
+          {
+            "confidence": 0.9624566,
+            "word": "六，",
+            "startTime": 1.285,
+            "endTime": 1.465
+          },
+          {
+            "startTime": 1.615,
+            "endTime": 1.725,
+            "confidence": 0.97734314,
+            "word": "为"
+          },
+          {
+            "endTime": 1.815,
+            "confidence": 0.9721867,
+            "word": "什",
+            "startTime": 1.725
+          },
+          {
+            "startTime": 1.815,
+            "endTime": 1.875,
+            "confidence": 0.9782358,
+            "word": "么"
+          },
+          {
+            "endTime": 1.965,
+            "confidence": 0.9333303,
+            "word": "你",
+            "startTime": 1.875
+          },
+          {
+            "endTime": 2.165,
+            "confidence": 0.9809042,
+            "word": "坐",
+            "startTime": 1.965
+          },
+          {
+            "word": "的，",
+            "startTime": 2.165,
+            "endTime": 2.355,
+            "confidence": 0.9659286
+          },
+          {
+            "endTime": 2.625,
+            "confidence": 0.94347656,
+            "word": "最",
+            "startTime": 2.485
+          },
+          {
+            "confidence": 0.9700128,
+            "word": "快",
+            "startTime": 2.625,
+            "endTime": 2.785
+          },
+          {
+            "endTime": 2.885,
+            "confidence": 0.85057014,
+            "word": "只",
+            "startTime": 2.785
+          },
+          {
+            "word": "有",
+            "startTime": 2.885,
+            "endTime": 2.935,
+            "confidence": 0.9250482
+          },
+          {
+            "word": "三",
+            "startTime": 2.935,
+            "endTime": 3.075,
+            "confidence": 0.9410425
+          },
+          {
+            "startTime": 3.075,
+            "endTime": 3.205,
+            "confidence": 0.98374176,
+            "word": "百"
+          },
+          {
+            "word": "五？",
+            "startTime": 3.205,
+            "endTime": 3.455,
+            "confidence": 0.9447663
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

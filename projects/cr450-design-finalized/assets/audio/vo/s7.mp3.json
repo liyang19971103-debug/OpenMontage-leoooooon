@@ -1,0 +1,222 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 37,
+    "task_id": "e31d2fc9-b2a2-4856-b923-f41eedf4151c",
+    "audio_duration_seconds": 4.9,
+    "sentences": [
+      {
+        "text": "等那一天，你车厢里的这块屏，就会跳到——四百。",
+        "startTime": 0,
+        "endTime": 2.805,
+        "words": [
+          {
+            "word": "等",
+            "startTime": 0,
+            "endTime": 0.135,
+            "confidence": 0.77485585
+          },
+          {
+            "word": "那",
+            "startTime": 0.135,
+            "endTime": 0.215,
+            "confidence": 0.5759192
+          },
+          {
+            "word": "一",
+            "startTime": 0.215,
+            "endTime": 0.275,
+            "confidence": 0.5792284
+          },
+          {
+            "word": "天，",
+            "startTime": 0.275,
+            "endTime": 0.475,
+            "confidence": 0.9558886
+          },
+          {
+            "confidence": 0.9541022,
+            "word": "你",
+            "startTime": 0.535,
+            "endTime": 0.635
+          },
+          {
+            "word": "车",
+            "startTime": 0.635,
+            "endTime": 0.755,
+            "confidence": 0.80466974
+          },
+          {
+            "confidence": 0.810825,
+            "word": "厢",
+            "startTime": 0.755,
+            "endTime": 0.875
+          },
+          {
+            "word": "里",
+            "startTime": 0.875,
+            "endTime": 0.955,
+            "confidence": 0.9112591
+          },
+          {
+            "confidence": 0.85449326,
+            "word": "的",
+            "startTime": 0.955,
+            "endTime": 1.015
+          },
+          {
+            "word": "这",
+            "startTime": 1.015,
+            "endTime": 1.105,
+            "confidence": 0.91248983
+          },
+          {
+            "word": "块",
+            "startTime": 1.105,
+            "endTime": 1.185,
+            "confidence": 0.8846501
+          },
+          {
+            "word": "屏，",
+            "startTime": 1.185,
+            "endTime": 1.455,
+            "confidence": 0.959954
+          },
+          {
+            "word": "就",
+            "startTime": 1.595,
+            "endTime": 1.715,
+            "confidence": 0.96338
+          },
+          {
+            "word": "会",
+            "startTime": 1.715,
+            "endTime": 1.795,
+            "confidence": 0.89460725
+          },
+          {
+            "word": "跳",
+            "startTime": 1.795,
+            "endTime": 1.925,
+            "confidence": 0.87767506
+          },
+          {
+            "endTime": 2.185,
+            "confidence": 0.96930444,
+            "word": "到",
+            "startTime": 1.925
+          },
+          {
+            "word": "—",
+            "startTime": 2.215,
+            "endTime": 2.245,
+            "confidence": 0.25724405
+          },
+          {
+            "word": "—",
+            "startTime": 2.455,
+            "endTime": 2.485,
+            "confidence": 0.17415203
+          },
+          {
+            "word": "四",
+            "startTime": 2.485,
+            "endTime": 2.615,
+            "confidence": 0.8290177
+          },
+          {
+            "word": "百。",
+            "startTime": 2.615,
+            "endTime": 2.805,
+            "confidence": 0.9029577
+          }
+        ]
+      },
+      {
+        "text": "你最想让它，先开到哪座城市？",
+        "startTime": 3.0600417,
+        "endTime": 4.8350415,
+        "words": [
+          {
+            "confidence": 0.7965722,
+            "word": "你",
+            "startTime": 3.0600417,
+            "endTime": 3.1850417
+          },
+          {
+            "word": "最",
+            "startTime": 3.1850417,
+            "endTime": 3.2850416,
+            "confidence": 0.97029454
+          },
+          {
+            "word": "想",
+            "startTime": 3.2850416,
+            "endTime": 3.3850417,
+            "confidence": 0.9284374
+          },
+          {
+            "startTime": 3.3850417,
+            "endTime": 3.4550416,
+            "confidence": 0.8264605,
+            "word": "让"
+          },
+          {
+            "word": "它，",
+            "startTime": 3.4550416,
+            "endTime": 3.7650416,
+            "confidence": 0.96940106
+          },
+          {
+            "word": "先",
+            "startTime": 3.8350415,
+            "endTime": 3.9950416,
+            "confidence": 0.92259306
+          },
+          {
+            "confidence": 0.929661,
+            "word": "开",
+            "startTime": 3.9950416,
+            "endTime": 4.1550417
+          },
+          {
+            "word": "到",
+            "startTime": 4.1550417,
+            "endTime": 4.2550416,
+            "confidence": 0.82221925
+          },
+          {
+            "word": "哪",
+            "startTime": 4.2550416,
+            "endTime": 4.3150415,
+            "confidence": 0.50539947
+          },
+          {
+            "word": "座",
+            "startTime": 4.3150415,
+            "endTime": 4.415042,
+            "confidence": 0.7786155
+          },
+          {
+            "word": "城",
+            "startTime": 4.415042,
+            "endTime": 4.515042,
+            "confidence": 0.8794749
+          },
+          {
+            "word": "市？",
+            "startTime": 4.515042,
+            "endTime": 4.8350415,
+            "confidence": 0.86469376
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

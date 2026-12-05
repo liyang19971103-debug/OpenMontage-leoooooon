@@ -1,0 +1,138 @@
+{
+ "sections": [
+  {
+   "id": "s1",
+   "text": "高铁早就跑出过486，为什么你坐的，最快只有350？",
+   "start_seconds": 0,
+   "end_seconds": 4.1
+  },
+  {
+   "id": "s2",
+   "text": "跑快一次不难，难的是天天这么跑。而它，是第一列为天天跑400造的高铁——CR450，刚刚完成设计定型。",
+   "start_seconds": 4.1,
+   "end_seconds": 12.3
+  },
+  {
+   "id": "s3",
+   "text": "不只是我们，全世界都卡在这：法国、日本，都是320。日本人甚至说，360能造，但第一批，只开320。凭什么它敢开400？",
+   "start_seconds": 12.3,
+   "end_seconds": 21.5
+  },
+  {
+   "id": "s4a",
+   "text": "难在哪？跑到400，空气就像一堵墙——阻力大出三成，耗电猛涨。跑一次扛得住，天天跑，扛不住。",
+   "start_seconds": 21.5,
+   "end_seconds": 28.4
+  },
+  {
+   "id": "s4b",
+   "text": "所以第一招：让空气滑过去。车头更尖，车身矮了20厘米，连车底都包成了平的——整车阻力，降了22%。",
+   "start_seconds": 28.4,
+   "end_seconds": 36.8
+  },
+  {
+   "id": "s4c",
+   "text": "第二招：瘦身。碳纤维、镁合金，整车轻了一成多。",
+   "start_seconds": 36.8,
+   "end_seconds": 40.3
+  },
+  {
+   "id": "s4d",
+   "text": "第三招：换心脏。永磁电机。结果，跑得更快，反而更省电，能耗降了两成——这才是它敢天天跑400的底气。",
+   "start_seconds": 40.3,
+   "end_seconds": 48.2
+  },
+  {
+   "id": "s5",
+   "text": "对你来说就是：同样坐一个小时，它比复兴号，多跑50公里。",
+   "start_seconds": 48.2,
+   "end_seconds": 52.6
+  },
+  {
+   "id": "s6",
+   "text": "不过，离你真正坐上它，还差三步：拿证，量产，开线。",
+   "start_seconds": 52.6,
+   "end_seconds": 56.4
+  },
+  {
+   "id": "s7",
+   "text": "等那一天，你车厢里的这块屏，就会跳到——400。你最想让它，先开到哪座城市？",
+   "start_seconds": 56.4,
+   "end_seconds": 62.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "sc01",
+   "start_seconds": 0.0,
+   "end_seconds": 4.1
+  },
+  {
+   "id": "sc02",
+   "start_seconds": 4.1,
+   "end_seconds": 7.0
+  },
+  {
+   "id": "sc03",
+   "start_seconds": 7.0,
+   "end_seconds": 12.3
+  },
+  {
+   "id": "sc04",
+   "start_seconds": 12.3,
+   "end_seconds": 21.5
+  },
+  {
+   "id": "sc05",
+   "start_seconds": 21.5,
+   "end_seconds": 28.4
+  },
+  {
+   "id": "sc06",
+   "start_seconds": 28.4,
+   "end_seconds": 31.6
+  },
+  {
+   "id": "sc07",
+   "start_seconds": 31.6,
+   "end_seconds": 36.8
+  },
+  {
+   "id": "sc08",
+   "start_seconds": 36.8,
+   "end_seconds": 40.3
+  },
+  {
+   "id": "sc09",
+   "start_seconds": 40.3,
+   "end_seconds": 44.3
+  },
+  {
+   "id": "sc10",
+   "start_seconds": 44.3,
+   "end_seconds": 48.2
+  },
+  {
+   "id": "sc11",
+   "start_seconds": 48.2,
+   "end_seconds": 52.6
+  },
+  {
+   "id": "sc12",
+   "start_seconds": 52.6,
+   "end_seconds": 56.4
+  },
+  {
+   "id": "sc13",
+   "start_seconds": 56.4,
+   "end_seconds": 59.6
+  },
+  {
+   "id": "sc14",
+   "start_seconds": 59.6,
+   "end_seconds": 62.9
+  }
+ ],
+ "totalSeconds": 62.9,
+ "fps": 30
+}

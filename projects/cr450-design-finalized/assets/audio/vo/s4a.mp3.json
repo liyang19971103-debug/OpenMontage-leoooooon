@@ -1,0 +1,265 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 45,
+    "task_id": "52865bae-bff9-42ce-a12a-3e7fc365b7ac",
+    "audio_duration_seconds": 7.73,
+    "sentences": [
+      {
+        "text": "难在哪？",
+        "startTime": 0.065,
+        "endTime": 0.585,
+        "words": [
+          {
+            "startTime": 0.065,
+            "endTime": 0.205,
+            "confidence": 0.8762873,
+            "word": "难"
+          },
+          {
+            "startTime": 0.205,
+            "endTime": 0.345,
+            "confidence": 0.9479808,
+            "word": "在"
+          },
+          {
+            "word": "哪？",
+            "startTime": 0.345,
+            "endTime": 0.585,
+            "confidence": 0.89537835
+          }
+        ]
+      },
+      {
+        "text": "跑到四百，空气就像一堵墙——阻力大出三成，耗电猛涨。",
+        "startTime": 1.1600417,
+        "endTime": 5.1150417,
+        "words": [
+          {
+            "word": "跑",
+            "startTime": 1.1600417,
+            "endTime": 1.2350417,
+            "confidence": 0.57920796
+          },
+          {
+            "endTime": 1.2950417,
+            "confidence": 0.34270316,
+            "word": "到",
+            "startTime": 1.2350417
+          },
+          {
+            "word": "四",
+            "startTime": 1.2950417,
+            "endTime": 1.4550416,
+            "confidence": 0.76567703
+          },
+          {
+            "word": "百，",
+            "startTime": 1.4550416,
+            "endTime": 1.6750417,
+            "confidence": 0.9210279
+          },
+          {
+            "word": "空",
+            "startTime": 1.8550417,
+            "endTime": 2.0150418,
+            "confidence": 0.9383216
+          },
+          {
+            "word": "气",
+            "startTime": 2.0150418,
+            "endTime": 2.1350417,
+            "confidence": 0.95748836
+          },
+          {
+            "word": "就",
+            "startTime": 2.1350417,
+            "endTime": 2.2150416,
+            "confidence": 0.92188025
+          },
+          {
+            "word": "像",
+            "startTime": 2.2150416,
+            "endTime": 2.3150415,
+            "confidence": 0.77066815
+          },
+          {
+            "startTime": 2.3150415,
+            "endTime": 2.3850417,
+            "confidence": 0.92983234,
+            "word": "一"
+          },
+          {
+            "endTime": 2.5050416,
+            "confidence": 0.92905873,
+            "word": "堵",
+            "startTime": 2.3850417
+          },
+          {
+            "word": "墙",
+            "startTime": 2.5050416,
+            "endTime": 2.7650418,
+            "confidence": 0.87597495
+          },
+          {
+            "word": "—",
+            "startTime": 2.7650418,
+            "endTime": 2.7950416,
+            "confidence": 0.3302439
+          },
+          {
+            "word": "—",
+            "startTime": 2.8250418,
+            "endTime": 2.8550417,
+            "confidence": 0.23660234
+          },
+          {
+            "word": "阻",
+            "startTime": 3.2950416,
+            "endTime": 3.435042,
+            "confidence": 0.9219905
+          },
+          {
+            "word": "力",
+            "startTime": 3.435042,
+            "endTime": 3.6350417,
+            "confidence": 0.91573733
+          },
+          {
+            "endTime": 3.7750416,
+            "confidence": 0.9597512,
+            "word": "大",
+            "startTime": 3.6350417
+          },
+          {
+            "word": "出",
+            "startTime": 3.7750416,
+            "endTime": 3.8650417,
+            "confidence": 0.8430327
+          },
+          {
+            "startTime": 3.8650417,
+            "endTime": 4.0650415,
+            "confidence": 0.9445583,
+            "word": "三"
+          },
+          {
+            "word": "成，",
+            "startTime": 4.0650415,
+            "endTime": 4.305042,
+            "confidence": 0.95697486
+          },
+          {
+            "word": "耗",
+            "startTime": 4.415042,
+            "endTime": 4.6350417,
+            "confidence": 0.79655534
+          },
+          {
+            "word": "电",
+            "startTime": 4.6350417,
+            "endTime": 4.745042,
+            "confidence": 0.8093298
+          },
+          {
+            "word": "猛",
+            "startTime": 4.745042,
+            "endTime": 4.9250417,
+            "confidence": 0.8133243
+          },
+          {
+            "word": "涨。",
+            "startTime": 4.9250417,
+            "endTime": 5.1150417,
+            "confidence": 0.93961954
+          }
+        ]
+      },
+      {
+        "text": "跑一次扛得住，天天跑，扛不住。",
+        "startTime": 5.5000834,
+        "endTime": 7.4950833,
+        "words": [
+          {
+            "confidence": 0.8842793,
+            "word": "跑",
+            "startTime": 5.5000834,
+            "endTime": 5.6650834
+          },
+          {
+            "confidence": 0.7864339,
+            "word": "一",
+            "startTime": 5.6650834,
+            "endTime": 5.7150836
+          },
+          {
+            "endTime": 5.8550835,
+            "confidence": 0.75656813,
+            "word": "次",
+            "startTime": 5.7150836
+          },
+          {
+            "word": "扛",
+            "startTime": 5.8550835,
+            "endTime": 6.0050836,
+            "confidence": 0.63570315
+          },
+          {
+            "word": "得",
+            "startTime": 6.0050836,
+            "endTime": 6.0750833,
+            "confidence": 0.64584714
+          },
+          {
+            "word": "住，",
+            "startTime": 6.0750833,
+            "endTime": 6.3250833,
+            "confidence": 0.9230582
+          },
+          {
+            "word": "天",
+            "startTime": 6.3750834,
+            "endTime": 6.5750837,
+            "confidence": 0.9670394
+          },
+          {
+            "word": "天",
+            "startTime": 6.5750837,
+            "endTime": 6.6950836,
+            "confidence": 0.74967057
+          },
+          {
+            "word": "跑，",
+            "startTime": 6.6950836,
+            "endTime": 6.9650836,
+            "confidence": 0.94107217
+          },
+          {
+            "endTime": 7.2150836,
+            "confidence": 0.8330242,
+            "word": "扛",
+            "startTime": 7.0650835
+          },
+          {
+            "word": "不",
+            "startTime": 7.2150836,
+            "endTime": 7.3250837,
+            "confidence": 0.94165367
+          },
+          {
+            "startTime": 7.3250837,
+            "endTime": 7.4950833,
+            "confidence": 0.95053375,
+            "word": "住。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

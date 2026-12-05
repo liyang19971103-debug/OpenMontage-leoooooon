@@ -1,0 +1,339 @@
+{
+  "version": "1.0",
+  "title": "CR450 完成设计定型：世界最快高铁凭什么跑到400",
+  "total_duration_seconds": 62.9,
+  "voice_performance": {
+    "performance_intent": "抖音热点科普男声：干脆、有冲劲、像懂行的朋友在讲",
+    "pacing_profile": "energetic",
+    "energy_curve": "开场提问最高→s2 给半个答案→s3 蓄力→s4 逐条推进、s4d 落定→s5/s6 放松→s7 回扣上扬",
+    "pause_policy": "破折号0.15–0.3秒，重击数字后留0.3秒",
+    "sample_section_id": "s4b",
+    "provider_notes": {
+      "numbers": "provider_text 已转汉字读法"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "label": "钩子",
+      "text": "高铁早就跑出过486，为什么你坐的，最快只有350？",
+      "start_seconds": 0,
+      "end_seconds": 4.1,
+      "delivery_cues": {
+        "pace": "fast",
+        "energy": "高，提问",
+        "emphasis_words": [
+          "486",
+          "350"
+        ],
+        "provider_text": "高铁早就跑出过四百八十六，为什么你坐的，最快只有三百五？"
+      },
+      "enhancement_cues": [
+        {
+          "type": "overlay",
+          "description": "车厢速度屏 1:1 还原『350 km/h』（Remotion），第0帧整句字幕；角标『2010 · 486.1 km/h 试验纪录』"
+        },
+        {
+          "type": "overlay",
+          "description": "第0帧列车呼啸声"
+        }
+      ],
+      "source_ref": "https://en.wikipedia.org/wiki/China_Railway_CRH380A",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s2",
+      "label": "点题·半个答案",
+      "text": "跑快一次不难，难的是天天这么跑。而它，是第一列为天天跑400造的高铁——CR450，刚刚完成设计定型。",
+      "start_seconds": 4.1,
+      "end_seconds": 12.3,
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "高→稳",
+        "emphasis_words": [
+          "天天",
+          "CR450",
+          "设计定型"
+        ],
+        "provider_text": "跑快一次不难，难的是天天这么跑。而它，是第一列为天天跑四百造的高铁——C R 四五零，刚刚完成设计定型。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "broll",
+          "description": "【官方】CR450 车头推近/行驶，角标『国铁集团 · 2026.12』"
+        },
+        {
+          "type": "stat_card",
+          "description": "『设计定型』大字落版"
+        }
+      ],
+      "source_ref": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+      "pronunciation_guides": [
+        {
+          "word": "CR450",
+          "phonetic": "C R 四五零"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "世界都卡在这",
+      "text": "不只是我们，全世界都卡在这：法国、日本，都是320。日本人甚至说，360能造，但第一批，只开320。凭什么它敢开400？",
+      "start_seconds": 12.3,
+      "end_seconds": 21.5,
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "铺垫→上扬",
+        "emphasis_words": [
+          "卡在这",
+          "只开320",
+          "凭什么"
+        ],
+        "provider_text": "不只是我们，全世界都卡在这：法国、日本，都是三百二。日本人甚至说，三百六能造，但第一批，只开三百二。凭什么它敢开四百？"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "赛道排行榜（国旗+剪影），红色天花板线压在 300 出头；日本赛道标注『360 能造 / 只开 320』"
+        },
+        {
+          "type": "animation",
+          "description": "CR450 冲破天花板到 400"
+        }
+      ],
+      "source_ref": "TGV/E5 320 公开资料; E10: https://travel.watch.impress.co.jp/docs/news/1667594.html",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s4a",
+      "label": "难点",
+      "text": "难在哪？跑到400，空气就像一堵墙——阻力大出三成，耗电猛涨。跑一次扛得住，天天跑，扛不住。",
+      "start_seconds": 21.5,
+      "end_seconds": 28.4,
+      "delivery_cues": {
+        "pace": "conversational",
+        "energy": "压低讲解",
+        "emphasis_words": [
+          "一堵墙",
+          "天天跑"
+        ],
+        "provider_text": "难在哪？跑到四百，空气就像一堵墙——阻力大出三成，耗电猛涨。跑一次扛得住，天天跑，扛不住。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "【3D】车头前空气粒子压缩成红色『气墙』"
+        }
+      ],
+      "source_ref": "推算 (400/350)^2≈1.31",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s4b",
+      "label": "招一 减阻",
+      "text": "所以第一招：让空气滑过去。车头更尖，车身矮了20厘米，连车底都包成了平的——整车阻力，降了22%。",
+      "start_seconds": 28.4,
+      "end_seconds": 36.8,
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "逐条推进",
+        "emphasis_words": [
+          "第一招",
+          "20厘米",
+          "平的",
+          "22%"
+        ],
+        "provider_text": "所以第一招：让空气滑过去。车头更尖，车身矮了二十厘米，连车底都包成了平的——整车阻力，降了百分之二十二。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "【3D】复兴号 vs CR450 侧面高度对比 -20cm"
+        },
+        {
+          "type": "animation",
+          "description": "【3D】车底挡板依次合拢，流线由乱变顺"
+        },
+        {
+          "type": "stat_card",
+          "description": "阻力 -22%"
+        }
+      ],
+      "source_ref": "https://m.thepaper.cn/newsDetail_forward_29790348 ; http://wap.china-railway.com.cn/xwzx/mtjj/kjrb/202412/t20241230_140219.html",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s4c",
+      "label": "招二 减重",
+      "text": "第二招：瘦身。碳纤维、镁合金，整车轻了一成多。",
+      "start_seconds": 36.8,
+      "end_seconds": 40.3,
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "",
+        "emphasis_words": [
+          "瘦身",
+          "一成多"
+        ],
+        "provider_text": "第二招：瘦身。碳纤维、镁合金，整车轻了一成多。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "【3D】爆炸图，面板变碳纤维纹理，秤上 -10%"
+        }
+      ],
+      "source_ref": "https://m.thepaper.cn/newsDetail_forward_29790348",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s4d",
+      "label": "招三 动力+收束",
+      "text": "第三招：换心脏。永磁电机。结果，跑得更快，反而更省电，能耗降了两成——这才是它敢天天跑400的底气。",
+      "start_seconds": 40.3,
+      "end_seconds": 48.2,
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "『反而』转折，结尾落定",
+        "emphasis_words": [
+          "换心脏",
+          "反而",
+          "底气"
+        ],
+        "provider_text": "第三招：换心脏。永磁电机。结果，跑得更快，反而更省电，能耗降了两成——这才是它敢天天跑四百的底气。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "【3D】X光透视到电机，磁体亮起；拉回整车流线加速"
+        },
+        {
+          "type": "stat_card",
+          "description": "能耗 -20%"
+        }
+      ],
+      "source_ref": "https://m.thepaper.cn/newsDetail_forward_29790348 ; https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s5",
+      "label": "对你意味着什么",
+      "text": "对你来说就是：同样坐一个小时，它比复兴号，多跑50公里。",
+      "start_seconds": 48.2,
+      "end_seconds": 52.6,
+      "delivery_cues": {
+        "pace": "conversational",
+        "energy": "轻松",
+        "emphasis_words": [
+          "一个小时",
+          "50公里"
+        ],
+        "provider_text": "对你来说就是：同样坐一个小时，它比复兴号，多跑五十公里。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "地图两条线同时出发，1小时后 CR450 多出 +50km；背景官方行驶画面"
+        }
+      ],
+      "source_ref": "推算 400-350",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s6",
+      "label": "还差三步",
+      "text": "不过，离你真正坐上它，还差三步：拿证，量产，开线。",
+      "start_seconds": 52.6,
+      "end_seconds": 56.4,
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "",
+        "emphasis_words": [
+          "三步"
+        ],
+        "provider_text": "不过，离你真正坐上它，还差三步：拿证，量产，开线。"
+      },
+      "enhancement_cues": [
+        {
+          "type": "animation",
+          "description": "四格进度条：设计定型✅→两张证→量产→开线；背景【官方】车厢/站台"
+        }
+      ],
+      "source_ref": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+      "pronunciation_guides": []
+    },
+    {
+      "id": "s7",
+      "label": "回扣钩子+互动",
+      "text": "等那一天，你车厢里的这块屏，就会跳到——400。你最想让它，先开到哪座城市？",
+      "start_seconds": 56.4,
+      "end_seconds": 62.4,
+      "delivery_cues": {
+        "pace": "conversational",
+        "energy": "上扬、邀请",
+        "emphasis_words": [
+          "400"
+        ],
+        "provider_text": "等那一天，你车厢里的这块屏，就会跳到——四百。你最想让它，先开到哪座城市？"
+      },
+      "enhancement_cues": [
+        {
+          "type": "overlay",
+          "description": "回到开头的车厢速度屏，350 跳到 400 并重击"
+        },
+        {
+          "type": "broll",
+          "description": "【官方】大远景列车驶过，互动问题字幕"
+        }
+      ],
+      "source_ref": "",
+      "pronunciation_guides": []
+    }
+  ],
+  "metadata": {
+    "revision": "v2：钩子改为『车厢屏 350 + 2010年486 信息差』提问式；全片以『为什么只有350→跑一次容易天天跑难→三招→屏幕跳到400』为一条线",
+    "hook_rationale": "按 shortform-hook-cover『新闻科普/知识类钩子』：观众亲眼见过的物件（车厢速度屏）+ 不知道的事实（486）→ 提问；第4段原理正是答案；s7 回到同一块屏收尾",
+    "anchor_sections": [
+      "s2",
+      "s7"
+    ],
+    "support_sections": [
+      "s1",
+      "s3",
+      "s4a",
+      "s4b",
+      "s4c",
+      "s4d",
+      "s5",
+      "s6"
+    ],
+    "narration_sections": [
+      "s1",
+      "s2",
+      "s3",
+      "s4a",
+      "s4b",
+      "s4c",
+      "s4d",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "required_support_assets": [
+      "官方素材（自动检索下载，待网络放开）",
+      "Remotion：车厢速度屏还原、排行榜、进度条、地图、数字",
+      "three.js 3D 原理段",
+      "TTS 旁白",
+      "生成音乐",
+      "音效：呼啸、重击"
+    ],
+    "derived_claims": [
+      "阻力大三成=(400/350)^2",
+      "多跑50公里=400-350"
+    ],
+    "fact_checks": [
+      "486.1 km/h：CRH380A，2010-12-03，京沪高铁枣庄—蚌埠段试验（新华社）",
+      "日本 E10：社长称360技术上可行，第一编成按320造，2030年度运营"
+    ]
+  }
+}

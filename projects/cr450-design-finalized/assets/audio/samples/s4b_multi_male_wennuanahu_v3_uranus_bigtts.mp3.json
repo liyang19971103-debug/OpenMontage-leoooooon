@@ -1,0 +1,297 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 15,
+    "text_length": 52,
+    "task_id": "3b47723a-b554-46e3-8112-b58072551efe",
+    "audio_duration_seconds": 8.04,
+    "sentences": [
+      {
+        "text": "所以第一招：让空气滑过去。",
+        "startTime": 0,
+        "endTime": 1.8,
+        "words": [
+          {
+            "endTime": 0.16,
+            "word": "所",
+            "startTime": 0
+          },
+          {
+            "startTime": 0.16,
+            "endTime": 0.24,
+            "word": "以"
+          },
+          {
+            "endTime": 0.36,
+            "word": "第",
+            "startTime": 0.24
+          },
+          {
+            "startTime": 0.36,
+            "endTime": 0.44,
+            "word": "一"
+          },
+          {
+            "word": "招",
+            "startTime": 0.48,
+            "endTime": 0.64
+          },
+          {
+            "word": "：",
+            "startTime": 0.64,
+            "endTime": 0.64
+          },
+          {
+            "word": "让",
+            "startTime": 0.72,
+            "endTime": 0.88
+          },
+          {
+            "word": "空",
+            "startTime": 0.92,
+            "endTime": 1.12
+          },
+          {
+            "word": "气",
+            "startTime": 1.12,
+            "endTime": 1.28
+          },
+          {
+            "word": "滑",
+            "startTime": 1.44,
+            "endTime": 1.48
+          },
+          {
+            "startTime": 1.6,
+            "endTime": 1.72,
+            "word": "过"
+          },
+          {
+            "word": "去",
+            "startTime": 1.72,
+            "endTime": 1.8
+          },
+          {
+            "word": "。",
+            "startTime": 1.8,
+            "endTime": 1.8
+          }
+        ]
+      },
+      {
+        "text": "车头更尖，车身矮了二十厘米，",
+        "startTime": 1.8800416,
+        "endTime": 4.000042,
+        "words": [
+          {
+            "word": "车",
+            "startTime": 1.8800416,
+            "endTime": 2.0800416
+          },
+          {
+            "word": "头",
+            "startTime": 2.0800416,
+            "endTime": 2.2400417
+          },
+          {
+            "word": "更",
+            "startTime": 2.2800417,
+            "endTime": 2.4400415
+          },
+          {
+            "word": "尖",
+            "startTime": 2.5200417,
+            "endTime": 2.6000416
+          },
+          {
+            "word": "，",
+            "startTime": 2.6000416,
+            "endTime": 2.6000416
+          },
+          {
+            "word": "车",
+            "startTime": 2.8400416,
+            "endTime": 3.0000415
+          },
+          {
+            "word": "身",
+            "startTime": 3.0800416,
+            "endTime": 3.1600418
+          },
+          {
+            "endTime": 3.4400415,
+            "word": "矮",
+            "startTime": 3.3200417
+          },
+          {
+            "word": "了",
+            "startTime": 3.4800415,
+            "endTime": 3.6000416
+          },
+          {
+            "endTime": 3.6800418,
+            "word": "二",
+            "startTime": 3.6000416
+          },
+          {
+            "startTime": 3.6800418,
+            "endTime": 3.8000417,
+            "word": "十"
+          },
+          {
+            "endTime": 3.9200416,
+            "word": "厘",
+            "startTime": 3.8000417
+          },
+          {
+            "word": "米",
+            "startTime": 3.9200416,
+            "endTime": 4.000042
+          },
+          {
+            "word": "，",
+            "startTime": 4.000042,
+            "endTime": 4.000042
+          }
+        ]
+      },
+      {
+        "text": "连车底都包成了平的——整车阻力，降了百分之二十二。",
+        "startTime": 4.1200833,
+        "endTime": 7.6800833,
+        "words": [
+          {
+            "endTime": 4.3200836,
+            "word": "连",
+            "startTime": 4.1200833
+          },
+          {
+            "word": "车",
+            "startTime": 4.3200836,
+            "endTime": 4.5200834
+          },
+          {
+            "word": "底",
+            "startTime": 4.5200834,
+            "endTime": 4.6800833
+          },
+          {
+            "endTime": 4.8400836,
+            "word": "都",
+            "startTime": 4.720083
+          },
+          {
+            "word": "包",
+            "startTime": 4.8400836,
+            "endTime": 5.0400834
+          },
+          {
+            "word": "成",
+            "startTime": 5.0400834,
+            "endTime": 5.1600833
+          },
+          {
+            "word": "了",
+            "startTime": 5.1600833,
+            "endTime": 5.2400837
+          },
+          {
+            "word": "平",
+            "startTime": 5.3200836,
+            "endTime": 5.4800835
+          },
+          {
+            "startTime": 5.4800835,
+            "endTime": 5.800083,
+            "word": "的"
+          },
+          {
+            "startTime": 5.800083,
+            "endTime": 5.800083,
+            "word": "—"
+          },
+          {
+            "word": "—",
+            "startTime": 5.800083,
+            "endTime": 5.800083
+          },
+          {
+            "word": "整",
+            "startTime": 5.9200835,
+            "endTime": 6.1200833
+          },
+          {
+            "word": "车",
+            "startTime": 6.1200833,
+            "endTime": 6.2800837
+          },
+          {
+            "word": "阻",
+            "startTime": 6.3200836,
+            "endTime": 6.4000835
+          },
+          {
+            "word": "力",
+            "startTime": 6.5200834,
+            "endTime": 6.6000834
+          },
+          {
+            "startTime": 6.6000834,
+            "endTime": 6.6000834,
+            "word": "，"
+          },
+          {
+            "word": "降",
+            "startTime": 6.760083,
+            "endTime": 6.9600835
+          },
+          {
+            "word": "了",
+            "startTime": 6.9600835,
+            "endTime": 7.1200833
+          },
+          {
+            "word": "百",
+            "startTime": 7.1200833,
+            "endTime": 7.2000837
+          },
+          {
+            "word": "分",
+            "startTime": 7.2000837,
+            "endTime": 7.2800837
+          },
+          {
+            "word": "之",
+            "startTime": 7.2800837,
+            "endTime": 7.3600836
+          },
+          {
+            "word": "二",
+            "startTime": 7.3600836,
+            "endTime": 7.4400835
+          },
+          {
+            "word": "十",
+            "startTime": 7.4400835,
+            "endTime": 7.5200834
+          },
+          {
+            "endTime": 7.6800833,
+            "word": "二",
+            "startTime": 7.5200834
+          },
+          {
+            "endTime": 7.6800833,
+            "word": "。",
+            "startTime": 7.6800833
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

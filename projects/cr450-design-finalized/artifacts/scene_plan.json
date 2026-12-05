@@ -1,0 +1,540 @@
+{
+  "version": "1.0",
+  "style_playbook": "custom: cr450-blueprint (atelier, see art-direction.md)",
+  "scenes": [
+    {
+      "id": "sc01",
+      "script_section_id": "s1",
+      "type": "animation",
+      "start_seconds": 0.0,
+      "end_seconds": 4.1,
+      "description": "【签名装置】车厢 LED 速度屏特写（琥珀点阵『350 km/h』），背景为虚化车厢内景。第0帧钩子大字已在屏（当拍不出字幕）。读到『486』时，信号红『486.1』从上方砸入屏幕左侧（back.out 回弹+2帧震屏），角标『2010 · 京沪高铁试验』；读到『350』时镜头缓推到 350",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "缓推 ≤4%",
+      "transition_in": "硬切（第0帧即成画）",
+      "transition_out": "硬切",
+      "overlay_notes": "钩子大字 y 560–900；冲击点 1/3",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "dolly_in",
+        "lens_mm": 85,
+        "lighting_key": "low_key",
+        "depth_of_field": "shallow",
+        "color_temperature": "mixed"
+      },
+      "shot_intent": "第0帧就有观众见过的物件+他不知道的数字",
+      "narrative_role": "build_tension",
+      "information_role": "我坐的最快350，16年前却跑过486——为什么？",
+      "hero_moment": true,
+      "required_assets": [
+        {
+          "type": "remotion_component",
+          "description": "LED 速度屏组件（自绘 5×7 点阵）",
+          "source": "generate"
+        },
+        {
+          "type": "video",
+          "description": "素材4 车厢内景，用作虚化背景",
+          "source": "provided"
+        },
+        {
+          "type": "sfx",
+          "description": "第0帧呼啸；486 砸入重击",
+          "source": "generate"
+        }
+      ],
+      "texture_keywords": [
+        "琥珀点阵",
+        "浅景深",
+        "车厢暗光"
+      ]
+    },
+    {
+      "id": "sc02",
+      "script_section_id": "s2",
+      "type": "broll",
+      "start_seconds": 4.1,
+      "end_seconds": 7.0,
+      "description": "【实拍】CR450 高速驶过，对角线构图，只有字幕",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "素材原运动",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "overlay_notes": "仅字幕；统一冷调调色",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "tracking_left",
+        "lighting_key": "natural",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "从屏幕回到真车",
+      "narrative_role": "introduce_subject",
+      "information_role": "主角：这是一列真车",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "素材2/5 行驶镜头 ≥3秒",
+          "source": "provided"
+        }
+      ]
+    },
+    {
+      "id": "sc03",
+      "script_section_id": "s2",
+      "type": "broll",
+      "start_seconds": 7.0,
+      "end_seconds": 12.3,
+      "description": "【实拍】车头正面推近，居中对称；读到『设计定型』时一枚冷白压印式印章落下（不用红色），右上角小字『国铁集团 · 2026.12』；结尾车头前方抽出一条冷白空气线，带入 sc04",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "素材原推近",
+      "transition_in": "硬切",
+      "transition_out": "特殊转场①：空气线 → sc04 横轴",
+      "overlay_notes": "印章 y≈1100，不压车头",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "dolly_in",
+        "lighting_key": "natural",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "5 秒内交付热点关键词",
+      "narrative_role": "introduce_subject",
+      "information_role": "CR450 刚完成设计定型",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "素材1/3 车头正面 ≥4秒",
+          "source": "provided"
+        },
+        {
+          "type": "sfx",
+          "description": "压印声",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "sc04",
+      "script_section_id": "s3",
+      "type": "animation",
+      "start_seconds": 12.3,
+      "end_seconds": 21.5,
+      "description": "【数据场·瑞士版式】一条横向速度轴（0–450，IBM Plex Mono 刻度）在网格上生长；法国、日本标记依次排版落在 320（24px 小国旗+剪影）；一条信号红天花板带横压在 300–350；日本标记旁注释『360 能造』被一道线划为『只开 320 · 2030』；最后 CR450 标记沿轴冲出到 400，撞碎红色天花板带（2D 碎片，参考 physics_ammo_break）",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "排版式进入（expo.out）；撞碎为全片第 2 个冲击点",
+      "transition_in": "空气线变成横轴",
+      "transition_out": "碎片化为粒子 → sc05",
+      "overlay_notes": "左对齐，留白 ≥40%",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "static",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "把『全世界都卡在这』画成一条看得见的线，再让它被撞碎",
+      "narrative_role": "comparison",
+      "information_role": "全世界卡在 300 出头，它冲破了——凭什么？",
+      "hero_moment": true,
+      "required_assets": [
+        {
+          "type": "remotion_component",
+          "description": "速度轴+天花板带+2D 碎裂",
+          "source": "generate"
+        },
+        {
+          "type": "sfx",
+          "description": "撞碎重击",
+          "source": "generate"
+        }
+      ],
+      "texture_keywords": [
+        "瑞士网格",
+        "留白",
+        "等宽数字"
+      ]
+    },
+    {
+      "id": "sc05",
+      "script_section_id": "s4a",
+      "type": "animation",
+      "start_seconds": 21.5,
+      "end_seconds": 28.4,
+      "description": "【蓝图 3D】图纸夜蓝空间，简化 CR450 车头（两级线宽轮廓）位于左三分线向右推进；前方空气粒子被压缩、变密、渐变为信号红，形成气墙；工程引线标注『阻力 ≈ +30%』；『天天跑，扛不住』时气墙将车头顶退半步",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "缓慢环绕 30°（sine.inOut）",
+      "transition_in": "粒子连续",
+      "transition_out": "硬切",
+      "overlay_notes": "标注在右上 3:4 区",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "orbital",
+        "lens_mm": 85,
+        "lighting_key": "low_key",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "让看不见的空气阻力被看见",
+      "narrative_role": "build_tension",
+      "information_role": "难点：越快，空气越像墙",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "threejs_scene",
+          "description": "CR450 车头轮廓模型+粒子气墙",
+          "source": "generate"
+        }
+      ],
+      "texture_keywords": [
+        "蓝图",
+        "粒子",
+        "两级线宽"
+      ]
+    },
+    {
+      "id": "sc06",
+      "script_section_id": "s4b",
+      "type": "animation",
+      "start_seconds": 28.4,
+      "end_seconds": 31.6,
+      "description": "【蓝图 3D·正交】车体横截面对比：钢灰复兴号截面与冷白 CR450 截面重叠，CR450 车顶下沉，尺寸线标注『-20 cm』，迎风面积阴影收缩；顶部章节标『第一招 · 让空气滑过去』",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "截面形变",
+      "transition_in": "硬切 + 章节标",
+      "transition_out": "硬切",
+      "overlay_notes": "尺寸线用工程标注样式",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "static",
+        "lens_mm": 135,
+        "lighting_key": "high_key",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "用截面直接说明『矮 20 厘米 = 迎风面更小』",
+      "narrative_role": "deliver_payload",
+      "information_role": "第一招：更矮、更尖",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "threejs_scene",
+          "description": "两车横截面轮廓",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "sc07",
+      "script_section_id": "s4b",
+      "type": "animation",
+      "start_seconds": 31.6,
+      "end_seconds": 36.8,
+      "description": "【蓝图 3D】低机位仰视车底：转向架区域挡板一块块合拢成平整车底；车底红色紊流线逐条变为平行冷白流线；镜头下潜后拉出成 3/4 整车，引线标注『整车阻力 -22%』",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "下潜→拉出（sine.inOut）",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "overlay_notes": "",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "crane_down",
+        "lens_mm": 50,
+        "lighting_key": "low_key",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "车底包覆是首次采用的减阻设计，最适合 3D",
+      "narrative_role": "deliver_payload",
+      "information_role": "连车底都包平了——阻力降 22%",
+      "hero_moment": true,
+      "required_assets": [
+        {
+          "type": "threejs_scene",
+          "description": "车底转向架+挡板+流线",
+          "source": "generate"
+        }
+      ],
+      "texture_keywords": [
+        "流线",
+        "蓝图"
+      ]
+    },
+    {
+      "id": "sc08",
+      "script_section_id": "s4c",
+      "type": "animation",
+      "start_seconds": 36.8,
+      "end_seconds": 40.3,
+      "description": "【蓝图 3D】3/4 视角车体一段沿横向分层展开（外壳/骨架/内饰），外壳层翻转显出碳纤维编织纹理，部分构件标注『镁合金』；引线标注『整车 -10%』；章节标『第二招 · 瘦身』",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "分层展开→合拢",
+      "transition_in": "硬切 + 章节标",
+      "transition_out": "硬切",
+      "overlay_notes": "",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "static",
+        "lens_mm": 85,
+        "lighting_key": "rim_lit",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "材料替换必须看得见",
+      "narrative_role": "deliver_payload",
+      "information_role": "第二招：更轻",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "threejs_scene",
+          "description": "车体分层爆炸图+碳纤维材质",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "sc09",
+      "script_section_id": "s4d",
+      "type": "animation",
+      "start_seconds": 40.3,
+      "end_seconds": 44.3,
+      "description": "【蓝图 3D】『外层退去，内部显露』：转向架外观→外壳线淡出→构图上移推进到牵引电机，永磁体一圈圈点亮（冷白，不用红）；引线标注『能耗 -20%』；章节标『第三招 · 换心脏』",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "推进（sine.inOut）",
+      "transition_in": "硬切 + 章节标",
+      "transition_out": "硬切",
+      "overlay_notes": "",
+      "shot_language": {
+        "shot_size": "extreme_close_up",
+        "camera_movement": "dolly_in",
+        "lens_mm": 135,
+        "lighting_key": "low_key",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "把『永磁电机』变成可见的心脏",
+      "narrative_role": "deliver_payload",
+      "information_role": "第三招：更省电",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "threejs_scene",
+          "description": "转向架+电机+磁体",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "sc10",
+      "script_section_id": "s4d",
+      "type": "broll",
+      "start_seconds": 44.3,
+      "end_seconds": 48.2,
+      "description": "特殊转场②：蓝图线框整车加速（变速+运动模糊），0.5 秒内溶解为同角度的【实拍】CR450 高速行驶，落在『这才是它敢天天跑 400 的底气』",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "加速→溶解",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "overlay_notes": "3D 镜头角度在素材到位后按实拍反推",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "tracking_right",
+        "lighting_key": "natural",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "从原理回到真车，兑现钩子的答案",
+      "narrative_role": "resolution",
+      "information_role": "答案：三招让它能天天跑 400",
+      "hero_moment": true,
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "素材2/3/5 与 3D 同角度行驶 ≥3秒",
+          "source": "provided"
+        }
+      ]
+    },
+    {
+      "id": "sc11",
+      "script_section_id": "s5",
+      "type": "animation",
+      "start_seconds": 48.2,
+      "end_seconds": 52.6,
+      "description": "【数据场】俯视极简地图（只有海岸线与一个起点，不标城市），两条线同时出发：钢灰（复兴号）与冷白（CR450）；1 小时后冷白线多出一截，标注『+50 km』",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "线生长（expo.out）",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "overlay_notes": "不标具体城市",
+      "shot_language": {
+        "shot_size": "extreme_wide",
+        "camera_movement": "static",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "把 400-350 翻译成能感知的距离",
+      "narrative_role": "deliver_payload",
+      "information_role": "同样一小时多跑 50 公里",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "remotion_component",
+          "description": "极简地图双线",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "sc12",
+      "script_section_id": "s6",
+      "type": "broll",
+      "start_seconds": 52.6,
+      "end_seconds": 56.4,
+      "description": "【实拍为底+数据场】站台/车厢画面压暗 40%，左对齐四格清单：设计定型 ☑（已勾）/ 型号合格证与制造许可证 / 量产 / 开线，第二格光标闪烁",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "逐项排版落位",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "overlay_notes": "清单 y 900–1250",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "static",
+        "lighting_key": "natural",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "真实时间感，不承诺日期",
+      "narrative_role": "resolution",
+      "information_role": "还差三步",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "素材4 站台/车厢 ≥4秒",
+          "source": "provided"
+        },
+        {
+          "type": "remotion_component",
+          "description": "四格清单",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "sc13",
+      "script_section_id": "s7",
+      "type": "animation",
+      "start_seconds": 56.4,
+      "end_seconds": 59.6,
+      "description": "【签名装置回归】与 sc01 完全相同的构图：LED 屏数字滚动后停在 400（第 3 个冲击点），琥珀光照亮画面",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "数字滚动后停留",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "overlay_notes": "",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "dolly_in",
+        "lens_mm": 85,
+        "lighting_key": "low_key",
+        "depth_of_field": "shallow",
+        "color_temperature": "mixed"
+      },
+      "shot_intent": "首尾呼应，答案落在观众熟悉的物件上",
+      "narrative_role": "resolution",
+      "information_role": "以后你车厢里的屏会显示 400",
+      "hero_moment": true,
+      "required_assets": [
+        {
+          "type": "sfx",
+          "description": "数字跳变重击",
+          "source": "generate"
+        }
+      ],
+      "texture_keywords": [
+        "琥珀点阵"
+      ]
+    },
+    {
+      "id": "sc14",
+      "script_section_id": "s7",
+      "type": "broll",
+      "start_seconds": 59.6,
+      "end_seconds": 62.9,
+      "description": "【实拍】大远景、低地平线，CR450 驶过；互动问题以字幕形式出现",
+      "framing": "9:16 竖屏，主体居中 3:4 安全区",
+      "movement": "素材原运动",
+      "transition_in": "硬切",
+      "transition_out": "结束",
+      "overlay_notes": "互动问题 y 1250–1450，避开右侧按钮区",
+      "shot_language": {
+        "shot_size": "extreme_wide",
+        "camera_movement": "static",
+        "lighting_key": "natural",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "给评论动作留时间",
+      "narrative_role": "call_to_action",
+      "information_role": "评论你的城市",
+      "hero_moment": false,
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "素材3 大远景 ≥3秒",
+          "source": "provided"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "art_direction": "projects/cr450-design-finalized/art-direction.md",
+    "signature_device": "车厢 LED 速度屏，仅 sc01/sc13",
+    "taste_profile": {
+      "design_read": "图纸上的速度：精确、克制、可信，只在 486 砸入、天花板撞碎、屏幕跳到 400 三个瞬间爆发",
+      "visual_variance": 5,
+      "motion_intensity": 6,
+      "information_density": 3,
+      "palette_discipline": "见 art-direction.md §4：图纸夜蓝/网格蓝/冷白/钢灰；信号红≤4 次只用于问题；LED 琥珀只用于签名装置",
+      "layout_variation": "三家族：A 官方实拍 / B 工程蓝图 3D / C 瑞士版式数据场；特殊转场仅 2 处",
+      "reference_strategy": "3D 车头轮廓以官方 CR450AF 照片为参考；车厢屏以素材4中的真实屏幕为参考",
+      "anti_patterns": [
+        "通用科技蓝发光",
+        "他国列车真实照片",
+        "每个转场都一样",
+        "字幕压在车头上"
+      ],
+      "quality_gates": [
+        "换掉标题后，这条片子仍然只能是关于 CR450 的",
+        "每个数字都能追到 script 的 source_ref"
+      ]
+    },
+    "anchor_rules": "官方实拍场（sc02/03/13/15/17）实拍为主，最多叠 1 层图形+字幕",
+    "support_rules": "支撑层只做三件事：数字、原理、进度；不做装饰性图形",
+    "overlay_density_limits": "同时最多 2 层叠加（字幕之外）",
+    "safe_zones": {
+      "canvas": "1080x1920",
+      "subtitle_band": "y 1340–1560，最多两行，每行 ≤14 字，停留 ≥1.2 秒",
+      "platform_ui_avoid": [
+        "顶部 y 0–200",
+        "底部 y 1680–1920",
+        "右侧 x 900–1080 / y 900–1600（抖音按钮）"
+      ],
+      "cover_safe": "中间 3:4 区域 y 240–1680"
+    },
+    "variant_rules": "只出 9:16 一个版本；16:9 素材统一中心裁切，裁切前检查车头是否在框内",
+    "source_footage_map": {
+      "素材1": "看看新闻 Knews 设计定型（BV1Shkaz8EAg）",
+      "素材2": "CR450 完成设计定型 86秒（BV1j9kazyED6）",
+      "素材3": "央视 CR450 样车发布",
+      "素材4": "央视新闻直播间 记者体验 CR450（车厢内景/速度屏）",
+      "素材5（可选）": "央视 试验验证"
+    },
+    "source_fallback": "若某个实拍镜头在素材里找不到干净片段：sc02/sc13 可互换素材；sc15 车厢缺失时用站台；全部缺失时向用户报告，不用 AI 冒充官方画面",
+    "sound_plan": {
+      "music": "生成：紧张推进型电子+管弦，120 BPM 左右，重拍落在 0.0 / 20.3 / 28.4 / 56.4",
+      "sfx_hits": [
+        "0.0 呼啸",
+        "~2.0 486 砸入",
+        "~10 盖章",
+        "20.3 冲破碎裂",
+        "56.4 数字跳变"
+      ],
+      "sfx_source": "当前无音效生成工具，assets 阶段再定来源"
+    },
+    "render_runtime": "remotion",
+    "composition_mode": "atelier",
+    "threejs": "@react-three/fiber 嵌入 Remotion",
+    "scene_distinctness": "见 art-direction.md §7：14 镜头主视觉互不重复；签名装置 2/14"
+  }
+}

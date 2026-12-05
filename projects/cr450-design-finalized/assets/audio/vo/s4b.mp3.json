@@ -1,0 +1,313 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 15,
+    "text_length": 52,
+    "task_id": "d01e1f38-3ebd-47e3-8b9b-b1d111f2e1d6",
+    "audio_duration_seconds": 8.21,
+    "sentences": [
+      {
+        "text": "所以第一招：让空气滑过去。",
+        "startTime": 0.055,
+        "endTime": 1.975,
+        "words": [
+          {
+            "word": "所",
+            "startTime": 0.055,
+            "endTime": 0.205,
+            "confidence": 0.8142936
+          },
+          {
+            "word": "以",
+            "startTime": 0.205,
+            "endTime": 0.265,
+            "confidence": 0.79044753
+          },
+          {
+            "word": "第",
+            "startTime": 0.265,
+            "endTime": 0.415,
+            "confidence": 0.88649154
+          },
+          {
+            "word": "一",
+            "startTime": 0.415,
+            "endTime": 0.455,
+            "confidence": 0.642106
+          },
+          {
+            "endTime": 0.485,
+            "confidence": 0.14266747,
+            "word": "招：",
+            "startTime": 0.455
+          },
+          {
+            "word": "让",
+            "startTime": 0.945,
+            "endTime": 1.095,
+            "confidence": 0.91719145
+          },
+          {
+            "word": "空",
+            "startTime": 1.095,
+            "endTime": 1.295,
+            "confidence": 0.8179336
+          },
+          {
+            "word": "气",
+            "startTime": 1.295,
+            "endTime": 1.455,
+            "confidence": 0.91254973
+          },
+          {
+            "word": "滑",
+            "startTime": 1.455,
+            "endTime": 1.695,
+            "confidence": 0.769935
+          },
+          {
+            "word": "过",
+            "startTime": 1.695,
+            "endTime": 1.795,
+            "confidence": 0.9456721
+          },
+          {
+            "word": "去。",
+            "startTime": 1.795,
+            "endTime": 1.975,
+            "confidence": 0.96178275
+          }
+        ]
+      },
+      {
+        "text": "车头更尖，车身矮了二十厘米，",
+        "startTime": 2.5350418,
+        "endTime": 4.375042,
+        "words": [
+          {
+            "confidence": 0.8258625,
+            "word": "车",
+            "startTime": 2.5350418,
+            "endTime": 2.6850417
+          },
+          {
+            "confidence": 0.9543798,
+            "word": "头",
+            "startTime": 2.6850417,
+            "endTime": 2.8250418
+          },
+          {
+            "startTime": 2.8250418,
+            "endTime": 2.9450417,
+            "confidence": 0.93154216,
+            "word": "更"
+          },
+          {
+            "confidence": 0.95879465,
+            "word": "尖，",
+            "startTime": 2.9450417,
+            "endTime": 3.2150416
+          },
+          {
+            "confidence": 0.8931767,
+            "word": "车",
+            "startTime": 3.455042,
+            "endTime": 3.6150417
+          },
+          {
+            "startTime": 3.6150417,
+            "endTime": 3.7650418,
+            "confidence": 0.6501509,
+            "word": "身"
+          },
+          {
+            "startTime": 3.7650418,
+            "endTime": 3.8350418,
+            "confidence": 0.53756815,
+            "word": "矮"
+          },
+          {
+            "word": "了",
+            "startTime": 3.8350418,
+            "endTime": 3.9250417,
+            "confidence": 0.6803196
+          },
+          {
+            "startTime": 3.9250417,
+            "endTime": 3.9950418,
+            "confidence": 0.813198,
+            "word": "二"
+          },
+          {
+            "word": "十",
+            "startTime": 3.9950418,
+            "endTime": 4.125042,
+            "confidence": 0.8777194
+          },
+          {
+            "word": "厘",
+            "startTime": 4.125042,
+            "endTime": 4.225042,
+            "confidence": 0.8396561
+          },
+          {
+            "word": "米，",
+            "startTime": 4.225042,
+            "endTime": 4.375042,
+            "confidence": 0.9274068
+          }
+        ]
+      },
+      {
+        "text": "连车底都包成了平的——整车阻力，降了百分之二十二。",
+        "startTime": 4.7400837,
+        "endTime": 8.075084,
+        "words": [
+          {
+            "startTime": 4.7400837,
+            "endTime": 4.8450837,
+            "confidence": 0.79353493,
+            "word": "连"
+          },
+          {
+            "endTime": 5.0950837,
+            "confidence": 0.8850645,
+            "word": "车",
+            "startTime": 4.8450837
+          },
+          {
+            "endTime": 5.225084,
+            "confidence": 0.90984106,
+            "word": "底",
+            "startTime": 5.0950837
+          },
+          {
+            "word": "都",
+            "startTime": 5.225084,
+            "endTime": 5.3450837,
+            "confidence": 0.94318134
+          },
+          {
+            "endTime": 5.495084,
+            "confidence": 0.95728356,
+            "word": "包",
+            "startTime": 5.3450837
+          },
+          {
+            "endTime": 5.5950837,
+            "confidence": 0.8511479,
+            "word": "成",
+            "startTime": 5.495084
+          },
+          {
+            "confidence": 0.8511874,
+            "word": "了",
+            "startTime": 5.5950837,
+            "endTime": 5.6550837
+          },
+          {
+            "word": "平",
+            "startTime": 5.6550837,
+            "endTime": 5.915084,
+            "confidence": 0.85298014
+          },
+          {
+            "confidence": 0.75871724,
+            "word": "的",
+            "startTime": 5.915084,
+            "endTime": 6.0050836
+          },
+          {
+            "word": "—",
+            "startTime": 6.0050836,
+            "endTime": 6.035084,
+            "confidence": 0.35646188
+          },
+          {
+            "word": "—",
+            "startTime": 6.0650835,
+            "endTime": 6.0950837,
+            "confidence": 0.26050726
+          },
+          {
+            "word": "整",
+            "startTime": 6.335084,
+            "endTime": 6.5050836,
+            "confidence": 0.7963126
+          },
+          {
+            "word": "车",
+            "startTime": 6.5050836,
+            "endTime": 6.6350837,
+            "confidence": 0.8945316
+          },
+          {
+            "startTime": 6.6350837,
+            "endTime": 6.8150835,
+            "confidence": 0.9392531,
+            "word": "阻"
+          },
+          {
+            "confidence": 0.98816806,
+            "word": "力，",
+            "startTime": 6.8150835,
+            "endTime": 7.035084
+          },
+          {
+            "word": "降",
+            "startTime": 7.125084,
+            "endTime": 7.3250837,
+            "confidence": 0.9158595
+          },
+          {
+            "startTime": 7.3250837,
+            "endTime": 7.3950834,
+            "confidence": 0.9448887,
+            "word": "了"
+          },
+          {
+            "word": "百",
+            "startTime": 7.3950834,
+            "endTime": 7.515084,
+            "confidence": 0.965253
+          },
+          {
+            "word": "分",
+            "startTime": 7.515084,
+            "endTime": 7.6150837,
+            "confidence": 0.9851555
+          },
+          {
+            "word": "之",
+            "startTime": 7.6150837,
+            "endTime": 7.7150836,
+            "confidence": 0.94123363
+          },
+          {
+            "startTime": 7.7150836,
+            "endTime": 7.8150835,
+            "confidence": 0.97249633,
+            "word": "二"
+          },
+          {
+            "confidence": 0.96190983,
+            "word": "十",
+            "startTime": 7.8150835,
+            "endTime": 7.955084
+          },
+          {
+            "word": "二。",
+            "startTime": 7.955084,
+            "endTime": 8.075084,
+            "confidence": 0.9567544
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
