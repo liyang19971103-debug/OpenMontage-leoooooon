@@ -35,11 +35,41 @@ def args_after_separator() -> argparse.Namespace:
     return parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
 
 
+def shader_node(tree, node_type: str):
+    """Find a default node by type; node names are translated in localized UIs."""
+    return next(node for node in tree.nodes if node.type == node_type)
+
+
+def action_fcurves(animated) -> list:
+    """Return F-curves from legacy (4.x) or layered (5.x) actions."""
+    data = animated.animation_data
+    action = data.action if data else None
+    if not action:
+        return []
+    if hasattr(action, "fcurves"):
+        return list(action.fcurves)
+    return [
+        curve
+        for layer in action.layers
+        for strip in layer.strips
+        for bag in strip.channelbags
+        for curve in bag.fcurves
+    ]
+
+
+def set_eevee_engine(scene) -> None:
+    """Eevee is ``BLENDER_EEVEE_NEXT`` in 4.2-4.5 and ``BLENDER_EEVEE`` in 5.x."""
+    try:
+        scene.render.engine = "BLENDER_EEVEE_NEXT"
+    except TypeError:
+        scene.render.engine = "BLENDER_EEVEE"
+
+
 def material(name: str, color: list[float], roughness: float = 0.7, metallic: float = 0.0, emission: float = 0.0):
     mat = bpy.data.materials.new(name)
     mat.diffuse_color = (*color[:3], color[3] if len(color) > 3 else 1.0)
     mat.use_nodes = True
-    bsdf = mat.node_tree.nodes.get("Principled BSDF")
+    bsdf = shader_node(mat.node_tree, "BSDF_PRINCIPLED")
     bsdf.inputs["Base Color"].default_value = mat.diffuse_color
     bsdf.inputs["Roughness"].default_value = roughness
     bsdf.inputs["Metallic"].default_value = metallic
@@ -317,7 +347,7 @@ def setup_camera_and_lights(spec: dict, args: argparse.Namespace):
         camera.keyframe_insert("location", frame=frame)
         target.keyframe_insert("location", frame=frame)
     for animated in (camera, target):
-        for curve in animated.animation_data.action.fcurves if animated.animation_data and animated.animation_data.action else []:
+        for curve in action_fcurves(animated):
             for point in curve.keyframe_points:
                 point.interpolation = "BEZIER"
 
@@ -341,7 +371,7 @@ def setup_camera_and_lights(spec: dict, args: argparse.Namespace):
     world = bpy.context.scene.world or bpy.data.worlds.new("World")
     bpy.context.scene.world = world
     world.use_nodes = True
-    background = world.node_tree.nodes.get("Background")
+    background = shader_node(world.node_tree, "BACKGROUND")
     background.inputs["Color"].default_value = lighting.get("world_color", [0.16, 0.24, 0.34, 1])
     background.inputs["Strength"].default_value = float(lighting.get("world_strength", 0.5))
 
@@ -376,7 +406,7 @@ def setup_title(spec: dict, args: argparse.Namespace):
 
 def setup_render(args: argparse.Namespace):
     scene = bpy.context.scene
-    scene.render.engine = "BLENDER_EEVEE_NEXT"
+    set_eevee_engine(scene)
     scene.eevee.taa_render_samples = args.samples
     scene.render.resolution_x = args.width
     scene.render.resolution_y = args.height
@@ -411,7 +441,8 @@ def build(spec: dict, args: argparse.Namespace):
     setup_render(args)
     bpy.ops.wm.save_as_mainfile(filepath=args.blend)
     Path(args.blend).with_suffix(".report.json").write_text(json.dumps({
-        "version": "1.0", "engine": "BLENDER_EEVEE_NEXT", "seed": spec.get("seed"), **report,
+        "version": "1.0", "engine": bpy.context.scene.render.engine,
+        "blender_version": bpy.app.version_string, "seed": spec.get("seed"), **report,
     }, indent=2), encoding="utf-8")
     return report
 

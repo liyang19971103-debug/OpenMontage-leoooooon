@@ -27,6 +27,7 @@ _REPO_ROOT = Path(__file__).resolve().parents[2]
 _PORTABLE_BLENDER = (
     _REPO_ROOT / ".runtime" / "blender" / "blender-4.5.10-windows-x64" / "blender.exe"
 )
+_MACOS_BLENDER = Path("/Applications/Blender.app/Contents/MacOS/Blender")
 _RUNTIME_SCRIPT = Path(__file__).resolve().parent / "templates" / "blender-world-runtime.py"
 
 
@@ -37,7 +38,9 @@ def find_blender() -> Path | None:
     if _PORTABLE_BLENDER.is_file():
         return _PORTABLE_BLENDER.resolve()
     discovered = shutil.which("blender")
-    return Path(discovered).resolve() if discovered else None
+    if discovered:
+        return Path(discovered).resolve()
+    return _MACOS_BLENDER.resolve() if _MACOS_BLENDER.is_file() else None
 
 
 def first_missing_frame(output_prefix: str | Path, start_frame: int, end_frame: int) -> int | None:
@@ -52,7 +55,7 @@ def first_missing_frame(output_prefix: str | Path, start_frame: int, end_frame: 
 
 class BlenderWorld(BaseTool):
     name = "blender_world"
-    version = "0.3.0"
+    version = "0.3.1"
     tier = ToolTier.GENERATE
     capability = "3d_world_rendering"
     provider = "blender"
@@ -62,7 +65,7 @@ class BlenderWorld(BaseTool):
     runtime = ToolRuntime.LOCAL_GPU
     dependencies: list[str] = []
     install_instructions = (
-        "Install Blender 4.5 LTS, set BLENDER_PATH, or place the portable runtime at "
+        "Install Blender 4.5 LTS or 5.x, set BLENDER_PATH, or place the portable runtime at "
         ".runtime/blender/blender-4.5.10-windows-x64/blender.exe."
     )
     agent_skills = [
@@ -143,7 +146,7 @@ class BlenderWorld(BaseTool):
                 success=ok,
                 data={"blender_path": str(blender), "version_line": next((line for line in process.stdout.splitlines() if line.startswith("OPENMONTAGE_BLENDER=")), "")},
                 error=None if ok else (process.stderr or process.stdout)[-1000:],
-                model="blender-4.5-lts",
+                model="blender",
             )
 
         if operation not in {"build", "render_still", "render_animation"}:
@@ -162,7 +165,8 @@ class BlenderWorld(BaseTool):
         spec_path.write_text(json.dumps(inputs["world_spec"], indent=2), encoding="utf-8")
 
         command = [
-            str(blender), "--background", "--python", str(_RUNTIME_SCRIPT), "--",
+            # Without --python-exit-code Blender exits 0 even when the script raises.
+            str(blender), "--background", "--python-exit-code", "1", "--python", str(_RUNTIME_SCRIPT), "--",
             "--operation", operation,
             "--spec", str(spec_path),
             "--blend", str(blend_path),
@@ -192,7 +196,7 @@ class BlenderWorld(BaseTool):
                         "start_frame": requested_start,
                         "end_frame": requested_end,
                     },
-                    model="blender-4.5-lts-eevee-next",
+                    model="blender-eevee",
                 )
             effective_start = missing
         if inputs.get("start_frame") is not None or operation == "render_animation":
@@ -213,7 +217,25 @@ class BlenderWorld(BaseTool):
         except Exception as exc:
             return ToolResult(success=False, error=f"Blender invocation failed: {exc}")
         if process.returncode != 0:
-            return ToolResult(success=False, error="Blender world build failed: " + (process.stderr or process.stdout)[-3000:])
+            log = process.stdout[-1500:] + "\n" + process.stderr[-3000:]
+            return ToolResult(success=False, error="Blender world build failed: " + log)
+        missing_output = None
+        if operation == "build":
+            if not blend_path.is_file():
+                missing_output = str(blend_path)
+        elif operation == "render_still":
+            still = Path(str(output_raw)).expanduser().resolve()
+            if not still.is_file() and not Path(f"{still}.png").is_file():
+                missing_output = str(still)
+        else:
+            frame = first_missing_frame(output_raw, effective_start, requested_end)
+            if frame is not None:
+                missing_output = f"{output_raw}{frame:04d}.png"
+        if missing_output:
+            return ToolResult(
+                success=False,
+                error=f"Blender exited cleanly but did not write {missing_output}: " + process.stdout[-1500:],
+            )
 
         artifacts = [str(spec_path), str(blend_path)]
         if output_raw:
@@ -221,8 +243,10 @@ class BlenderWorld(BaseTool):
             if output.exists():
                 artifacts.append(str(output))
         report_path = blend_path.with_suffix(".report.json")
+        version = ""
         if report_path.exists():
             artifacts.append(str(report_path))
+            version = json.loads(report_path.read_text(encoding="utf-8")).get("blender_version", "")
         return ToolResult(
             success=True,
             data={
@@ -237,5 +261,5 @@ class BlenderWorld(BaseTool):
             artifacts=artifacts,
             duration_seconds=round(time.time() - started, 2),
             seed=inputs["world_spec"].get("seed"),
-            model="blender-4.5-lts-eevee-next",
+            model=f"blender-{version}-eevee" if version else "blender-eevee",
         )

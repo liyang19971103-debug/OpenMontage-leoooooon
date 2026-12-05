@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 import jsonschema
+import pytest
 
 from tools.base_tool import ToolStatus
 from tools.graphics import atlas_3d, fal_3d
@@ -90,6 +91,35 @@ def test_blender_resume_finds_first_missing_contiguous_frame(tmp_path):
     assert first_missing_frame(prefix, 1, 5) == 3
     (tmp_path / "frame-0003.png").write_bytes(b"png")
     assert first_missing_frame(prefix, 1, 4) is None
+
+
+@pytest.mark.parametrize("operation", ["build", "render_still", "render_animation"])
+def test_blender_fails_when_clean_exit_writes_nothing(monkeypatch, tmp_path, operation):
+    commands = []
+
+    def fake_run(command, **kwargs):
+        commands.append(command)
+        return subprocess.CompletedProcess(args=command, returncode=0, stdout="", stderr="")
+
+    monkeypatch.setattr(blender_world, "find_blender", lambda: tmp_path / "blender")
+    monkeypatch.setattr(blender_world.subprocess, "run", fake_run)
+    result = BlenderWorld().execute({
+        "operation": operation, "world_spec": {}, "output_path": str(tmp_path / "frame.png"),
+        "duration_seconds": 1, "fps": 2,
+    })
+    assert not result.success
+    assert "did not write" in (result.error or "")
+    assert commands[0][commands[0].index("--python-exit-code") + 1] == "1"
+
+
+def test_blender_falls_back_to_macos_app(monkeypatch, tmp_path):
+    app = tmp_path / "Blender"
+    app.write_bytes(b"")
+    monkeypatch.delenv("BLENDER_PATH", raising=False)
+    monkeypatch.setattr(blender_world, "_PORTABLE_BLENDER", tmp_path / "missing")
+    monkeypatch.setattr(blender_world.shutil, "which", lambda name: None)
+    monkeypatch.setattr(blender_world, "_MACOS_BLENDER", app)
+    assert blender_world.find_blender() == app.resolve()
 
 
 def test_asset_manifest_accepts_generated_mesh_type():
