@@ -12,3 +12,13 @@
 | `script.md` | 定稿钩子 + 正文逐句时间轴 + 画面 + 核实记录 + 来源 |
 | `FOOTAGE_REQUEST.md` | 给本地 AI 的找素材任务、导出规格、清单格式、提交方式 |
 | `footage/` | 素材与 `manifest.md`（由本地 AI 提交） |
+
+## 风格样帧（v1，2026-12-05）
+`snapshots/style1_opening.png`、`style2_sync.png`、`style3_readouts.png`。源码：`index.tsx` / `Root.tsx` / `src/`（Remotion + @remotion/three，程序化小行星，探测器为占位模型）。
+
+渲染一张静帧（先 `cd remotion-composer && npm install`，本目录 `node_modules` 软链到那里）：
+```
+cd projects/tianwen2-sampling
+ln -sfn ../../remotion-composer/node_modules node_modules
+./node_modules/.bin/remotion still index.tsx F1Opening snapshots/x.png --frame=90 --gl=swangle
+```
