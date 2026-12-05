@@ -1,0 +1,229 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 28,
+    "text_length": 38,
+    "task_id": "87d9ac09-eed7-47cf-90f6-a44906736ac1",
+    "audio_duration_seconds": 4.75,
+    "sentences": [
+      {
+        "text": "十一月ETF流出六十二亿美元，",
+        "startTime": 0,
+        "endTime": 1.525,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.155,
+            "confidence": 0.8081611,
+            "word": "十"
+          },
+          {
+            "word": "一",
+            "startTime": 0.155,
+            "endTime": 0.185,
+            "confidence": 0.5588615
+          },
+          {
+            "word": "月",
+            "startTime": 0.185,
+            "endTime": 0.315,
+            "confidence": 0.88377476
+          },
+          {
+            "word": "ETF",
+            "startTime": 0.605,
+            "endTime": 0.635,
+            "confidence": 0.30223453
+          },
+          {
+            "startTime": 0.635,
+            "endTime": 0.735,
+            "confidence": 0.92219,
+            "word": "流"
+          },
+          {
+            "word": "出",
+            "startTime": 0.735,
+            "endTime": 0.815,
+            "confidence": 0.67027926
+          },
+          {
+            "word": "六",
+            "startTime": 0.815,
+            "endTime": 0.925,
+            "confidence": 0.9131414
+          },
+          {
+            "word": "十",
+            "startTime": 0.925,
+            "endTime": 1.035,
+            "confidence": 0.8869568
+          },
+          {
+            "endTime": 1.165,
+            "confidence": 0.95013654,
+            "word": "二",
+            "startTime": 1.035
+          },
+          {
+            "endTime": 1.285,
+            "confidence": 0.79616725,
+            "word": "亿",
+            "startTime": 1.165
+          },
+          {
+            "word": "美",
+            "startTime": 1.285,
+            "endTime": 1.375,
+            "confidence": 0.796525
+          },
+          {
+            "word": "元，",
+            "startTime": 1.375,
+            "endTime": 1.525,
+            "confidence": 0.8791848
+          }
+        ]
+      },
+      {
+        "text": "价格一跌，杠杆连环爆仓，",
+        "startTime": 1.8000417,
+        "endTime": 3.1150417,
+        "words": [
+          {
+            "word": "价",
+            "startTime": 1.8000417,
+            "endTime": 1.8750417,
+            "confidence": 0.31934884
+          },
+          {
+            "word": "格",
+            "startTime": 1.8750417,
+            "endTime": 1.9350417,
+            "confidence": 0.27018902
+          },
+          {
+            "endTime": 1.9850416,
+            "confidence": 0.7639155,
+            "word": "一",
+            "startTime": 1.9350417
+          },
+          {
+            "word": "跌，",
+            "startTime": 1.9850416,
+            "endTime": 2.1350417,
+            "confidence": 0.7975464
+          },
+          {
+            "word": "杠",
+            "startTime": 2.2950416,
+            "endTime": 2.4450417,
+            "confidence": 0.8694174
+          },
+          {
+            "startTime": 2.4450417,
+            "endTime": 2.5650415,
+            "confidence": 0.8933161,
+            "word": "杆"
+          },
+          {
+            "word": "连",
+            "startTime": 2.5650415,
+            "endTime": 2.6950417,
+            "confidence": 0.7707934
+          },
+          {
+            "confidence": 0.77960193,
+            "word": "环",
+            "startTime": 2.6950417,
+            "endTime": 2.7950416
+          },
+          {
+            "word": "爆",
+            "startTime": 2.7950416,
+            "endTime": 2.9250417,
+            "confidence": 0.8160556
+          },
+          {
+            "endTime": 3.1150417,
+            "confidence": 0.8157251,
+            "word": "仓，",
+            "startTime": 2.9250417
+          }
+        ]
+      },
+      {
+        "text": "砸出四年来最狠的两天。",
+        "startTime": 3.3800833,
+        "endTime": 4.6050835,
+        "words": [
+          {
+            "word": "砸",
+            "startTime": 3.3800833,
+            "endTime": 3.4550834,
+            "confidence": 0.40399638
+          },
+          {
+            "word": "出",
+            "startTime": 3.4550834,
+            "endTime": 3.5150833,
+            "confidence": 0.2697627
+          },
+          {
+            "word": "四",
+            "startTime": 3.5150833,
+            "endTime": 3.5950832,
+            "confidence": 0.70086026
+          },
+          {
+            "startTime": 3.5950832,
+            "endTime": 3.7250834,
+            "confidence": 0.9240768,
+            "word": "年"
+          },
+          {
+            "word": "来",
+            "startTime": 3.7250834,
+            "endTime": 3.8350832,
+            "confidence": 0.88450927
+          },
+          {
+            "startTime": 3.8350832,
+            "endTime": 4.0750833,
+            "confidence": 0.8889881,
+            "word": "最"
+          },
+          {
+            "startTime": 4.0750833,
+            "endTime": 4.2250834,
+            "confidence": 0.8434306,
+            "word": "狠"
+          },
+          {
+            "word": "的",
+            "startTime": 4.2250834,
+            "endTime": 4.3050833,
+            "confidence": 0.79085284
+          },
+          {
+            "confidence": 0.95740086,
+            "word": "两",
+            "startTime": 4.3050833,
+            "endTime": 4.425083
+          },
+          {
+            "endTime": 4.6050835,
+            "confidence": 0.96089834,
+            "word": "天。",
+            "startTime": 4.425083
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

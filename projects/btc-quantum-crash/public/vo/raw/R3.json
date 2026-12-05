@@ -1,0 +1,137 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 26,
+    "text_length": 21,
+    "task_id": "e845c057-6c4f-414d-8f8a-e397ea6eb30f",
+    "audio_duration_seconds": 2.76,
+    "sentences": [
+      {
+        "text": "开发者也承诺，明年一月底前拿出抗量子方案。",
+        "startTime": 0,
+        "endTime": 2.575,
+        "words": [
+          {
+            "word": "开",
+            "startTime": 0,
+            "endTime": 0.125,
+            "confidence": 0.6288225
+          },
+          {
+            "word": "发",
+            "startTime": 0.125,
+            "endTime": 0.205,
+            "confidence": 0.5914865
+          },
+          {
+            "word": "者",
+            "startTime": 0.205,
+            "endTime": 0.305,
+            "confidence": 0.6906506
+          },
+          {
+            "word": "也",
+            "startTime": 0.305,
+            "endTime": 0.385,
+            "confidence": 0.8403648
+          },
+          {
+            "confidence": 0.91377556,
+            "word": "承",
+            "startTime": 0.385,
+            "endTime": 0.525
+          },
+          {
+            "word": "诺，",
+            "startTime": 0.525,
+            "endTime": 0.705,
+            "confidence": 0.75827676
+          },
+          {
+            "confidence": 0.8675723,
+            "word": "明",
+            "startTime": 0.875,
+            "endTime": 0.975
+          },
+          {
+            "confidence": 0.86903405,
+            "word": "年",
+            "startTime": 0.975,
+            "endTime": 1.105
+          },
+          {
+            "endTime": 1.185,
+            "confidence": 0.8369009,
+            "word": "一",
+            "startTime": 1.105
+          },
+          {
+            "confidence": 0.9734033,
+            "word": "月",
+            "startTime": 1.185,
+            "endTime": 1.315
+          },
+          {
+            "startTime": 1.315,
+            "endTime": 1.435,
+            "confidence": 0.9360255,
+            "word": "底"
+          },
+          {
+            "startTime": 1.435,
+            "endTime": 1.635,
+            "confidence": 0.9713822,
+            "word": "前"
+          },
+          {
+            "word": "拿",
+            "startTime": 1.635,
+            "endTime": 1.775,
+            "confidence": 0.94244885
+          },
+          {
+            "word": "出",
+            "startTime": 1.775,
+            "endTime": 1.905,
+            "confidence": 0.97606874
+          },
+          {
+            "word": "抗",
+            "startTime": 1.905,
+            "endTime": 2.085,
+            "confidence": 0.8598232
+          },
+          {
+            "word": "量",
+            "startTime": 2.085,
+            "endTime": 2.235,
+            "confidence": 0.94935113
+          },
+          {
+            "startTime": 2.235,
+            "endTime": 2.335,
+            "confidence": 0.92053384,
+            "word": "子"
+          },
+          {
+            "word": "方",
+            "startTime": 2.335,
+            "endTime": 2.465,
+            "confidence": 0.9021224
+          },
+          {
+            "word": "案。",
+            "startTime": 2.465,
+            "endTime": 2.575,
+            "confidence": 0.86639994
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

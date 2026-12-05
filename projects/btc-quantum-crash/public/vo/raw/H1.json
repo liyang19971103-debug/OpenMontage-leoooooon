@@ -1,0 +1,65 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 10,
+    "text_length": 9,
+    "task_id": "f60353b5-e8a7-4ab4-8950-be68825285a5",
+    "audio_duration_seconds": 1.51,
+    "sentences": [
+      {
+        "text": "天塌了，投资客们！",
+        "startTime": 0,
+        "endTime": 1.225,
+        "words": [
+          {
+            "confidence": 0.5998339,
+            "word": "天",
+            "startTime": 0,
+            "endTime": 0.105
+          },
+          {
+            "word": "塌",
+            "startTime": 0.105,
+            "endTime": 0.255,
+            "confidence": 0.81666636
+          },
+          {
+            "endTime": 0.465,
+            "confidence": 0.90168786,
+            "word": "了，",
+            "startTime": 0.255
+          },
+          {
+            "word": "投",
+            "startTime": 0.495,
+            "endTime": 0.735,
+            "confidence": 0.9579275
+          },
+          {
+            "word": "资",
+            "startTime": 0.735,
+            "endTime": 0.885,
+            "confidence": 0.965148
+          },
+          {
+            "endTime": 1.095,
+            "confidence": 0.9549127,
+            "word": "客",
+            "startTime": 0.885
+          },
+          {
+            "confidence": 0.83253455,
+            "word": "们！",
+            "startTime": 1.095,
+            "endTime": 1.225
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

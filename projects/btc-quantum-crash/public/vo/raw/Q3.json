@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 15,
+    "task_id": "edb8a2fe-dba8-4d73-b2c0-4b8f396b661c",
+    "audio_duration_seconds": 2.54,
+    "sentences": [
+      {
+        "text": "可量子计算机，理论上能倒着解。",
+        "startTime": 0,
+        "endTime": 2.325,
+        "words": [
+          {
+            "word": "可",
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.8268436
+          },
+          {
+            "word": "量",
+            "startTime": 0.175,
+            "endTime": 0.355,
+            "confidence": 0.9451946
+          },
+          {
+            "confidence": 0.92882746,
+            "word": "子",
+            "startTime": 0.355,
+            "endTime": 0.515
+          },
+          {
+            "word": "计",
+            "startTime": 0.515,
+            "endTime": 0.605,
+            "confidence": 0.6569926
+          },
+          {
+            "word": "算",
+            "startTime": 0.605,
+            "endTime": 0.725,
+            "confidence": 0.6370742
+          },
+          {
+            "word": "机，",
+            "startTime": 0.725,
+            "endTime": 1.015,
+            "confidence": 0.90499127
+          },
+          {
+            "startTime": 1.215,
+            "endTime": 1.375,
+            "confidence": 0.8683133,
+            "word": "理"
+          },
+          {
+            "endTime": 1.535,
+            "confidence": 0.955863,
+            "word": "论",
+            "startTime": 1.375
+          },
+          {
+            "confidence": 0.9143642,
+            "word": "上",
+            "startTime": 1.535,
+            "endTime": 1.665
+          },
+          {
+            "startTime": 1.665,
+            "endTime": 1.805,
+            "confidence": 0.792324,
+            "word": "能"
+          },
+          {
+            "word": "倒",
+            "startTime": 1.805,
+            "endTime": 1.985,
+            "confidence": 0.8699315
+          },
+          {
+            "word": "着",
+            "startTime": 1.985,
+            "endTime": 2.065,
+            "confidence": 0.94952875
+          },
+          {
+            "word": "解。",
+            "startTime": 2.065,
+            "endTime": 2.325,
+            "confidence": 0.82179016
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

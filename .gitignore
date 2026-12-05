@@ -148,3 +148,9 @@ projects/subtraction/public/*.wav
 projects/subtraction/assets/
 projects/subtraction/renders/
 projects/subtraction/snapshots/
+
+# btc-quantum-crash: keep sources + render-ready public/, drop raw downloads and renders
+!projects/btc-quantum-crash/
+projects/btc-quantum-crash/assets/video/raw/*.mp4
+projects/btc-quantum-crash/renders/
+remotion-composer/.stills-btc.mjs

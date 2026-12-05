@@ -1,0 +1,113 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 16,
+    "text_length": 18,
+    "task_id": "f2050ea4-204d-48dd-aab6-5e2a9d16a88b",
+    "audio_duration_seconds": 3.17,
+    "sentences": [
+      {
+        "text": "巴菲特留下的话：看不懂的，永远别碰。",
+        "startTime": 0.055,
+        "endTime": 2.865,
+        "words": [
+          {
+            "word": "巴",
+            "startTime": 0.055,
+            "endTime": 0.195,
+            "confidence": 0.82635367
+          },
+          {
+            "endTime": 0.315,
+            "confidence": 0.87121946,
+            "word": "菲",
+            "startTime": 0.195
+          },
+          {
+            "word": "特",
+            "startTime": 0.315,
+            "endTime": 0.515,
+            "confidence": 0.9241838
+          },
+          {
+            "word": "留",
+            "startTime": 0.515,
+            "endTime": 0.635,
+            "confidence": 0.94536436
+          },
+          {
+            "word": "下",
+            "startTime": 0.635,
+            "endTime": 0.725,
+            "confidence": 0.92473084
+          },
+          {
+            "startTime": 0.725,
+            "endTime": 0.785,
+            "confidence": 0.5962627,
+            "word": "的"
+          },
+          {
+            "word": "话：",
+            "startTime": 0.785,
+            "endTime": 0.815,
+            "confidence": 0.27300444
+          },
+          {
+            "word": "看",
+            "startTime": 1.225,
+            "endTime": 1.405,
+            "confidence": 0.97506046
+          },
+          {
+            "word": "不",
+            "startTime": 1.405,
+            "endTime": 1.525,
+            "confidence": 0.8918075
+          },
+          {
+            "word": "懂",
+            "startTime": 1.525,
+            "endTime": 1.675,
+            "confidence": 0.88655883
+          },
+          {
+            "endTime": 1.895,
+            "confidence": 0.90072995,
+            "word": "的，",
+            "startTime": 1.725
+          },
+          {
+            "confidence": 0.8388579,
+            "word": "永",
+            "startTime": 2.215,
+            "endTime": 2.385
+          },
+          {
+            "endTime": 2.545,
+            "confidence": 0.96969867,
+            "word": "远",
+            "startTime": 2.385
+          },
+          {
+            "endTime": 2.685,
+            "confidence": 0.8368194,
+            "word": "别",
+            "startTime": 2.545
+          },
+          {
+            "startTime": 2.685,
+            "endTime": 2.865,
+            "confidence": 0.9019824,
+            "word": "碰。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

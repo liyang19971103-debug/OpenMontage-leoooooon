@@ -1,0 +1,71 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 10,
+    "task_id": "cf9363b6-c32d-4fdb-879e-6511ed46768a",
+    "audio_duration_seconds": 1.56,
+    "sentences": [
+      {
+        "text": "普通人，记住三件事：",
+        "startTime": 0,
+        "endTime": 1.115,
+        "words": [
+          {
+            "word": "普",
+            "startTime": 0,
+            "endTime": 0.085,
+            "confidence": 0.46111974
+          },
+          {
+            "word": "通",
+            "startTime": 0.085,
+            "endTime": 0.145,
+            "confidence": 0.31170642
+          },
+          {
+            "startTime": 0.145,
+            "endTime": 0.365,
+            "confidence": 0.8339456,
+            "word": "人，"
+          },
+          {
+            "word": "记",
+            "startTime": 0.605,
+            "endTime": 0.745,
+            "confidence": 0.91574377
+          },
+          {
+            "word": "住",
+            "startTime": 0.745,
+            "endTime": 0.865,
+            "confidence": 0.94293
+          },
+          {
+            "word": "三",
+            "startTime": 0.865,
+            "endTime": 0.985,
+            "confidence": 0.87504727
+          },
+          {
+            "word": "件",
+            "startTime": 0.985,
+            "endTime": 1.085,
+            "confidence": 0.6531251
+          },
+          {
+            "word": "事：",
+            "startTime": 1.085,
+            "endTime": 1.115,
+            "confidence": 0.18003282
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

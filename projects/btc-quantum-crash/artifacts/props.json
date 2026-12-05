@@ -1,0 +1,148 @@
+{
+ "vo": [
+  {
+   "id": "H1",
+   "file": "vo/H1.wav",
+   "start": 0.12,
+   "duration": 1.456
+  },
+  {
+   "id": "H2",
+   "file": "vo/H2.wav",
+   "start": 1.716,
+   "duration": 2.103
+  },
+  {
+   "id": "H3",
+   "file": "vo/H3.wav",
+   "start": 3.979,
+   "duration": 2.75
+  },
+  {
+   "id": "H4",
+   "file": "vo/H4.wav",
+   "start": 7.0,
+   "duration": 2.419
+  },
+  {
+   "id": "Q0",
+   "file": "vo/Q0.wav",
+   "start": 9.5,
+   "duration": 1.532
+  },
+  {
+   "id": "Q1",
+   "file": "vo/Q1.wav",
+   "start": 11.5,
+   "duration": 1.653
+  },
+  {
+   "id": "Q2",
+   "file": "vo/Q2.wav",
+   "start": 13.333,
+   "duration": 3.498
+  },
+  {
+   "id": "Q3",
+   "file": "vo/Q3.wav",
+   "start": 17.061,
+   "duration": 2.488
+  },
+  {
+   "id": "Q4",
+   "file": "vo/Q4.wav",
+   "start": 20.0,
+   "duration": 2.885
+  },
+  {
+   "id": "Q5",
+   "file": "vo/Q5.wav",
+   "start": 23.065,
+   "duration": 2.587
+  },
+  {
+   "id": "Q6",
+   "file": "vo/Q6.wav",
+   "start": 26.0,
+   "duration": 4.317
+  },
+  {
+   "id": "M1",
+   "file": "vo/M1.wav",
+   "start": 30.5,
+   "duration": 3.732
+  },
+  {
+   "id": "M2",
+   "file": "vo/M2.wav",
+   "start": 34.462,
+   "duration": 4.473
+  },
+  {
+   "id": "R1",
+   "file": "vo/R1.wav",
+   "start": 39.0,
+   "duration": 2.962
+  },
+  {
+   "id": "R2",
+   "file": "vo/R2.wav",
+   "start": 42.142,
+   "duration": 2.844
+  },
+  {
+   "id": "R3",
+   "file": "vo/R3.wav",
+   "start": 45.186,
+   "duration": 2.703
+  },
+  {
+   "id": "R4",
+   "file": "vo/R4.wav",
+   "start": 48.219,
+   "duration": 2.664
+  },
+  {
+   "id": "P0",
+   "file": "vo/P0.wav",
+   "start": 51.0,
+   "duration": 1.488
+  },
+  {
+   "id": "P1",
+   "file": "vo/P1.wav",
+   "start": 52.668,
+   "duration": 1.165
+  },
+  {
+   "id": "P2",
+   "file": "vo/P2.wav",
+   "start": 54.013,
+   "duration": 3.135
+  },
+  {
+   "id": "P3",
+   "file": "vo/P3.wav",
+   "start": 57.328,
+   "duration": 3.699
+  },
+  {
+   "id": "B1",
+   "file": "vo/B1.wav",
+   "start": 61.5,
+   "duration": 3.057
+  },
+  {
+   "id": "C1",
+   "file": "vo/C1.wav",
+   "start": 65.0,
+   "duration": 4.625
+  }
+ ],
+ "musicFile": "music.wav",
+ "musicVolume": 0.36,
+ "duckTo": 0.1,
+ "sfxVolume": 0.75,
+ "voVolume": 1.0,
+ "showCaptions": true
+}

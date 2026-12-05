@@ -1,0 +1,126 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 19,
+    "task_id": "88b65e9f-6640-4fad-90b7-24b6a9767fed",
+    "audio_duration_seconds": 3.05,
+    "sentences": [
+      {
+        "text": "量子真能偷走你的币吗？",
+        "startTime": 0.045,
+        "endTime": 1.385,
+        "words": [
+          {
+            "startTime": 0.045,
+            "endTime": 0.195,
+            "confidence": 0.93729997,
+            "word": "量"
+          },
+          {
+            "word": "子",
+            "startTime": 0.195,
+            "endTime": 0.285,
+            "confidence": 0.82696855
+          },
+          {
+            "word": "真",
+            "startTime": 0.285,
+            "endTime": 0.395,
+            "confidence": 0.84662104
+          },
+          {
+            "word": "能",
+            "startTime": 0.395,
+            "endTime": 0.515,
+            "confidence": 0.9380052
+          },
+          {
+            "word": "偷",
+            "startTime": 0.515,
+            "endTime": 0.705,
+            "confidence": 0.91942215
+          },
+          {
+            "word": "走",
+            "startTime": 0.705,
+            "endTime": 0.835,
+            "confidence": 0.92491686
+          },
+          {
+            "word": "你",
+            "startTime": 0.835,
+            "endTime": 0.915,
+            "confidence": 0.9593003
+          },
+          {
+            "word": "的",
+            "startTime": 0.915,
+            "endTime": 1.025,
+            "confidence": 0.9405709
+          },
+          {
+            "endTime": 1.235,
+            "confidence": 0.9054689,
+            "word": "币",
+            "startTime": 1.025
+          },
+          {
+            "word": "吗？",
+            "startTime": 1.235,
+            "endTime": 1.385,
+            "confidence": 0.91051376
+          }
+        ]
+      },
+      {
+        "text": "至少现在，不能。",
+        "startTime": 1.8200417,
+        "endTime": 2.8350415,
+        "words": [
+          {
+            "endTime": 1.8950417,
+            "confidence": 0.6732034,
+            "word": "至",
+            "startTime": 1.8200417
+          },
+          {
+            "endTime": 1.9550416,
+            "confidence": 0.6335566,
+            "word": "少",
+            "startTime": 1.8950417
+          },
+          {
+            "startTime": 1.9550416,
+            "endTime": 2.1450417,
+            "confidence": 0.97023904,
+            "word": "现"
+          },
+          {
+            "word": "在，",
+            "startTime": 2.1450417,
+            "endTime": 2.4250417,
+            "confidence": 0.9776161
+          },
+          {
+            "confidence": 0.9806532,
+            "word": "不",
+            "startTime": 2.5550418,
+            "endTime": 2.6550417
+          },
+          {
+            "word": "能。",
+            "startTime": 2.6550417,
+            "endTime": 2.8350415,
+            "confidence": 0.9581846
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

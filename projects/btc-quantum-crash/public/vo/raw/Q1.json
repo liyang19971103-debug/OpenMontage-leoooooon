@@ -1,0 +1,89 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 22,
+    "text_length": 13,
+    "task_id": "f1d4d1cb-14dd-4459-9301-a22c7d57bd24",
+    "audio_duration_seconds": 1.7,
+    "sentences": [
+      {
+        "text": "比特币，靠一把数学锁保护：",
+        "startTime": 0,
+        "endTime": 1.495,
+        "words": [
+          {
+            "word": "比",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.63049203
+          },
+          {
+            "word": "特",
+            "startTime": 0.115,
+            "endTime": 0.195,
+            "confidence": 0.77718395
+          },
+          {
+            "word": "币，",
+            "startTime": 0.195,
+            "endTime": 0.385,
+            "confidence": 0.934168
+          },
+          {
+            "startTime": 0.475,
+            "endTime": 0.685,
+            "confidence": 0.9172033,
+            "word": "靠"
+          },
+          {
+            "word": "一",
+            "startTime": 0.685,
+            "endTime": 0.725,
+            "confidence": 0.83160484
+          },
+          {
+            "word": "把",
+            "startTime": 0.725,
+            "endTime": 0.835,
+            "confidence": 0.8476636
+          },
+          {
+            "confidence": 0.9664535,
+            "word": "数",
+            "startTime": 0.835,
+            "endTime": 0.995
+          },
+          {
+            "word": "学",
+            "startTime": 0.995,
+            "endTime": 1.095,
+            "confidence": 0.81323093
+          },
+          {
+            "word": "锁",
+            "startTime": 1.095,
+            "endTime": 1.275,
+            "confidence": 0.89869046
+          },
+          {
+            "word": "保",
+            "startTime": 1.275,
+            "endTime": 1.465,
+            "confidence": 0.7455405
+          },
+          {
+            "confidence": 0.19104014,
+            "word": "护：",
+            "startTime": 1.465,
+            "endTime": 1.495
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

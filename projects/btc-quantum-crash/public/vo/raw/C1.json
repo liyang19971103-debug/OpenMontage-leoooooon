@@ -1,0 +1,198 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 30,
+    "text_length": 33,
+    "task_id": "d7d38dd2-6e81-4c87-9e0f-faa45786eadc",
+    "audio_duration_seconds": 4.68,
+    "sentences": [
+      {
+        "text": "你是抄底，还是跑路？",
+        "startTime": 0.055,
+        "endTime": 1.595,
+        "words": [
+          {
+            "startTime": 0.055,
+            "endTime": 0.175,
+            "confidence": 0.86453384,
+            "word": "你"
+          },
+          {
+            "endTime": 0.315,
+            "confidence": 0.92940617,
+            "word": "是",
+            "startTime": 0.175
+          },
+          {
+            "word": "抄",
+            "startTime": 0.315,
+            "endTime": 0.525,
+            "confidence": 0.9596789
+          },
+          {
+            "endTime": 0.665,
+            "confidence": 0.9163978,
+            "word": "底，",
+            "startTime": 0.525
+          },
+          {
+            "endTime": 1.095,
+            "confidence": 0.95977837,
+            "word": "还",
+            "startTime": 0.955
+          },
+          {
+            "word": "是",
+            "startTime": 1.095,
+            "endTime": 1.235,
+            "confidence": 0.9114962
+          },
+          {
+            "word": "跑",
+            "startTime": 1.235,
+            "endTime": 1.405,
+            "confidence": 0.9659702
+          },
+          {
+            "word": "路？",
+            "startTime": 1.405,
+            "endTime": 1.595,
+            "confidence": 0.971021
+          }
+        ]
+      },
+      {
+        "text": "评论区聊聊，点赞关注，下次行情第一时间告诉你。",
+        "startTime": 1.9400417,
+        "endTime": 4.4350414,
+        "words": [
+          {
+            "word": "评",
+            "startTime": 1.9400417,
+            "endTime": 2.0350416,
+            "confidence": 0.5285136
+          },
+          {
+            "word": "论",
+            "startTime": 2.0350416,
+            "endTime": 2.0950418,
+            "confidence": 0.3019682
+          },
+          {
+            "word": "区",
+            "startTime": 2.0950418,
+            "endTime": 2.1250417,
+            "confidence": 0.17438321
+          },
+          {
+            "confidence": 0.67218804,
+            "word": "聊",
+            "startTime": 2.1250417,
+            "endTime": 2.2050416
+          },
+          {
+            "startTime": 2.2050416,
+            "endTime": 2.3050418,
+            "confidence": 0.7283191,
+            "word": "聊，"
+          },
+          {
+            "word": "点",
+            "startTime": 2.4950416,
+            "endTime": 2.6550417,
+            "confidence": 0.89914674
+          },
+          {
+            "endTime": 2.8350415,
+            "confidence": 0.9521621,
+            "word": "赞",
+            "startTime": 2.6550417
+          },
+          {
+            "word": "关",
+            "startTime": 2.8350415,
+            "endTime": 2.9650416,
+            "confidence": 0.96062976
+          },
+          {
+            "word": "注，",
+            "startTime": 2.9650416,
+            "endTime": 3.1450417,
+            "confidence": 0.98227763
+          },
+          {
+            "word": "下",
+            "startTime": 3.2750416,
+            "endTime": 3.4550416,
+            "confidence": 0.95445174
+          },
+          {
+            "word": "次",
+            "startTime": 3.4550416,
+            "endTime": 3.5450416,
+            "confidence": 0.83868736
+          },
+          {
+            "word": "行",
+            "startTime": 3.5450416,
+            "endTime": 3.6550417,
+            "confidence": 0.8236271
+          },
+          {
+            "word": "情",
+            "startTime": 3.6550417,
+            "endTime": 3.7950416,
+            "confidence": 0.8083575
+          },
+          {
+            "word": "第",
+            "startTime": 3.7950416,
+            "endTime": 3.8750415,
+            "confidence": 0.7680555
+          },
+          {
+            "endTime": 3.9150417,
+            "confidence": 0.649026,
+            "word": "一",
+            "startTime": 3.8750415
+          },
+          {
+            "word": "时",
+            "startTime": 3.9150417,
+            "endTime": 4.0050416,
+            "confidence": 0.8994759
+          },
+          {
+            "word": "间",
+            "startTime": 4.0050416,
+            "endTime": 4.0850415,
+            "confidence": 0.7663096
+          },
+          {
+            "word": "告",
+            "startTime": 4.0850415,
+            "endTime": 4.225042,
+            "confidence": 0.9579627
+          },
+          {
+            "word": "诉",
+            "startTime": 4.225042,
+            "endTime": 4.305042,
+            "confidence": 0.9628125
+          },
+          {
+            "word": "你。",
+            "startTime": 4.305042,
+            "endTime": 4.4350414,
+            "confidence": 0.9428063
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

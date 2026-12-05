@@ -1,0 +1,131 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 26,
+    "text_length": 21,
+    "task_id": "ec066900-f82a-4d3f-b7a1-408c0bd411b6",
+    "audio_duration_seconds": 4.18,
+    "sentences": [
+      {
+        "text": "三，盯紧抗量子升级，那才是下轮行情的开关。",
+        "startTime": 0,
+        "endTime": 3.995,
+        "words": [
+          {
+            "endTime": 0.245,
+            "confidence": 0.8788061,
+            "word": "三，",
+            "startTime": 0
+          },
+          {
+            "endTime": 0.725,
+            "confidence": 0.91265565,
+            "word": "盯",
+            "startTime": 0.495
+          },
+          {
+            "endTime": 0.955,
+            "confidence": 0.85896784,
+            "word": "紧",
+            "startTime": 0.725
+          },
+          {
+            "word": "抗",
+            "startTime": 0.955,
+            "endTime": 1.225,
+            "confidence": 0.8317169
+          },
+          {
+            "word": "量",
+            "startTime": 1.225,
+            "endTime": 1.405,
+            "confidence": 0.9137244
+          },
+          {
+            "word": "子",
+            "startTime": 1.405,
+            "endTime": 1.495,
+            "confidence": 0.87434554
+          },
+          {
+            "word": "升",
+            "startTime": 1.495,
+            "endTime": 1.625,
+            "confidence": 0.8758091
+          },
+          {
+            "word": "级，",
+            "startTime": 1.625,
+            "endTime": 1.855,
+            "confidence": 0.9276417
+          },
+          {
+            "word": "那",
+            "startTime": 1.945,
+            "endTime": 2.225,
+            "confidence": 0.815866
+          },
+          {
+            "word": "才",
+            "startTime": 2.225,
+            "endTime": 2.425,
+            "confidence": 0.9336593
+          },
+          {
+            "startTime": 2.425,
+            "endTime": 2.625,
+            "confidence": 0.93924344,
+            "word": "是"
+          },
+          {
+            "word": "下",
+            "startTime": 2.625,
+            "endTime": 2.905,
+            "confidence": 0.9015942
+          },
+          {
+            "word": "轮",
+            "startTime": 2.905,
+            "endTime": 3.045,
+            "confidence": 0.7173439
+          },
+          {
+            "word": "行",
+            "startTime": 3.045,
+            "endTime": 3.285,
+            "confidence": 0.85349876
+          },
+          {
+            "word": "情",
+            "startTime": 3.285,
+            "endTime": 3.455,
+            "confidence": 0.9319516
+          },
+          {
+            "word": "的",
+            "startTime": 3.455,
+            "endTime": 3.545,
+            "confidence": 0.97361255
+          },
+          {
+            "word": "开",
+            "startTime": 3.545,
+            "endTime": 3.775,
+            "confidence": 0.9432642
+          },
+          {
+            "startTime": 3.775,
+            "endTime": 3.995,
+            "confidence": 0.9582847,
+            "word": "关。"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

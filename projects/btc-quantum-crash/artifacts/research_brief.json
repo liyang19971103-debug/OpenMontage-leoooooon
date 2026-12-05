@@ -1,0 +1,45 @@
+{
+ "topic": "BTC quantum panic, Dec 2–4 2026, two days after Buffett's death",
+ "sources": [
+  {
+   "claim": "Buffett died 2026-12-01 at 96 (Berkshire announcement)",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63784626/warren-buffett-dies-at-96-after-calling-bitcoin-rat-poison-squared-and-vowing-i-never-will-own-crypto"
+  },
+  {
+   "claim": "BTC near $60K on Dec 2; worst two-day slide in four years; below $49K",
+   "url": "https://cryptodaily.co.uk/2026/12/warren-buffett-dies-at-96-as-btc-his-rat-poison-squared-hovers-near-60k"
+  },
+  {
+   "claim": "Worst two-day slide in four years",
+   "url": "https://www.tokenpost.com/news/investing/68797"
+  },
+  {
+   "claim": "BTC wick to ~$41,666–41,679 (Coinbase); $3.62B liquidations in 24h",
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/"
+  },
+  {
+   "claim": "Crypto market −15.6% in 24h, liquidations $3.62B; Fear & Greed 6",
+   "url": "https://www.tokenpost.com/news/investing/68929"
+  },
+  {
+   "claim": "Quantum panic; NSA urges faster PQC migration; ETF Nov outflow $6.2B; experts: 1,200+ logical qubits needed; devs promise post-quantum BIPs by end of Jan 2027",
+   "url": "https://www.21jingji.com/article/20261204/herald/19ffec15e1f12efcf61672d5e809bf95.html"
+  },
+  {
+   "claim": "US officials: threat not immediate",
+   "url": "https://news.futunn.com/post/1006438698/quantum-panic-triggers-13-plunge-in-bitcoin-us-officials-clarify"
+  },
+  {
+   "claim": "Dec 3 spot BTC ETF net outflow $715.6M",
+   "url": "https://blockweeks.com/article/349941"
+  },
+  {
+   "claim": "Analysis: quantum is the trigger, leverage + ETF flows the driver",
+   "url": "https://www.okx.com/en-us/orbit/insight/94519392892288"
+  }
+ ],
+ "caveats": [
+  "Figures from same-day crypto media; price levels differ by venue.",
+  "Check any number against Coinglass / issuer data before publishing."
+ ]
+}

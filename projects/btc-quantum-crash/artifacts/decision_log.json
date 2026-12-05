@@ -1,0 +1,248 @@
+{
+ "decisions": [
+  {
+   "decision_id": "d-000",
+   "stage": "proposal",
+   "category": "approval_policy",
+   "subject": "Run approval policy",
+   "options_considered": [
+    {
+     "option_id": "full_run_preauthorized",
+     "label": "User pre-authorized every decision up to render",
+     "score": 1.0,
+     "reason": "User: 中间我不会做任何的决策参与，计划也由你自己出 … 直到做到需要渲染哪一步"
+    },
+    {
+     "option_id": "gate_each_stage",
+     "label": "Stop at every gate",
+     "score": 0.0,
+     "reason": "default",
+     "rejected_because": "User explicitly waived intermediate decisions"
+    }
+   ],
+   "selected": "full_run_preauthorized",
+   "reason": "Explicit full-run delegation; final render runs on the user's machine.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-001",
+   "stage": "proposal",
+   "category": "pipeline_selection",
+   "subject": "Production pipeline",
+   "options_considered": [
+    {
+     "option_id": "animation",
+     "label": "animation (motion-graphics first)",
+     "score": 0.9,
+     "reason": "Data-heavy news explainer, best told with kinetic type + diagrams"
+    },
+    {
+     "option_id": "documentary-montage",
+     "label": "documentary-montage",
+     "score": 0.3,
+     "reason": "",
+     "rejected_because": "Stock footage alone cannot explain one-way functions or leverage"
+    }
+   ],
+   "selected": "animation",
+   "reason": "Motion design carries the logic chain; real footage used only as textured backgrounds.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-002",
+   "stage": "proposal",
+   "category": "render_runtime_selection",
+   "subject": "Composition runtime",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "Remotion (React, frame-exact)",
+     "score": 0.9,
+     "reason": "Frame-exact word sync; canvas particles; user's local render path is proven"
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "HyperFrames (HTML/GSAP)",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "Comparable, but no local render history; GSAP adds nothing this piece needs"
+    },
+    {
+     "option_id": "threejs_webgl",
+     "label": "Three.js / WebGL",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "Headless WebGL on laptops is slow/fragile; the 3D coin is done as a Canvas2D projected point cloud instead"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "FFmpeg stills",
+     "score": 0.0,
+     "reason": "",
+     "rejected_because": "No micro-animation"
+    }
+   ],
+   "selected": "remotion",
+   "reason": "Deterministic, renders identically on the user's Mac with render.py.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-003",
+   "stage": "proposal",
+   "category": "composition_mode",
+   "subject": "Authoring mode",
+   "options_considered": [
+    {
+     "option_id": "atelier",
+     "label": "Atelier (hand-authored)",
+     "score": 0.95,
+     "reason": "Very high aesthetic bar; no PPT look"
+    },
+    {
+     "option_id": "templated",
+     "label": "Stock cut.type scenes",
+     "score": 0.1,
+     "reason": "",
+     "rejected_because": "Looks like slides"
+    }
+   ],
+   "selected": "atelier",
+   "reason": "Bespoke scenes; 素材库 references listed in art-direction.md.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-004",
+   "stage": "proposal",
+   "category": "voice_selection",
+   "subject": "Narration TTS provider",
+   "options_considered": [
+    {
+     "option_id": "dayi",
+     "label": "Doubao 3.0 · 大壹 multi_male_dayi_v3_uranus_bigtts",
+     "score": 0.9,
+     "reason": "The archetypal punchy Douyin knowledge/finance narrator; authoritative and fast"
+    },
+    {
+     "option_id": "ruyayichen",
+     "label": "Doubao 3.0 · 儒雅逸辰",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "Too gentle for a crash story"
+    },
+    {
+     "option_id": "wennuanahu",
+     "label": "Doubao 3.0 · 温暖阿虎",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "Warm/slow"
+    },
+    {
+     "option_id": "vv",
+     "label": "Doubao 3.0 · vv (female)",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "Used in the previous Buffett tribute; a new voice keeps the channel fresh and suits urgency"
+    }
+   ],
+   "selected": "dayi",
+   "reason": "Urgent, credible, short-video native. Speech rate +10…+30 per line, ≤×1.12 time-stretch on 5 lines.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-005",
+   "stage": "proposal",
+   "category": "music_source",
+   "subject": "Music",
+   "options_considered": [
+    {
+     "option_id": "synth_120",
+     "label": "Code-synthesized 120 BPM dark trap in F minor (numpy)",
+     "score": 0.8,
+     "reason": "Grid identical to picture; drop on 爆仓; no licensing"
+    },
+    {
+     "option_id": "pixabay_music",
+     "label": "Pixabay music",
+     "score": 0.3,
+     "reason": "",
+     "rejected_because": "No API for music; cannot beat-lock a downloaded track to word timestamps without the file grid"
+    },
+    {
+     "option_id": "ai_music",
+     "label": "AI music generation",
+     "score": 0.0,
+     "reason": "",
+     "rejected_because": "No music provider configured"
+    }
+   ],
+   "selected": "synth_120",
+   "reason": "Every slam/cut sits on the music grid; swap-ready via props.musicFile (keep 120 BPM).",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "assets",
+   "category": "image_provider",
+   "subject": "Generated stills",
+   "options_considered": [
+    {
+     "option_id": "seedream_v5",
+     "label": "fal.ai Seedream v5 Pro",
+     "score": 0.9,
+     "reason": "User-configured; one shared style suffix (black void, red/cyan rim light) keeps both stills in the film's grade"
+    },
+    {
+     "option_id": "none",
+     "label": "No generated stills",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "Quantum computer and tribute beats need a photographic anchor"
+    }
+   ],
+   "selected": "seedream_v5",
+   "reason": "2 prompts × 2 variants; picked quantum_1 and tribute_2.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "assets",
+   "category": "stock_footage",
+   "subject": "Free footage",
+   "options_considered": [
+    {
+     "option_id": "pixabay",
+     "label": "Pixabay videos #338956 (sell-off chart), #321537 (quantum chip, vertical), #387110 (qubit network)",
+     "score": 0.85,
+     "reason": "Free licence; graded to the palette, used as textured backgrounds"
+    }
+   ],
+   "selected": "pixabay",
+   "reason": "Free-first, per brief.",
+   "user_approved": true
+  },
+  {
+   "decision_id": "d-008",
+   "stage": "script",
+   "category": "fact_framing",
+   "subject": "Headline numbers",
+   "options_considered": [
+    {
+     "option_id": "conservative",
+     "label": "两天砸穿五万 · 最深一度跌超25% · 36亿美元强平 · 恐慌指数6 · 11月ETF流出62亿 · 1000+逻辑量子比特 · 2027.01底前方案",
+     "score": 0.9,
+     "reason": "Each figure appears in ≥1 report; −25%+ = ~$60K (Dec 2) to the reported ~$41.7K intraday low"
+    },
+    {
+     "option_id": "aggressive",
+     "label": "Quote −33.8% / exact wick prices",
+     "score": 0.2,
+     "reason": "",
+     "rejected_because": "Single-source or conflicting figures"
+    }
+   ],
+   "selected": "conservative",
+   "reason": "Hook stays dramatic while every number is defensible.",
+   "user_approved": true
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "assets": [
+  {
+   "path": "public/vo/*.wav",
+   "tool": "doubao_tts",
+   "model": "doubao-seed-tts-3.0",
+   "voice": "multi_male_dayi_v3_uranus_bigtts"
+  },
+  {
+   "path": "public/music.wav",
+   "tool": "music/synth_music.py",
+   "note": "120 BPM, deterministic seed 20261204"
+  },
+  {
+   "path": "public/sfx.wav",
+   "tool": "music/synth_music.py"
+  },
+  {
+   "path": "public/media/quantum.jpg",
+   "tool": "seedream_image",
+   "model": "seedream v5 pro",
+   "source": "assets/images/quantum_1.png"
+  },
+  {
+   "path": "public/media/tribute.jpg",
+   "tool": "seedream_image",
+   "model": "seedream v5 pro",
+   "source": "assets/images/tribute_2.png"
+  },
+  {
+   "path": "public/media/selloff.mp4",
+   "source": "https://pixabay.com/videos/id-338956/",
+   "licence": "Pixabay Content License"
+  },
+  {
+   "path": "public/media/chip.mp4",
+   "source": "https://pixabay.com/videos/id-321537/",
+   "licence": "Pixabay Content License"
+  },
+  {
+   "path": "public/media/qubits.mp4",
+   "source": "https://pixabay.com/videos/id-387110/",
+   "licence": "Pixabay Content License"
+  },
+  {
+   "path": "public/fonts/*.woff2",
+   "source": "Noto Sans SC, Smiley Sans 得意黑, JetBrains Mono",
+   "licence": "SIL OFL 1.1"
+  }
+ ]
+}
