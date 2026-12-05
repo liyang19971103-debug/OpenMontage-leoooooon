@@ -36,7 +36,6 @@ projects/*
 !projects/subtraction/
 !projects/yuanfen/
 !projects/human-ai-desire/
-!projects/night-is-mine/
 projects/*/renders/*.mp4
 projects/*/renders/*.mov
 projects/*/renders/*.webm
@@ -150,7 +149,18 @@ projects/subtraction/assets/
 projects/subtraction/renders/
 projects/subtraction/snapshots/
 
+# plato-cave
+!projects/plato-cave/
+projects/plato-cave/public/*.wav
+projects/plato-cave/assets/
+projects/plato-cave/renders/
+projects/plato-cave/share/
+projects/plato-cave/share_review/
+!projects/zhongcan-shenyi/
+projects/zhongcan-shenyi/assets/
+projects/zhongcan-shenyi/renders/
 # night-is-mine: commit mix.mp3, plates (jpg) and VO wavs; regenerable heavy files stay out
+!projects/night-is-mine/
 projects/night-is-mine/public/mix.wav
 projects/night-is-mine/public/stems/
 projects/night-is-mine/assets/
