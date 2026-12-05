@@ -1,0 +1,85 @@
+[
+ {
+  "category": "approval_policy",
+  "subject": "Full-run pre-authorization",
+  "choice": "User pre-authorized the whole run up to render; no mid-run gates",
+  "reason": "用户原话：中间我不会做任何的决策参与，计划也由你自己出……直到做到需要渲染哪一步"
+ },
+ {
+  "category": "render_runtime_selection",
+  "subject": "Composition runtime",
+  "choice": "remotion",
+  "options_considered": [
+   {
+    "option": "remotion",
+    "chosen": true
+   },
+   {
+    "option": "hyperframes",
+    "rejected_because": "Beat-clock atelier workflow, font gating and local render path are proven in Remotion in this repo; user renders locally"
+   },
+   {
+    "option": "ffmpeg",
+    "rejected_because": "Would turn a motion-graphics piece into a slideshow"
+   }
+  ]
+ },
+ {
+  "category": "composition_mode",
+  "subject": "Authoring mode",
+  "choice": "atelier",
+  "reason": "Hero short for a trending topic; must not look like PPT"
+ },
+ {
+  "category": "format",
+  "subject": "Canvas",
+  "choice": "1080x1920 vertical, 30 fps, 72 s",
+  "reason": "User asked for vertical (written as 1920×1080 → interpreted as portrait 1080×1920)"
+ },
+ {
+  "category": "music_selection",
+  "subject": "Score",
+  "choice": "fal-ai/elevenlabs/music candidate A (120 BPM)",
+  "options_considered": [
+   {
+    "option": "candidate A",
+    "chosen": true
+   },
+   {
+    "option": "candidate B",
+    "rejected_because": "1.5 s silence at the head breaks the frame-0 hook"
+   },
+   {
+    "option": "procedural synth",
+    "rejected_because": "Celebratory guochao needs real instrument timbres"
+   }
+  ],
+  "cost_usd": 3.2
+ },
+ {
+  "category": "provider_selection",
+  "subject": "Image generation",
+  "choice": "Seedream v5 pro via fal (seedream_image)",
+  "reason": "User configured it; one shared look suffix across 21 stills",
+  "cost_usd": 2.84
+ },
+ {
+  "category": "provider_selection",
+  "subject": "Stock footage",
+  "choice": "Pixabay videos (free, Pixabay Content License)",
+  "reason": "Free first: knife work, wok fire, wonton folding, calligraphy, Chinatown lanterns, gold particles"
+ },
+ {
+  "category": "provider_selection",
+  "subject": "Sound effects",
+  "choice": "fal-ai/elevenlabs/sound-effects/v2",
+  "reason": "10 short one-shots placed on beats",
+  "cost_usd": 0.5
+ },
+ {
+  "category": "voice_selection",
+  "subject": "Narration",
+  "choice": "none — subtitle-led",
+  "reason": "User: 可以不要旁白"
+ }
+]
