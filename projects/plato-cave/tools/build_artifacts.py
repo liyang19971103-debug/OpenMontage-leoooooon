@@ -28,12 +28,12 @@ SCENES = [
     ("cave", "洞穴", "cave", "absurd", "洞穴寓言 · 柏拉图《理想国》卷七 → 一批从未见过真实世界的囚犯，被关在洞穴里，→ 锁链砸下 → 他们只能朝前看。→ 反打：身后燃着一堆火，有人举着东西走过 → 火光把影子，投在他们面前的墙上。→ 于是，他们以为—— → 大字：影子，就是世界的全部真实。", "animation", "establish_context", "火光岩壁 + 囚犯背影 + 影子游行", "r3f:shader-fire · atlas:particle-systems · atlas:perlin-noise"),
     ("mirror", "墙＝屏幕", "absurd", "brk", "听起来很荒谬？→ 可如果，把墙换成屏幕——（火光变冷蓝，墙收成手机屏）→ 屏幕＝你的墙 / 火＝算法 / 影子＝别人剪辑过的人生 / 锁链＝舒适圈 → 大字：我们，就是洞里的人。", "animation", "build_tension", "岩壁变屏幕、影子变信息流", "atlas:volumetric-light"),
     ("escape", "挣脱", "brk", "white", "直到有一天，有个人挣脱了——（锁链碎裂）→ 他转过头，第一次看见了火，→ 光刺得他眼睛生疼。→ 可他还是，爬向了洞口——", "animation", "transition", "锁链碎裂 → 过曝的火 → 向上的竖井与光束", "atlas:volumetric-light · atlas:halation"),
-    ("outside", "洞外", "white", "back", "大字：真相，第一眼总是刺眼的。→ 洞外（构图偏右）：真实的树、人、狗、鹿、陶罐、飞鸟，每样都在地面投下完整的影子 → 原来，墙上的一切，都只是真东西的影子。", "animation", "deliver_payload", "纸白日光 + 真实/影子并置", "atlas:halation"),
+    ("outside", "洞外", "white", "back", "大字：真相，第一眼总是刺眼的。→ 洞外（构图偏右）：人、狗、树、鹿从左到右互不重叠，飞鸟在天上，每样都在地面投下完整的影子 → 原来，墙上的一切，都只是真东西的影子。", "animation", "deliver_payload", "纸白日光 + 真实/影子并置", "atlas:halation"),
     ("return", "回到洞里", "back", "socr", "他跑回洞里，想叫醒所有人——→ 大家却笑他：「你疯了吧。」→ 他却坚持：外面的世界，才是真实的。（金色光晕）→ 他的笃定引来所有人的排斥（异类 / 闭嘴 / 滚出去）——最终，他们杀了他。", "animation", "emotional_beat", "金色轮廓的人 vs 嘲笑与逼近的影子", "atlas:silhouette-animation"),
     ("socrates", "苏格拉底", "socr", "what", "苏格拉底 · 公元前 399 年 · 雅典 · 以“败坏青年、不敬城邦之神”被判处死刑 → 柏拉图的老师，就是这样死的。", "text_card", "emotional_beat", "纯黑 + 一粒下落的火星", "自写"),
     ("awaken", "觉醒", "what", "meta", "所以，觉醒到底是什么？→ 大字：不是看到更多，而是开始怀疑，你看到的。→ 三个追问（投影装置复现）：你焦虑的那条线 / 你羡慕的生活 / 你信的答案——是谁？→ 大字：你不必走出洞穴，只需要，先转过头。", "animation", "deliver_payload", "投影装置 ×3 → 囚犯转头", "threejs:webgl_shadowmap_pointlight"),
     ("meta", "此刻的你", "meta", "cta", "近静音。手机里是那面洞穴墙，屏幕光照着你的背影：此刻，你也正盯着一面墙。→ 身后升起暖光：要不要，转过头看看？", "animation", "resolution", "手机 = 墙；观众 = 囚犯", "atlas:volumetric-light"),
-    ("cta", "互动钩子", "cta", None, "一行字：点赞关注，带你看点不一样的。", "animation", "call_to_action", "三个影子图标", "atlas:silhouette-animation"),
+    ("cta", "互动钩子", "cta", None, "两行大字配跳动图标：❤ 点赞 / ＋ 关注，第三行：带你了解更多思想实验。旁白同句。", "animation", "call_to_action", "三个影子图标", "atlas:silhouette-animation"),
 ]
 
 script = {"version": "1.0", "title": "洞穴 · 你看到的世界，是真的吗？", "total_duration_seconds": TOTAL,
