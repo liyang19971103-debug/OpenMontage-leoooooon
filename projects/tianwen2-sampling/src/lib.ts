@@ -16,6 +16,12 @@ export const ramp = (t: number, a: number, b: number, from = 0, to = 1, ease = E
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 export const lerp3 = (a: number[], b: number[], t: number) => a.map((v, i) => lerp(v, b[i], t)) as [number, number, number];
 
+export const cueStart = (prefix: string) => {
+  const c = T.cues.find((q) => q.text.replace(/[{}]/g, "").startsWith(prefix));
+  if (!c) throw new Error("cue " + prefix);
+  return c.start;
+};
+
 // Scene boundaries (seconds) — every cut sits on a narration beat.
 export const SC = {
   S1: [0, M.r1],
@@ -27,8 +33,9 @@ export const SC = {
   S6: [M.remote, M.last30],
   S7: [M.last30, 32.6],
   S8: [32.6, M.why],
-  S9a: [M.why, M.moon],
-  S9b: [M.moon, M.home],
+  S9a: [M.why, cueStart("因为科学家怀疑")],
+  S9b: [cueStart("因为科学家怀疑"), M.follow],
+  S9c: [M.follow, M.home],
   S10a: [M.home, M.final],
   S10b: [M.final, T.total],
 } as const;

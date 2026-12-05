@@ -15,7 +15,7 @@ const ROCK: [number, number, number] = [3, 1, 0];
 export const F3Readouts: React.FC = () => {
   ensureFonts("没重力、狂转、遥控不了，它怎么抠下的土？几乎零重力不到半小时转一圈地面来不及遥控逃逸速度估算自转周期信号往返天问二号小行星采样");
   const f = useCurrentFrame();
-  const geo = useMemo(() => buildRock({ kind: "elongated", seed: 5, radius: 12, detail: 128, craters: 6, boulders: 140, albedo: [0.13, 0.122, 0.112] }), []);
+  const geo = useMemo(() => buildRock({ kind: "elongated", seed: 5, radius: 12, detail: 128, craters: 6, boulders: 140, albedo: [0.125, 0.122, 0.118] }), []);
   const mat = useMemo(() => new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 }), []);
   const a1 = project(cam, [ROCK[0] - 2, ROCK[1] + 9, 8]);
   const a2 = project(cam, [ROCK[0] + 8, ROCK[1] + 8, 8]);
