@@ -20,7 +20,7 @@ SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(".")
 
 def charset():
     text = ""
-    for p in list(PROJ.glob("scenes/*.ts*")) + list(PROJ.glob("lib/*.tsx")) + [PROJ / "Composition.tsx", PROJ / "timeline.json"]:
+    for p in list(PROJ.glob("scenes/*.ts*")) + list(PROJ.glob("lib/*.tsx")) + list(PROJ.glob("covers/src/*.tsx")) + [PROJ / "Composition.tsx", PROJ / "timeline.json"]:
         if p.exists():
             text += p.read_text(encoding="utf-8")
     chars = set(text) | set(chr(c) for c in range(0x20, 0x7F)) | set("，。；：、？！“”‘’—…·《》（）＋−×％￥$€↓↑→←✕✓₿∞≈")
