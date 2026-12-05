@@ -46,6 +46,8 @@ renderer and `render_runtime="ffmpeg"` solely as the image-sequence/audio packag
 
 For hero/reference-driven work, `quality_tier="production"` is mandatory. Install licensed catalogs with `threejs_asset_catalog`, generate unique meshes with Atlas/fal when useful, assemble and render in Blender, and reject the asset gate if dominant primitives, flat untextured ground, low regional object density, or obvious repetition remain. `blockout` exists only for layout/camera approval.
 
+When the brief calls for **bespoke 3D hero props, darkroom/shadow projection, volumetric lighting, physical metaphors, or beat-synced `.glb` assets** (rather than an outdoor terrain world) and live **Blender MCP** (`blender` server) is connected, prefer the interactive 4-stage visual feedback workflow in `.agents/skills/blender-remotion-beat-3d/SKILL.md` (with Poly Haven PBR assets and `look` QA) instead of forcing the headless `blender_world` terrain template.
+
 ### 1. Prioritize Source Selects
 
 Start with:

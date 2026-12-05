@@ -63,11 +63,13 @@ when both were available is a CRITICAL reviewer finding.
 | Website → video, UI-driven composition | **hyperframes** | `.agents/skills/website-to-video/SKILL.md` (renamed from website-to-hyperframes in 0.7) |
 | Registry block needed (data-chart, grain-overlay, shader transitions, etc.) | **hyperframes** | `.agents/skills/hyperframes-registry/SKILL.md` |
 | Editable browser-native 3D terrain/world and free-viewpoint fly-through | **hyperframes** | `skills/creative/3d-world-generation.md` + `.agents/skills/threejs-world-generation/SKILL.md` |
-| Reference-grade 3D world film rendered in Blender | **ffmpeg packaging of Blender frames** | `skills/creative/3d-world-generation.md` + `.agents/skills/3d-asset-generation/SKILL.md` |
+| Bespoke 3D hero object, darkroom shadow projection, volumetric/physics shot, or beat-synced `.glb` via live Blender MCP | **remotion (`@remotion/three` or RGBA overlay)** + live **Blender MCP** | `.agents/skills/blender-remotion-beat-3d/SKILL.md` + `.agents/skills/beat-clock-atelier/SKILL.md` |
+| Reference-grade 3D outdoor terrain world film rendered headless in Blender | **ffmpeg packaging of Blender frames** | `skills/creative/3d-world-generation.md` + `.agents/skills/3d-asset-generation/SKILL.md` |
 | Beat-synced music video (audio drives scene timing) | **hyperframes** | `.agents/skills/music-to-video/SKILL.md` — uses `hyperframes beats` to detect drops, lays out frames on the beat grid |
 | Porting an existing Remotion composition to HyperFrames | **hyperframes** | `.agents/skills/remotion-to-hyperframes/SKILL.md` — migration guidance, ONLY for explicit port requests |
 | BGM / SFX / image / icon resolution (any pipeline, any runtime) | n/a | `.agents/skills/media-use/SKILL.md` — `resolve` verb against project cache + global cache + HeyGen catalog |
 | Short design-led motion graphic (lower-third, stat reveal, logo sting, headline) | **hyperframes** | `.agents/skills/motion-graphics/SKILL.md` |
+| Commercial MG template, Brand Kit remake, or `Motion.md`-driven shot cadence | **hyperframes** (or **remotion** if word-level captions/React stack required) | `skills/core/openmotion.md` + `.agents/skills/openmotion-templates/SKILL.md` (query `openmotion_studio` `search_templates`) |
 | Pure concat / trim of source clips, no composition needed | **ffmpeg** | `skills/core/ffmpeg.md` |
 | Selected runtime is unavailable | **escalate** — do not substitute silently | `AGENT_GUIDE.md` → Escalate Blockers |
 
@@ -97,11 +99,13 @@ decision matrix and the list of features that stay Remotion-only in Phase 1.
 | HyperFrames composition — animation knowledge (rules, blueprints, transitions, runtime adapters) | HyperFrames + GSAP default | `.agents/skills/hyperframes-animation` (consolidated motion skill) + `.agents/skills/gsap-core`, `.agents/skills/gsap-timeline` |
 | HyperFrames composition structure (data-* timing, tracks, sub-compositions) | HyperFrames | `.agents/skills/hyperframes-core` |
 | Explicit Three.js world (terrain, regions, landmarks, camera path) | HyperFrames + `threejs_world` | `.agents/skills/threejs-world-generation` |
-| Detailed Blender world film (generated/catalog meshes, PBR, camera path) | Blender + FFmpeg packaging | `.agents/skills/3d-asset-generation` |
+| Bespoke 3D hero props, darkroom optics/shadows, physics fracture, or `.glb` synced to `beatmap.ts` | Live Blender MCP + Remotion (`@remotion/three` / RGBA) | `.agents/skills/blender-remotion-beat-3d` |
+| Detailed Blender outdoor world film (generated/catalog meshes, PBR, camera path) | Blender (`blender_world`) + FFmpeg packaging | `.agents/skills/3d-asset-generation` |
 | HyperFrames creative direction (palette, type, narration, beat planning) | HyperFrames | `.agents/skills/hyperframes-creative` |
 | HyperFrames audio/media (TTS, BGM, SFX, transcription, captions, bg-removal) | HyperFrames | `.agents/skills/hyperframes-media` |
 | HyperFrames composition CLI work (lint/validate/inspect/snapshot/benchmark/render/lambda) | HyperFrames CLI 0.7+ | `.agents/skills/hyperframes-cli` |
 | HyperFrames registry block install (`hyperframes add ...`) | HyperFrames registry | `.agents/skills/hyperframes-registry` |
+| Full-film code aesthetic (`opuscar:<slug>` from atlas 3rd tab) | HyperFrames (preferred) or Remotion Atelier | `skills/creative/opuscar-code-film.md` + `.agents/skills/lemo-opuscar/SKILL.md` (not a separate runtime; audio/subtitles stay in OpenMontage) |
 
 ## The "keep it simple" bias
 

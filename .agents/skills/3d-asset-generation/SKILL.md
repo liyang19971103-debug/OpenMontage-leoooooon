@@ -17,7 +17,8 @@ this skill owns how unique and repeated meshes enter the world with provenance.
 | Unique object described in words | `atlas_3d` | `tripo-h3.1/text-to-3d` | Direct textured/PBR GLB with seeds and face limit |
 | Object matching a concept image | `fal_3d` | Hunyuan 3D v3.1 Rapid image-to-3D | Better silhouette/style conditioning from one image |
 | Several objects extracted from one regional composition | `fal_3d` | SAM 3D Objects | Individual and combined GLBs plus placement metadata |
-| Terrain, composition, lighting, camera, final frames | `blender_world` | Blender 4.5 LTS or 5.x / Eevee | Scene-level control; generated-asset APIs are not world renderers |
+| Bespoke hero props, darkroom/shadow projection, studio lighting, Poly Haven PBR, visual QA (`look`), `.glb` / RGBA export | `blender` MCP (`blender-remotion-beat-3d`) | Live Blender 5.x + MCP | Real-time 4-stage visual feedback loop; preferred for atelier & beat-synced shorts |
+| Automated outdoor terrain, large-scale scatter, headless world sequence | `blender_world` | Blender 4.5 LTS or 5.x / Eevee | Deterministic JSON-driven outdoor world template |
 
 Never ask a text-to-3D model to generate a whole cinematic world in one mesh.
 Generate hero objects, use licensed catalogs for high-volume scatter, and assemble

@@ -428,15 +428,27 @@ See `remotion-composer/SCENE_TYPES.md` for the authoritative list and their cut 
 
 These stock scene-types are the **templated** path — fast and reliable, but they are why videos look alike. For **hero work, prefer atelier mode** (hand-authored composition) over this catalog; read those types as a *mechanics codex*, not a menu to assemble. See "Composition Authoring Mode" above and `skills/meta/bespoke-composition.md`.
 
-### Local Motion & Visual Reference Library (`local/素材库(motion)/`)
+### Local Motion & Visual Reference Libraries (Tri-Library Rule)
 
-When proposing visual treatments, selecting scene styles, or authoring **Atelier** compositions, **prioritize checking `local/素材库(motion)/`** before falling back to the stock `cut.type` templates or inventing visuals from scratch:
+OpenMontage maintains **three complementary local motion libraries** under `local/`. Check them in order of granularity during `proposal`, `scene_plan`, and `edit` before inventing motion from scratch:
 
-- **`local/素材库(motion)/data/cards.js`** — searchable index of 1,842 visual styles & motion techniques (LetzAI Atlas styles, MotionGit templates, Three.js, React Three Fiber, Codrops, and Shadertoy). Every entry carries a **`url`** field pointing to its official demo or upstream source (e.g., GitHub repo for Codrops, Shadertoy shader page, pmndrs R3F example, Three.js example).
-- **`local/素材库(motion)/assets/threejs-source/`** — 621 official Three.js source examples (`.html.txt`) cached locally.
-- **`local/素材库(motion)/animations/` & `assets/atlas/`** — local Canvas animation demos and visual style references.
+1. **Macro Commercial & Editorial Motion Templates (`local/openmotion-templates/`)** — localized from `nexu-io/openmotion` (Apache-2.0), indexed in `local/openmotion-templates/index.json` (**287 `Motion.md` templates** with 286 editable HTML/CSS/JS demos + **104 style recipes**):
+   - **Use for:** Whole-video beat tables, commercial MG pacing, product launch / SaaS UI motion structure, Brand Kit adaptation, and reference-to-motion remakes.
+   - **Trigger keywords:** `Motion.md`, `openmotion`, `商业动效模板`, `品牌套版`, `Brand Kit`, `MG模板`, `产品宣发套版`, `参考视频复刻动效`.
+   - **How to use:** Query via the `openmotion_studio` tool (`search_templates` / `get_template` / `apply_brand_kit` / `export_motion_md`) and read `skills/core/openmotion.md` + `.agents/skills/openmotion-templates/SKILL.md`.
+   - **Control-plane boundary:** OpenMontage remains the sole orchestrator, asset generator, and render controller. Never invoke upstream OpenMotion media APIs or bypass OpenMontage checkpoints.
 
-**Reuse first — do not reinvent the wheel:** Once a matching card is found, prefer adapting its **actual source code** into a deterministic Remotion (`useCurrentFrame()` / `frame / fps`) or HyperFrames scene rather than rewriting it from scratch by guesswork. If the source isn't cached locally (e.g., Codrops, Shadertoy, React Three Fiber, MotionGit), **follow the card's `url` field to fetch/read the real upstream source code** first, then port and customize it.
+2. **Micro Visual Craft & Shader Atlas (`local/素材库(motion)/data/cards.js`)** — searchable index of 1,842 visual styles & motion techniques, including 621 locally cached official Three.js source examples (`assets/threejs-source/`), LetzAI Atlas styles, MotionGit templates, React Three Fiber, Codrops, and Shadertoy:
+   - **Use for:** Single-shot visual spectacle, Three.js 3D scenes, Shadertoy fluids/particles, Codrops interactions, and single-frame artistic color/texture styles.
+   - **Trigger keywords:** `素材库`, `Three.js源码`, `Shader`, `Codrops`, `视觉图鉴`, `粒子特效`, `3D沙盘`.
+
+3. **Full-Film Code Aesthetics (`local/素材库(motion)/data/opuscar-cards.js` + `local/lemo-opuscar/`)** — 98 curated film-grade code aesthetics from `lemomo-ai/lemo-opuscar` (browsable in the atlas's 3rd tab **「代码短片」**), each with a strict `STYLE.md` invariant spec and runnable `demo/` Canvas/WebGL/SVG code:
+   - **Use for:** Cohesive full-film code aesthetics (printmaking, halftone dossier, watercolor, blueprint, CRT terminal, isometric diorama, etc.) in Atelier mode without AI image-gen drift.
+   - **Trigger keywords:** `opuscar:`, `代码短片`, `lemo-opuscar`, `整片代码风格`, `网点档案`, `水彩代码短片`.
+   - **How to use:** Search `local/素材库(motion)/data/opuscar-cards.js` first (never load all 98 styles), pick 1 card, and route through `skills/creative/opuscar-code-film.md` + `.agents/skills/lemo-opuscar/SKILL.md`.
+   - **Control-plane boundary:** Pipeline-exempt style family (runs on `animation` / `animated-explainer` / `hybrid` in Atelier mode via HyperFrames or Remotion). Never invoke Lemo-Opuscar's bundled TTS, audio mixer, or standalone `build.sh` in place of OpenMontage's pipeline.
+
+- **Reuse first — do not reinvent the wheel:** Once a matching card or HTML demo is found, prefer adapting its **actual source code** into a deterministic Remotion (`useCurrentFrame()` / `frame / fps`) or HyperFrames scene rather than rewriting it from scratch by guesswork. If a `素材库(motion)` source isn't cached locally, follow the card's `url` field to read the upstream source first.
 
 **When Remotion is NOT available** and `render_runtime="remotion"` was NOT locked, `video_compose` may use FFmpeg Ken Burns motion on still images. This still works but produces less engaging visuals. Mention this tradeoff in the proposal. When `render_runtime="remotion"` IS locked and Remotion is unavailable, that's a blocker — escalate, don't silently swap.
 
@@ -495,7 +507,7 @@ Key capability families to look for in the output:
 - **3d_world_generation** — Local semantic terrain, procedural biome scattering, explicit landmarks, diagnostic passes, and deterministic HyperFrames/Three.js camera fly-throughs. Route through `threejs_world` and read `skills/creative/3d-world-generation.md` plus `.agents/skills/threejs-world-generation/SKILL.md`.
 - **3d_asset_acquisition** — Rights-safe GLTF/GLB catalogs for production-tier Three.js worlds. Route through `threejs_asset_catalog`; never substitute blockout primitives for a requested detailed or reference-grade environment.
 - **3d_asset_generation** — Unique textured/PBR meshes from text or concept images. Route text-described hero assets through `atlas_3d`, image-conditioned assets and regional object extraction through `fal_3d`, and read `.agents/skills/3d-asset-generation/SKILL.md`. Announce provider/model/unit cost before every first paid call and sample before batching.
-- **3d_world_rendering** — Production assembly, terrain, lighting, materials, camera, and image-sequence rendering in Blender. Route through `blender_world`; use Three.js for interactive/blockout review, not as a substitute for Blender when reference-grade scene density is requested.
+- **3d_world_rendering** — Two Blender paths depending on the brief: (1) **Live Blender MCP (preferred for atelier / hero shots / darkroom lighting / shadow projection / physical metaphors / beat-synced `.glb` → `@remotion/three`)** — use the connected `blender` MCP server with 4-stage visual QA (`look`) and Poly Haven PBR assets; read `.agents/skills/blender-remotion-beat-3d/SKILL.md` (plus `.agents/skills/beat-clock-atelier/SKILL.md` when music-synced). (2) **Headless `blender_world`** — JSON-driven outdoor terrain, scatter, and long fly-through sequences. Use Three.js for interactive/blockout review, not as a substitute for Blender when reference-grade optics or scene density is requested.
 - **enhancement** — Upscale, background removal, face enhance, color grading.
 
 Each tool in the registry declares `best_for`, `install_instructions`, `runtime` (LOCAL, API, LOCAL_GPU, HYBRID), and `status`. Read these fields — do not assume tool strengths from memory.
@@ -659,6 +671,7 @@ Tool rules:
 | `minimalist-diagram` | Technical deep-dives, architecture |
 | `anime-ghibli` | Narrative animations, nature-themed stories, emotional storytelling, fantasy visuals |
 | `ink-sketch` (Ink Theater) | Hand-drawn ink-on-white doodle animation; a character that draws itself, walks, dances; contraption explainers. **Style id, not a YAML playbook** — there is no `styles/ink-sketch.yaml`; route through `skills/creative/ink-theater.md` |
+| `opuscar:<slug>` (Opuscar Code-Film) | 98 full-film code aesthetics (printmaking, watercolor, halftone dossier, blueprint, CRT, diorama, etc.) in `local/素材库(motion)/data/opuscar-cards.js`. **Style family, not a YAML playbook or separate pipeline** — runs on `animation` / `animated-explainer` / `hybrid` in Atelier mode; route through `skills/creative/opuscar-code-film.md` + `.agents/skills/lemo-opuscar/SKILL.md` |
 
 The YAML playbooks are the files in `styles/`; `list_playbooks()` in `styles/playbook_loader.py` is the authoritative list.
 
@@ -701,7 +714,7 @@ The `.agents/skills/` directory is large. When you're not coming in through a to
 
 | Category | Skills |
 |---|---|
-| **Composition runtime** | `remotion`, `remotion-best-practices`, `synthetic-screen-recording` (fake terminal/UI demos via Remotion TerminalScene), `threejs-world-generation` (semantic terrain and free-viewpoint HyperFrames worlds) |
+| **Composition runtime** | `remotion`, `remotion-best-practices`, `beat-clock-atelier` (procedural music + `beatmap.ts` single-clock atelier shorts), `blender-remotion-beat-3d` (Blender MCP → `.glb` → `@remotion/three` + `beatmap.ts` hybrid 3D workflow), `remotion-three-explainer-craft` (Remotion + `@remotion/three` WebGL pitfalls), `openmotion-templates` (287 localized `Motion.md` templates, HTML demos, 104 style recipes, Brand Kit rules), `synthetic-screen-recording` (fake terminal/UI demos via Remotion TerminalScene), `threejs-world-generation` (semantic terrain and free-viewpoint HyperFrames worlds) |
 | **Animation knowledge (generic)** | `gsap-core`, `gsap-timeline`, `gsap-plugins` (SplitText / MorphSVG / DrawSVG / MotionPath / Flip / CustomEase), `gsap-utils`, `gsap-react`, `gsap-performance`, `gsap-scrolltrigger`, `gsap-frameworks`, `framer-motion` (Disney 12 principles), `lottie-bodymovin` (Lottie export) |
 | **Character animation** | `character-rigging`, `svg-character-animation`, `pose-library-design`, `canvas-procedural-animation`, `character-animation-qa` |
 | **Image generation** | `bfl-api`, `flux-best-practices` |
