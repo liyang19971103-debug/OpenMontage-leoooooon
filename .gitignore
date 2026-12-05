@@ -36,6 +36,7 @@ projects/*
 !projects/subtraction/
 !projects/yuanfen/
 !projects/human-ai-desire/
+!projects/tianwen2-sampling/
 projects/*/renders/*.mp4
 projects/*/renders/*.mov
 projects/*/renders/*.webm
