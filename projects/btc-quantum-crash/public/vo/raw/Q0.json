@@ -1,0 +1,90 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 18,
+    "text_length": 13,
+    "task_id": "081c60d7-ef38-4156-b9a0-0a47289c1475",
+    "audio_duration_seconds": 1.58,
+    "sentences": [
+      {
+        "text": "发生了什么？",
+        "startTime": 0,
+        "endTime": 0.455,
+        "words": [
+          {
+            "endTime": 0.075,
+            "confidence": 0.77318513,
+            "word": "发",
+            "startTime": 0
+          },
+          {
+            "word": "生",
+            "startTime": 0.075,
+            "endTime": 0.155,
+            "confidence": 0.6301186
+          },
+          {
+            "word": "了",
+            "startTime": 0.155,
+            "endTime": 0.215,
+            "confidence": 0.6012691
+          },
+          {
+            "word": "什",
+            "startTime": 0.215,
+            "endTime": 0.295,
+            "confidence": 0.9363208
+          },
+          {
+            "word": "么？",
+            "startTime": 0.295,
+            "endTime": 0.455,
+            "confidence": 0.96397924
+          }
+        ]
+      },
+      {
+        "text": "两个字：量子。",
+        "startTime": 0.7800417,
+        "endTime": 1.3850417,
+        "words": [
+          {
+            "word": "两",
+            "startTime": 0.7800417,
+            "endTime": 0.8550417,
+            "confidence": 0.27818012
+          },
+          {
+            "word": "个",
+            "startTime": 0.8550417,
+            "endTime": 0.9150417,
+            "confidence": 0.2829994
+          },
+          {
+            "startTime": 0.9150417,
+            "endTime": 0.9450417,
+            "confidence": 0.42744705,
+            "word": "字："
+          },
+          {
+            "confidence": 0.73098886,
+            "word": "量",
+            "startTime": 1.1250417,
+            "endTime": 1.2350417
+          },
+          {
+            "word": "子。",
+            "startTime": 1.2350417,
+            "endTime": 1.3850417,
+            "confidence": 0.7651815
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

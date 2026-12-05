@@ -1,0 +1,119 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 26,
+    "text_length": 20,
+    "task_id": "d81c3ebc-0918-4d7e-8aad-6169387b9ba5",
+    "audio_duration_seconds": 3.22,
+    "sentences": [
+      {
+        "text": "二，只用闲钱，别恐慌割肉，也别梭哈抄底；",
+        "startTime": 0,
+        "endTime": 2.945,
+        "words": [
+          {
+            "confidence": 0.4668685,
+            "word": "二，",
+            "startTime": 0,
+            "endTime": 0.045
+          },
+          {
+            "confidence": 0.9036268,
+            "word": "只",
+            "startTime": 0.625,
+            "endTime": 0.755
+          },
+          {
+            "confidence": 0.7540877,
+            "word": "用",
+            "startTime": 0.755,
+            "endTime": 0.855
+          },
+          {
+            "confidence": 0.79968345,
+            "word": "闲",
+            "startTime": 0.855,
+            "endTime": 0.985
+          },
+          {
+            "word": "钱，",
+            "startTime": 0.985,
+            "endTime": 1.225,
+            "confidence": 0.91114813
+          },
+          {
+            "word": "别",
+            "startTime": 1.315,
+            "endTime": 1.455,
+            "confidence": 0.9714696
+          },
+          {
+            "word": "恐",
+            "startTime": 1.455,
+            "endTime": 1.625,
+            "confidence": 0.95220417
+          },
+          {
+            "confidence": 0.658259,
+            "word": "慌",
+            "startTime": 1.625,
+            "endTime": 1.735
+          },
+          {
+            "word": "割",
+            "startTime": 1.735,
+            "endTime": 1.845,
+            "confidence": 0.8902822
+          },
+          {
+            "word": "肉，",
+            "startTime": 1.845,
+            "endTime": 2.025,
+            "confidence": 0.8964732
+          },
+          {
+            "startTime": 2.135,
+            "endTime": 2.255,
+            "confidence": 0.9338015,
+            "word": "也"
+          },
+          {
+            "startTime": 2.255,
+            "endTime": 2.375,
+            "confidence": 0.8609473,
+            "word": "别"
+          },
+          {
+            "word": "梭",
+            "startTime": 2.375,
+            "endTime": 2.535,
+            "confidence": 0.7479378
+          },
+          {
+            "word": "哈",
+            "startTime": 2.535,
+            "endTime": 2.625,
+            "confidence": 0.66539574
+          },
+          {
+            "word": "抄",
+            "startTime": 2.625,
+            "endTime": 2.765,
+            "confidence": 0.86978185
+          },
+          {
+            "word": "底；",
+            "startTime": 2.765,
+            "endTime": 2.945,
+            "confidence": 0.76735497
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

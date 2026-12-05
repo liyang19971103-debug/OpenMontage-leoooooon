@@ -1,0 +1,131 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 24,
+    "text_length": 20,
+    "task_id": "f715be29-07b5-4bd8-9b2a-b070cde7906d",
+    "audio_duration_seconds": 2.47,
+    "sentences": [
+      {
+        "text": "三十六亿美元杠杆被强平，恐慌指数跌到六。",
+        "startTime": 0.085,
+        "endTime": 2.415,
+        "words": [
+          {
+            "word": "三",
+            "startTime": 0.085,
+            "endTime": 0.165,
+            "confidence": 0.43300232
+          },
+          {
+            "confidence": 0.7023659,
+            "word": "十",
+            "startTime": 0.165,
+            "endTime": 0.255
+          },
+          {
+            "word": "六",
+            "startTime": 0.255,
+            "endTime": 0.355,
+            "confidence": 0.72478604
+          },
+          {
+            "word": "亿",
+            "startTime": 0.355,
+            "endTime": 0.485,
+            "confidence": 0.86497813
+          },
+          {
+            "confidence": 0.85947335,
+            "word": "美",
+            "startTime": 0.485,
+            "endTime": 0.585
+          },
+          {
+            "endTime": 0.675,
+            "confidence": 0.6670503,
+            "word": "元",
+            "startTime": 0.585
+          },
+          {
+            "word": "杠",
+            "startTime": 0.675,
+            "endTime": 0.815,
+            "confidence": 0.87185663
+          },
+          {
+            "word": "杆",
+            "startTime": 0.815,
+            "endTime": 0.915,
+            "confidence": 0.71157825
+          },
+          {
+            "startTime": 0.915,
+            "endTime": 1.005,
+            "confidence": 0.7797298,
+            "word": "被"
+          },
+          {
+            "word": "强",
+            "startTime": 1.005,
+            "endTime": 1.135,
+            "confidence": 0.8372498
+          },
+          {
+            "confidence": 0.86304307,
+            "word": "平，",
+            "startTime": 1.135,
+            "endTime": 1.345
+          },
+          {
+            "word": "恐",
+            "startTime": 1.455,
+            "endTime": 1.595,
+            "confidence": 0.9166097
+          },
+          {
+            "word": "慌",
+            "startTime": 1.595,
+            "endTime": 1.725,
+            "confidence": 0.83202815
+          },
+          {
+            "word": "指",
+            "startTime": 1.725,
+            "endTime": 1.805,
+            "confidence": 0.8404354
+          },
+          {
+            "word": "数",
+            "startTime": 1.805,
+            "endTime": 1.915,
+            "confidence": 0.8374211
+          },
+          {
+            "word": "跌",
+            "startTime": 1.915,
+            "endTime": 2.015,
+            "confidence": 0.83905494
+          },
+          {
+            "word": "到",
+            "startTime": 2.015,
+            "endTime": 2.145,
+            "confidence": 0.90230054
+          },
+          {
+            "word": "六。",
+            "startTime": 2.145,
+            "endTime": 2.415,
+            "confidence": 0.8863765
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

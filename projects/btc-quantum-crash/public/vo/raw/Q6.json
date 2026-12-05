@@ -1,0 +1,179 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 28,
+    "text_length": 29,
+    "task_id": "fd559a71-7729-45a9-919b-9275d8dc209b",
+    "audio_duration_seconds": 4.75,
+    "sentences": [
+      {
+        "text": "更吓人的是，中本聪时代约一百七十万枚老币，公钥就挂在链上。",
+        "startTime": 0.045,
+        "endTime": 4.555,
+        "words": [
+          {
+            "word": "更",
+            "startTime": 0.045,
+            "endTime": 0.135,
+            "confidence": 0.7323048
+          },
+          {
+            "word": "吓",
+            "startTime": 0.135,
+            "endTime": 0.275,
+            "confidence": 0.9022024
+          },
+          {
+            "endTime": 0.365,
+            "confidence": 0.92105573,
+            "word": "人",
+            "startTime": 0.275
+          },
+          {
+            "confidence": 0.90523714,
+            "word": "的",
+            "startTime": 0.365,
+            "endTime": 0.425
+          },
+          {
+            "confidence": 0.9683438,
+            "word": "是，",
+            "startTime": 0.425,
+            "endTime": 0.645
+          },
+          {
+            "word": "中",
+            "startTime": 0.935,
+            "endTime": 1.065,
+            "confidence": 0.9462385
+          },
+          {
+            "word": "本",
+            "startTime": 1.065,
+            "endTime": 1.205,
+            "confidence": 0.95014024
+          },
+          {
+            "word": "聪",
+            "startTime": 1.205,
+            "endTime": 1.325,
+            "confidence": 0.8901536
+          },
+          {
+            "confidence": 0.97927684,
+            "word": "时",
+            "startTime": 1.325,
+            "endTime": 1.465
+          },
+          {
+            "startTime": 1.465,
+            "endTime": 1.615,
+            "confidence": 0.9384141,
+            "word": "代"
+          },
+          {
+            "startTime": 1.615,
+            "endTime": 1.735,
+            "confidence": 0.694086,
+            "word": "约"
+          },
+          {
+            "endTime": 1.815,
+            "confidence": 0.92659104,
+            "word": "一",
+            "startTime": 1.735
+          },
+          {
+            "confidence": 0.97142905,
+            "word": "百",
+            "startTime": 1.815,
+            "endTime": 1.955
+          },
+          {
+            "word": "七",
+            "startTime": 1.955,
+            "endTime": 2.135,
+            "confidence": 0.9514717
+          },
+          {
+            "endTime": 2.285,
+            "confidence": 0.8179465,
+            "word": "十",
+            "startTime": 2.135
+          },
+          {
+            "word": "万",
+            "startTime": 2.285,
+            "endTime": 2.365,
+            "confidence": 0.73383343
+          },
+          {
+            "startTime": 2.365,
+            "endTime": 2.525,
+            "confidence": 0.9690879,
+            "word": "枚"
+          },
+          {
+            "word": "老",
+            "startTime": 2.525,
+            "endTime": 2.675,
+            "confidence": 0.9675371
+          },
+          {
+            "word": "币，",
+            "startTime": 2.675,
+            "endTime": 2.875,
+            "confidence": 0.96282214
+          },
+          {
+            "startTime": 3.285,
+            "endTime": 3.465,
+            "confidence": 0.9669992,
+            "word": "公"
+          },
+          {
+            "word": "钥",
+            "startTime": 3.465,
+            "endTime": 3.655,
+            "confidence": 0.96762186
+          },
+          {
+            "word": "就",
+            "startTime": 3.685,
+            "endTime": 3.845,
+            "confidence": 0.9388618
+          },
+          {
+            "word": "挂",
+            "startTime": 3.845,
+            "endTime": 4.045,
+            "confidence": 0.87227863
+          },
+          {
+            "endTime": 4.175,
+            "confidence": 0.96640164,
+            "word": "在",
+            "startTime": 4.045
+          },
+          {
+            "confidence": 0.9216052,
+            "word": "链",
+            "startTime": 4.175,
+            "endTime": 4.335
+          },
+          {
+            "confidence": 0.9851471,
+            "word": "上。",
+            "startTime": 4.335,
+            "endTime": 4.555
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

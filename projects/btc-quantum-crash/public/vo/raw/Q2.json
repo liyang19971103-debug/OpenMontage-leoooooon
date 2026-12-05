@@ -1,0 +1,173 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 26,
+    "text_length": 28,
+    "task_id": "f036ab84-2a81-4556-b827-101e7d08d7a0",
+    "audio_duration_seconds": 3.58,
+    "sentences": [
+      {
+        "text": "私钥推公钥很容易，倒过来，普通电脑算到宇宙毁灭也解不开。",
+        "startTime": 0,
+        "endTime": 3.385,
+        "words": [
+          {
+            "word": "私",
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.75390184
+          },
+          {
+            "startTime": 0.175,
+            "endTime": 0.315,
+            "confidence": 0.9342484,
+            "word": "钥"
+          },
+          {
+            "word": "推",
+            "startTime": 0.315,
+            "endTime": 0.465,
+            "confidence": 0.97093755
+          },
+          {
+            "word": "公",
+            "startTime": 0.465,
+            "endTime": 0.595,
+            "confidence": 0.882705
+          },
+          {
+            "word": "钥",
+            "startTime": 0.595,
+            "endTime": 0.685,
+            "confidence": 0.88850266
+          },
+          {
+            "startTime": 0.685,
+            "endTime": 0.795,
+            "confidence": 0.89803135,
+            "word": "很"
+          },
+          {
+            "word": "容",
+            "startTime": 0.795,
+            "endTime": 0.955,
+            "confidence": 0.93307525
+          },
+          {
+            "word": "易，",
+            "startTime": 0.955,
+            "endTime": 1.045,
+            "confidence": 0.8895053
+          },
+          {
+            "word": "倒",
+            "startTime": 1.425,
+            "endTime": 1.595,
+            "confidence": 0.89376044
+          },
+          {
+            "endTime": 1.695,
+            "confidence": 0.9611015,
+            "word": "过",
+            "startTime": 1.595
+          },
+          {
+            "confidence": 0.9641592,
+            "word": "来，",
+            "startTime": 1.695,
+            "endTime": 1.865
+          },
+          {
+            "confidence": 0.924444,
+            "word": "普",
+            "startTime": 2.025,
+            "endTime": 2.155
+          },
+          {
+            "word": "通",
+            "startTime": 2.155,
+            "endTime": 2.265,
+            "confidence": 0.94967407
+          },
+          {
+            "word": "电",
+            "startTime": 2.265,
+            "endTime": 2.355,
+            "confidence": 0.8679
+          },
+          {
+            "word": "脑",
+            "startTime": 2.355,
+            "endTime": 2.475,
+            "confidence": 0.8939163
+          },
+          {
+            "word": "算",
+            "startTime": 2.475,
+            "endTime": 2.585,
+            "confidence": 0.65337366
+          },
+          {
+            "startTime": 2.585,
+            "endTime": 2.655,
+            "confidence": 0.792725,
+            "word": "到"
+          },
+          {
+            "startTime": 2.655,
+            "endTime": 2.715,
+            "confidence": 0.72781277,
+            "word": "宇"
+          },
+          {
+            "word": "宙",
+            "startTime": 2.715,
+            "endTime": 2.805,
+            "confidence": 0.5773846
+          },
+          {
+            "word": "毁",
+            "startTime": 2.805,
+            "endTime": 2.925,
+            "confidence": 0.85928494
+          },
+          {
+            "word": "灭",
+            "startTime": 2.925,
+            "endTime": 3.025,
+            "confidence": 0.60250163
+          },
+          {
+            "word": "也",
+            "startTime": 3.025,
+            "endTime": 3.095,
+            "confidence": 0.7325916
+          },
+          {
+            "endTime": 3.175,
+            "confidence": 0.8326412,
+            "word": "解",
+            "startTime": 3.095
+          },
+          {
+            "startTime": 3.175,
+            "endTime": 3.235,
+            "confidence": 0.7688789,
+            "word": "不"
+          },
+          {
+            "confidence": 0.8954905,
+            "word": "开。",
+            "startTime": 3.235,
+            "endTime": 3.385
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

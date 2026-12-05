@@ -1,0 +1,131 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 26,
+    "text_length": 20,
+    "task_id": "8bcf8303-5475-4a53-9e55-12881050227c",
+    "audio_duration_seconds": 2.93,
+    "sentences": [
+      {
+        "text": "这周，美国国安局催促尽快换上抗量子密码，",
+        "startTime": 0,
+        "endTime": 2.725,
+        "words": [
+          {
+            "word": "这",
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.9312749
+          },
+          {
+            "word": "周，",
+            "startTime": 0.175,
+            "endTime": 0.375,
+            "confidence": 0.90197146
+          },
+          {
+            "word": "美",
+            "startTime": 0.535,
+            "endTime": 0.705,
+            "confidence": 0.9681674
+          },
+          {
+            "word": "国",
+            "startTime": 0.705,
+            "endTime": 0.835,
+            "confidence": 0.9595846
+          },
+          {
+            "word": "国",
+            "startTime": 0.835,
+            "endTime": 0.985,
+            "confidence": 0.7185277
+          },
+          {
+            "word": "安",
+            "startTime": 0.985,
+            "endTime": 1.015,
+            "confidence": 0.40894228
+          },
+          {
+            "startTime": 1.015,
+            "endTime": 1.185,
+            "confidence": 0.8069015,
+            "word": "局"
+          },
+          {
+            "word": "催",
+            "startTime": 1.185,
+            "endTime": 1.365,
+            "confidence": 0.78670967
+          },
+          {
+            "word": "促",
+            "startTime": 1.365,
+            "endTime": 1.505,
+            "confidence": 0.80502063
+          },
+          {
+            "word": "尽",
+            "startTime": 1.505,
+            "endTime": 1.645,
+            "confidence": 0.95545
+          },
+          {
+            "word": "快",
+            "startTime": 1.645,
+            "endTime": 1.785,
+            "confidence": 0.929815
+          },
+          {
+            "confidence": 0.9417794,
+            "word": "换",
+            "startTime": 1.785,
+            "endTime": 1.945
+          },
+          {
+            "word": "上",
+            "startTime": 1.945,
+            "endTime": 2.045,
+            "confidence": 0.91053283
+          },
+          {
+            "confidence": 0.9201015,
+            "word": "抗",
+            "startTime": 2.045,
+            "endTime": 2.235
+          },
+          {
+            "word": "量",
+            "startTime": 2.235,
+            "endTime": 2.375,
+            "confidence": 0.9616617
+          },
+          {
+            "word": "子",
+            "startTime": 2.375,
+            "endTime": 2.455,
+            "confidence": 0.8978171
+          },
+          {
+            "startTime": 2.455,
+            "endTime": 2.575,
+            "confidence": 0.87991315,
+            "word": "密"
+          },
+          {
+            "confidence": 0.9474156,
+            "word": "码，",
+            "startTime": 2.575,
+            "endTime": 2.725
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

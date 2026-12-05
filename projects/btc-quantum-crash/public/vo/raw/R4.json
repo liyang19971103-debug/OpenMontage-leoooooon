@@ -1,0 +1,101 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 14,
+    "text_length": 15,
+    "task_id": "81d2c07e-182f-4757-8b83-cffee7d0ce86",
+    "audio_duration_seconds": 2.88,
+    "sentences": [
+      {
+        "text": "所以这次崩的不是密码，是信心。",
+        "startTime": 0,
+        "endTime": 2.675,
+        "words": [
+          {
+            "endTime": 0.135,
+            "confidence": 0.7789216,
+            "word": "所",
+            "startTime": 0
+          },
+          {
+            "startTime": 0.135,
+            "endTime": 0.235,
+            "confidence": 0.9155123,
+            "word": "以"
+          },
+          {
+            "endTime": 0.355,
+            "confidence": 0.9740083,
+            "word": "这",
+            "startTime": 0.235
+          },
+          {
+            "word": "次",
+            "startTime": 0.355,
+            "endTime": 0.505,
+            "confidence": 0.81895953
+          },
+          {
+            "word": "崩",
+            "startTime": 0.505,
+            "endTime": 0.755,
+            "confidence": 0.7989486
+          },
+          {
+            "startTime": 0.755,
+            "endTime": 0.945,
+            "confidence": 0.95290256,
+            "word": "的"
+          },
+          {
+            "word": "不",
+            "startTime": 0.985,
+            "endTime": 1.105,
+            "confidence": 0.8446818
+          },
+          {
+            "word": "是",
+            "startTime": 1.105,
+            "endTime": 1.265,
+            "confidence": 0.9289156
+          },
+          {
+            "confidence": 0.95144534,
+            "word": "密",
+            "startTime": 1.265,
+            "endTime": 1.425
+          },
+          {
+            "startTime": 1.425,
+            "endTime": 1.535,
+            "confidence": 0.945733,
+            "word": "码，"
+          },
+          {
+            "word": "是",
+            "startTime": 1.945,
+            "endTime": 2.135,
+            "confidence": 0.9764048
+          },
+          {
+            "endTime": 2.355,
+            "confidence": 0.9597861,
+            "word": "信",
+            "startTime": 2.135
+          },
+          {
+            "word": "心。",
+            "startTime": 2.355,
+            "endTime": 2.675,
+            "confidence": 0.9740766
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

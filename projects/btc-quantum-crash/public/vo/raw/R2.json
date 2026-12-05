@@ -1,0 +1,167 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 26,
+    "text_length": 26,
+    "task_id": "70f0111a-d129-4ac7-bb81-c51d5b4dcd2a",
+    "audio_duration_seconds": 2.93,
+    "sentences": [
+      {
+        "text": "破解比特币要上千个逻辑量子比特，今天的机器还差得远；",
+        "startTime": 0.065,
+        "endTime": 2.635,
+        "words": [
+          {
+            "word": "破",
+            "startTime": 0.065,
+            "endTime": 0.135,
+            "confidence": 0.45300868
+          },
+          {
+            "word": "解",
+            "startTime": 0.135,
+            "endTime": 0.205,
+            "confidence": 0.6367248
+          },
+          {
+            "endTime": 0.305,
+            "confidence": 0.8918023,
+            "word": "比",
+            "startTime": 0.205
+          },
+          {
+            "word": "特",
+            "startTime": 0.305,
+            "endTime": 0.385,
+            "confidence": 0.9046775
+          },
+          {
+            "word": "币",
+            "startTime": 0.385,
+            "endTime": 0.525,
+            "confidence": 0.87207556
+          },
+          {
+            "word": "要",
+            "startTime": 0.525,
+            "endTime": 0.635,
+            "confidence": 0.76110387
+          },
+          {
+            "word": "上",
+            "startTime": 0.635,
+            "endTime": 0.815,
+            "confidence": 0.97120196
+          },
+          {
+            "word": "千",
+            "startTime": 0.815,
+            "endTime": 0.955,
+            "confidence": 0.85046804
+          },
+          {
+            "endTime": 1.035,
+            "confidence": 0.842345,
+            "word": "个",
+            "startTime": 0.955
+          },
+          {
+            "word": "逻",
+            "startTime": 1.035,
+            "endTime": 1.145,
+            "confidence": 0.9315461
+          },
+          {
+            "word": "辑",
+            "startTime": 1.145,
+            "endTime": 1.215,
+            "confidence": 0.7738134
+          },
+          {
+            "word": "量",
+            "startTime": 1.215,
+            "endTime": 1.315,
+            "confidence": 0.8436283
+          },
+          {
+            "word": "子",
+            "startTime": 1.315,
+            "endTime": 1.385,
+            "confidence": 0.7159291
+          },
+          {
+            "word": "比",
+            "startTime": 1.385,
+            "endTime": 1.455,
+            "confidence": 0.7290131
+          },
+          {
+            "startTime": 1.455,
+            "endTime": 1.565,
+            "confidence": 0.77647424,
+            "word": "特，"
+          },
+          {
+            "startTime": 1.795,
+            "endTime": 1.935,
+            "confidence": 0.96171045,
+            "word": "今"
+          },
+          {
+            "word": "天",
+            "startTime": 1.935,
+            "endTime": 2.055,
+            "confidence": 0.9617206
+          },
+          {
+            "word": "的",
+            "startTime": 2.055,
+            "endTime": 2.135,
+            "confidence": 0.92402774
+          },
+          {
+            "confidence": 0.88435185,
+            "word": "机",
+            "startTime": 2.135,
+            "endTime": 2.215
+          },
+          {
+            "word": "器",
+            "startTime": 2.215,
+            "endTime": 2.335,
+            "confidence": 0.81909406
+          },
+          {
+            "word": "还",
+            "startTime": 2.335,
+            "endTime": 2.405,
+            "confidence": 0.8569511
+          },
+          {
+            "endTime": 2.505,
+            "confidence": 0.84171444,
+            "word": "差",
+            "startTime": 2.405
+          },
+          {
+            "word": "得",
+            "startTime": 2.505,
+            "endTime": 2.565,
+            "confidence": 0.7538177
+          },
+          {
+            "endTime": 2.635,
+            "confidence": 0.80004555,
+            "word": "远；",
+            "startTime": 2.565
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

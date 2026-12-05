@@ -1,0 +1,149 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 24,
+    "text_length": 24,
+    "task_id": "f1fcf5fc-a862-41dc-9b54-43ce67be28ce",
+    "audio_duration_seconds": 4.25,
+    "sentences": [
+      {
+        "text": "但量子只是火柴，真正的火药，是杠杆和出逃的资金。",
+        "startTime": 0,
+        "endTime": 3.995,
+        "words": [
+          {
+            "startTime": 0,
+            "endTime": 0.175,
+            "confidence": 0.7194175,
+            "word": "但"
+          },
+          {
+            "confidence": 0.86922705,
+            "word": "量",
+            "startTime": 0.175,
+            "endTime": 0.385
+          },
+          {
+            "endTime": 0.565,
+            "confidence": 0.88931847,
+            "word": "子",
+            "startTime": 0.385
+          },
+          {
+            "word": "只",
+            "startTime": 0.565,
+            "endTime": 0.695,
+            "confidence": 0.8801351
+          },
+          {
+            "confidence": 0.8554372,
+            "word": "是",
+            "startTime": 0.695,
+            "endTime": 0.785
+          },
+          {
+            "word": "火",
+            "startTime": 0.785,
+            "endTime": 0.965,
+            "confidence": 0.91899824
+          },
+          {
+            "word": "柴，",
+            "startTime": 0.965,
+            "endTime": 1.355,
+            "confidence": 0.92961437
+          },
+          {
+            "endTime": 1.835,
+            "confidence": 0.9449201,
+            "word": "真",
+            "startTime": 1.695
+          },
+          {
+            "endTime": 1.965,
+            "confidence": 0.97386134,
+            "word": "正",
+            "startTime": 1.835
+          },
+          {
+            "confidence": 0.9459823,
+            "word": "的",
+            "startTime": 1.965,
+            "endTime": 2.035
+          },
+          {
+            "word": "火",
+            "startTime": 2.035,
+            "endTime": 2.255,
+            "confidence": 0.9397394
+          },
+          {
+            "word": "药，",
+            "startTime": 2.255,
+            "endTime": 2.475,
+            "confidence": 0.9119019
+          },
+          {
+            "word": "是",
+            "startTime": 2.645,
+            "endTime": 2.805,
+            "confidence": 0.9753756
+          },
+          {
+            "word": "杠",
+            "startTime": 2.805,
+            "endTime": 2.955,
+            "confidence": 0.94297135
+          },
+          {
+            "word": "杆",
+            "startTime": 2.955,
+            "endTime": 3.115,
+            "confidence": 0.8030698
+          },
+          {
+            "startTime": 3.115,
+            "endTime": 3.245,
+            "confidence": 0.8932165,
+            "word": "和"
+          },
+          {
+            "word": "出",
+            "startTime": 3.245,
+            "endTime": 3.405,
+            "confidence": 0.93877935
+          },
+          {
+            "startTime": 3.405,
+            "endTime": 3.575,
+            "confidence": 0.9361185,
+            "word": "逃"
+          },
+          {
+            "word": "的",
+            "startTime": 3.575,
+            "endTime": 3.675,
+            "confidence": 0.9674909
+          },
+          {
+            "word": "资",
+            "startTime": 3.675,
+            "endTime": 3.805,
+            "confidence": 0.73229367
+          },
+          {
+            "word": "金。",
+            "startTime": 3.805,
+            "endTime": 3.995,
+            "confidence": 0.87340194
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

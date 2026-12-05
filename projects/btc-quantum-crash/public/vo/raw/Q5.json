@@ -1,0 +1,131 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 24,
+    "text_length": 21,
+    "task_id": "17aaef5c-46e1-4e9f-9a04-3a60bf709abf",
+    "audio_duration_seconds": 2.64,
+    "sentences": [
+      {
+        "text": "市场炸了：锁要是能撬开，比特币还值多少钱？",
+        "startTime": 0,
+        "endTime": 2.335,
+        "words": [
+          {
+            "word": "市",
+            "startTime": 0,
+            "endTime": 0.115,
+            "confidence": 0.87316847
+          },
+          {
+            "word": "场",
+            "startTime": 0.115,
+            "endTime": 0.195,
+            "confidence": 0.74479043
+          },
+          {
+            "word": "炸",
+            "startTime": 0.195,
+            "endTime": 0.435,
+            "confidence": 0.8621612
+          },
+          {
+            "word": "了：",
+            "startTime": 0.435,
+            "endTime": 0.495,
+            "confidence": 0.42917156
+          },
+          {
+            "word": "锁",
+            "startTime": 0.685,
+            "endTime": 0.915,
+            "confidence": 0.8998439
+          },
+          {
+            "startTime": 0.915,
+            "endTime": 0.955,
+            "confidence": 0.7375481,
+            "word": "要"
+          },
+          {
+            "word": "是",
+            "startTime": 0.955,
+            "endTime": 1.035,
+            "confidence": 0.76597446
+          },
+          {
+            "word": "能",
+            "startTime": 1.035,
+            "endTime": 1.105,
+            "confidence": 0.8411408
+          },
+          {
+            "word": "撬",
+            "startTime": 1.105,
+            "endTime": 1.265,
+            "confidence": 0.82022864
+          },
+          {
+            "word": "开，",
+            "startTime": 1.265,
+            "endTime": 1.465,
+            "confidence": 0.94908816
+          },
+          {
+            "word": "比",
+            "startTime": 1.545,
+            "endTime": 1.655,
+            "confidence": 0.90075105
+          },
+          {
+            "word": "特",
+            "startTime": 1.655,
+            "endTime": 1.755,
+            "confidence": 0.8293866
+          },
+          {
+            "word": "币",
+            "startTime": 1.755,
+            "endTime": 1.865,
+            "confidence": 0.8394081
+          },
+          {
+            "endTime": 1.935,
+            "confidence": 0.94123685,
+            "word": "还",
+            "startTime": 1.865
+          },
+          {
+            "word": "值",
+            "startTime": 1.935,
+            "endTime": 2.005,
+            "confidence": 0.63994104
+          },
+          {
+            "word": "多",
+            "startTime": 2.005,
+            "endTime": 2.095,
+            "confidence": 0.84837276
+          },
+          {
+            "endTime": 2.165,
+            "confidence": 0.79001874,
+            "word": "少",
+            "startTime": 2.095
+          },
+          {
+            "endTime": 2.335,
+            "confidence": 0.94579166,
+            "word": "钱？",
+            "startTime": 2.165
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

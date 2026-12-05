@@ -1,0 +1,53 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 20,
+    "text_length": 7,
+    "task_id": "3992188f-13c5-4e8d-bd31-071452df41f7",
+    "audio_duration_seconds": 1.22,
+    "sentences": [
+      {
+        "text": "一，远离杠杆；",
+        "startTime": 0.055,
+        "endTime": 0.855,
+        "words": [
+          {
+            "confidence": 0.8149447,
+            "word": "一，",
+            "startTime": 0.055,
+            "endTime": 0.275
+          },
+          {
+            "word": "远",
+            "startTime": 0.585,
+            "endTime": 0.615,
+            "confidence": 0.6262158
+          },
+          {
+            "word": "离",
+            "startTime": 0.615,
+            "endTime": 0.685,
+            "confidence": 0.6592273
+          },
+          {
+            "word": "杠",
+            "startTime": 0.685,
+            "endTime": 0.775,
+            "confidence": 0.76405865
+          },
+          {
+            "word": "杆；",
+            "startTime": 0.775,
+            "endTime": 0.855,
+            "confidence": 0.4504131
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

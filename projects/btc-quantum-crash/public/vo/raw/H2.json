@@ -1,0 +1,119 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 22,
+    "text_length": 18,
+    "task_id": "59e7119b-c649-4814-84b7-eccce263046f",
+    "audio_duration_seconds": 2.18,
+    "sentences": [
+      {
+        "text": "巴菲特刚走两天，比特币就跌出了天际！",
+        "startTime": 0,
+        "endTime": 1.885,
+        "words": [
+          {
+            "confidence": 0.7239214,
+            "word": "巴",
+            "startTime": 0,
+            "endTime": 0.125
+          },
+          {
+            "endTime": 0.225,
+            "confidence": 0.79635394,
+            "word": "菲",
+            "startTime": 0.125
+          },
+          {
+            "endTime": 0.305,
+            "confidence": 0.5621027,
+            "word": "特",
+            "startTime": 0.225
+          },
+          {
+            "word": "刚",
+            "startTime": 0.305,
+            "endTime": 0.445,
+            "confidence": 0.8876466
+          },
+          {
+            "word": "走",
+            "startTime": 0.445,
+            "endTime": 0.525,
+            "confidence": 0.5124873
+          },
+          {
+            "word": "两",
+            "startTime": 0.525,
+            "endTime": 0.635,
+            "confidence": 0.8637631
+          },
+          {
+            "endTime": 0.815,
+            "confidence": 0.87899524,
+            "word": "天，",
+            "startTime": 0.635
+          },
+          {
+            "startTime": 1.035,
+            "endTime": 1.095,
+            "confidence": 0.4873803,
+            "word": "比"
+          },
+          {
+            "word": "特",
+            "startTime": 1.095,
+            "endTime": 1.155,
+            "confidence": 0.6313201
+          },
+          {
+            "word": "币",
+            "startTime": 1.155,
+            "endTime": 1.235,
+            "confidence": 0.8235673
+          },
+          {
+            "word": "就",
+            "startTime": 1.235,
+            "endTime": 1.325,
+            "confidence": 0.95181733
+          },
+          {
+            "word": "跌",
+            "startTime": 1.325,
+            "endTime": 1.435,
+            "confidence": 0.7890475
+          },
+          {
+            "word": "出",
+            "startTime": 1.435,
+            "endTime": 1.515,
+            "confidence": 0.8219919
+          },
+          {
+            "confidence": 0.90136266,
+            "word": "了",
+            "startTime": 1.515,
+            "endTime": 1.585
+          },
+          {
+            "word": "天",
+            "startTime": 1.585,
+            "endTime": 1.725,
+            "confidence": 0.978377
+          },
+          {
+            "endTime": 1.885,
+            "confidence": 0.85454446,
+            "word": "际！",
+            "startTime": 1.725
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

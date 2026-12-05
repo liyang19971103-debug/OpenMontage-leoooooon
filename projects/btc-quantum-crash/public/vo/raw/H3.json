@@ -1,0 +1,143 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_dayi_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 24,
+    "text_length": 22,
+    "task_id": "4c920931-1cef-491c-8fbc-23e2ff7b137c",
+    "audio_duration_seconds": 2.81,
+    "sentences": [
+      {
+        "text": "两天砸穿五万美元，最深一度跌超百分之二十五！",
+        "startTime": 0.065,
+        "endTime": 2.555,
+        "words": [
+          {
+            "startTime": 0.065,
+            "endTime": 0.195,
+            "confidence": 0.8468988,
+            "word": "两"
+          },
+          {
+            "word": "天",
+            "startTime": 0.195,
+            "endTime": 0.345,
+            "confidence": 0.80415434
+          },
+          {
+            "confidence": 0.8672019,
+            "word": "砸",
+            "startTime": 0.345,
+            "endTime": 0.515
+          },
+          {
+            "word": "穿",
+            "startTime": 0.515,
+            "endTime": 0.615,
+            "confidence": 0.5237874
+          },
+          {
+            "word": "五",
+            "startTime": 0.615,
+            "endTime": 0.805,
+            "confidence": 0.8105816
+          },
+          {
+            "word": "万",
+            "startTime": 0.805,
+            "endTime": 0.845,
+            "confidence": 0.7226768
+          },
+          {
+            "startTime": 0.845,
+            "endTime": 0.985,
+            "confidence": 0.89750975,
+            "word": "美"
+          },
+          {
+            "endTime": 1.055,
+            "confidence": 0.6816526,
+            "word": "元，",
+            "startTime": 0.985
+          },
+          {
+            "word": "最",
+            "startTime": 1.265,
+            "endTime": 1.405,
+            "confidence": 0.94928473
+          },
+          {
+            "word": "深",
+            "startTime": 1.405,
+            "endTime": 1.535,
+            "confidence": 0.8915234
+          },
+          {
+            "word": "一",
+            "startTime": 1.535,
+            "endTime": 1.595,
+            "confidence": 0.82759315
+          },
+          {
+            "startTime": 1.595,
+            "endTime": 1.725,
+            "confidence": 0.9506787,
+            "word": "度"
+          },
+          {
+            "confidence": 0.7490641,
+            "word": "跌",
+            "startTime": 1.725,
+            "endTime": 1.825
+          },
+          {
+            "endTime": 1.965,
+            "confidence": 0.9144496,
+            "word": "超",
+            "startTime": 1.825
+          },
+          {
+            "confidence": 0.6720133,
+            "word": "百",
+            "startTime": 1.965,
+            "endTime": 2.035
+          },
+          {
+            "word": "分",
+            "startTime": 2.035,
+            "endTime": 2.095,
+            "confidence": 0.39668596
+          },
+          {
+            "word": "之",
+            "startTime": 2.095,
+            "endTime": 2.155,
+            "confidence": 0.68090856
+          },
+          {
+            "word": "二",
+            "startTime": 2.155,
+            "endTime": 2.225,
+            "confidence": 0.78911465
+          },
+          {
+            "word": "十",
+            "startTime": 2.225,
+            "endTime": 2.305,
+            "confidence": 0.8043155
+          },
+          {
+            "startTime": 2.305,
+            "endTime": 2.555,
+            "confidence": 0.8265803,
+            "word": "五！"
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
