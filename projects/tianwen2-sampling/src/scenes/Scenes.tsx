@@ -92,17 +92,18 @@ export const S3aStep: React.FC = () => {
   const top = useMemo(() => surfaceY(geo, 0, 0, HO3_SCALE, 1.2), [geo]);
   const ts = local(M.step, SC.S3a);
   const dt = Math.max(0, t - ts);
-  const rise = 0.9 * Math.pow(dt, 1.5);
-  const a = [0.3 * dt, top + 0.02 + rise, -0.15 * dt] as [number, number, number];
-  const cam: PCam = { pos: [5.5, top + 2.0, 11], look: [0, top + 1.4 + rise * 0.55, 0], fov: 46 };
-  const trail = Array.from({ length: 10 }, (_, i) => dt - i * 0.18).filter((x) => x > 0.05);
+  const riseAt = (x: number) => 1.9 * Math.pow(x, 1.6);
+  const rise = riseAt(dt);
+  const a = [0.35 * dt, top + 0.02 + rise, -0.2 * dt] as [number, number, number];
+  const cam: PCam = { pos: [5.5 + 0.8 * dt, top + 2.0 + rise * 0.45, 11 + 2.2 * dt], look: [0.2 * dt, top + 1.3 + rise * 0.9, 0], fov: 46 };
+  const trail = Array.from({ length: 12 }, (_, i) => dt - i * 0.15).filter((x) => x > 0.05);
   return (
     <AbsoluteFill>
       <Space3D cam={cam} sun={[40, 25, 30]} sunI={3.2} bloom={0.12} stars={{ seed: 31 }}>
         <Ho3 />
         <Astronaut position={a} rotation={[-0.2 * dt, -0.5 + 0.15 * dt, 0.12 * dt]} step={ramp(t, ts, ts + 0.5)} />
         {trail.map((x, i) => (
-          <mesh key={i} position={[0.3 * x, top + 1.1 + 0.9 * Math.pow(x, 1.5), -0.15 * x]}>
+          <mesh key={i} position={[0.35 * x, top + 1.1 + riseAt(x), -0.2 * x]}>
             <sphereGeometry args={[0.04, 8, 8]} /><meshBasicMaterial color={C.accent} transparent opacity={0.7 - i * 0.06} toneMapped={false} />
           </mesh>
         ))}
@@ -122,14 +123,14 @@ export const S3bTouch: React.FC = () => {
   const top = useMemo(() => surfaceY(geo, 0.9, 0.3, HO3_SCALE, 1.2), [geo]);
   const tc = local(M.touch1, SC.S3b);
   const yc = top + ARM_REACH + 0.28;
-  const y = t < tc ? lerp(yc + 16, yc, EIO(Math.min(1, t / tc))) : yc + 5 * Math.pow(t - tc, 1.2);
+  const y = t < tc ? lerp(yc + 9, yc, EIO(Math.min(1, t / tc))) : yc + 4 * Math.pow(t - tc, 1.2);
   const glow = 1 + 4 * Math.exp(-Math.max(0, t - tc) * 5) * (t >= tc ? 1 : 0);
-  const cam: PCam = { pos: [24, top + 6, 36], look: [0, top + 7, 0], fov: 46 };
+  const cam: PCam = { pos: [15, top + 3.5, 22], look: [0.6, top + 4.8, 0], fov: 50 };
   return (
     <Space3D cam={cam} shadows sun={[-30, 60, 25]} stars={{ seed: 12 }}>
       <Ho3 shadows />
       <Probe position={[0, y, 0]} glow={glow} />
-      {t >= tc && <Burst origin={[0.9, top + 0.1, 0.3]} normal={[0, 1, 0]} t={t - tc} n={260} speed={2.2} size={0.08} />}
+      {t >= tc && <Burst origin={[0.9, top + 0.1, 0.3]} normal={[0, 1, 0]} t={t - tc} n={420} speed={2.6} size={0.06} />}
     </Space3D>
   );
 };
@@ -305,33 +306,46 @@ export const S9bImpact: React.FC = () => {
   );
 };
 
-// ───────────────────────── S9c · quasi-satellite loop around Earth
+// ───────────────────────── S9c · quasi-satellite loop around Earth (Earth-following frame)
 export const S9cOrbit: React.FC = () => {
   const t = useSec();
-  const cx = 540, cy = 860, rx = 360, ry = 210, tilt = -12;
-  const draw = ramp(t, 0, 1.0);
-  const a = -1.9 + 1.1 * t;
+  const cx = 540, cy = 880, rx = 330, ry = 200, tilt = -12;
+  const draw = ramp(t, 0, 1.2, 0, 1, EIO);
+  const a = -2.2 + 1.3 * t;
   const pt = (ang: number) => {
     const x = rx * Math.cos(ang), y = ry * Math.sin(ang), r = (tilt * Math.PI) / 180;
-    return { x: cx + 60 + x * Math.cos(r) - y * Math.sin(r), y: cy + x * Math.sin(r) + y * Math.cos(r) };
+    return { x: cx + 50 + x * Math.cos(r) - y * Math.sin(r), y: cy + x * Math.sin(r) + y * Math.cos(r) };
   };
-  const path = Array.from({ length: 121 }, (_, i) => pt((i / 120) * Math.PI * 2)).map((p, i) => `${i ? "L" : "M"} ${p.x} ${p.y}`).join(" ");
+  const path = Array.from({ length: 181 }, (_, i) => pt((i / 180) * Math.PI * 2)).map((p, i) => `${i ? "L" : "M"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
   const d = pt(a);
-  const trail = Array.from({ length: 24 }, (_, i) => pt(a - i * 0.03));
+  const trail = Array.from({ length: 60 }, (_, i) => pt(a - i * 0.025));
+  // Earth's own orbit around the Sun: a huge, faint arc through Earth with a direction arrow
+  const R = 2400, ocx = cx, ocy = cy + R;
+  const arc = (a0: number, a1: number) => `M ${ocx + R * Math.sin(a0)} ${ocy - R * Math.cos(a0)} A ${R} ${R} 0 0 1 ${ocx + R * Math.sin(a1)} ${ocy - R * Math.cos(a1)}`;
+  const tip = { x: ocx + R * Math.sin(0.2), y: ocy - R * Math.cos(0.2) };
   return (
     <AbsoluteFill>
       <Stars seed={93} />
       <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-        <defs><radialGradient id="earthg" cx="35%" cy="35%"><stop offset="0%" stopColor="#7fb6ff" /><stop offset="100%" stopColor="#123058" /></radialGradient></defs>
-        <path d={path} fill="none" stroke={C.hair} strokeWidth={1.6} strokeDasharray="6 8" pathLength={1} strokeDashoffset={0} opacity={draw} />
-        <circle cx={cx} cy={cy} r={22} fill="url(#earthg)" />
-        {trail.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={6 - i * 0.2} fill={C.accent} opacity={(1 - i / 24) * 0.5} />)}
-        <circle cx={d.x} cy={d.y} r={9} fill={C.accent} style={{ filter: `drop-shadow(0 0 10px ${C.accent})` }} />
+        <defs>
+          <radialGradient id="earthg" cx="35%" cy="35%"><stop offset="0%" stopColor="#8fc0ff" /><stop offset="100%" stopColor="#0f2a50" /></radialGradient>
+          <radialGradient id="earthglow"><stop offset="0%" stopColor="rgba(110,170,255,0.35)" /><stop offset="100%" stopColor="rgba(110,170,255,0)" /></radialGradient>
+        </defs>
+        <path d={arc(-0.24, 0.2)} fill="none" stroke="rgba(242,240,236,0.16)" strokeWidth={1.4} opacity={ramp(t, 0.2, 0.8)} />
+        <path d={`M ${tip.x - 18} ${tip.y - 10} L ${tip.x} ${tip.y} L ${tip.x - 16} ${tip.y + 12}`} fill="none" stroke="rgba(242,240,236,0.4)" strokeWidth={1.6} opacity={ramp(t, 0.5, 0.9)} />
+        <path d={path} fill="none" stroke="rgba(242,240,236,0.55)" strokeWidth={1.6} strokeDasharray="6 8" opacity={draw} />
+        <circle cx={cx} cy={cy} r={70} fill="url(#earthglow)" />
+        <circle cx={cx} cy={cy} r={7.5} fill="none" stroke="rgba(242,240,236,0.45)" strokeWidth={1} strokeDasharray="2 3" />
+        <circle cx={cx} cy={cy} r={4} fill="url(#earthg)" />
+        {trail.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={6.5 - i * 0.09} fill={C.accent} opacity={(1 - i / 60) * 0.55} />)}
+        <circle cx={d.x} cy={d.y} r={10} fill={C.accent} style={{ filter: `drop-shadow(0 0 12px ${C.accent})` }} />
       </svg>
-      <div style={{ position: "absolute", left: cx - 30, top: cy + 34, fontFamily: FONT_CN, fontSize: 26, color: C.textDim }}>地球</div>
-      <div style={{ position: "absolute", left: d.x + 20, top: d.y - 50, fontFamily: FONT_CN, fontWeight: 700, fontSize: 26, color: C.accent }}>2016HO3 · 准卫星</div>
+      <div style={{ position: "absolute", left: cx - 120, top: cy + 26, width: 240, textAlign: "center", fontFamily: FONT_CN, fontSize: 26, color: C.text }}>地球</div>
+      <div style={{ position: "absolute", left: cx - 120, top: cy + 62, width: 240, textAlign: "center", fontFamily: FONT_MONO, fontSize: 19, color: C.textDim }}>虚线小圈 = 月球轨道（同比例）</div>
+      <div style={{ position: "absolute", left: tip.x - 300, top: tip.y - 52, width: 290, textAlign: "right", fontFamily: FONT_CN, fontSize: 22, color: C.textDim, opacity: ramp(t, 0.5, 0.9) }}>地球绕太阳的方向</div>
+      <div style={{ position: "absolute", left: d.x + 22, top: d.y - 52, fontFamily: FONT_CN, fontWeight: 700, fontSize: 26, color: C.accent }}>2016HO3 · 准卫星</div>
       <div style={{ position: "absolute", left: 64, top: 300, fontFamily: FONT_MONO, fontSize: 22, color: C.textDim, lineHeight: 1.6 }}>
-        <div>距地 1400万–4000万 km</div><div>示意 · 随地球转动的坐标系</div>
+        <div>距地 1400万–4000万 km</div><div>示意 · 跟着地球看：一年绕一圈</div>
       </div>
     </AbsoluteFill>
   );
