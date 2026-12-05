@@ -1,0 +1,16 @@
+{"ts": "2026-12-05T13:40:54.115199+00:00", "call_id": "6abda8dbc9d04938bb3fa4dfa6bf9257", "tool": "doubao_tts", "event": "start", "output_path": "hook.mp3"}
+{"ts": "2026-12-05T13:41:00.180511+00:00", "call_id": "6abda8dbc9d04938bb3fa4dfa6bf9257", "tool": "doubao_tts", "event": "finish", "output_path": "hook.mp3", "success": true, "duration_s": 6.07}
+{"ts": "2026-12-05T13:41:03.363727+00:00", "call_id": "95310ec174854466b100c276d237101a", "tool": "doubao_tts", "event": "start", "output_path": "hook.mp3"}
+{"ts": "2026-12-05T13:41:05.659412+00:00", "call_id": "95310ec174854466b100c276d237101a", "tool": "doubao_tts", "event": "finish", "output_path": "hook.mp3", "success": true, "duration_s": 2.3}
+{"ts": "2026-12-05T13:41:15.002647+00:00", "call_id": "d5f247473e3d4569a577bf5ba11554e7", "tool": "doubao_tts", "event": "start", "output_path": "b1.mp3"}
+{"ts": "2026-12-05T13:41:15.002660+00:00", "call_id": "c2cf54c684fd48b98ac57f0decdaadee", "tool": "doubao_tts", "event": "start", "output_path": "b2.mp3"}
+{"ts": "2026-12-05T13:41:15.005432+00:00", "call_id": "2d6ead91452a452e9cc3de9976ac9b39", "tool": "doubao_tts", "event": "start", "output_path": "b3.mp3"}
+{"ts": "2026-12-05T13:41:17.647833+00:00", "call_id": "d5f247473e3d4569a577bf5ba11554e7", "tool": "doubao_tts", "event": "finish", "output_path": "b1.mp3", "success": true, "duration_s": 2.65}
+{"ts": "2026-12-05T13:41:17.937547+00:00", "call_id": "c2cf54c684fd48b98ac57f0decdaadee", "tool": "doubao_tts", "event": "finish", "output_path": "b2.mp3", "success": true, "duration_s": 2.93}
+{"ts": "2026-12-05T13:41:22.089190+00:00", "call_id": "2d6ead91452a452e9cc3de9976ac9b39", "tool": "doubao_tts", "event": "finish", "output_path": "b3.mp3", "success": true, "duration_s": 7.08}
+{"ts": "2026-12-05T13:41:22.149533+00:00", "call_id": "75dacf6ac06042b9a3b72f21c6a25ce2", "tool": "doubao_tts", "event": "start", "output_path": "b5.mp3"}
+{"ts": "2026-12-05T13:41:22.149736+00:00", "call_id": "48230af483da499c8a6c512b6e1c83e6", "tool": "doubao_tts", "event": "start", "output_path": "b4.mp3"}
+{"ts": "2026-12-05T13:41:22.149823+00:00", "call_id": "3c2bfc69ad2243c4b90952374b4adaf9", "tool": "doubao_tts", "event": "start", "output_path": "b6.mp3"}
+{"ts": "2026-12-05T13:41:23.918468+00:00", "call_id": "48230af483da499c8a6c512b6e1c83e6", "tool": "doubao_tts", "event": "finish", "output_path": "b4.mp3", "success": true, "duration_s": 1.77}
+{"ts": "2026-12-05T13:41:24.515892+00:00", "call_id": "3c2bfc69ad2243c4b90952374b4adaf9", "tool": "doubao_tts", "event": "finish", "output_path": "b6.mp3", "success": true, "duration_s": 2.37}
+{"ts": "2026-12-05T13:41:25.148614+00:00", "call_id": "75dacf6ac06042b9a3b72f21c6a25ce2", "tool": "doubao_tts", "event": "finish", "output_path": "b5.mp3", "success": true, "duration_s": 3.0}

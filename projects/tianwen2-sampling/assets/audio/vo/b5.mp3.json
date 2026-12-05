@@ -1,0 +1,245 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 25,
+    "text_length": 43,
+    "task_id": "20d0291d-097e-41a4-bc0f-ab2b6a9c9e10",
+    "audio_duration_seconds": 6.46,
+    "sentences": [
+      {
+        "text": "费这么大劲，为什么偏挑这块？",
+        "startTime": 0.04,
+        "endTime": 1.92,
+        "words": [
+          {
+            "word": "费",
+            "startTime": 0.04,
+            "endTime": 0.12
+          },
+          {
+            "word": "这",
+            "startTime": 0.24,
+            "endTime": 0.32
+          },
+          {
+            "word": "么",
+            "startTime": 0.32,
+            "endTime": 0.4
+          },
+          {
+            "word": "大",
+            "startTime": 0.4,
+            "endTime": 0.52
+          },
+          {
+            "word": "劲",
+            "startTime": 0.6,
+            "endTime": 0.68
+          },
+          {
+            "startTime": 0.68,
+            "endTime": 0.68,
+            "word": "，"
+          },
+          {
+            "word": "为",
+            "startTime": 0.92,
+            "endTime": 1.04
+          },
+          {
+            "word": "什",
+            "startTime": 1.04,
+            "endTime": 1.08
+          },
+          {
+            "word": "么",
+            "startTime": 1.08,
+            "endTime": 1.16
+          },
+          {
+            "endTime": 1.32,
+            "word": "偏",
+            "startTime": 1.2
+          },
+          {
+            "word": "挑",
+            "startTime": 1.44,
+            "endTime": 1.56
+          },
+          {
+            "word": "这",
+            "startTime": 1.64,
+            "endTime": 1.8
+          },
+          {
+            "word": "块",
+            "startTime": 1.8,
+            "endTime": 1.92
+          },
+          {
+            "word": "？",
+            "startTime": 1.92,
+            "endTime": 1.92
+          }
+        ]
+      },
+      {
+        "text": "因为科学家怀疑，它是月亮被撞飞的一块，到现在还跟着地球跑。",
+        "startTime": 2.1200416,
+        "endTime": 6.3200417,
+        "words": [
+          {
+            "word": "因",
+            "startTime": 2.1200416,
+            "endTime": 2.2800417
+          },
+          {
+            "word": "为",
+            "startTime": 2.2800417,
+            "endTime": 2.3600416
+          },
+          {
+            "word": "科",
+            "startTime": 2.3600416,
+            "endTime": 2.5200417
+          },
+          {
+            "startTime": 2.5200417,
+            "endTime": 2.6400416,
+            "word": "学"
+          },
+          {
+            "word": "家",
+            "startTime": 2.6400416,
+            "endTime": 2.8000417
+          },
+          {
+            "word": "怀",
+            "startTime": 2.8000417,
+            "endTime": 2.9600415
+          },
+          {
+            "word": "疑",
+            "startTime": 2.9600415,
+            "endTime": 3.1200416
+          },
+          {
+            "word": "，",
+            "startTime": 3.1200416,
+            "endTime": 3.1200416
+          },
+          {
+            "word": "它",
+            "startTime": 3.2400417,
+            "endTime": 3.3600416
+          },
+          {
+            "word": "是",
+            "startTime": 3.3600416,
+            "endTime": 3.5200415
+          },
+          {
+            "endTime": 3.7200418,
+            "word": "月",
+            "startTime": 3.5200415
+          },
+          {
+            "endTime": 3.8800416,
+            "word": "亮",
+            "startTime": 3.7200418
+          },
+          {
+            "word": "被",
+            "startTime": 3.9200416,
+            "endTime": 4.0800414
+          },
+          {
+            "word": "撞",
+            "startTime": 4.0800414,
+            "endTime": 4.2400417
+          },
+          {
+            "word": "飞",
+            "startTime": 4.3200417,
+            "endTime": 4.4800415
+          },
+          {
+            "word": "的",
+            "startTime": 4.4800415,
+            "endTime": 4.640042
+          },
+          {
+            "endTime": 4.7600417,
+            "word": "一",
+            "startTime": 4.640042
+          },
+          {
+            "word": "块",
+            "startTime": 4.7600417,
+            "endTime": 4.9600415
+          },
+          {
+            "word": "，",
+            "startTime": 4.9600415,
+            "endTime": 4.9600415
+          },
+          {
+            "endTime": 5.2400417,
+            "word": "到",
+            "startTime": 5.0800414
+          },
+          {
+            "word": "现",
+            "startTime": 5.2400417,
+            "endTime": 5.3600416
+          },
+          {
+            "startTime": 5.3600416,
+            "endTime": 5.4400415,
+            "word": "在"
+          },
+          {
+            "word": "还",
+            "startTime": 5.4400415,
+            "endTime": 5.600042
+          },
+          {
+            "word": "跟",
+            "startTime": 5.600042,
+            "endTime": 5.7200418
+          },
+          {
+            "word": "着",
+            "startTime": 5.7200418,
+            "endTime": 5.8400416
+          },
+          {
+            "word": "地",
+            "startTime": 5.9200416,
+            "endTime": 6.0000415
+          },
+          {
+            "word": "球",
+            "startTime": 6.0400414,
+            "endTime": 6.2000413
+          },
+          {
+            "word": "跑",
+            "startTime": 6.2400417,
+            "endTime": 6.3200417
+          },
+          {
+            "word": "。",
+            "startTime": 6.3200417,
+            "endTime": 6.3200417
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

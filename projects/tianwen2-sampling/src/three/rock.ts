@@ -3,7 +3,7 @@ import { mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
 import { makeNoise } from "./noise";
 
 // Procedural small-body geometry. Units: metres. Built once per (kind, seed) and cached.
-export type RockKind = "spinningTop" | "elongated";
+export type RockKind = "spinningTop" | "elongated" | "moon";
 
 type Opts = {
   kind: RockKind;
@@ -59,6 +59,8 @@ export const buildRock = (o: Opts) => {
       rad = THREE.MathUtils.lerp(1, diamond, 0.62);
       rad *= 1 + 0.07 * fbm(d.x * 1.3 + 3, d.y * 1.3, d.z * 1.3, 4);
       rad *= 1 + 0.025 * fbm(d.x * 6, d.y * 6, d.z * 6, 3);
+    } else if (o.kind === "moon") {
+      rad = 1 + 0.004 * fbm(d.x * 3, d.y * 3, d.z * 3, 4);
     } else {
       // Small, angular fragment: lumpy body cut by fracture planes, ridged creases, rough micro-relief.
       rad *= 1 + 0.24 * fbm(d.x * 1.1 + 7, d.y * 1.1, d.z * 1.1, 3);
@@ -95,7 +97,11 @@ export const buildRock = (o: Opts) => {
     const sz = o.kind === "elongated" ? 0.95 : 1;
     pos.setXYZ(i, d.x * pR * sx, d.y * pR * sy, d.z * pR * sz);
 
-    const v = 1 + shade + 0.22 * fbm(d.x * 4 + 11, d.y * 4, d.z * 4, 3);
+    let v = 1 + shade + 0.22 * fbm(d.x * 4 + 11, d.y * 4, d.z * 4, 3);
+    if (o.kind === "moon") {
+      const m = fbm(d.x * 1.6 + 2, d.y * 1.6, d.z * 1.6, 4);
+      v = (m > 0.06 ? 0.55 : 1.0) * (1 + 0.6 * shade) * (1 + 0.15 * fbm(d.x * 9, d.y * 9, d.z * 9, 3));
+    }
     col[i * 3] = base[0] * v;
     col[i * 3 + 1] = base[1] * v;
     col[i * 3 + 2] = base[2] * v;
@@ -105,3 +111,21 @@ export const buildRock = (o: Opts) => {
   cache.set(key, g);
   return g;
 };
+
+// Highest surface point near (x, z) — for placing things on the rock.
+export const surfaceY = (g: THREE.BufferGeometry, x: number, z: number, scale = 1, r = 0.9) => {
+  const pos = g.getAttribute("position") as THREE.BufferAttribute;
+  let best = -Infinity;
+  for (let i = 0; i < pos.count; i++) {
+    const px = pos.getX(i) * scale, pz = pos.getZ(i) * scale;
+    if (Math.abs(px - x) < r && Math.abs(pz - z) < r) best = Math.max(best, pos.getY(i) * scale);
+  }
+  return best;
+};
+
+// Shared bodies (one geometry per process).
+export const HO3 = () => buildRock({ kind: "elongated", seed: 5, radius: 1, detail: 128, craters: 6, boulders: 140, albedo: [0.13, 0.122, 0.112] });
+export const HO3_SCALE = 12; // ≈ 36 × 21 × 22 m
+export const RYUGU = () => buildRock({ kind: "spinningTop", seed: 11, radius: 1, detail: 110, boulders: 1400, craters: 18, albedo: [0.15, 0.14, 0.13] });
+export const BENNU = () => buildRock({ kind: "spinningTop", seed: 23, radius: 1, detail: 96, boulders: 1000, craters: 10, albedo: [0.16, 0.15, 0.14] });
+export const MOON = () => buildRock({ kind: "moon", seed: 41, radius: 1, detail: 96, craters: 160, albedo: [0.2, 0.195, 0.19] });

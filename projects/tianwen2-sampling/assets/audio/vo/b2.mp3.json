@@ -1,0 +1,88 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 25,
+    "text_length": 13,
+    "task_id": "338019f2-87de-4db5-b5c7-e24e83d46aad",
+    "audio_duration_seconds": 1.99,
+    "sentences": [
+      {
+        "text": "这石头来头可不小，最后说。",
+        "startTime": 0,
+        "endTime": 1.8,
+        "words": [
+          {
+            "word": "这",
+            "startTime": 0,
+            "endTime": 0.04
+          },
+          {
+            "word": "石",
+            "startTime": 0.08,
+            "endTime": 0.2
+          },
+          {
+            "word": "头",
+            "startTime": 0.2,
+            "endTime": 0.36
+          },
+          {
+            "word": "来",
+            "startTime": 0.36,
+            "endTime": 0.52
+          },
+          {
+            "endTime": 0.68,
+            "word": "头",
+            "startTime": 0.56
+          },
+          {
+            "word": "可",
+            "startTime": 0.72,
+            "endTime": 0.84
+          },
+          {
+            "word": "不",
+            "startTime": 0.84,
+            "endTime": 1
+          },
+          {
+            "startTime": 1,
+            "endTime": 1.12,
+            "word": "小"
+          },
+          {
+            "startTime": 1.12,
+            "endTime": 1.12,
+            "word": "，"
+          },
+          {
+            "word": "最",
+            "startTime": 1.44,
+            "endTime": 1.56
+          },
+          {
+            "word": "后",
+            "startTime": 1.56,
+            "endTime": 1.68
+          },
+          {
+            "word": "说",
+            "startTime": 1.68,
+            "endTime": 1.8
+          },
+          {
+            "word": "。",
+            "startTime": 1.8,
+            "endTime": 1.8
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

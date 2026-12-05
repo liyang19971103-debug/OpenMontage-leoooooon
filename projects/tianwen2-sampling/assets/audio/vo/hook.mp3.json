@@ -1,0 +1,262 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 45,
+    "text_length": 45,
+    "task_id": "8fafc959-68c8-4ef3-85f9-78a8520639b0",
+    "audio_duration_seconds": 5.45,
+    "sentences": [
+      {
+        "text": "美日采的小行星几百米，",
+        "startTime": 0,
+        "endTime": 1.16,
+        "words": [
+          {
+            "word": "美",
+            "startTime": 0,
+            "endTime": 0.04
+          },
+          {
+            "endTime": 0.12,
+            "word": "日",
+            "startTime": 0.04
+          },
+          {
+            "word": "采",
+            "startTime": 0.2,
+            "endTime": 0.24
+          },
+          {
+            "word": "的",
+            "startTime": 0.32,
+            "endTime": 0.44
+          },
+          {
+            "word": "小",
+            "startTime": 0.44,
+            "endTime": 0.56
+          },
+          {
+            "startTime": 0.56,
+            "endTime": 0.72,
+            "word": "行"
+          },
+          {
+            "word": "星",
+            "startTime": 0.72,
+            "endTime": 0.76
+          },
+          {
+            "word": "几",
+            "startTime": 0.88,
+            "endTime": 0.96
+          },
+          {
+            "word": "百",
+            "startTime": 1.04,
+            "endTime": 1.08
+          },
+          {
+            "word": "米",
+            "startTime": 1.08,
+            "endTime": 1.16
+          },
+          {
+            "word": "，",
+            "startTime": 1.16,
+            "endTime": 1.16
+          }
+        ]
+      },
+      {
+        "text": "天问二号这块才三十米左右——没重力、",
+        "startTime": 1.2400416,
+        "endTime": 3.4000416,
+        "words": [
+          {
+            "startTime": 1.2400416,
+            "endTime": 1.4400417,
+            "word": "天"
+          },
+          {
+            "word": "问",
+            "startTime": 1.4800416,
+            "endTime": 1.5600417
+          },
+          {
+            "word": "二",
+            "startTime": 1.6400416,
+            "endTime": 1.7600417
+          },
+          {
+            "endTime": 1.9200417,
+            "word": "号",
+            "startTime": 1.7600417
+          },
+          {
+            "word": "这",
+            "startTime": 1.9600416,
+            "endTime": 2.0800416
+          },
+          {
+            "word": "块",
+            "startTime": 2.0800416,
+            "endTime": 2.2400417
+          },
+          {
+            "endTime": 2.3600416,
+            "word": "才",
+            "startTime": 2.2400417
+          },
+          {
+            "endTime": 2.4400415,
+            "word": "三",
+            "startTime": 2.3600416
+          },
+          {
+            "word": "十",
+            "startTime": 2.4400415,
+            "endTime": 2.5600417
+          },
+          {
+            "word": "米",
+            "startTime": 2.5600417,
+            "endTime": 2.7200418
+          },
+          {
+            "word": "左",
+            "startTime": 2.7200418,
+            "endTime": 2.8400416
+          },
+          {
+            "word": "右",
+            "startTime": 2.8400416,
+            "endTime": 2.9200416
+          },
+          {
+            "word": "—",
+            "startTime": 2.9200416,
+            "endTime": 2.9200416
+          },
+          {
+            "word": "—",
+            "startTime": 2.9200416,
+            "endTime": 2.9200416
+          },
+          {
+            "word": "没",
+            "startTime": 3.0400417,
+            "endTime": 3.1200416
+          },
+          {
+            "word": "重",
+            "startTime": 3.2000418,
+            "endTime": 3.2800417
+          },
+          {
+            "word": "力",
+            "startTime": 3.3200417,
+            "endTime": 3.4000416
+          },
+          {
+            "endTime": 3.4000416,
+            "word": "、",
+            "startTime": 3.4000416
+          }
+        ]
+      },
+      {
+        "text": "狂转、遥控不了，它怎么抠下的土？",
+        "startTime": 3.4800835,
+        "endTime": 5.3200836,
+        "words": [
+          {
+            "endTime": 3.6400836,
+            "word": "狂",
+            "startTime": 3.4800835
+          },
+          {
+            "word": "转",
+            "startTime": 3.7600834,
+            "endTime": 3.8400836
+          },
+          {
+            "word": "、",
+            "startTime": 3.8400836,
+            "endTime": 3.8400836
+          },
+          {
+            "word": "遥",
+            "startTime": 4.0000834,
+            "endTime": 4.1200833
+          },
+          {
+            "word": "控",
+            "startTime": 4.160084,
+            "endTime": 4.2800837
+          },
+          {
+            "endTime": 4.4000835,
+            "word": "不",
+            "startTime": 4.3200836
+          },
+          {
+            "word": "了",
+            "startTime": 4.4000835,
+            "endTime": 4.5200834
+          },
+          {
+            "word": "，",
+            "startTime": 4.5200834,
+            "endTime": 4.5200834
+          },
+          {
+            "word": "它",
+            "startTime": 4.6000834,
+            "endTime": 4.6800833
+          },
+          {
+            "word": "怎",
+            "startTime": 4.6800833,
+            "endTime": 4.7600837
+          },
+          {
+            "word": "么",
+            "startTime": 4.7600837,
+            "endTime": 4.8400836
+          },
+          {
+            "word": "抠",
+            "startTime": 4.8800836,
+            "endTime": 4.9200835
+          },
+          {
+            "word": "下",
+            "startTime": 5.0000834,
+            "endTime": 5.1200833
+          },
+          {
+            "endTime": 5.2400837,
+            "word": "的",
+            "startTime": 5.1200833
+          },
+          {
+            "word": "土",
+            "startTime": 5.2400837,
+            "endTime": 5.3200836
+          },
+          {
+            "word": "？",
+            "startTime": 5.3200836,
+            "endTime": 5.3200836
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

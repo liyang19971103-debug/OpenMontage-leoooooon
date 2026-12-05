@@ -1,0 +1,289 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 25,
+    "text_length": 49,
+    "task_id": "9a93e735-c0c9-4c6c-b843-6c3516cd0a3e",
+    "audio_duration_seconds": 6.62,
+    "sentences": [
+      {
+        "text": "明年四月，它就带着这把土启程回家。",
+        "startTime": 0.04,
+        "endTime": 2.32,
+        "words": [
+          {
+            "endTime": 0.16,
+            "word": "明",
+            "startTime": 0.04
+          },
+          {
+            "endTime": 0.32,
+            "word": "年",
+            "startTime": 0.16
+          },
+          {
+            "word": "四",
+            "startTime": 0.32,
+            "endTime": 0.48
+          },
+          {
+            "word": "月",
+            "startTime": 0.48,
+            "endTime": 0.64
+          },
+          {
+            "word": "，",
+            "startTime": 0.64,
+            "endTime": 0.64
+          },
+          {
+            "startTime": 0.72,
+            "endTime": 0.84,
+            "word": "它"
+          },
+          {
+            "word": "就",
+            "startTime": 0.84,
+            "endTime": 0.96
+          },
+          {
+            "word": "带",
+            "startTime": 0.96,
+            "endTime": 1.08
+          },
+          {
+            "word": "着",
+            "startTime": 1.08,
+            "endTime": 1.2
+          },
+          {
+            "word": "这",
+            "startTime": 1.2,
+            "endTime": 1.32
+          },
+          {
+            "word": "把",
+            "startTime": 1.32,
+            "endTime": 1.44
+          },
+          {
+            "word": "土",
+            "startTime": 1.44,
+            "endTime": 1.6
+          },
+          {
+            "word": "启",
+            "startTime": 1.76,
+            "endTime": 1.8
+          },
+          {
+            "startTime": 1.96,
+            "endTime": 2.04,
+            "word": "程"
+          },
+          {
+            "startTime": 2.12,
+            "endTime": 2.28,
+            "word": "回"
+          },
+          {
+            "word": "家",
+            "startTime": 2.28,
+            "endTime": 2.32
+          },
+          {
+            "word": "。",
+            "startTime": 2.32,
+            "endTime": 2.32
+          }
+        ]
+      },
+      {
+        "text": "到时候就知道——它到底是不是月亮的碎片。",
+        "startTime": 2.6000416,
+        "endTime": 4.8000417,
+        "words": [
+          {
+            "word": "到",
+            "startTime": 2.6000416,
+            "endTime": 2.7600417
+          },
+          {
+            "startTime": 2.7600417,
+            "endTime": 2.8800416,
+            "word": "时"
+          },
+          {
+            "startTime": 2.8800416,
+            "endTime": 3.0000415,
+            "word": "候"
+          },
+          {
+            "word": "就",
+            "startTime": 3.0000415,
+            "endTime": 3.0800416
+          },
+          {
+            "startTime": 3.0800416,
+            "endTime": 3.2000415,
+            "word": "知"
+          },
+          {
+            "word": "道",
+            "startTime": 3.2000415,
+            "endTime": 3.3200417
+          },
+          {
+            "word": "—",
+            "startTime": 3.3200417,
+            "endTime": 3.3200417
+          },
+          {
+            "startTime": 3.3200417,
+            "endTime": 3.3200417,
+            "word": "—"
+          },
+          {
+            "word": "它",
+            "startTime": 3.4000416,
+            "endTime": 3.4800415
+          },
+          {
+            "startTime": 3.5600417,
+            "endTime": 3.6400416,
+            "word": "到"
+          },
+          {
+            "word": "底",
+            "startTime": 3.6400416,
+            "endTime": 3.7600417
+          },
+          {
+            "word": "是",
+            "startTime": 3.7600417,
+            "endTime": 3.8800416
+          },
+          {
+            "word": "不",
+            "startTime": 3.8800416,
+            "endTime": 4.0000415
+          },
+          {
+            "word": "是",
+            "startTime": 4.0000415,
+            "endTime": 4.080042
+          },
+          {
+            "word": "月",
+            "startTime": 4.080042,
+            "endTime": 4.2400417
+          },
+          {
+            "word": "亮",
+            "startTime": 4.2400417,
+            "endTime": 4.3600416
+          },
+          {
+            "word": "的",
+            "startTime": 4.3600416,
+            "endTime": 4.5200415
+          },
+          {
+            "endTime": 4.6000414,
+            "word": "碎",
+            "startTime": 4.5200415
+          },
+          {
+            "startTime": 4.7200413,
+            "endTime": 4.8000417,
+            "word": "片"
+          },
+          {
+            "word": "。",
+            "startTime": 4.8000417,
+            "endTime": 4.8000417
+          }
+        ]
+      },
+      {
+        "text": "你觉得是不是？",
+        "startTime": 4.880083,
+        "endTime": 5.6400833,
+        "words": [
+          {
+            "word": "你",
+            "startTime": 4.880083,
+            "endTime": 5.080083
+          },
+          {
+            "word": "觉",
+            "startTime": 5.080083,
+            "endTime": 5.240083
+          },
+          {
+            "word": "得",
+            "startTime": 5.240083,
+            "endTime": 5.320083
+          },
+          {
+            "word": "是",
+            "startTime": 5.360083,
+            "endTime": 5.440083
+          },
+          {
+            "word": "不",
+            "startTime": 5.480083,
+            "endTime": 5.5600834
+          },
+          {
+            "word": "是",
+            "startTime": 5.5600834,
+            "endTime": 5.6400833
+          },
+          {
+            "word": "？",
+            "startTime": 5.6400833,
+            "endTime": 5.6400833
+          }
+        ]
+      },
+      {
+        "text": "评论区说。",
+        "startTime": 5.7601247,
+        "endTime": 6.3601246,
+        "words": [
+          {
+            "word": "评",
+            "startTime": 5.7601247,
+            "endTime": 5.9201245
+          },
+          {
+            "word": "论",
+            "startTime": 5.9201245,
+            "endTime": 6.080125
+          },
+          {
+            "endTime": 6.2001247,
+            "word": "区",
+            "startTime": 6.080125
+          },
+          {
+            "word": "说",
+            "startTime": 6.2801247,
+            "endTime": 6.3601246
+          },
+          {
+            "word": "。",
+            "startTime": 6.3601246,
+            "endTime": 6.3601246
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
