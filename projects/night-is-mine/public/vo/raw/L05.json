@@ -1,0 +1,73 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 10,
+    "task_id": "aa5546ae-369d-4681-90ed-a20f56fa1904",
+    "audio_duration_seconds": 2.45,
+    "sentences": [
+      {
+        "text": "而非要熬夜来填补呢？",
+        "startTime": 0.2,
+        "endTime": 1.68,
+        "words": [
+          {
+            "word": "而",
+            "startTime": 0.2,
+            "endTime": 0.36
+          },
+          {
+            "startTime": 0.4,
+            "endTime": 0.6,
+            "word": "非"
+          },
+          {
+            "word": "要",
+            "startTime": 0.6,
+            "endTime": 0.76
+          },
+          {
+            "word": "熬",
+            "startTime": 0.76,
+            "endTime": 1
+          },
+          {
+            "word": "夜",
+            "startTime": 1,
+            "endTime": 1.08
+          },
+          {
+            "endTime": 1.32,
+            "word": "来",
+            "startTime": 1.16
+          },
+          {
+            "endTime": 1.48,
+            "word": "填",
+            "startTime": 1.4
+          },
+          {
+            "word": "补",
+            "startTime": 1.6,
+            "endTime": 1.64
+          },
+          {
+            "startTime": 1.64,
+            "endTime": 1.68,
+            "word": "呢"
+          },
+          {
+            "word": "？",
+            "startTime": 1.68,
+            "endTime": 1.68
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

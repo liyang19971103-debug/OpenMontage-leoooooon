@@ -1,0 +1,108 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 17,
+    "task_id": "3257f4e7-fca1-415f-8548-4bb7b55c8e83",
+    "audio_duration_seconds": 4.46,
+    "sentences": [
+      {
+        "text": "因为一闭上眼，明天，又不是你的了。",
+        "startTime": 0.16,
+        "endTime": 3.96,
+        "words": [
+          {
+            "word": "因",
+            "startTime": 0.16,
+            "endTime": 0.32
+          },
+          {
+            "word": "为",
+            "startTime": 0.32,
+            "endTime": 0.44
+          },
+          {
+            "word": "一",
+            "startTime": 0.52,
+            "endTime": 0.68
+          },
+          {
+            "word": "闭",
+            "startTime": 0.76,
+            "endTime": 0.88
+          },
+          {
+            "word": "上",
+            "startTime": 0.96,
+            "endTime": 1.12
+          },
+          {
+            "word": "眼",
+            "startTime": 1.28,
+            "endTime": 1.36
+          },
+          {
+            "word": "，",
+            "startTime": 1.36,
+            "endTime": 1.36
+          },
+          {
+            "word": "明",
+            "startTime": 2.16,
+            "endTime": 2.36
+          },
+          {
+            "word": "天",
+            "startTime": 2.36,
+            "endTime": 2.6
+          },
+          {
+            "word": "，",
+            "startTime": 2.6,
+            "endTime": 2.6
+          },
+          {
+            "word": "又",
+            "startTime": 2.92,
+            "endTime": 3.2
+          },
+          {
+            "endTime": 3.36,
+            "word": "不",
+            "startTime": 3.2
+          },
+          {
+            "word": "是",
+            "startTime": 3.36,
+            "endTime": 3.48
+          },
+          {
+            "word": "你",
+            "startTime": 3.48,
+            "endTime": 3.6
+          },
+          {
+            "startTime": 3.6,
+            "endTime": 3.8,
+            "word": "的"
+          },
+          {
+            "word": "了",
+            "startTime": 3.8,
+            "endTime": 3.96
+          },
+          {
+            "word": "。",
+            "startTime": 3.96,
+            "endTime": 3.96
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

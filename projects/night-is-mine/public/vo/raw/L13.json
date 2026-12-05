@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 12,
+    "task_id": "45dd5df4-f3b5-44bf-9238-a7b4a47771a4",
+    "audio_duration_seconds": 3.05,
+    "sentences": [
+      {
+        "text": "到了家，你属于一身的累。",
+        "startTime": 0.24,
+        "endTime": 2.6,
+        "words": [
+          {
+            "word": "到",
+            "startTime": 0.24,
+            "endTime": 0.48
+          },
+          {
+            "word": "了",
+            "startTime": 0.48,
+            "endTime": 0.64
+          },
+          {
+            "endTime": 0.96,
+            "word": "家",
+            "startTime": 0.64
+          },
+          {
+            "word": "，",
+            "startTime": 0.96,
+            "endTime": 0.96
+          },
+          {
+            "startTime": 1.4,
+            "endTime": 1.6,
+            "word": "你"
+          },
+          {
+            "endTime": 1.84,
+            "word": "属",
+            "startTime": 1.64
+          },
+          {
+            "endTime": 1.96,
+            "word": "于",
+            "startTime": 1.84
+          },
+          {
+            "word": "一",
+            "startTime": 2,
+            "endTime": 2.16
+          },
+          {
+            "word": "身",
+            "startTime": 2.16,
+            "endTime": 2.28
+          },
+          {
+            "word": "的",
+            "startTime": 2.28,
+            "endTime": 2.48
+          },
+          {
+            "word": "累",
+            "startTime": 2.48,
+            "endTime": 2.6
+          },
+          {
+            "word": "。",
+            "startTime": 2.6,
+            "endTime": 2.6
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

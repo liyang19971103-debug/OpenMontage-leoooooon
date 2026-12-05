@@ -1,0 +1,83 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 12,
+    "task_id": "dcfe2a2c-d528-4672-bcee-cafd097dbce3",
+    "audio_duration_seconds": 3.26,
+    "sentences": [
+      {
+        "text": "所以，别再骂自己熬夜了。",
+        "startTime": 0.44,
+        "endTime": 2.8,
+        "words": [
+          {
+            "word": "所",
+            "startTime": 0.44,
+            "endTime": 0.64
+          },
+          {
+            "word": "以",
+            "startTime": 0.64,
+            "endTime": 0.8
+          },
+          {
+            "word": "，",
+            "startTime": 0.8,
+            "endTime": 0.8
+          },
+          {
+            "word": "别",
+            "startTime": 1.12,
+            "endTime": 1.36
+          },
+          {
+            "endTime": 1.56,
+            "word": "再",
+            "startTime": 1.36
+          },
+          {
+            "word": "骂",
+            "startTime": 1.6,
+            "endTime": 1.8
+          },
+          {
+            "endTime": 1.96,
+            "word": "自",
+            "startTime": 1.84
+          },
+          {
+            "startTime": 1.96,
+            "endTime": 2.04,
+            "word": "己"
+          },
+          {
+            "endTime": 2.36,
+            "word": "熬",
+            "startTime": 2.08
+          },
+          {
+            "word": "夜",
+            "startTime": 2.36,
+            "endTime": 2.48
+          },
+          {
+            "word": "了",
+            "startTime": 2.64,
+            "endTime": 2.8
+          },
+          {
+            "word": "。",
+            "startTime": 2.8,
+            "endTime": 2.8
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

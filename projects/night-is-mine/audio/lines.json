@@ -1,0 +1,29 @@
+{
+  "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+  "model_id": "doubao-seed-tts-3.0",
+  "default_instructions": "深夜电台的独白，声音压低、贴近麦克风，像凌晨两点对自己说话，平静、疲惫但清醒，不煽情",
+  "lines": [
+    {"id": "L01", "text": "我为什么要熬夜？", "instructions": "低声自问，带一点无奈"},
+    {"id": "L02", "text": "因为我的生活，是空虚的。", "instructions": "平淡地承认，尾音轻轻落下"},
+    {"id": "L03", "text": "那我问你——", "instructions": "语气突然认真起来，像要反问对方"},
+    {"id": "L04", "text": "你为什么不在白天，去填补你的空虚，", "instructions": "追问，节奏稍快"},
+    {"id": "L05", "text": "而非要熬夜来填补呢？", "instructions": "追问的尾音上扬"},
+    {"id": "L06", "text": "因为很简单。", "instructions": "停顿后，轻轻地说"},
+    {"id": "L07", "text": "白天的世界，是不属于你的。", "instructions": "一字一顿，笃定，有分量"},
+    {"id": "L08", "text": "不信，你算算你的一天。", "instructions": "带点冷幽默，像在摊开账本"},
+    {"id": "L09", "text": "七点，你属于闹钟。", "instructions": "干脆利落，像报数"},
+    {"id": "L10", "text": "八点，你属于地铁。", "instructions": "干脆利落，像报数"},
+    {"id": "L11", "text": "九点到六点，你属于老板。", "instructions": "干脆利落，像报数"},
+    {"id": "L12", "text": "下了班，你属于回不完的消息。", "instructions": "略带疲惫"},
+    {"id": "L13", "text": "到了家，你属于一身的累。", "instructions": "更疲惫，声音往下沉"},
+    {"id": "L14", "text": "一天二十四小时，真正属于你的，就剩这一点。", "instructions": "慢下来，最后三个字很轻"},
+    {"id": "L15", "text": "所以你不是不困，你是舍不得睡。", "instructions": "温柔地戳破，像懂你的朋友"},
+    {"id": "L16", "text": "因为一闭上眼，明天，又不是你的了。", "instructions": "低沉，有点心酸"},
+    {"id": "L17", "text": "心理学管这个，叫报复性熬夜。", "instructions": "像科普，清楚平稳"},
+    {"id": "L18", "text": "哪怕只是刷刷手机，发发呆，", "instructions": "放松，带一点笑意"},
+    {"id": "L19", "text": "至少这几个小时，没有人能拿走。", "instructions": "坚定而温柔"},
+    {"id": "L20", "text": "所以，别再骂自己熬夜了。", "instructions": "温柔地安慰"},
+    {"id": "L21", "text": "你只是，太想做一会儿自己。", "instructions": "最温柔的一句，慢，带情绪但克制"},
+    {"id": "L22", "text": "还没睡的，评论区报个时间。点赞关注，我们下个深夜见。", "instructions": "轻快一点，像电台结束语，亲切"}
+  ]
+}

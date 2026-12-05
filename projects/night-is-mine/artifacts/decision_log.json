@@ -1,0 +1,223 @@
+{
+ "version": "1.0",
+ "project_id": "night-is-mine",
+ "decisions": [
+  {
+   "decision_id": "d-001",
+   "stage": "idea",
+   "category": "approval_policy",
+   "subject": "Gate policy for this run",
+   "options_considered": [
+    {
+     "option_id": "full-auto",
+     "label": "全程自主，停在渲染前",
+     "score": 1.0,
+     "reason": "用户原话：'中间我不会做任何的决策参与，计划也由你自己出……直到做到需要渲染哪一步'"
+    },
+    {
+     "option_id": "gated",
+     "label": "按 manifest 在各阶段门停下",
+     "score": 0.1,
+     "reason": "pipeline 默认",
+     "rejected_because": "用户书面预授权全程自主；本条即 AGENT_GUIDE 要求的预授权记录"
+    }
+   ],
+   "selected": "full-auto",
+   "reason": "用户对整次运行预授权；停止点 = 可渲染的工程 + 给本地 AI 的渲染提示词。",
+   "user_visible": true,
+   "user_approved": true,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-002",
+   "stage": "idea",
+   "category": "concept_selection",
+   "subject": "Concept / angle",
+   "options_considered": [
+    {
+     "option_id": "day-not-yours",
+     "label": "白天不属于你：把一天记成账本，算出只剩 2 小时属于自己 → 熬夜是在把时间抢回来 → 别骂自己",
+     "score": 0.95,
+     "reason": "原句的核心是「白天的世界不属于你」，账本把抽象共鸣变成可算的数字（24→2 小时），结尾给出理解而非说教，利于评论与转发"
+    },
+    {
+     "option_id": "warning",
+     "label": "熬夜危害科普",
+     "score": 0.2,
+     "reason": "",
+     "rejected_because": "与原句情绪相反，会把共鸣者推开"
+    },
+    {
+     "option_id": "poetic",
+     "label": "纯诗意城市夜景 MV",
+     "score": 0.4,
+     "reason": "",
+     "rejected_because": "好看但信息量低，看完没有可说的点，评论率低"
+    }
+   ],
+   "selected": "day-not-yours",
+   "reason": "共鸣点在第 1 秒就出现（被窝里刷手机的脸 + 原话），结构=原话 → 证明（账本）→ 命名（报复性熬夜）→ 理解（太想做一会儿自己）→ 互动（报个时间）。",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-003",
+   "stage": "idea",
+   "category": "voice_selection",
+   "subject": "Narration TTS voice",
+   "options_considered": [
+    {
+     "option_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+     "label": "豆包 3.0 · 深夜播客（男）",
+     "score": 0.95,
+     "reason": "名字与气质都是深夜独白，低声贴麦，契合原话的自问自答"
+    },
+    {
+     "option_id": "multi_male_wennuanahu_v3_uranus_bigtts",
+     "label": "豆包 3.0 · 温暖阿虎",
+     "score": 0.6,
+     "reason": "",
+     "rejected_because": "偏阳光，压不住深夜的疲惫感"
+    },
+    {
+     "option_id": "multi_female_vv_v3_uranus_bigtts",
+     "label": "豆包 3.0 · vivi（女）",
+     "score": 0.55,
+     "reason": "",
+     "rejected_because": "原话是第一人称男性语感的自问自答"
+    },
+    {
+     "option_id": "multi_male_ruyayichen_v3_uranus_bigtts",
+     "label": "豆包 3.0 · 儒雅逸辰",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "过于成熟播音腔，像讲道理"
+    }
+   ],
+   "selected": "multi_male_shenyeboke_v3_uranus_bigtts",
+   "reason": "Seed-TTS 3.0 逐句带情绪指令合成，后期统一 1.07× 变速（不变调）收紧节奏。",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-004",
+   "stage": "idea",
+   "category": "render_runtime_selection",
+   "subject": "Composition runtime",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "Remotion（atelier 手写）",
+     "score": 0.9,
+     "reason": "需要 Three.js 窗城（@remotion/three 逐帧确定性渲染）+ 节拍时钟工作流（beatmap.gen.ts），仓库已有成熟的 render.py / 静帧自检链路"
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "HyperFrames（HTML/GSAP）",
+     "score": 0.6,
+     "reason": "GSAP 适合字效",
+     "rejected_because": "3D 窗城与逐帧 beatmap 驱动在 React/Three 里更直接；本片没有需要 GSAP 插件独有能力的镜头"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "FFmpeg 拼图",
+     "score": 0.05,
+     "reason": "",
+     "rejected_because": "会变成 PPT，违背简报"
+    }
+   ],
+   "selected": "remotion",
+   "reason": "用户把引擎选择交给 agent。",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-005",
+   "stage": "idea",
+   "category": "composition_mode",
+   "subject": "Templated vs atelier",
+   "options_considered": [
+    {
+     "option_id": "atelier",
+     "label": "atelier：全新手写场景",
+     "score": 1.0,
+     "reason": "爆款目标的单条主片"
+    },
+    {
+     "option_id": "templated",
+     "label": "stock cut.type 拼装",
+     "score": 0.1,
+     "reason": "",
+     "rejected_because": "用户明确要求不要偷懒、不要 PPT"
+    }
+   ],
+   "selected": "atelier",
+   "reason": "未使用任何 stock scene-type / registry 组件。",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-006",
+   "stage": "assets",
+   "category": "provider_selection",
+   "subject": "Image generation",
+   "options_considered": [
+    {
+     "option_id": "seedream_v5",
+     "label": "fal.ai Seedream v5 pro",
+     "score": 0.9,
+     "reason": "用户已配置；一条共享的胶片后缀（Cinestill 800T、颗粒、卤化光晕、墨蓝暗部）保证 8 张图同一卷底片"
+    },
+    {
+     "option_id": "pixabay",
+     "label": "Pixabay 免费素材",
+     "score": 0.3,
+     "reason": "",
+     "rejected_because": "本容器访问 pixabay 被 403；且很难找到同一卷胶片质感、同一主角气质的 8 张竖图"
+    }
+   ],
+   "selected": "seedream_v5",
+   "reason": "生成后在 Remotion 里再套统一调色（night/cold/warm/hollow）+ 全片颗粒与暗角，保证整体性。",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  },
+  {
+   "decision_id": "d-007",
+   "stage": "idea",
+   "category": "music_source",
+   "subject": "Score",
+   "options_considered": [
+    {
+     "option_id": "procedural",
+     "label": "原创程序化配乐（numpy 合成，节拍=时钟）",
+     "score": 0.9,
+     "reason": "90 BPM，钟表滴答作为全片母题；drop 精确落在「不属于你」；画面所有脉冲读同一份 beatmap"
+    },
+    {
+     "option_id": "pixabay",
+     "label": "Pixabay 曲库",
+     "score": 0.5,
+     "reason": "",
+     "rejected_because": "本容器无法访问；且现成曲子无法让 drop 落在指定字上"
+    },
+    {
+     "option_id": "reuse",
+     "label": "复用 the-tag 的曲子",
+     "score": 0.2,
+     "reason": "",
+     "rejected_because": "与旧片重复"
+    }
+   ],
+   "selected": "procedural",
+   "reason": "music/synth_music.py 同时导出 mix 与 lib/beatmap.gen.ts。",
+   "user_visible": true,
+   "user_approved": false,
+   "confidence": 0.9
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 21,
+    "task_id": "fd5a9599-dd5f-4965-bd6f-7352290122ae",
+    "audio_duration_seconds": 5.86,
+    "sentences": [
+      {
+        "text": "一天二十四小时，真正属于你的，就剩这一点。",
+        "startTime": 0.36,
+        "endTime": 5.32,
+        "words": [
+          {
+            "word": "一",
+            "startTime": 0.36,
+            "endTime": 0.52
+          },
+          {
+            "endTime": 0.68,
+            "word": "天",
+            "startTime": 0.52
+          },
+          {
+            "startTime": 0.8,
+            "endTime": 0.96,
+            "word": "二"
+          },
+          {
+            "word": "十",
+            "startTime": 0.96,
+            "endTime": 1.08
+          },
+          {
+            "word": "四",
+            "startTime": 1.08,
+            "endTime": 1.24
+          },
+          {
+            "endTime": 1.4,
+            "word": "小",
+            "startTime": 1.24
+          },
+          {
+            "word": "时",
+            "startTime": 1.4,
+            "endTime": 1.64
+          },
+          {
+            "word": "，",
+            "startTime": 1.64,
+            "endTime": 1.64
+          },
+          {
+            "word": "真",
+            "startTime": 2.48,
+            "endTime": 2.68
+          },
+          {
+            "word": "正",
+            "startTime": 2.68,
+            "endTime": 2.92
+          },
+          {
+            "word": "属",
+            "startTime": 2.96,
+            "endTime": 3.2
+          },
+          {
+            "word": "于",
+            "startTime": 3.2,
+            "endTime": 3.32
+          },
+          {
+            "word": "你",
+            "startTime": 3.32,
+            "endTime": 3.56
+          },
+          {
+            "word": "的",
+            "startTime": 3.56,
+            "endTime": 3.92
+          },
+          {
+            "word": "，",
+            "startTime": 3.92,
+            "endTime": 3.92
+          },
+          {
+            "word": "就",
+            "startTime": 4.24,
+            "endTime": 4.44
+          },
+          {
+            "word": "剩",
+            "startTime": 4.6,
+            "endTime": 4.72
+          },
+          {
+            "word": "这",
+            "startTime": 4.88,
+            "endTime": 5.04
+          },
+          {
+            "word": "一",
+            "startTime": 5.04,
+            "endTime": 5.16
+          },
+          {
+            "word": "点",
+            "startTime": 5.16,
+            "endTime": 5.32
+          },
+          {
+            "word": "。",
+            "startTime": 5.32,
+            "endTime": 5.32
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

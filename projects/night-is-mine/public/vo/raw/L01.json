@@ -1,0 +1,63 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 8,
+    "task_id": "ebb78ac9-0eee-4aee-ba78-57f80bfefc4d",
+    "audio_duration_seconds": 1.85,
+    "sentences": [
+      {
+        "text": "我为什么要熬夜？",
+        "startTime": 0.24,
+        "endTime": 1.36,
+        "words": [
+          {
+            "word": "我",
+            "startTime": 0.24,
+            "endTime": 0.44
+          },
+          {
+            "word": "为",
+            "startTime": 0.44,
+            "endTime": 0.56
+          },
+          {
+            "word": "什",
+            "startTime": 0.56,
+            "endTime": 0.68
+          },
+          {
+            "word": "么",
+            "startTime": 0.68,
+            "endTime": 0.76
+          },
+          {
+            "word": "要",
+            "startTime": 0.76,
+            "endTime": 0.92
+          },
+          {
+            "word": "熬",
+            "startTime": 0.96,
+            "endTime": 1.16
+          },
+          {
+            "word": "夜",
+            "startTime": 1.28,
+            "endTime": 1.36
+          },
+          {
+            "word": "？",
+            "startTime": 1.36,
+            "endTime": 1.36
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

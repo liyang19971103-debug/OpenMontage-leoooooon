@@ -1,0 +1,160 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 26,
+    "task_id": "f4a8fa07-0b45-4086-97bf-47acf00534c2",
+    "audio_duration_seconds": 5.66,
+    "sentences": [
+      {
+        "text": "还没睡的，评论区报个时间。",
+        "startTime": 0.16,
+        "endTime": 2.04,
+        "words": [
+          {
+            "endTime": 0.36,
+            "word": "还",
+            "startTime": 0.16
+          },
+          {
+            "word": "没",
+            "startTime": 0.36,
+            "endTime": 0.52
+          },
+          {
+            "word": "睡",
+            "startTime": 0.52,
+            "endTime": 0.72
+          },
+          {
+            "word": "的",
+            "startTime": 0.72,
+            "endTime": 0.92
+          },
+          {
+            "word": "，",
+            "startTime": 0.92,
+            "endTime": 0.92
+          },
+          {
+            "endTime": 1.04,
+            "word": "评",
+            "startTime": 0.92
+          },
+          {
+            "word": "论",
+            "startTime": 1.04,
+            "endTime": 1.16
+          },
+          {
+            "word": "区",
+            "startTime": 1.16,
+            "endTime": 1.32
+          },
+          {
+            "word": "报",
+            "startTime": 1.4,
+            "endTime": 1.48
+          },
+          {
+            "word": "个",
+            "startTime": 1.6,
+            "endTime": 1.76
+          },
+          {
+            "word": "时",
+            "startTime": 1.76,
+            "endTime": 1.88
+          },
+          {
+            "word": "间",
+            "startTime": 1.88,
+            "endTime": 2.04
+          },
+          {
+            "word": "。",
+            "startTime": 2.04,
+            "endTime": 2.04
+          }
+        ]
+      },
+      {
+        "text": "点赞关注，我们下个深夜见。",
+        "startTime": 2.5320418,
+        "endTime": 5.3320417,
+        "words": [
+          {
+            "endTime": 2.8520417,
+            "word": "点",
+            "startTime": 2.5320418
+          },
+          {
+            "word": "赞",
+            "startTime": 2.8520417,
+            "endTime": 3.1320417
+          },
+          {
+            "word": "关",
+            "startTime": 3.1320417,
+            "endTime": 3.2920418
+          },
+          {
+            "startTime": 3.2920418,
+            "endTime": 3.4920416,
+            "word": "注"
+          },
+          {
+            "word": "，",
+            "startTime": 3.4920416,
+            "endTime": 3.4920416
+          },
+          {
+            "startTime": 4.092042,
+            "endTime": 4.212042,
+            "word": "我"
+          },
+          {
+            "endTime": 4.3320417,
+            "word": "们",
+            "startTime": 4.212042
+          },
+          {
+            "word": "下",
+            "startTime": 4.3320417,
+            "endTime": 4.5320415
+          },
+          {
+            "startTime": 4.5320415,
+            "endTime": 4.6920414,
+            "word": "个"
+          },
+          {
+            "word": "深",
+            "startTime": 4.732042,
+            "endTime": 4.8520417
+          },
+          {
+            "word": "夜",
+            "startTime": 4.9320416,
+            "endTime": 5.052042
+          },
+          {
+            "endTime": 5.3320417,
+            "word": "见",
+            "startTime": 5.132042
+          },
+          {
+            "endTime": 5.3320417,
+            "word": "。",
+            "startTime": 5.3320417
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

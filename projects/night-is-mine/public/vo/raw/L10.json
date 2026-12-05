@@ -1,0 +1,68 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 9,
+    "task_id": "a26ed94a-6c05-4cec-8841-d57eeadd829a",
+    "audio_duration_seconds": 2.86,
+    "sentences": [
+      {
+        "text": "八点，你属于地铁。",
+        "startTime": 0.16,
+        "endTime": 2.16,
+        "words": [
+          {
+            "word": "八",
+            "startTime": 0.16,
+            "endTime": 0.24
+          },
+          {
+            "startTime": 0.44,
+            "endTime": 0.68,
+            "word": "点"
+          },
+          {
+            "word": "，",
+            "startTime": 0.68,
+            "endTime": 0.68
+          },
+          {
+            "word": "你",
+            "startTime": 1.24,
+            "endTime": 1.36
+          },
+          {
+            "word": "属",
+            "startTime": 1.48,
+            "endTime": 1.6
+          },
+          {
+            "word": "于",
+            "startTime": 1.64,
+            "endTime": 1.76
+          },
+          {
+            "word": "地",
+            "startTime": 1.84,
+            "endTime": 2.08
+          },
+          {
+            "word": "铁",
+            "startTime": 2.08,
+            "endTime": 2.16
+          },
+          {
+            "word": "。",
+            "startTime": 2.16,
+            "endTime": 2.16
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}

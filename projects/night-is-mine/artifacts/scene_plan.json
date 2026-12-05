@@ -1,0 +1,61 @@
+{
+ "version": "1.0",
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "animation",
+   "description": "钩子：深夜被窝里被手机照亮的脸（p01）。第 0 帧即完整问句「我为什么要熬夜？」；「空虚」两字是镂空描边，画面同步褪成黑白。",
+   "start_seconds": 0.0,
+   "end_seconds": 4.83
+  },
+  {
+   "id": "s2_turn",
+   "type": "text_card",
+   "description": "「那我问你——」：黑场 + 冷光闪，字砸入。",
+   "start_seconds": 4.83,
+   "end_seconds": 5.87
+  },
+  {
+   "id": "s3_ask",
+   "type": "animation",
+   "description": "昼/夜对开：上半屏冷白办公室（09:00·白天），下半屏深夜被窝（02:18·深夜），追问逐字跟读。",
+   "start_seconds": 5.87,
+   "end_seconds": 12.03
+  },
+  {
+   "id": "s4_simple",
+   "type": "animation",
+   "description": "「因为很简单。」：只剩一只秒针随钟声跳动的表盘，riser 推进，表盘化作白天的太阳（匹配剪辑）。",
+   "start_seconds": 12.03,
+   "end_seconds": 13.6
+  },
+  {
+   "id": "s5_drop",
+   "type": "animation",
+   "description": "Three.js 窗城：白天每扇窗都被占用；drop 在「不属于你」上，天空瞬间入夜，窗户成片熄灭，只剩你那扇琥珀色的窗。",
+   "start_seconds": 13.6,
+   "end_seconds": 17.4
+  },
+  {
+   "id": "s6_ledger",
+   "type": "diagram",
+   "description": "24 小时账本表盘：闹钟/地铁/老板/消息/累 逐拍盖红章，背景硬切对应实拍（p02–p06），顶部「还属于你的时间」24→02 小时；最后 00–02 点琥珀色切片「你」。",
+   "start_seconds": 17.4,
+   "end_seconds": 41.03
+  },
+  {
+   "id": "s7_night",
+   "type": "animation",
+   "description": "琥珀色冲入夜晚：地板上戴耳机看窗外的人（p07）→ 闭眼（眼睑黑场）→ 07:00 闹钟（p02）→ 词条卡「报复性熬夜」→ 开场同一张床重新调成暖色 + 「只属于你的时间」计时器上锁。",
+   "start_seconds": 41.03,
+   "end_seconds": 61.03
+  },
+  {
+   "id": "s8_ending",
+   "type": "animation",
+   "description": "镜头从你那扇窗拉远，整座城的深夜窗户随琶音逐个亮起（你不是一个人）；CTA：还没睡的人 02:3X / 评论区报个时间 / 点赞·关注·评论 / 下个深夜见。",
+   "start_seconds": 61.03,
+   "end_seconds": 76.0
+  }
+ ]
+}

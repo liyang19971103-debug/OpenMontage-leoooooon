@@ -1,0 +1,68 @@
+{
+  "data": {
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "voice_id": "multi_male_shenyeboke_v3_uranus_bigtts",
+    "format": "mp3",
+    "sample_rate": 24000,
+    "speech_rate": 0,
+    "text_length": 9,
+    "task_id": "77fd4aa8-0cdf-43db-ba64-40ba3bfc728e",
+    "audio_duration_seconds": 2.64,
+    "sentences": [
+      {
+        "text": "七点，你属于闹钟。",
+        "startTime": 0.04,
+        "endTime": 2,
+        "words": [
+          {
+            "startTime": 0.04,
+            "endTime": 0.28,
+            "word": "七"
+          },
+          {
+            "startTime": 0.36,
+            "endTime": 0.48,
+            "word": "点"
+          },
+          {
+            "word": "，",
+            "startTime": 0.48,
+            "endTime": 0.48
+          },
+          {
+            "startTime": 1.08,
+            "endTime": 1.12,
+            "word": "你"
+          },
+          {
+            "word": "属",
+            "startTime": 1.12,
+            "endTime": 1.48
+          },
+          {
+            "word": "于",
+            "startTime": 1.48,
+            "endTime": 1.72
+          },
+          {
+            "word": "闹",
+            "startTime": 1.72,
+            "endTime": 1.92
+          },
+          {
+            "word": "钟",
+            "startTime": 1.92,
+            "endTime": 2
+          },
+          {
+            "word": "。",
+            "startTime": 2,
+            "endTime": 2
+          }
+        ]
+      }
+    ],
+    "usage": null
+  }
+}
